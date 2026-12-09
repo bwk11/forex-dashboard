@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
- "generated_utc": "2026-12-09 18:36:38",
+ "generated_utc": "2026-12-09 18:45:42",
  "latest_scan": {
   "scan": "scan4h_20261209_1813",
   "close_utc": "2026-12-09 18:00",
   "close_uk": "Wed 09 Dec 18:00",
-  "run_uk": "Wed 09 Dec 2026 18:14",
+  "run_uk": "Wed 09 Dec 2026 18:39",
   "in_session": true,
   "n_markets": 29,
   "forced": false
@@ -43,8 +43,8 @@
     "sl": 1.41821,
     "tp": 1.45367,
     "rr": 2.0,
-    "trigger": "true engulfing",
-    "reason": "W bull/D bull/4H bull (3/3) · true engulfing",
+    "trigger": "2-body engulfing",
+    "reason": "W bull/D bull/4H bull (3/3) · 2-body engulfing",
     "labels": {
      "EMA": "with trend",
      "news": "high-impact event within -2h/+1h"
@@ -97,30 +97,30 @@
   },
   {
    "category": "daily AOI",
-   "resolved": 5,
-   "win_rate": 0.6,
-   "avg_r": 0.899,
+   "resolved": 4,
+   "win_rate": 0.5,
+   "avg_r": 0.624,
    "promotion_candidate": false
   },
   {
    "category": "session window",
-   "resolved": 19,
-   "win_rate": 0.3684,
-   "avg_r": 0.361,
+   "resolved": 15,
+   "win_rate": 0.4667,
+   "avg_r": 0.559,
    "promotion_candidate": false
   },
   {
    "category": "4H body close",
-   "resolved": 56,
-   "win_rate": 0.3929,
-   "avg_r": 0.286,
+   "resolved": 60,
+   "win_rate": 0.4167,
+   "avg_r": 0.383,
    "promotion_candidate": false
   },
   {
    "category": "1:2 RR",
-   "resolved": 17,
-   "win_rate": 0.5294,
-   "avg_r": 0.265,
+   "resolved": 16,
+   "win_rate": 0.5625,
+   "avg_r": 0.344,
    "promotion_candidate": false
   },
   {

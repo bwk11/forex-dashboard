@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_utc": "2026-12-09 18:36:50",
- "generated_uk": "Wed 09 Dec 2026 18:36",
+ "generated_utc": "2026-12-09 18:45:41",
+ "generated_uk": "Wed 09 Dec 2026 18:45",
  "last_4h_close_utc": "2026-12-09 18:00",
  "last_4h_close_uk": "Wed 09 Dec 18:00",
  "last_scan": "scan4h_20261209_1813",
@@ -58,8 +58,8 @@
  },
  "counts": {
   "pairs": 29,
-  "valid": 1,
-  "near_misses": 1,
+  "valid": 0,
+  "near_misses": 2,
   "out_of_session_recent": 5,
   "entries": 92,
   "charts": 89

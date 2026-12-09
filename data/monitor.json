@@ -4,9 +4,9 @@
   "bar_close_utc": "2026-12-09 18:00",
   "bar_close_uk": "Wed 09 Dec 18:00",
   "in_session": true,
-  "run_uk": "Wed 09 Dec 2026 18:14",
+  "run_uk": "Wed 09 Dec 2026 18:39",
   "n_markets": 29,
-  "refresh": "ok, no errors",
+  "refresh": "not requested (cached data)",
   "stale_markets": []
  },
  "shown_scan": {
@@ -27,7 +27,8 @@
   "news": "News (label)",
   "other": "Other"
  },
- "valid": [
+ "valid": [],
+ "near_misses": [
   {
    "id": "20261209_1800_NZDUSD_SHORT",
    "pair": "NZDUSD",
@@ -43,11 +44,11 @@
     "touches": 4
    },
    "entry": 0.54289,
-   "sl": 0.5452,
+   "sl": 0.5454,
    "tp": 0.53605,
-   "rr": 2.72,
-   "structure_reason": "weekly bearish, daily bearish, 4H bearish (3/3 aligned, W+D ideal); 4H AOI 0.54318-0.54464 (4 touches) broken by a 4H body close on Thu 03 Dec 18:00 UK, 4 retest wick(s) back to the AOI edge, 2 chop crossings",
-   "trigger_text": "trigger: rejection pin closed Wed 09 Dec 18:00 UK (flag_candidates check_bar confirmation); entry at its close 0.54289",
+   "rr": 2.51,
+   "structure_reason": "weekly bearish, daily bearish, 4H bearish (3/3 aligned, W+D ideal); 4H AOI 0.54318-0.54464 (4 touches) broken by a 4H body close on Mon 30 Nov 14:00 UK, 15 retest wick(s) back to the AOI edge, 2 chop crossings",
+   "trigger_text": "WAITING for trigger: a 4H candle CLOSING below 0.54289 as a true bearish engulfing (covering the prior body) or a clean bearish rejection pin from the AOI; last candle: passes alexg rules but not flag_candidates' strict confirmation - wait for the next candle. SL then beyond the trigger wick if it goes past 0.54540",
    "setup": null,
    "confluences": [
     "4H structure also agrees (3/3 timeframes)",
@@ -59,12 +60,10 @@
    "tradable_note": "tradable (Mon-Thu, 06:00-21:00 UK)",
    "in_session": true,
    "session_reason": null,
-   "scanner_status": "valid",
+   "scanner_status": "very_close",
    "chart": "charts/scan4h_20261209_1813__charts__NZDUSD_SHORT_4H.png",
    "failed": []
-  }
- ],
- "near_misses": [
+  },
   {
    "id": "20261209_1800_USDCAD_LONG",
    "pair": "USDCAD",
@@ -903,9 +902,9 @@
    "bar_close_utc": "2026-12-09 18:00",
    "bar_close_uk": "Wed 09 Dec 18:00",
    "in_session": true,
-   "n_valid": 1,
-   "n_near": 0,
-   "run_uk": "Wed 09 Dec 2026 18:14",
+   "n_valid": 0,
+   "n_near": 1,
+   "run_uk": "Wed 09 Dec 2026 18:39",
    "markets": 29
   },
   {
