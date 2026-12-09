@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_utc": "2026-12-09 17:38:30",
+ "generated_utc": "2026-12-09 18:14:25",
  "method": {
   "window": "10 trading days after the 4H close (expired / still_open)",
   "entry": "market fill at the 4H close; LONG pays the ask (+spread), SHORT fills at the bid",
@@ -9,12 +9,12 @@
   "week_end": "hit_by_week_end = target reached before that week's Friday 21:00 UTC",
   "note": "Signals are hypothetical - Ben has not necessarily taken them. Not financial advice."
  },
- "data_through_utc": "2026-12-09 17:00",
+ "data_through_utc": "2026-12-09 18:00",
  "summary": {
   "all_signals": {
-   "count": 17,
+   "count": 18,
    "resolved": 16,
-   "still_open": 1,
+   "still_open": 2,
    "invalid": 0,
    "hit_target": 3,
    "stopped_out": 13,
@@ -26,12 +26,12 @@
    ],
    "avg_r": -0.229,
    "total_r": -3.668,
-   "open_mark_r": -0.377
+   "open_mark_r": -0.329
   },
   "strict_era": {
-   "count": 2,
+   "count": 3,
    "resolved": 1,
-   "still_open": 1,
+   "still_open": 2,
    "invalid": 0,
    "hit_target": 0,
    "stopped_out": 1,
@@ -43,7 +43,7 @@
    ],
    "avg_r": -1.0,
    "total_r": -1.0,
-   "open_mark_r": -0.377
+   "open_mark_r": -0.329
   },
   "legacy": {
    "count": 15,
@@ -80,9 +80,9 @@
    "open_mark_r": 0.0
   },
   "near_misses": {
-   "count": 2,
+   "count": 3,
    "resolved": 0,
-   "still_open": 1,
+   "still_open": 2,
    "invalid": 1,
    "hit_target": 0,
    "stopped_out": 0,
@@ -94,7 +94,7 @@
    ],
    "avg_r": null,
    "total_r": 0.0,
-   "open_mark_r": -0.229
+   "open_mark_r": -0.187
   },
   "hit_by_week_end": 1
  },
@@ -115,7 +115,7 @@
    ],
    "avg_r": null,
    "total_r": 0.0,
-   "open_mark_r": -0.229
+   "open_mark_r": -0.187
   },
   {
    "failed_tag": "daily AOI",
@@ -133,10 +133,129 @@
    ],
    "avg_r": null,
    "total_r": 0.0,
-   "open_mark_r": -0.229
+   "open_mark_r": -0.187
+  },
+  {
+   "failed_tag": "news",
+   "count": 1,
+   "resolved": 0,
+   "still_open": 1,
+   "invalid": 0,
+   "hit_target": 0,
+   "stopped_out": 0,
+   "expired": 0,
+   "win_rate": null,
+   "win_rate_ci95": [
+    null,
+    null
+   ],
+   "avg_r": null,
+   "total_r": 0.0,
+   "open_mark_r": 0.0
+  },
+  {
+   "failed_tag": "other",
+   "count": 1,
+   "resolved": 0,
+   "still_open": 1,
+   "invalid": 0,
+   "hit_target": 0,
+   "stopped_out": 0,
+   "expired": 0,
+   "win_rate": null,
+   "win_rate_ci95": [
+    null,
+    null
+   ],
+   "avg_r": null,
+   "total_r": 0.0,
+   "open_mark_r": 0.0
   }
  ],
  "outcomes": [
+  {
+   "id": "NM_USDCAD_L_202612091800",
+   "source": "near_miss",
+   "pair": "USDCAD",
+   "dp": 5,
+   "direction": "LONG",
+   "bar_close_utc": "2026-12-09 18:00",
+   "bar_close_uk": "Wed 09 Dec 18:00",
+   "session": "18",
+   "in_session": true,
+   "cohort": "strict_era",
+   "aoi_tf": "4H",
+   "freshness": 0.96,
+   "freshness_bucket": "fresh>=0.6",
+   "setup": "true engulfing",
+   "setup_type": "break_retest",
+   "aoi": {
+    "lo": 1.41896,
+    "hi": 1.4219
+   },
+   "entry": 1.42988,
+   "sl": 1.41821,
+   "tp": 1.45367,
+   "planned_rr": 2.0,
+   "status_flag": "NEAR_MISS",
+   "failed_tags": [
+    "other",
+    "news"
+   ],
+   "outcome": "still_open",
+   "r": null,
+   "resolved_utc": null,
+   "bars_held": 0.0,
+   "hours_held": 0.0,
+   "hit_by_week_end": false,
+   "same_bar_tie": false,
+   "data_gap": false,
+   "fill_price": null,
+   "exit_price": null,
+   "mark_price": null,
+   "window_end_utc": "2026-12-23 18:00",
+   "counts_for_weights": false
+  },
+  {
+   "id": "NZDUSD_S_202612091800",
+   "source": "signal",
+   "pair": "NZDUSD",
+   "dp": 5,
+   "direction": "SHORT",
+   "bar_close_utc": "2026-12-09 18:00",
+   "bar_close_uk": "Wed 09 Dec 18:00",
+   "session": "18",
+   "in_session": true,
+   "cohort": "strict_era",
+   "aoi_tf": "4H",
+   "freshness": null,
+   "freshness_bucket": "unknown",
+   "setup": "pin",
+   "setup_type": "break_retest",
+   "aoi": {
+    "lo": 0.54318,
+    "hi": 0.54464
+   },
+   "entry": 0.54289,
+   "sl": 0.5452,
+   "tp": 0.53605,
+   "planned_rr": 2.72,
+   "status_flag": "flagged",
+   "failed_tags": [],
+   "outcome": "still_open",
+   "r": null,
+   "resolved_utc": null,
+   "bars_held": 0.0,
+   "hours_held": 0.0,
+   "hit_by_week_end": false,
+   "same_bar_tie": false,
+   "data_gap": false,
+   "fill_price": null,
+   "exit_price": null,
+   "mark_price": null,
+   "window_end_utc": "2026-12-23 18:00",
+   "counts_for_weights": false
+  },
   {
    "id": "20261209_1400_EURCHF_BUY",
    "source": "signal",
@@ -164,16 +283,16 @@
    "status_flag": "flagged",
    "failed_tags": [],
    "outcome": "still_open",
-   "r": -0.377,
+   "r": -0.329,
    "resolved_utc": null,
-   "bars_held": 3.0,
-   "hours_held": 3.0,
+   "bars_held": 4.0,
+   "hours_held": 4.0,
    "hit_by_week_end": false,
    "same_bar_tie": false,
    "data_gap": false,
    "fill_price": 0.9302,
    "exit_price": null,
-   "mark_price": 0.92864,
+   "mark_price": 0.92884,
    "window_end_utc": "2026-12-23 14:00",
    "counts_for_weights": false
   },
@@ -207,16 +326,16 @@
     "1:2 RR"
    ],
    "outcome": "still_open",
-   "r": -0.229,
+   "r": -0.187,
    "resolved_utc": null,
-   "bars_held": 3.0,
-   "hours_held": 3.0,
+   "bars_held": 4.0,
+   "hours_held": 4.0,
    "hit_by_week_end": false,
    "same_bar_tie": false,
    "data_gap": false,
    "fill_price": 1.21423,
    "exit_price": null,
-   "mark_price": 1.21565,
+   "mark_price": 1.21539,
    "window_end_utc": "2026-12-23 14:00",
    "counts_for_weights": false
   },

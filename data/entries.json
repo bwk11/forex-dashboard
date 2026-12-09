@@ -1,6 +1,81 @@
 {
  "entries": [
   {
+   "id": "20261209_1800_USDCAD_LONG",
+   "type": "near_miss",
+   "pair": "USDCAD",
+   "dp": 5,
+   "direction": "LONG",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-12-09 18:00",
+   "date_uk": "Wed 09 Dec 18:00",
+   "entry": 1.42988,
+   "sl": 1.41821,
+   "tp": 1.45367,
+   "rr": 2.0,
+   "aoi": {
+    "lo": 1.41896,
+    "hi": 1.4219
+   },
+   "status": "near-miss (upstream log)",
+   "outcome": "unknown",
+   "outcome_r": null,
+   "exit_utc": null,
+   "outcome_source": null,
+   "failed": [
+    {
+     "category": "other",
+     "tag": "other",
+     "condition": "sl",
+     "value": "3.9",
+     "threshold": "SL distance <= 3.0 ATR",
+     "detail": null
+    },
+    {
+     "category": "news",
+     "tag": "news",
+     "condition": "news (label only)",
+     "value": "high-impact event within -2h/+1h",
+     "threshold": "no red-folder event -2h/+1h",
+     "detail": null
+    }
+   ],
+   "note": null,
+   "reason": null,
+   "chart": null,
+   "plan": false,
+   "seen_count": 1
+  },
+  {
+   "id": "NZDUSD_S_202612091800",
+   "type": "valid",
+   "pair": "NZDUSD",
+   "dp": 5,
+   "direction": "SHORT",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-12-09 18:00",
+   "date_uk": "Wed 09 Dec 18:00",
+   "entry": 0.54289,
+   "sl": 0.5452,
+   "tp": 0.53605,
+   "rr": 2.72,
+   "aoi": {
+    "lo": 0.54318,
+    "hi": 0.54464
+   },
+   "status": "flagged",
+   "outcome": "open",
+   "outcome_r": null,
+   "exit_utc": null,
+   "outcome_source": "forward_log",
+   "failed": [],
+   "note": null,
+   "reason": "AOI 0.54318–0.54464 with 4 touches; body-close break 2.22 ATR beyond the zone on 03 Dec 18:00 UTC; 4 retest wick(s) back into the zone; confirmation: true bearish pin; close 0.16 ATR past the AOI edge (<= 0.5); timeframes: weekly bearish, daily bearish, 4H bearish (adj); chop crossings 2 (< 4); HTF with trend; SL beyond retest wicks + zone + buffer; TP at previous price/next AOI; R:R 2.72 net of spread",
+   "chart": "charts/scan4h_20261209_1813__charts__NZDUSD_SHORT_4H.png",
+   "plan": false,
+   "seen_count": 1
+  },
+  {
    "id": "20261209_1400_EURCHF_BUY",
    "type": "near_miss",
    "pair": "EURCHF",
@@ -3359,7 +3434,7 @@
  ],
  "summary": {
   "all": {
-   "count": 90,
+   "count": 92,
    "closed": 73,
    "wins": 18,
    "win_rate": 0.247,
@@ -3367,7 +3442,7 @@
    "total_r": -14.35
   },
   "logged_only": {
-   "count": 22,
+   "count": 23,
    "closed": 16,
    "wins": 3,
    "win_rate": 0.188,
@@ -3376,7 +3451,7 @@
   },
   "by_type": {
    "valid": {
-    "count": 9,
+    "count": 10,
     "closed": 9,
     "wins": 2,
     "win_rate": 0.222,
@@ -3384,7 +3459,7 @@
     "total_r": -0.68
    },
    "near_miss": {
-    "count": 51,
+    "count": 52,
     "closed": 41,
     "wins": 12,
     "win_rate": 0.293,
