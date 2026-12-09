@@ -100,3 +100,22 @@ Pile 1 = strict VALID setups of the **latest scan** (real trade candidates). Pil
 * `promotion_state.json`: `{notified{category: utc}, last_commit_utc}`; only written by `build_watchlist.py --commit`.
 
 **Promotion rule**: category is a candidate when resolved >= 20 AND Wilson-95% lower bound of win rate > 1/(1+avg winning R) AND avg R > 0 (checked on all tracked trades **and** on independent trades). **newly_flagged** = candidates not yet in `promotion_state.json.notified`. The 4H routine runs with `--commit` (records them as notified, so each category fires once); the dashboard publish hook runs without `--commit` and never touches the state. A flag is a suggestion for Ben only; nothing is promoted automatically.
+
+## optimization.json (rule-variant optimisation backtest, research only) - written by `backtest/optimize_report.py write` (engine `backtest/optimize_variants.py`, which reuses GB-16's `backtest/strict_backtest.py`)
+Static research output (not rebuilt by `build_dashboard_data.py`; copied as-is by `publish_pages.sh`). Rendered by `renderVariants()` in the hidden `#variants` section.
+`{schema_version, title, generated_uk, window{start_utc, data_end_uk, label}, robustness_window, engine, execution, win_definition, baseline, top_variants[], top_why{variant: text}, variants[], window_trades{variant: [..]}, caveats[], note}`
+
+`variants[]` (one per variant; window = 9 Nov 2026 to data end, `*_9y` = 1 Jan 2017 to data end, same engine/costs):
+| field | meaning |
+|---|---|
+| variant, description | id (A0 baseline, B* one rule relaxed, C* touches, D* SL buffer, E* confirmation, K* combinations, P0 engine parity) and plain text |
+| top, baseline | booleans (top = listed in `top_variants`) |
+| trades, wins, losses, expired, open | closed trades in the window (wins = TP first, losses = SL, expired = 60-bar expiry, non-win); `open` = still running, excluded from totals |
+| win_rate, win_rate_ci95[lo,hi] | % of closed trades hitting TP; Wilson 95% interval |
+| avg_r, total_r, max_dd_r, longest_losing_streak | per closed trade / sum / peak-to-trough of cumulative R (by exit time) / consecutive R<=0 |
+| open_mtm_r | mark-to-market R of open trades (reported separately) |
+| trades_9y, win_rate_9y, win_rate_ci95_9y, avg_r_9y, avg_r_ci95_9y (bootstrap), total_r_9y, max_dd_r_9y, longest_losing_streak_9y | same metrics over 2017-2026 (robustness) |
+| beats_baseline_window, beats_baseline_9y | higher win rate AND higher total R than A0 in that window |
+| years_beating_baseline_9y | calendar years (of 10) where the variant's total R beat A0's |
+
+`top_variants` = variants beating A0 on BOTH win rate and total R in the window, ranked by also beating it over 2017-2026, then 9y avg R (max 3). `window_trades` = closed/open trades in the window for A0 and the top variants: `pair, direction, entry_uk, aoi_tf, setup (BR|HS), trigger (ENGULF|PIN|ENGULF2), outcome (TP|SL|EXPIRED|OPEN), R, rr_plan, risk_pips`. No grades or chance-of-TP figures.

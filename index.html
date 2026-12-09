@@ -900,7 +900,7 @@ function renderVariants(){
   if(Array.isArray(t))topKeys=t.map(function(x){return isObj(x)?String(nameOf(x)):String(x)});
   else if(typeof t==="string")topKeys=[t];
   var isTop=function(r,i){if(r.top===true||r.is_top===true||r.highlight===true)return true;if(topKeys.length)return topKeys.indexOf(String(nameOf(r)))>=0||topKeys.indexOf(String(r.__name))>=0||topKeys.indexOf(String(r.key))>=0;return false};
-  var cols=[["trades",["trades","n","count"]],["win rate",["win_rate"]],["avg R",["avg_r","avg_r_per_trade","expectancy_r"]],["total R",["total_r"]],["max DD",["max_dd_r","max_dd","max_drawdown_r","max_dd_pct","max_dd_pct_1pct_risk"]]];
+  var cols=[["trades",["trades","n","count"]],["win rate",["win_rate"]],["avg R",["avg_r","avg_r_per_trade","expectancy_r"]],["total R",["total_r"]],["max DD",["max_dd_r","max_dd","max_drawdown_r","max_dd_pct","max_dd_pct_1pct_risk"]],["9y win rate",["win_rate_9y"]],["9y total R",["total_r_9y"]]];
   var h='';
   if(rows.length){
     h+='<div class="gt vtable" style="margin-top:8px"><table class="vt"><thead><tr><th>Variant</th>'+cols.map(function(c){return '<th>'+esc(c[0])+(c[0]==="max DD"&&cols[5]===undefined&&get(rows[0],["max_dd_r"])==null&&get(rows[0],["max_dd_pct","max_dd_pct_1pct_risk"])!=null?' %':'')+'</th>'}).join("")+'</tr></thead><tbody>'+
@@ -909,16 +909,16 @@ function renderVariants(){
         return '<tr class="'+(top?"top":"")+'"><td>'+(top?'<span class="topdot" title="Top variant"></span>':'')+esc(nameOf(r))+'</td>'+cols.map(function(c){
           var val=get(r,c[1]);var txt;
           if(val==null)txt="–";
-          else if(c[0]==="win rate")txt=pctS(val>1?val/100:val);
-          else if(c[0]==="avg R"||c[0]==="total R")txt=rS(val,true);
+          else if(/win rate/.test(c[0]))txt=pctS(val>1?val/100:val);
+          else if(/(avg|total) R/.test(c[0]))txt=rS(val,true);
           else if(c[0]==="max DD")txt=Number(val).toFixed(c[1].indexOf(Object.keys(r).find(function(k){return c[1].indexOf(k)>=0&&/pct/.test(k)}))>=0?1:2)+(Object.keys(r).some(function(k){return /max_dd.*pct/.test(k)&&r[k]===val})?'%':'R');
           else txt=String(val);
           return '<td class="mono">'+esc(txt)+'</td>'}).join("")+'</tr>'}).join("")+'</tbody></table></div>';
     h+='<div class="vcards">'+rows.map(function(r,i){
       var top=isTop(r,i);
       var cell=function(c){var val=get(r,c[1]);if(val==null)return "–";
-        if(c[0]==="win rate")return pctS(val>1?val/100:val);
-        if(c[0]==="avg R"||c[0]==="total R")return rS(val,true);
+        if(/win rate/.test(c[0]))return pctS(val>1?val/100:val);
+        if(/(avg|total) R/.test(c[0]))return rS(val,true);
         if(c[0]==="max DD"){var isPct=Object.keys(r).some(function(k){return /max_dd.*pct/.test(k)&&r[k]===val});return Number(val).toFixed(isPct?1:2)+(isPct?'%':'R')}
         return String(val)};
       return '<div class="vcard'+(top?" top":"")+'"><div class="hd"><b>'+esc(nameOf(r))+'</b>'+(top?'<span class="pill ac">Top variant</span>':'')+'</div>'+
@@ -930,9 +930,10 @@ function renderVariants(){
     if(extraCols.length){rows=rows.map(function(r){var c={};Object.keys(r).forEach(function(k){if(k!=="__name")c[k]=r[k]});c.__name=r.__name;return c});
     h+='<details class="inline"><summary>All variant columns</summary>'+objRowsToTable(rows.reduce(function(a,r,i){var nm=nameOf(r);if(r.__name!=null&&(String(r.variant)===String(r.__name)||String(r.label)===String(r.__name)||String(r.name)===String(r.__name))){r=Object.assign({},r);delete r.__name}a[nm+(Object.keys(a).indexOf(nm)>=0?' #'+(i+1):'')]=r;return a},{}))+'</details>';}
   } else h+='<div class="empty" style="margin-top:8px">No variant results yet.</div>';
+  if(isObj(o.top_why))h+='<div class="card" style="padding:6px 14px;margin-top:8px">'+Object.keys(o.top_why).map(function(k){return '<p><b>'+esc(k)+'</b> · '+esc(o.top_why[k])+'</p>'}).join("")+'</div>';
   var cav=o.caveat||o.caveats||o.note;
   if(cav)h+='<div class="caveat">'+(Array.isArray(cav)?cav.map(esc).join(" "):esc(cav))+'</div>';
-  var known=["variants","results","comparison","rows","top_variants","top","best","top3","caveat","caveats","note"];
+  var known=["variants","results","comparison","rows","top_variants","top","best","top3","caveat","caveats","note","top_why"];
   var rest={};if(!Array.isArray(o))Object.keys(o).forEach(function(k){if(known.indexOf(k)<0)rest[k]=o[k]});
   if(Object.keys(rest).length)h+='<details class="inline"><summary>More optimisation data</summary>'+btree(rest,0)+'</details>';
   $("#variants-body").innerHTML=h;

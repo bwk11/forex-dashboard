@@ -1,0 +1,1418 @@
+{
+ "schema_version": 1,
+ "title": "Backtest: rule variants (research only)",
+ "generated_uk": "Wed 09 Dec 2026 17:55",
+ "window": {
+  "start_utc": "2026-11-09 00:00",
+  "data_end_uk": "2026-12-09 17:00",
+  "label": "9 Nov - 9 Dec 2026"
+ },
+ "robustness_window": "1 Jan 2017 - 9 Dec 2026",
+ "engine": "backtest/strict_backtest.py (GB-16) via backtest/optimize_variants.py",
+ "execution": "Decision at the 4H close; market fill at the next 4H open at ask+0.5 pip (long) / bid-0.5 pip (short); SL/TP checked on 1H bars, shorts against the ask; SL+TP in the same 1H bar = loss; expiry 60 x 4H bars; open trades marked to market and reported separately; one trade per pair at a time.",
+ "win_definition": "win = TP hit first; loss = SL hit; expired trades count as non-wins with their R",
+ "baseline": "A0_baseline",
+ "top_variants": [
+  "K6_WD+touch2",
+  "K8_WD+touch2+sl5",
+  "K4_sl5+touch2+rr1.5"
+ ],
+ "top_why": {
+  "K6_WD+touch2": "Course-style weekly/daily AOIs only (drops the 4H zones, as Alex G teaches) but accepts 2 body touches. In the window the baseline's 4H-AOI trades went 3 wins / 7 losses; dropping them and adding one 2-touch weekly zone (CHFJPY 16 Nov) gives 4W/3L. The only variant not negative over 2017-2026 (+2.4R on 895 trades, ~0.00R/trade) and it beat the baseline in 8 of 10 calendar years.",
+  "K8_WD+touch2+sl5": "K6 plus a 5-pip SL buffer: same window result (4W/3L); slightly worse than K6 over 2017-2026 (-14R) but far better than the baseline (-140R); beat it in 8 of 10 years.",
+  "K4_sl5+touch2+rr1.5": "More AOIs qualify (2 body touches), a tighter fixed 5-pip SL past the zone/wick and a 1:1.5 floor: more trades, nearer targets, so more of them reach TP (9W/9L in the window). Beats the baseline on win rate and total R in the window AND over 2017-2026 (34% vs 25% WR, -31R vs -140R)."
+ },
+ "variants": [
+  {
+   "variant": "A0_baseline",
+   "description": "Baseline: strict rules (any-2 trend, W/D/4H AOI, 3 touches, engine SL, 1-candle engulf/pin, 1:2, Mon-Thu 06/10/14/18)",
+   "top": false,
+   "baseline": true,
+   "trades": 18,
+   "wins": 6,
+   "losses": 11,
+   "expired": 1,
+   "open": 1,
+   "win_rate": 33.3,
+   "win_rate_ci95": [
+    16.3,
+    56.3
+   ],
+   "avg_r": 0.23,
+   "total_r": 4.15,
+   "max_dd_r": 5.0,
+   "longest_losing_streak": 5,
+   "open_mtm_r": -0.58,
+   "trades_9y": 1698,
+   "win_rate_9y": 25.3,
+   "win_rate_ci95_9y": [
+    23.3,
+    27.4
+   ],
+   "avg_r_9y": -0.082,
+   "avg_r_ci95_9y": [
+    -0.155,
+    -0.013
+   ],
+   "total_r_9y": -139.58,
+   "max_dd_r_9y": 152.64,
+   "longest_losing_streak_9y": 24,
+   "beats_baseline_window": false,
+   "beats_baseline_9y": false,
+   "years_beating_baseline_9y": null
+  },
+  {
+   "variant": "B1_rr1.5",
+   "description": "RR floor 1:1.5",
+   "top": false,
+   "baseline": false,
+   "trades": 21,
+   "wins": 9,
+   "losses": 12,
+   "expired": 0,
+   "open": 1,
+   "win_rate": 42.9,
+   "win_rate_ci95": [
+    24.5,
+    63.5
+   ],
+   "avg_r": 0.145,
+   "total_r": 3.04,
+   "max_dd_r": 5.0,
+   "longest_losing_streak": 5,
+   "open_mtm_r": -0.58,
+   "trades_9y": 2060,
+   "win_rate_9y": 32.5,
+   "win_rate_ci95_9y": [
+    30.5,
+    34.6
+   ],
+   "avg_r_9y": -0.067,
+   "avg_r_ci95_9y": [
+    -0.122,
+    -0.009
+   ],
+   "total_r_9y": -138.53,
+   "max_dd_r_9y": 147.68,
+   "longest_losing_streak_9y": 16,
+   "beats_baseline_window": false,
+   "beats_baseline_9y": true,
+   "years_beating_baseline_9y": 5
+  },
+  {
+   "variant": "B2_aoi_daily",
+   "description": "AOI from the daily only",
+   "top": false,
+   "baseline": false,
+   "trades": 10,
+   "wins": 4,
+   "losses": 6,
+   "expired": 0,
+   "open": 0,
+   "win_rate": 40.0,
+   "win_rate_ci95": [
+    16.8,
+    68.7
+   ],
+   "avg_r": 0.326,
+   "total_r": 3.26,
+   "max_dd_r": 2.0,
+   "longest_losing_streak": 2,
+   "open_mtm_r": 0.0,
+   "trades_9y": 888,
+   "win_rate_9y": 23.5,
+   "win_rate_ci95_9y": [
+    20.9,
+    26.4
+   ],
+   "avg_r_9y": -0.125,
+   "avg_r_ci95_9y": [
+    -0.217,
+    -0.029
+   ],
+   "total_r_9y": -110.58,
+   "max_dd_r_9y": 138.92,
+   "longest_losing_streak_9y": 20,
+   "beats_baseline_window": false,
+   "beats_baseline_9y": false,
+   "years_beating_baseline_9y": 4
+  },
+  {
+   "variant": "B2b_aoi_WD",
+   "description": "AOI from weekly/daily only (course: no 4H AOIs)",
+   "top": false,
+   "baseline": false,
+   "trades": 9,
+   "wins": 3,
+   "losses": 5,
+   "expired": 1,
+   "open": 0,
+   "win_rate": 33.3,
+   "win_rate_ci95": [
+    12.1,
+    64.6
+   ],
+   "avg_r": 0.389,
+   "total_r": 3.5,
+   "max_dd_r": 3.0,
+   "longest_losing_streak": 3,
+   "open_mtm_r": 0.0,
+   "trades_9y": 881,
+   "win_rate_9y": 24.3,
+   "win_rate_ci95_9y": [
+    21.6,
+    27.2
+   ],
+   "avg_r_9y": -0.067,
+   "avg_r_ci95_9y": [
+    -0.159,
+    0.028
+   ],
+   "total_r_9y": -58.91,
+   "max_dd_r_9y": 103.01,
+   "longest_losing_streak_9y": 19,
+   "beats_baseline_window": false,
+   "beats_baseline_9y": false,
+   "years_beating_baseline_9y": 7
+  },
+  {
+   "variant": "B3_all_sessions",
+   "description": "Every weekday close (incl. 22:00/02:00 and Friday)",
+   "top": false,
+   "baseline": false,
+   "trades": 24,
+   "wins": 7,
+   "losses": 16,
+   "expired": 1,
+   "open": 1,
+   "win_rate": 29.2,
+   "win_rate_ci95": [
+    14.9,
+    49.2
+   ],
+   "avg_r": 0.222,
+   "total_r": 5.33,
+   "max_dd_r": 5.0,
+   "longest_losing_streak": 5,
+   "open_mtm_r": -0.34,
+   "trades_9y": 2836,
+   "win_rate_9y": 25.0,
+   "win_rate_ci95_9y": [
+    23.4,
+    26.6
+   ],
+   "avg_r_9y": -0.084,
+   "avg_r_ci95_9y": [
+    -0.142,
+    -0.018
+   ],
+   "total_r_9y": -237.56,
+   "max_dd_r_9y": 294.34,
+   "longest_losing_streak_9y": 34,
+   "beats_baseline_window": false,
+   "beats_baseline_9y": false,
+   "years_beating_baseline_9y": 4
+  },
+  {
+   "variant": "B4_trend_consec",
+   "description": "Trend: consecutive TFs (W+D or D+4H) only",
+   "top": false,
+   "baseline": false,
+   "trades": 17,
+   "wins": 5,
+   "losses": 11,
+   "expired": 1,
+   "open": 1,
+   "win_rate": 29.4,
+   "win_rate_ci95": [
+    13.3,
+    53.1
+   ],
+   "avg_r": 0.107,
+   "total_r": 1.81,
+   "max_dd_r": 4.0,
+   "longest_losing_streak": 4,
+   "open_mtm_r": -0.58,
+   "trades_9y": 1428,
+   "win_rate_9y": 24.6,
+   "win_rate_ci95_9y": [
+    22.5,
+    27.0
+   ],
+   "avg_r_9y": -0.096,
+   "avg_r_ci95_9y": [
+    -0.171,
+    -0.02
+   ],
+   "total_r_9y": -137.21,
+   "max_dd_r_9y": 143.29,
+   "longest_losing_streak_9y": 22,
+   "beats_baseline_window": false,
+   "beats_baseline_9y": false,
+   "years_beating_baseline_9y": 5
+  },
+  {
+   "variant": "C1_touch2",
+   "description": "AOI 2 body touches (vs 3)",
+   "top": false,
+   "baseline": false,
+   "trades": 14,
+   "wins": 5,
+   "losses": 9,
+   "expired": 0,
+   "open": 0,
+   "win_rate": 35.7,
+   "win_rate_ci95": [
+    16.3,
+    61.2
+   ],
+   "avg_r": 0.152,
+   "total_r": 2.13,
+   "max_dd_r": 4.0,
+   "longest_losing_streak": 4,
+   "open_mtm_r": 0.0,
+   "trades_9y": 1416,
+   "win_rate_9y": 26.8,
+   "win_rate_ci95_9y": [
+    24.5,
+    29.1
+   ],
+   "avg_r_9y": -0.018,
+   "avg_r_ci95_9y": [
+    -0.094,
+    0.06
+   ],
+   "total_r_9y": -25.55,
+   "max_dd_r_9y": 66.46,
+   "longest_losing_streak_9y": 23,
+   "beats_baseline_window": false,
+   "beats_baseline_9y": true,
+   "years_beating_baseline_9y": 7
+  },
+  {
+   "variant": "D1_sl5",
+   "description": "SL 5 pips past zone/wick (vs engine max(3 pips,0.25 ATR))",
+   "top": false,
+   "baseline": false,
+   "trades": 19,
+   "wins": 7,
+   "losses": 11,
+   "expired": 1,
+   "open": 1,
+   "win_rate": 36.8,
+   "win_rate_ci95": [
+    19.1,
+    59.0
+   ],
+   "avg_r": 0.321,
+   "total_r": 6.09,
+   "max_dd_r": 5.0,
+   "longest_losing_streak": 5,
+   "open_mtm_r": -0.64,
+   "trades_9y": 1768,
+   "win_rate_9y": 25.5,
+   "win_rate_ci95_9y": [
+    23.5,
+    27.5
+   ],
+   "avg_r_9y": -0.083,
+   "avg_r_ci95_9y": [
+    -0.149,
+    -0.013
+   ],
+   "total_r_9y": -146.88,
+   "max_dd_r_9y": 160.49,
+   "longest_losing_streak_9y": 18,
+   "beats_baseline_window": true,
+   "beats_baseline_9y": false,
+   "years_beating_baseline_9y": 2
+  },
+  {
+   "variant": "D2_sl10",
+   "description": "SL 10 pips past zone/wick",
+   "top": false,
+   "baseline": false,
+   "trades": 15,
+   "wins": 6,
+   "losses": 9,
+   "expired": 0,
+   "open": 1,
+   "win_rate": 40.0,
+   "win_rate_ci95": [
+    19.8,
+    64.3
+   ],
+   "avg_r": 0.28,
+   "total_r": 4.21,
+   "max_dd_r": 4.0,
+   "longest_losing_streak": 4,
+   "open_mtm_r": -0.59,
+   "trades_9y": 1608,
+   "win_rate_9y": 24.3,
+   "win_rate_ci95_9y": [
+    22.2,
+    26.4
+   ],
+   "avg_r_9y": -0.094,
+   "avg_r_ci95_9y": [
+    -0.165,
+    -0.022
+   ],
+   "total_r_9y": -151.11,
+   "max_dd_r_9y": 171.96,
+   "longest_losing_streak_9y": 23,
+   "beats_baseline_window": true,
+   "beats_baseline_9y": false,
+   "years_beating_baseline_9y": 5
+  },
+  {
+   "variant": "E1_engulf2",
+   "description": "Confirmation: course two-candle engulfing only",
+   "top": false,
+   "baseline": false,
+   "trades": 19,
+   "wins": 6,
+   "losses": 13,
+   "expired": 0,
+   "open": 1,
+   "win_rate": 31.6,
+   "win_rate_ci95": [
+    15.4,
+    54.0
+   ],
+   "avg_r": 0.023,
+   "total_r": 0.43,
+   "max_dd_r": 6.45,
+   "longest_losing_streak": 5,
+   "open_mtm_r": 0.9,
+   "trades_9y": 1424,
+   "win_rate_9y": 24.2,
+   "win_rate_ci95_9y": [
+    22.1,
+    26.5
+   ],
+   "avg_r_9y": -0.121,
+   "avg_r_ci95_9y": [
+    -0.195,
+    -0.046
+   ],
+   "total_r_9y": -171.9,
+   "max_dd_r_9y": 180.29,
+   "longest_losing_streak_9y": 27,
+   "beats_baseline_window": false,
+   "beats_baseline_9y": false,
+   "years_beating_baseline_9y": 4
+  },
+  {
+   "variant": "K1_sl5+touch2",
+   "description": "SL 5 pips + AOI 2 touches",
+   "top": false,
+   "baseline": false,
+   "trades": 15,
+   "wins": 6,
+   "losses": 9,
+   "expired": 0,
+   "open": 0,
+   "win_rate": 40.0,
+   "win_rate_ci95": [
+    19.8,
+    64.3
+   ],
+   "avg_r": 0.276,
+   "total_r": 4.14,
+   "max_dd_r": 4.0,
+   "longest_losing_streak": 4,
+   "open_mtm_r": 0.0,
+   "trades_9y": 1491,
+   "win_rate_9y": 26.6,
+   "win_rate_ci95_9y": [
+    24.4,
+    28.9
+   ],
+   "avg_r_9y": -0.03,
+   "avg_r_ci95_9y": [
+    -0.105,
+    0.045
+   ],
+   "total_r_9y": -44.33,
+   "max_dd_r_9y": 74.85,
+   "longest_losing_streak_9y": 23,
+   "beats_baseline_window": false,
+   "beats_baseline_9y": true,
+   "years_beating_baseline_9y": 7
+  },
+  {
+   "variant": "K2_sl5+rr1.5",
+   "description": "SL 5 pips + RR floor 1:1.5",
+   "top": false,
+   "baseline": false,
+   "trades": 21,
+   "wins": 9,
+   "losses": 12,
+   "expired": 0,
+   "open": 1,
+   "win_rate": 42.9,
+   "win_rate_ci95": [
+    24.5,
+    63.5
+   ],
+   "avg_r": 0.161,
+   "total_r": 3.38,
+   "max_dd_r": 5.0,
+   "longest_losing_streak": 5,
+   "open_mtm_r": -0.64,
+   "trades_9y": 2143,
+   "win_rate_9y": 33.0,
+   "win_rate_ci95_9y": [
+    31.1,
+    35.1
+   ],
+   "avg_r_9y": -0.053,
+   "avg_r_ci95_9y": [
+    -0.108,
+    0.001
+   ],
+   "total_r_9y": -114.57,
+   "max_dd_r_9y": 131.68,
+   "longest_losing_streak_9y": 16,
+   "beats_baseline_window": false,
+   "beats_baseline_9y": true,
+   "years_beating_baseline_9y": 4
+  },
+  {
+   "variant": "K3_touch2+rr1.5",
+   "description": "AOI 2 touches + RR floor 1:1.5",
+   "top": false,
+   "baseline": false,
+   "trades": 15,
+   "wins": 7,
+   "losses": 8,
+   "expired": 0,
+   "open": 0,
+   "win_rate": 46.7,
+   "win_rate_ci95": [
+    24.8,
+    69.9
+   ],
+   "avg_r": 0.287,
+   "total_r": 4.31,
+   "max_dd_r": 4.0,
+   "longest_losing_streak": 4,
+   "open_mtm_r": 0.0,
+   "trades_9y": 1786,
+   "win_rate_9y": 33.5,
+   "win_rate_ci95_9y": [
+    31.4,
+    35.8
+   ],
+   "avg_r_9y": -0.03,
+   "avg_r_ci95_9y": [
+    -0.092,
+    0.029
+   ],
+   "total_r_9y": -54.16,
+   "max_dd_r_9y": 72.28,
+   "longest_losing_streak_9y": 21,
+   "beats_baseline_window": true,
+   "beats_baseline_9y": true,
+   "years_beating_baseline_9y": 7
+  },
+  {
+   "variant": "K4_sl5+touch2+rr1.5",
+   "description": "SL 5 pips + 2 touches + RR 1:1.5",
+   "top": true,
+   "baseline": false,
+   "trades": 18,
+   "wins": 9,
+   "losses": 9,
+   "expired": 0,
+   "open": 0,
+   "win_rate": 50.0,
+   "win_rate_ci95": [
+    29.0,
+    71.0
+   ],
+   "avg_r": 0.348,
+   "total_r": 6.26,
+   "max_dd_r": 4.0,
+   "longest_losing_streak": 4,
+   "open_mtm_r": 0.0,
+   "trades_9y": 1884,
+   "win_rate_9y": 34.1,
+   "win_rate_ci95_9y": [
+    32.0,
+    36.2
+   ],
+   "avg_r_9y": -0.017,
+   "avg_r_ci95_9y": [
+    -0.076,
+    0.043
+   ],
+   "total_r_9y": -31.39,
+   "max_dd_r_9y": 79.78,
+   "longest_losing_streak_9y": 21,
+   "beats_baseline_window": true,
+   "beats_baseline_9y": true,
+   "years_beating_baseline_9y": 7
+  },
+  {
+   "variant": "K5_sl10+touch2",
+   "description": "SL 10 pips + AOI 2 touches",
+   "top": false,
+   "baseline": false,
+   "trades": 12,
+   "wins": 5,
+   "losses": 7,
+   "expired": 0,
+   "open": 0,
+   "win_rate": 41.7,
+   "win_rate_ci95": [
+    19.3,
+    68.0
+   ],
+   "avg_r": 0.33,
+   "total_r": 3.96,
+   "max_dd_r": 4.0,
+   "longest_losing_streak": 4,
+   "open_mtm_r": 0.0,
+   "trades_9y": 1344,
+   "win_rate_9y": 25.7,
+   "win_rate_ci95_9y": [
+    23.5,
+    28.1
+   ],
+   "avg_r_9y": -0.037,
+   "avg_r_ci95_9y": [
+    -0.116,
+    0.04
+   ],
+   "total_r_9y": -49.91,
+   "max_dd_r_9y": 89.02,
+   "longest_losing_streak_9y": 22,
+   "beats_baseline_window": false,
+   "beats_baseline_9y": true,
+   "years_beating_baseline_9y": 8
+  },
+  {
+   "variant": "K6_WD+touch2",
+   "description": "W/D AOIs only + 2 touches",
+   "top": true,
+   "baseline": false,
+   "trades": 7,
+   "wins": 4,
+   "losses": 3,
+   "expired": 0,
+   "open": 0,
+   "win_rate": 57.1,
+   "win_rate_ci95": [
+    25.0,
+    84.2
+   ],
+   "avg_r": 0.85,
+   "total_r": 5.95,
+   "max_dd_r": 1.0,
+   "longest_losing_streak": 1,
+   "open_mtm_r": 0.0,
+   "trades_9y": 895,
+   "win_rate_9y": 26.5,
+   "win_rate_ci95_9y": [
+    23.7,
+    29.5
+   ],
+   "avg_r_9y": 0.003,
+   "avg_r_ci95_9y": [
+    -0.092,
+    0.104
+   ],
+   "total_r_9y": 2.37,
+   "max_dd_r_9y": 54.87,
+   "longest_losing_streak_9y": 21,
+   "beats_baseline_window": true,
+   "beats_baseline_9y": true,
+   "years_beating_baseline_9y": 8
+  },
+  {
+   "variant": "K7_WD+sl5",
+   "description": "W/D AOIs only + SL 5 pips",
+   "top": false,
+   "baseline": false,
+   "trades": 9,
+   "wins": 3,
+   "losses": 5,
+   "expired": 1,
+   "open": 0,
+   "win_rate": 33.3,
+   "win_rate_ci95": [
+    12.1,
+    64.6
+   ],
+   "avg_r": 0.365,
+   "total_r": 3.28,
+   "max_dd_r": 3.0,
+   "longest_losing_streak": 3,
+   "open_mtm_r": 0.0,
+   "trades_9y": 905,
+   "win_rate_9y": 24.5,
+   "win_rate_ci95_9y": [
+    21.8,
+    27.4
+   ],
+   "avg_r_9y": -0.071,
+   "avg_r_ci95_9y": [
+    -0.168,
+    0.023
+   ],
+   "total_r_9y": -64.5,
+   "max_dd_r_9y": 100.4,
+   "longest_losing_streak_9y": 20,
+   "beats_baseline_window": false,
+   "beats_baseline_9y": false,
+   "years_beating_baseline_9y": 7
+  },
+  {
+   "variant": "K8_WD+touch2+sl5",
+   "description": "W/D AOIs only + 2 touches + SL 5 pips",
+   "top": true,
+   "baseline": false,
+   "trades": 7,
+   "wins": 4,
+   "losses": 3,
+   "expired": 0,
+   "open": 0,
+   "win_rate": 57.1,
+   "win_rate_ci95": [
+    25.0,
+    84.2
+   ],
+   "avg_r": 0.854,
+   "total_r": 5.98,
+   "max_dd_r": 1.0,
+   "longest_losing_streak": 1,
+   "open_mtm_r": 0.0,
+   "trades_9y": 932,
+   "win_rate_9y": 26.2,
+   "win_rate_ci95_9y": [
+    23.5,
+    29.1
+   ],
+   "avg_r_9y": -0.015,
+   "avg_r_ci95_9y": [
+    -0.111,
+    0.087
+   ],
+   "total_r_9y": -14.22,
+   "max_dd_r_9y": 72.63,
+   "longest_losing_streak_9y": 21,
+   "beats_baseline_window": true,
+   "beats_baseline_9y": true,
+   "years_beating_baseline_9y": 8
+  },
+  {
+   "variant": "K9_daily+sl10",
+   "description": "Daily AOI only + SL 10 pips",
+   "top": false,
+   "baseline": false,
+   "trades": 10,
+   "wins": 4,
+   "losses": 6,
+   "expired": 0,
+   "open": 0,
+   "win_rate": 40.0,
+   "win_rate_ci95": [
+    16.8,
+    68.7
+   ],
+   "avg_r": 0.281,
+   "total_r": 2.81,
+   "max_dd_r": 2.0,
+   "longest_losing_streak": 2,
+   "open_mtm_r": 0.0,
+   "trades_9y": 847,
+   "win_rate_9y": 23.3,
+   "win_rate_ci95_9y": [
+    20.5,
+    26.2
+   ],
+   "avg_r_9y": -0.11,
+   "avg_r_ci95_9y": [
+    -0.207,
+    -0.021
+   ],
+   "total_r_9y": -92.99,
+   "max_dd_r_9y": 121.72,
+   "longest_losing_streak_9y": 18,
+   "beats_baseline_window": false,
+   "beats_baseline_9y": false,
+   "years_beating_baseline_9y": 6
+  },
+  {
+   "variant": "P0_course_parity",
+   "description": "Course/GB-16 rules: consecutive trend + W/D AOIs (engine parity check)",
+   "top": false,
+   "baseline": false,
+   "trades": 9,
+   "wins": 3,
+   "losses": 5,
+   "expired": 1,
+   "open": 0,
+   "win_rate": 33.3,
+   "win_rate_ci95": [
+    12.1,
+    64.6
+   ],
+   "avg_r": 0.389,
+   "total_r": 3.5,
+   "max_dd_r": 3.0,
+   "longest_losing_streak": 3,
+   "open_mtm_r": 0.0,
+   "trades_9y": 775,
+   "win_rate_9y": 23.4,
+   "win_rate_ci95_9y": [
+    20.5,
+    26.5
+   ],
+   "avg_r_9y": -0.093,
+   "avg_r_ci95_9y": [
+    -0.191,
+    0.004
+   ],
+   "total_r_9y": -72.32,
+   "max_dd_r_9y": 106.18,
+   "longest_losing_streak_9y": 25,
+   "beats_baseline_window": false,
+   "beats_baseline_9y": false,
+   "years_beating_baseline_9y": 6
+  }
+ ],
+ "window_trades": {
+  "A0_baseline": [
+   {
+    "pair": "EURCHF",
+    "direction": "SHORT",
+    "entry_uk": "Mon 09 Nov 06:00",
+    "aoi_tf": "D",
+    "setup": "BR",
+    "trigger": "PIN",
+    "outcome": "SL",
+    "R": -1.0,
+    "rr_plan": 2.3,
+    "risk_pips": 23.2
+   },
+   {
+    "pair": "AUDJPY",
+    "direction": "SHORT",
+    "entry_uk": "Tue 10 Nov 10:00",
+    "aoi_tf": "D",
+    "setup": "BR",
+    "trigger": "ENGULF",
+    "outcome": "TP",
+    "R": 2.13,
+    "rr_plan": 2.13,
+    "risk_pips": 61.1
+   },
+   {
+    "pair": "NZDCHF",
+    "direction": "SHORT",
+    "entry_uk": "Wed 11 Nov 10:00",
+    "aoi_tf": "W",
+    "setup": "BR",
+    "trigger": "ENGULF",
+    "outcome": "EXPIRED",
+    "R": 1.64,
+    "rr_plan": 2.01,
+    "risk_pips": 44.3
+   },
+   {
+    "pair": "NZDCAD",
+    "direction": "SHORT",
+    "entry_uk": "Wed 11 Nov 14:00",
+    "aoi_tf": "D",
+    "setup": "BR",
+    "trigger": "PIN",
+    "outcome": "TP",
+    "R": 2.47,
+    "rr_plan": 2.47,
+    "risk_pips": 30.5
+   },
+   {
+    "pair": "GBPCHF",
+    "direction": "LONG",
+    "entry_uk": "Thu 12 Nov 14:00",
+    "aoi_tf": "D",
+    "setup": "BR",
+    "trigger": "ENGULF",
+    "outcome": "SL",
+    "R": -1.0,
+    "rr_plan": 2.23,
+    "risk_pips": 28.7
+   },
+   {
+    "pair": "EURGBP",
+    "direction": "SHORT",
+    "entry_uk": "Mon 16 Nov 14:00",
+    "aoi_tf": "4H",
+    "setup": "BR",
+    "trigger": "ENGULF",
+    "outcome": "SL",
+    "R": -1.0,
+    "rr_plan": 2.36,
+    "risk_pips": 21.6
+   },
+   {
+    "pair": "CHFJPY",
+    "direction": "SHORT",
+    "entry_uk": "Mon 16 Nov 18:00",
+    "aoi_tf": "4H",
+    "setup": "BR",
+    "trigger": "PIN",
+    "outcome": "TP",
+    "R": 2.33,
+    "rr_plan": 2.33,
+    "risk_pips": 52.4
+   },
+   {
+    "pair": "CHFJPY",
+    "direction": "SHORT",
+    "entry_uk": "Mon 23 Nov 14:00",
+    "aoi_tf": "D",
+    "setup": "BR",
+    "trigger": "ENGULF",
+    "outcome": "SL",
+    "R": -1.0,
+    "rr_plan": 3.37,
+    "risk_pips": 103.4
+   },
+   {
+    "pair": "EURGBP",
+    "direction": "LONG",
+    "entry_uk": "Tue 24 Nov 10:00",
+    "aoi_tf": "4H",
+    "setup": "BR",
+    "trigger": "ENGULF",
+    "outcome": "SL",
+    "R": -1.0,
+    "rr_plan": 2.1,
+    "risk_pips": 25.9
+   },
+   {
+    "pair": "CHFJPY",
+    "direction": "SHORT",
+    "entry_uk": "Thu 26 Nov 06:00",
+    "aoi_tf": "4H",
+    "setup": "BR",
+    "trigger": "PIN",
+    "outcome": "TP",
+    "R": 2.13,
+    "rr_plan": 2.13,
+    "risk_pips": 47.9
+   },
+   {
+    "pair": "USDCHF",
+    "direction": "LONG",
+    "entry_uk": "Thu 26 Nov 18:00",
+    "aoi_tf": "4H",
+    "setup": "BR",
+    "trigger": "ENGULF",
+    "outcome": "TP",
+    "R": 2.18,
+    "rr_plan": 2.18,
+    "risk_pips": 32.9
+   },
+   {
+    "pair": "USDCAD",
+    "direction": "LONG",
+    "entry_uk": "Mon 30 Nov 10:00",
+    "aoi_tf": "4H",
+    "setup": "BR",
+    "trigger": "ENGULF",
+    "outcome": "SL",
+    "R": -1.0,
+    "rr_plan": 2.36,
+    "risk_pips": 42.6
+   },
+   {
+    "pair": "EURGBP",
+    "direction": "SHORT",
+    "entry_uk": "Mon 30 Nov 10:00",
+    "aoi_tf": "4H",
+    "setup": "BR",
+    "trigger": "PIN",
+    "outcome": "SL",
+    "R": -1.0,
+    "rr_plan": 2.85,
+    "risk_pips": 23.3
+   },
+   {
+    "pair": "USDJPY",
+    "direction": "LONG",
+    "entry_uk": "Tue 01 Dec 14:00",
+    "aoi_tf": "D",
+    "setup": "BR",
+    "trigger": "ENGULF",
+    "outcome": "TP",
+    "R": 2.26,
+    "rr_plan": 2.26,
+    "risk_pips": 51.2
+   },
+   {
+    "pair": "USDCAD",
+    "direction": "LONG",
+    "entry_uk": "Tue 01 Dec 18:00",
+    "aoi_tf": "4H",
+    "setup": "BR",
+    "trigger": "PIN",
+    "outcome": "SL",
+    "R": -1.0,
+    "rr_plan": 2.14,
+    "risk_pips": 48.1
+   },
+   {
+    "pair": "USDCAD",
+    "direction": "LONG",
+    "entry_uk": "Thu 03 Dec 14:00",
+    "aoi_tf": "4H",
+    "setup": "BR",
+    "trigger": "ENGULF",
+    "outcome": "SL",
+    "R": -1.0,
+    "rr_plan": 2.28,
+    "risk_pips": 37.6
+   },
+   {
+    "pair": "CHFJPY",
+    "direction": "SHORT",
+    "entry_uk": "Mon 07 Dec 10:00",
+    "aoi_tf": "4H",
+    "setup": "BR",
+    "trigger": "PIN",
+    "outcome": "OPEN",
+    "R": -0.58,
+    "rr_plan": 4.04,
+    "risk_pips": 64.2
+   },
+   {
+    "pair": "EURNZD",
+    "direction": "LONG",
+    "entry_uk": "Mon 07 Dec 14:00",
+    "aoi_tf": "W",
+    "setup": "BR",
+    "trigger": "ENGULF",
+    "outcome": "SL",
+    "R": -1.0,
+    "rr_plan": 2.61,
+    "risk_pips": 60.0
+   },
+   {
+    "pair": "AUDJPY",
+    "direction": "SHORT",
+    "entry_uk": "Tue 08 Dec 14:00",
+    "aoi_tf": "4H",
+    "setup": "BR",
+    "trigger": "PIN",
+    "outcome": "SL",
+    "R": -1.0,
+    "rr_plan": 2.46,
+    "risk_pips": 34.9
+   }
+  ],
+  "K6_WD+touch2": [
+   {
+    "pair": "EURCHF",
+    "direction": "SHORT",
+    "entry_uk": "Mon 09 Nov 06:00",
+    "aoi_tf": "D",
+    "setup": "BR",
+    "trigger": "PIN",
+    "outcome": "SL",
+    "R": -1.0,
+    "rr_plan": 2.3,
+    "risk_pips": 23.2
+   },
+   {
+    "pair": "AUDJPY",
+    "direction": "SHORT",
+    "entry_uk": "Tue 10 Nov 10:00",
+    "aoi_tf": "D",
+    "setup": "BR",
+    "trigger": "ENGULF",
+    "outcome": "TP",
+    "R": 2.13,
+    "rr_plan": 2.13,
+    "risk_pips": 61.1
+   },
+   {
+    "pair": "NZDCAD",
+    "direction": "SHORT",
+    "entry_uk": "Wed 11 Nov 14:00",
+    "aoi_tf": "D",
+    "setup": "BR",
+    "trigger": "PIN",
+    "outcome": "TP",
+    "R": 2.47,
+    "rr_plan": 2.47,
+    "risk_pips": 30.5
+   },
+   {
+    "pair": "GBPCHF",
+    "direction": "LONG",
+    "entry_uk": "Thu 12 Nov 14:00",
+    "aoi_tf": "D",
+    "setup": "BR",
+    "trigger": "ENGULF",
+    "outcome": "SL",
+    "R": -1.0,
+    "rr_plan": 2.23,
+    "risk_pips": 28.7
+   },
+   {
+    "pair": "CHFJPY",
+    "direction": "SHORT",
+    "entry_uk": "Mon 16 Nov 18:00",
+    "aoi_tf": "W",
+    "setup": "BR",
+    "trigger": "PIN",
+    "outcome": "TP",
+    "R": 2.09,
+    "rr_plan": 2.09,
+    "risk_pips": 58.5
+   },
+   {
+    "pair": "USDJPY",
+    "direction": "LONG",
+    "entry_uk": "Tue 01 Dec 14:00",
+    "aoi_tf": "D",
+    "setup": "BR",
+    "trigger": "ENGULF",
+    "outcome": "TP",
+    "R": 2.26,
+    "rr_plan": 2.26,
+    "risk_pips": 51.2
+   },
+   {
+    "pair": "EURNZD",
+    "direction": "LONG",
+    "entry_uk": "Mon 07 Dec 14:00",
+    "aoi_tf": "W",
+    "setup": "BR",
+    "trigger": "ENGULF",
+    "outcome": "SL",
+    "R": -1.0,
+    "rr_plan": 2.61,
+    "risk_pips": 60.0
+   }
+  ],
+  "K8_WD+touch2+sl5": [
+   {
+    "pair": "EURCHF",
+    "direction": "SHORT",
+    "entry_uk": "Mon 09 Nov 06:00",
+    "aoi_tf": "D",
+    "setup": "BR",
+    "trigger": "PIN",
+    "outcome": "SL",
+    "R": -1.0,
+    "rr_plan": 2.0,
+    "risk_pips": 22.8
+   },
+   {
+    "pair": "AUDJPY",
+    "direction": "SHORT",
+    "entry_uk": "Tue 10 Nov 10:00",
+    "aoi_tf": "D",
+    "setup": "BR",
+    "trigger": "ENGULF",
+    "outcome": "TP",
+    "R": 2.33,
+    "rr_plan": 2.33,
+    "risk_pips": 55.7
+   },
+   {
+    "pair": "NZDCAD",
+    "direction": "SHORT",
+    "entry_uk": "Wed 11 Nov 14:00",
+    "aoi_tf": "D",
+    "setup": "BR",
+    "trigger": "PIN",
+    "outcome": "TP",
+    "R": 2.01,
+    "rr_plan": 2.01,
+    "risk_pips": 29.5
+   },
+   {
+    "pair": "GBPCHF",
+    "direction": "LONG",
+    "entry_uk": "Thu 12 Nov 14:00",
+    "aoi_tf": "D",
+    "setup": "BR",
+    "trigger": "ENGULF",
+    "outcome": "SL",
+    "R": -1.0,
+    "rr_plan": 2.23,
+    "risk_pips": 28.7
+   },
+   {
+    "pair": "CHFJPY",
+    "direction": "SHORT",
+    "entry_uk": "Mon 16 Nov 18:00",
+    "aoi_tf": "W",
+    "setup": "BR",
+    "trigger": "PIN",
+    "outcome": "TP",
+    "R": 2.31,
+    "rr_plan": 2.31,
+    "risk_pips": 53.0
+   },
+   {
+    "pair": "USDJPY",
+    "direction": "LONG",
+    "entry_uk": "Tue 01 Dec 14:00",
+    "aoi_tf": "D",
+    "setup": "BR",
+    "trigger": "ENGULF",
+    "outcome": "TP",
+    "R": 2.33,
+    "rr_plan": 2.33,
+    "risk_pips": 49.7
+   },
+   {
+    "pair": "EURNZD",
+    "direction": "LONG",
+    "entry_uk": "Mon 07 Dec 14:00",
+    "aoi_tf": "W",
+    "setup": "BR",
+    "trigger": "ENGULF",
+    "outcome": "SL",
+    "R": -1.0,
+    "rr_plan": 2.08,
+    "risk_pips": 53.8
+   }
+  ],
+  "K4_sl5+touch2+rr1.5": [
+   {
+    "pair": "EURCHF",
+    "direction": "SHORT",
+    "entry_uk": "Mon 09 Nov 06:00",
+    "aoi_tf": "D",
+    "setup": "BR",
+    "trigger": "PIN",
+    "outcome": "SL",
+    "R": -1.0,
+    "rr_plan": 1.85,
+    "risk_pips": 22.8
+   },
+   {
+    "pair": "AUDJPY",
+    "direction": "SHORT",
+    "entry_uk": "Tue 10 Nov 10:00",
+    "aoi_tf": "D",
+    "setup": "BR",
+    "trigger": "ENGULF",
+    "outcome": "TP",
+    "R": 1.77,
+    "rr_plan": 1.77,
+    "risk_pips": 55.7
+   },
+   {
+    "pair": "GBPJPY",
+    "direction": "SHORT",
+    "entry_uk": "Tue 10 Nov 18:00",
+    "aoi_tf": "W",
+    "setup": "BR",
+    "trigger": "ENGULF",
+    "outcome": "TP",
+    "R": 1.5,
+    "rr_plan": 1.5,
+    "risk_pips": 95.5
+   },
+   {
+    "pair": "NZDCAD",
+    "direction": "SHORT",
+    "entry_uk": "Wed 11 Nov 14:00",
+    "aoi_tf": "D",
+    "setup": "BR",
+    "trigger": "PIN",
+    "outcome": "TP",
+    "R": 1.49,
+    "rr_plan": 1.49,
+    "risk_pips": 29.5
+   },
+   {
+    "pair": "EURJPY",
+    "direction": "SHORT",
+    "entry_uk": "Thu 12 Nov 06:00",
+    "aoi_tf": "4H",
+    "setup": "BR",
+    "trigger": "ENGULF",
+    "outcome": "TP",
+    "R": 1.65,
+    "rr_plan": 1.65,
+    "risk_pips": 60.2
+   },
+   {
+    "pair": "GBPCHF",
+    "direction": "LONG",
+    "entry_uk": "Thu 12 Nov 14:00",
+    "aoi_tf": "D",
+    "setup": "BR",
+    "trigger": "ENGULF",
+    "outcome": "TP",
+    "R": 1.67,
+    "rr_plan": 1.67,
+    "risk_pips": 28.7
+   },
+   {
+    "pair": "EURGBP",
+    "direction": "SHORT",
+    "entry_uk": "Mon 16 Nov 14:00",
+    "aoi_tf": "4H",
+    "setup": "BR",
+    "trigger": "ENGULF",
+    "outcome": "SL",
+    "R": -1.0,
+    "rr_plan": 2.16,
+    "risk_pips": 23.6
+   },
+   {
+    "pair": "CHFJPY",
+    "direction": "SHORT",
+    "entry_uk": "Mon 16 Nov 18:00",
+    "aoi_tf": "W",
+    "setup": "BR",
+    "trigger": "PIN",
+    "outcome": "TP",
+    "R": 1.62,
+    "rr_plan": 1.62,
+    "risk_pips": 53.0
+   },
+   {
+    "pair": "CHFJPY",
+    "direction": "SHORT",
+    "entry_uk": "Thu 19 Nov 18:00",
+    "aoi_tf": "D",
+    "setup": "BR",
+    "trigger": "ENGULF",
+    "outcome": "SL",
+    "R": -1.0,
+    "rr_plan": 2.04,
+    "risk_pips": 62.6
+   },
+   {
+    "pair": "EURGBP",
+    "direction": "LONG",
+    "entry_uk": "Tue 24 Nov 10:00",
+    "aoi_tf": "4H",
+    "setup": "BR",
+    "trigger": "ENGULF",
+    "outcome": "SL",
+    "R": -1.0,
+    "rr_plan": 1.95,
+    "risk_pips": 27.9
+   },
+   {
+    "pair": "CHFJPY",
+    "direction": "SHORT",
+    "entry_uk": "Thu 26 Nov 06:00",
+    "aoi_tf": "4H",
+    "setup": "BR",
+    "trigger": "PIN",
+    "outcome": "TP",
+    "R": 1.64,
+    "rr_plan": 1.64,
+    "risk_pips": 39.2
+   },
+   {
+    "pair": "USDCHF",
+    "direction": "LONG",
+    "entry_uk": "Thu 26 Nov 18:00",
+    "aoi_tf": "4H",
+    "setup": "BR",
+    "trigger": "ENGULF",
+    "outcome": "TP",
+    "R": 1.59,
+    "rr_plan": 1.59,
+    "risk_pips": 31.9
+   },
+   {
+    "pair": "USDCAD",
+    "direction": "LONG",
+    "entry_uk": "Mon 30 Nov 10:00",
+    "aoi_tf": "4H",
+    "setup": "BR",
+    "trigger": "ENGULF",
+    "outcome": "SL",
+    "R": -1.0,
+    "rr_plan": 1.95,
+    "risk_pips": 41.4
+   },
+   {
+    "pair": "USDJPY",
+    "direction": "LONG",
+    "entry_uk": "Tue 01 Dec 14:00",
+    "aoi_tf": "D",
+    "setup": "BR",
+    "trigger": "ENGULF",
+    "outcome": "TP",
+    "R": 2.33,
+    "rr_plan": 2.33,
+    "risk_pips": 49.7
+   },
+   {
+    "pair": "USDCAD",
+    "direction": "LONG",
+    "entry_uk": "Tue 01 Dec 18:00",
+    "aoi_tf": "4H",
+    "setup": "BR",
+    "trigger": "PIN",
+    "outcome": "SL",
+    "R": -1.0,
+    "rr_plan": 1.77,
+    "risk_pips": 46.7
+   },
+   {
+    "pair": "USDCAD",
+    "direction": "LONG",
+    "entry_uk": "Thu 03 Dec 14:00",
+    "aoi_tf": "4H",
+    "setup": "BR",
+    "trigger": "ENGULF",
+    "outcome": "SL",
+    "R": -1.0,
+    "rr_plan": 1.72,
+    "risk_pips": 36.4
+   },
+   {
+    "pair": "EURNZD",
+    "direction": "LONG",
+    "entry_uk": "Mon 07 Dec 14:00",
+    "aoi_tf": "W",
+    "setup": "BR",
+    "trigger": "ENGULF",
+    "outcome": "SL",
+    "R": -1.0,
+    "rr_plan": 1.73,
+    "risk_pips": 53.8
+   },
+   {
+    "pair": "AUDJPY",
+    "direction": "SHORT",
+    "entry_uk": "Tue 08 Dec 14:00",
+    "aoi_tf": "4H",
+    "setup": "BR",
+    "trigger": "PIN",
+    "outcome": "SL",
+    "R": -1.0,
+    "rr_plan": 1.56,
+    "risk_pips": 31.0
+   }
+  ]
+ },
+ "caveats": [
+  "Sample size: 9 Nov-9 Dec 2026 is one month - 7 to 24 closed trades per variant. Every 95% win-rate interval overlaps the baseline's; no window difference is statistically meaningful.",
+  "Overfitting: ~20 variants were tried on the same month and the best were picked, so the winners' window numbers are biased upward. Combinations were chosen AFTER seeing the single-change results (on both windows).",
+  "Robustness (2017-2026, same engine and costs): even the best variants are at best ~breakeven (avg R about -0.03 to +0.00) with bootstrap CIs spanning zero; GB-16 found the base rules no better than random timing. Treat these as 'less bad', not 'proven edge'.",
+  "RR 1:1.5 raises win rate mechanically (closer target); it only helps if total R also improves - check both.",
+  "This is a rule automation of a discretionary chart-reading method (body-pivot AOIs, close-only zigzag structure); Ben's visual AOIs will differ.",
+  "Research only. The live scanner rules (pile one) are unchanged. Not financial advice."
+ ],
+ "note": "Pile one (live strict rules) is unchanged. Top = beats the baseline on BOTH win rate and total R in 9 Nov-9 Dec, ranked by also beating it over 2017-2026."
+}
