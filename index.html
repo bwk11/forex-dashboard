@@ -4,303 +4,581 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="dark">
+<!-- layout:phone-clean-20261209 -->
 <link rel="icon" href="data:,">
 <title>FX Dashboard – Alex G method</title>
 <style>
-:root{--bg:#0b0f17;--card:#121826;--card2:#171f31;--bd:#222d44;--tx:#e6edf7;--mu:#8a97ad;--gr:#2fd38a;--rd:#ff5d6c;--am:#f5b84b;--bl:#5aa2ff;--pu:#a98bff;--or:#ff9a52;--r:14px}
+:root{
+  --bg:#0b0e14;--card:#12161f;--card2:#171c27;--line:#222938;--line2:#2c3447;
+  --tx:#e9edf5;--mu:#98a3b8;--mu2:#6f7a90;
+  --ac:#6ea8fe;--ac-bg:rgba(110,168,254,.10);--ac-bd:rgba(110,168,254,.35);
+  --gr:#3ecf8e;--gr-bg:rgba(62,207,142,.10);--gr-bd:rgba(62,207,142,.35);
+  --rd:#ff6b78;--rd-bg:rgba(255,107,120,.10);--rd-bd:rgba(255,107,120,.35);
+  --r:14px;
+}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--tx);font:14px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;padding-bottom:env(safe-area-inset-bottom)}
-a{color:var(--bl)}
-header.top{position:sticky;top:0;z-index:20;background:rgba(11,15,23,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--bd)}
-.wrap{max-width:1200px;margin:0 auto;padding:0 14px}
-.top .wrap{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center;padding-top:10px;padding-bottom:10px}
-.brand{font-weight:700;font-size:16px;letter-spacing:.2px}
-.brand small{color:var(--mu);font-weight:500;margin-left:6px}
-nav{display:flex;gap:4px;margin-left:auto}
-nav a{color:var(--mu);text-decoration:none;padding:6px 10px;border-radius:8px;font-weight:600}
-nav a:hover{background:var(--card);color:var(--tx)}
-.metaline{width:100%;color:var(--mu);font-size:12px;display:flex;flex-wrap:wrap;gap:4px 14px}
-.metaline b{color:var(--tx);font-weight:600}
-main{padding:14px 0 40px}
-section{margin:22px 0 34px;scroll-margin-top:96px}
-h2{font-size:19px;margin:0 0 4px}
-h3{font-size:14px;margin:18px 0 8px;color:var(--mu);text-transform:uppercase;letter-spacing:.7px}
-.sub{color:var(--mu);margin:0 0 12px;font-size:13px}
-.card{min-width:0;overflow-wrap:anywhere;background:var(--card);border:1px solid var(--bd);border-radius:var(--r);padding:12px 14px}
-.grid{display:grid;gap:12px}
-.g-weekly{grid-template-columns:1fr}
-.g-set{grid-template-columns:1fr}
-@media(max-width:600px){.top .wrap{padding-top:6px;padding-bottom:6px;gap:2px 10px}.brand small,.metaline span:nth-child(3){display:none}.metaline{font-size:11px}nav a{padding:4px 8px}}
-@media(min-width:760px){.g-weekly{grid-template-columns:1fr 1fr}.g-set{grid-template-columns:1fr 1fr}}
-@media(min-width:1100px){.g-weekly{grid-template-columns:1fr 1fr 1fr}}
-.chip{display:inline-block;padding:2px 9px;border-radius:999px;font-size:11.5px;font-weight:600;border:1px solid var(--bd);background:var(--card2);color:var(--mu);white-space:nowrap}
-.bullish,.c-bull{color:var(--gr);border-color:rgba(47,211,138,.4);background:rgba(47,211,138,.08)}
-.bearish,.c-bear{color:var(--rd);border-color:rgba(255,93,108,.4);background:rgba(255,93,108,.08)}
-.range,.mixed{color:var(--am);border-color:rgba(245,184,75,.4);background:rgba(245,184,75,.08)}
-.cat-weekly_bias{color:var(--pu);border-color:rgba(169,139,255,.45);background:rgba(169,139,255,.1)}
-.cat-daily_aoi{color:var(--bl);border-color:rgba(90,162,255,.45);background:rgba(90,162,255,.1)}
-.cat-body_close{color:var(--am);border-color:rgba(245,184,75,.45);background:rgba(245,184,75,.1)}
-.cat-rr{color:var(--rd);border-color:rgba(255,93,108,.45);background:rgba(255,93,108,.1)}
-.cat-session{color:var(--or);border-color:rgba(255,154,82,.45);background:rgba(255,154,82,.1)}
-.cat-other{color:var(--mu)}
-.o-TP{color:var(--gr);border-color:rgba(47,211,138,.4);background:rgba(47,211,138,.08)}
-.o-SL{color:var(--rd);border-color:rgba(255,93,108,.4);background:rgba(255,93,108,.08)}
-.o-open{color:var(--bl);border-color:rgba(90,162,255,.4);background:rgba(90,162,255,.08)}
-.t-valid{color:var(--gr)}.t-near_miss{color:var(--am)}.t-out_of_session{color:var(--or)}.t-plan{color:var(--pu)}
-.pair{font-weight:800;font-size:16px;letter-spacing:.3px}
-.star{color:var(--am);margin-left:4px}
-.row{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
-.sp{flex:1}
-.mu{color:var(--mu)}.sm{font-size:12px}
+body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;padding-bottom:env(safe-area-inset-bottom);overflow-x:hidden}
+a{color:var(--ac)}
+img{max-width:100%}
+.wrap{max-width:1160px;margin:0 auto;padding:0 16px}
 .mono{font-variant-numeric:tabular-nums;font-feature-settings:"tnum"}
+.mu{color:var(--mu)}.mu2{color:var(--mu2)}
+.sp{flex:1}
+.row{display:flex;flex-wrap:wrap;gap:6px 8px;align-items:center;min-width:0}
+.hidden{display:none!important}
+
+/* ---------- header ---------- */
+header.top{position:sticky;top:0;z-index:20;background:rgba(11,14,20,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.hrow{display:flex;align-items:baseline;gap:10px;padding-top:10px}
+.brand{font-weight:750;font-size:17px;letter-spacing:.1px;white-space:nowrap}
+.brand small{color:var(--mu);font-weight:500;margin-left:6px;font-size:13px}
+#metaline{margin-left:auto;text-align:right;color:var(--mu);font-size:12.5px;line-height:1.35;white-space:nowrap}
+#metaline b{color:var(--tx);font-weight:600}
+nav.tabs{display:flex;gap:4px;overflow:hidden;padding:6px 0 8px}
+nav.tabs a{flex:1 1 0;text-align:center;color:var(--mu);text-decoration:none;font-weight:600;font-size:13.5px;padding:6px 4px;border-radius:9px;white-space:nowrap}
+nav.tabs a:hover{background:var(--card);color:var(--tx)}
+nav.tabs .cnt{display:inline-block;min-width:18px;padding:0 5px;margin-left:4px;border-radius:999px;background:var(--card2);color:var(--tx);font-size:12px;font-weight:700}
+
+/* ---------- sections ---------- */
+main{padding:4px 0 32px}
+section{margin:26px 0 0;scroll-margin-top:116px}
+.shead{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin:0 0 12px}
+h2{font-size:20px;line-height:1.25;margin:0;font-weight:750;letter-spacing:-.1px}
+h2 .n{color:var(--mu);font-weight:600;font-size:16px;margin-left:4px}
+.shead .sub{flex-basis:100%;color:var(--mu);font-size:13.5px;margin:0}
+h3{font-size:13px;margin:18px 0 8px;color:var(--mu);text-transform:uppercase;letter-spacing:.8px;font-weight:700}
+.card{min-width:0;overflow-wrap:anywhere;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:14px}
+.grid{display:grid;gap:12px;grid-template-columns:1fr}
+@media(min-width:760px){.g2{grid-template-columns:1fr 1fr}nav.tabs{justify-content:flex-start;gap:6px}nav.tabs a{flex:0 0 auto;padding:6px 14px}}
+@media(min-width:1100px){.g3{grid-template-columns:1fr 1fr 1fr}}
+
+/* ---------- pills ---------- */
+.pill{display:inline-flex;align-items:center;gap:4px;padding:2px 9px;border-radius:999px;font-size:12.5px;font-weight:650;line-height:1.45;border:1px solid var(--line2);background:var(--card2);color:var(--mu);white-space:nowrap;max-width:100%}
+.pill.long,.pill.bullish{color:var(--gr);border-color:var(--gr-bd);background:var(--gr-bg)}
+.pill.short,.pill.bearish{color:var(--rd);border-color:var(--rd-bd);background:var(--rd-bg)}
+.pill.range,.pill.mixed{color:var(--tx);border-style:dashed}
+.pill.ac{color:var(--ac);border-color:var(--ac-bd);background:var(--ac-bg)}
+.pill.fail{color:var(--tx);border-color:var(--line2);background:var(--card2)}
+.pill.fail::before{content:"✕";color:var(--rd);font-size:11px;font-weight:800}
+.pill.oos{border-style:dashed}
+.pill.tp{color:var(--gr);border-color:var(--gr-bd);background:var(--gr-bg)}
+.pill.sl{color:var(--rd);border-color:var(--rd-bd);background:var(--rd-bg)}
+.pill.open{color:var(--ac);border-color:var(--ac-bd);background:var(--ac-bg)}
+.tf{display:inline-flex;gap:3px;align-items:baseline;font-size:12.5px;font-weight:600;padding:1px 7px;border-radius:7px;background:var(--card2);border:1px solid var(--line);white-space:nowrap}
+.tf i{font-style:normal;color:var(--mu2);font-size:11px;font-weight:700}
+.tf.bullish b{color:var(--gr)}.tf.bearish b{color:var(--rd)}.tf.range b,.tf.mixed b{color:var(--tx)}
+.tf b{font-weight:650;color:var(--mu)}
+
+/* ---------- controls ---------- */
+button,select,input[type=search]{background:var(--card);color:var(--tx);border:1px solid var(--line2);border-radius:10px;padding:8px 12px;font:inherit;font-size:14.5px;min-height:40px;max-width:100%}
+button{cursor:pointer;font-weight:650}
+button.on{background:var(--ac);color:#07101f;border-color:var(--ac)}
+button:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+.seg{display:inline-flex;border:1px solid var(--line2);border-radius:11px;overflow:hidden;background:var(--card)}
+.seg button{border:0;border-radius:0;background:transparent;color:var(--mu)}
+.seg button.on{background:var(--ac);color:#07101f}
 .toolbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 12px}
-button,select,input[type=search]{background:var(--card);color:var(--tx);border:1px solid var(--bd);border-radius:10px;padding:7px 11px;font:inherit}
-button{cursor:pointer;font-weight:600}
-button.on{background:var(--bl);color:#06101f;border-color:var(--bl)}
-button:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid var(--bl);outline-offset:2px}
-.lv{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:10px 0}
-.lv div{background:var(--card2);border:1px solid var(--bd);border-radius:10px;padding:6px 8px;text-align:center}
-.lv span{display:block;color:var(--mu);font-size:10.5px;text-transform:uppercase;letter-spacing:.6px}
-.lv b{font-size:14px}
-.lv .e b{color:var(--bl)}.lv .s b{color:var(--rd)}.lv .t b{color:var(--gr)}
-.setup.valid{border-color:rgba(47,211,138,.55);box-shadow:0 0 0 1px rgba(47,211,138,.15) inset}
-.setup.near{border-left:3px solid var(--am)}
-.setup.oos{border-left:3px solid var(--or)}
-.thumb{display:block;width:100%;max-height:230px;object-fit:cover;object-position:top;border-radius:10px;border:1px solid var(--bd);margin-top:8px;cursor:zoom-in;background:#0a0e16}
-details>summary{cursor:pointer;color:var(--bl);font-weight:600;font-size:12.5px;list-style:none;margin-top:8px}
+.toolbar input[type=search]{flex:1 1 120px;min-width:0}
+
+/* ---------- disclosure ---------- */
+details>summary{cursor:pointer;list-style:none;color:var(--ac);font-weight:650;font-size:14px;padding:6px 0;display:flex;align-items:center;gap:6px}
 details>summary::-webkit-details-marker{display:none}
-details>summary::before{content:"▸ ";}
-details[open]>summary::before{content:"▾ ";}
-.fail{border:1px dashed var(--bd);border-radius:10px;padding:6px 9px;margin-top:6px;font-size:12.5px;background:var(--card2)}
+details>summary::before{content:"";width:7px;height:7px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(-45deg);transition:transform .15s;flex:none;margin:0 3px 0 2px}
+details[open]>summary::before{transform:rotate(45deg)}
+details.box{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:4px 14px 6px;margin-top:10px}
+details.box[open]{padding-bottom:14px}
+details.inline{margin-top:8px;border-top:1px solid var(--line)}
+.more{display:block;width:100%;margin-top:12px;background:transparent;border:1px dashed var(--line2);color:var(--ac)}
+
+/* ---------- status strip ---------- */
+.strip{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:10px 0 0}
+.strip a{display:block;text-decoration:none;color:var(--tx);background:var(--card2);border:1px solid var(--line);border-radius:12px;padding:8px 10px;text-align:center}
+.strip b{display:block;font-size:22px;line-height:1.15;font-variant-numeric:tabular-nums}
+.strip span{display:block;color:var(--mu);font-size:12.5px;margin-top:2px}
+.strip a.v b{color:var(--gr)}
+.close-line{font-size:16px;font-weight:700}
+
+/* ---------- setup cards ---------- */
+.setup{border-left:3px solid var(--line2)}
+.setup.valid{border-left-color:var(--gr);border-color:var(--gr-bd)}
+.setup.near{border-left-color:var(--ac)}
+.hd{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px}
+.pair{font-weight:800;font-size:18px;letter-spacing:.2px}
+.when{margin-left:auto;color:var(--mu);font-size:13px;white-space:nowrap;text-align:right;display:inline-flex;gap:6px;align-items:center}
+.star{color:var(--ac);font-size:13px;margin-left:2px}
+.setupname{color:var(--mu);font-size:13.5px;margin-top:4px}
+.lv{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin:10px 0 0;padding:8px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.lv div{min-width:0;text-align:left}
+.lv span{display:block;color:var(--mu);font-size:11.5px;text-transform:uppercase;letter-spacing:.6px}
+.lv b{display:block;font-size:15px;font-weight:700;overflow-wrap:anywhere}
+.lv .s b{color:var(--rd)}.lv .t b{color:var(--gr)}
+.aoiline{margin-top:10px;font-size:14.5px}
+.aoiline .k{color:var(--mu);margin-right:4px}
+.tfs{margin-top:8px}
+.fails{margin-top:10px}
+.fails .lbl{color:var(--mu);font-size:12.5px;margin-right:2px}
+.fail{border-left:2px solid var(--line2);padding:4px 0 4px 10px;margin-top:8px;font-size:14px}
 .fail b{font-weight:700}
-.empty{color:var(--mu);padding:14px;border:1px dashed var(--bd);border-radius:var(--r);text-align:center}
-.banner{background:rgba(255,93,108,.1);border:1px solid rgba(255,93,108,.4);color:#ffb3bb;padding:10px 12px;border-radius:12px;margin:10px 0}
-.note{background:rgba(245,184,75,.08);border:1px solid rgba(245,184,75,.35);color:#f3d28f;padding:8px 12px;border-radius:12px;margin:8px 0;font-size:12.5px}
-/* AOI rows */
-.aoi{display:grid;grid-template-columns:30px minmax(120px,1.6fr) 34px 78px 1fr 40px;gap:6px;align-items:center;padding:5px 0;border-top:1px solid var(--bd);font-size:12.5px}
-.aoi.h{color:var(--mu);font-size:10.5px;text-transform:uppercase;letter-spacing:.5px;border-top:0}
-.aoi>*{min-width:0}.aoi .chip{white-space:normal}
-@media(max-width:600px){.aoi{grid-template-columns:26px minmax(0,1fr) 26px 64px 28px}.aoi .fb{display:none}.lv b{font-size:13px}}
-.aoi.in{background:rgba(90,162,255,.08);border-radius:8px}
-.bar{height:7px;border-radius:5px;background:var(--card2);overflow:hidden;min-width:40px}
-.bar i{display:block;height:100%;background:linear-gradient(90deg,#3b6fd6,var(--gr))}
-.tfb{font-weight:800;font-size:11px;padding:1px 6px;border-radius:6px;background:var(--card2);text-align:center}
-.tfb.W{color:var(--pu)}.tfb.D{color:var(--bl)}
-.plan{border:1px solid rgba(169,139,255,.4);background:rgba(169,139,255,.07);border-radius:10px;padding:8px 10px;margin-top:8px;font-size:12.5px}
-/* stats */
-.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:8px;margin:0 0 12px}
-.stat{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:8px 10px}
-.stat span{display:block;color:var(--mu);font-size:11px;text-transform:uppercase;letter-spacing:.5px}
-.stat b{font-size:19px}
-/* log table / cards */
+.kv{display:grid;grid-template-columns:auto 1fr;gap:3px 12px;font-size:14px;margin-top:6px}
+.kv dt{color:var(--mu)}
+.kv{grid-template-columns:minmax(0,38%) 1fr}
+.kv dd{overflow-wrap:anywhere;word-break:normal}
+.kv dd{margin:0;min-width:0;overflow-wrap:anywhere}
+.txt{font-size:14px;margin-top:8px;color:#cfd6e3}
+
+/* ---------- charts ---------- */
+.thumbwrap{margin-top:10px}
+.thumb{display:block;width:100%;height:170px;object-fit:cover;object-position:top left;border-radius:10px;border:1px solid var(--line);cursor:zoom-in;background:#0a0e16}
+.thumbhint{display:block;color:var(--mu);font-size:12.5px;margin-top:4px;text-align:right}
+
+.empty{color:var(--mu);padding:16px;border:1px dashed var(--line2);border-radius:var(--r);text-align:center;font-size:14.5px}
+.banner{background:var(--rd-bg);border:1px solid var(--rd-bd);color:#ffb3bb;padding:10px 12px;border-radius:12px;margin:10px 0}
+
+/* ---------- weekly pair ---------- */
+.wp{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:0 14px}
+.wp>summary{color:var(--tx);padding:12px 0;display:block}
+.wp>summary::before{display:none}
+.wp .l1{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.wp .l1 .pair{font-size:17px}
+.wp .px{margin-left:auto;font-weight:650;font-variant-numeric:tabular-nums}
+.wp .l2{display:flex;flex-wrap:wrap;gap:4px 6px;margin-top:6px;align-items:center}
+.wp .l3{margin-top:6px;font-size:14px;color:#cfd6e3;display:flex;gap:6px;align-items:baseline;flex-wrap:wrap}
+.wp .l3 .k{color:var(--mu)}
+.wp[open]>summary{border-bottom:1px solid var(--line)}
+.wp .body{padding:4px 0 14px}
+.caret{margin-left:2px;color:var(--mu);font-size:12.5px;white-space:nowrap}
+.caret::after{content:"";display:inline-block;width:6px;height:6px;border-right:2px solid var(--mu);border-bottom:2px solid var(--mu);transform:rotate(45deg);margin:0 2px 3px 6px;transition:transform .15s}
+.wp[open] .caret::after{transform:rotate(-135deg);margin-bottom:0}
+.plan{border:1px solid var(--ac-bd);background:var(--ac-bg);border-radius:12px;padding:10px 12px;margin-top:10px;font-size:14.5px}
+.plan .t{font-weight:700;color:var(--ac)}
+.aois{margin-top:6px}
+.aoi{padding:8px 0;border-top:1px solid var(--line)}
+.aoi:first-child{border-top:0}
+.aoi .a1{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.aoi .z{font-weight:650;font-variant-numeric:tabular-nums}
+.aoi .sc{margin-left:auto;font-weight:700;font-variant-numeric:tabular-nums}
+.aoi .sc small{color:var(--mu);font-weight:500;font-size:12px;margin-right:3px}
+.aoi .a2{color:var(--mu);font-size:13px;margin-top:2px}
+.aoi.in{background:var(--ac-bg);border-radius:8px;padding-left:8px;padding-right:8px}
+.tfb{font-weight:800;font-size:11.5px;padding:1px 6px;border-radius:6px;background:var(--card2);border:1px solid var(--line2);color:var(--tx);min-width:24px;text-align:center}
+
+/* ---------- log ---------- */
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:0 0 12px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px 10px;min-width:0}
+.stat span{display:block;color:var(--mu);font-size:12px}
+.stat b{font-size:18px;font-variant-numeric:tabular-nums}
+@media(min-width:760px){.stats{grid-template-columns:repeat(5,1fr)}}
+.filters{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0 0 12px}
+.filters select{width:100%;min-width:0}
+.filters .chk{grid-column:1/-1;color:var(--mu);font-size:14px;display:flex;align-items:center;gap:8px}
+@media(min-width:860px){.filters{display:flex;flex-wrap:wrap}.filters select{width:auto}.filters .chk{grid-column:auto}}
+.cards{display:grid;gap:10px}
+.le{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:12px 14px;min-width:0;overflow-wrap:anywhere}
+.le .lv{margin-top:8px;padding:6px 0}
+.res{font-weight:750;font-variant-numeric:tabular-nums}
+.res.pos{color:var(--gr)}.res.neg{color:var(--rd)}
 table{width:100%;border-collapse:collapse}
-th,td{padding:7px 8px;text-align:left;border-bottom:1px solid var(--bd);font-size:12.5px;vertical-align:top}
-th{color:var(--mu);font-size:11px;text-transform:uppercase;letter-spacing:.5px;white-space:nowrap;position:sticky;top:0;background:var(--bg);cursor:pointer;user-select:none}
+th,td{padding:8px 8px;text-align:left;border-bottom:1px solid var(--line);font-size:14px;vertical-align:top}
+th{color:var(--mu);font-size:12px;text-transform:uppercase;letter-spacing:.5px;white-space:nowrap;cursor:pointer;user-select:none}
 th.sorted::after{content:" ↓"}th.sorted.asc::after{content:" ↑"}
 tr.data{cursor:pointer}tr.data:hover td{background:var(--card)}
-.tbl{display:none;overflow-x:auto;border:1px solid var(--bd);border-radius:var(--r)}
-.cards{display:grid;gap:10px}
-@media(min-width:860px){.tbl{display:block}.cards{display:none}}
-.pm td,.pm th{white-space:normal}
-.pmwrap{overflow-x:auto;border:1px solid var(--bd);border-radius:var(--r)}
-footer{border-top:1px solid var(--bd);padding:18px 14px 26px;text-align:center;color:var(--mu);font-size:12.5px}
-#lb{position:fixed;inset:0;background:rgba(0,0,0,.88);display:none;align-items:center;justify-content:center;z-index:50;padding:10px}
+.tbl{display:none;border:1px solid var(--line);border-radius:var(--r);overflow-x:auto}
+@media(min-width:860px){.tbl{display:block}#log-cards{display:none}}
+
+/* per-market / called */
+.pm{padding:10px 0;border-top:1px solid var(--line)}
+.pm:first-child{border-top:0}
+.pm .side{display:grid;grid-template-columns:38px 1fr;gap:8px;margin-top:6px;font-size:14px;align-items:start}
+.pm .side .d{color:var(--mu);font-weight:650;font-size:13px;padding-top:2px}
+.rs{margin-top:12px}
+.rs .r{display:flex;justify-content:space-between;gap:10px;padding:7px 0;border-top:1px solid var(--line);font-size:14px}
+.rs .r:first-child{border-top:0}
+.ct{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:0 14px;margin-top:8px}
+.ct>summary{color:var(--tx);padding:10px 0;align-items:flex-start}
+.ct>summary::before{margin-top:8px}
+.ct>summary>.ctb{flex:1;min-width:0}
+
+footer{border-top:1px solid var(--line);margin-top:32px;padding:18px 16px 26px;text-align:center;color:var(--mu);font-size:13.5px}
+#lb{position:fixed;inset:0;background:rgba(0,0,0,.9);display:none;align-items:center;justify-content:center;z-index:50;padding:8px;overflow:auto}
 #lb.on{display:flex}#lb img{max-width:100%;max-height:100%;border-radius:8px}
-.hidden{display:none!important}
+@media(max-width:440px){.brand small{display:none}}
+@media(max-width:380px){.lv b{font-size:14px}}
+
+/* ---------- signal outcomes ---------- */
+.ogrid2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.ocard{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:12px 14px;min-width:0}
+.ot{font-weight:700;font-size:14.5px}
+.obig{font-size:28px;font-weight:800;line-height:1.15;margin-top:6px;font-variant-numeric:tabular-nums}
+.obig small{display:block;font-size:12.5px;color:var(--mu);font-weight:500}
+.omu{color:var(--mu);font-size:12.5px;margin-top:2px}
+.ogrid{display:grid;grid-template-columns:1fr 1fr;gap:6px 10px;margin-top:10px;padding-top:8px;border-top:1px solid var(--line)}
+.ogrid span{display:block;color:var(--mu);font-size:12px}
+.ogrid b{font-size:15px;font-variant-numeric:tabular-nums}
+.pill.exp{color:var(--mu);border-color:var(--line2);background:var(--card2)}
+.gt{overflow-x:auto;border:1px solid var(--line);border-radius:10px}
+.gt th,.gt td{white-space:nowrap;font-size:13px;padding:6px 8px}
+@media(max-width:359px){.ogrid2{grid-template-columns:1fr}}
+.bl{margin:6px 0 0;padding-left:18px;font-size:14px;color:#cfd6e3}.bl li{margin:3px 0}
+
+.setup.valid{border-left-color:var(--gr)}
+.pileh{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.pileh.p1h{color:var(--tx);font-size:15px;text-transform:none;letter-spacing:0}
+.pileh .n{color:var(--mu)}
+.rk{padding:10px 0;border-top:1px solid var(--line)}
+.rk:first-child{border-top:0}
+.rknums{display:flex;flex-wrap:wrap;gap:4px 18px;margin-top:6px;font-size:14.5px}
+.rknums i{font-style:normal;color:var(--mu);font-size:12.5px;margin-right:3px}
+.rknums b{font-variant-numeric:tabular-nums}
+.vt td:first-child,.vt th:first-child{white-space:normal;min-width:120px}
+.vt tr.top td{background:var(--ac-bg);font-weight:650}
+.topdot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--ac);margin-right:6px;vertical-align:middle}
+.caveat{margin-top:10px;color:var(--mu);font-size:13px;border-left:2px solid var(--line2);padding-left:10px}
+.vcards{display:grid;gap:10px;margin-top:8px}
+.vcard{background:var(--card2);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+.vcard.top{border-color:var(--ac-bd);background:var(--ac-bg)}
+.vtable{display:none}
+@media(min-width:760px){.vcards{display:none}.vtable{display:block}}
 </style>
 </head>
 <body>
 <header class="top">
   <div class="wrap">
-    <div class="brand">FX Dashboard<small>Alex G method</small></div>
-    <nav aria-label="Sections"><a href="#weekly">Weekly</a><a href="#monitor">4H monitor</a><a href="#log">Entries log</a></nav>
-    <div class="metaline" id="metaline">Loading…</div>
+    <div class="hrow">
+      <div class="brand">FX Dashboard<small>Alex G method</small></div>
+      <div id="metaline">Loading…</div>
+    </div>
+    <nav class="tabs" aria-label="Sections">
+      <a href="#monitor">Monitor<span class="cnt" id="nav-valid"></span></a>
+      <a href="#near">Near-misses<span class="cnt" id="nav-near"></span></a>
+      <a href="#weekly">Weekly</a>
+      <a href="#log">Log</a>
+    </nav>
   </div>
 </header>
 <main class="wrap">
   <div id="errors"></div>
 
-  <section id="weekly">
-    <h2>Sunday weekly analysis</h2>
-    <p class="sub" id="weekly-sub">Weekly &amp; daily structure, the week's bias and key AOIs ranked by freshness-weighted score.</p>
-    <div class="toolbar">
-      <button id="wk-pri" class="on">Watch-list pairs</button><button id="wk-all">All markets</button>
-      <input type="search" id="wk-q" placeholder="Filter pair…" aria-label="Filter pair" size="10">
-      <select id="wk-bias" aria-label="Filter by bias"><option value="">Any bias</option><option value="bullish">Bullish</option><option value="bearish">Bearish</option><option value="mixed">Mixed</option></select>
-    </div>
-    <div id="weekly-note" class="note hidden"></div>
-    <div id="weekly-body" class="grid g-weekly"></div>
+  <section id="monitor">
+    <div class="shead"><h2>Live 4H monitor</h2></div>
+    <div id="mon-head" class="card"></div>
+    <h3>Valid setups <span id="n-valid"></span></h3>
+    <div id="mon-valid" class="grid g2"></div>
   </section>
 
-  <section id="monitor">
-    <h2>Live 4H monitor</h2>
-    <p class="sub">Refreshes at each 4H close (06:00, 10:00, 14:00, 18:00 UK, Mon–Thu are the tradable closes). Re-run the builder after every scan.</p>
-    <div id="mon-head" class="card"></div>
-    <h3>Valid setups</h3>
-    <div id="mon-valid" class="grid g-set"></div>
-    <h3>Near-misses — which filter failed</h3>
-    <div id="mon-legend" class="row" style="margin-bottom:8px"></div>
-    <div id="mon-near" class="grid g-set"></div>
-    <h3>Out-of-session triggers <span class="chip cat-session" style="text-transform:none;letter-spacing:0">kept separate</span></h3>
-    <p class="sub" id="mon-oos-sub"></p>
-    <div id="mon-oos" class="grid g-set"></div>
-    <h3>All markets — why nothing triggered</h3>
-    <details class="card"><summary id="pm-sum">Show per-market reasons</summary>
-      <div class="toolbar" style="margin-top:10px"><select id="pm-cat" aria-label="Filter reason category"></select></div>
-      <div class="pmwrap"><table class="pm" id="pm-tbl"></table></div>
+  <section id="near">
+    <div class="shead"><h2>Near-misses <span class="n" id="n-near"></span></h2>
+      <p class="sub">Setups that failed at least one strict condition. The ✕ tag shows which one.</p></div>
+    <div id="mon-near" class="grid g2"></div>
+  </section>
+
+  <section id="oos">
+    <div class="shead"><h2>Out-of-session triggers <span class="n" id="n-oos"></span></h2>
+      <p class="sub" id="mon-oos-sub"></p></div>
+    <div id="mon-oos" class="grid g2"></div>
+  </section>
+
+  <section id="watchlist" class="hidden">
+    <div class="shead"><h2>Watchlist</h2><p class="sub" id="watchlist-sub"></p></div>
+    <div id="watchlist-body"></div>
+  </section>
+
+  <section id="checks">
+    <details class="box"><summary id="pm-sum">All markets: why nothing triggered</summary>
+      <div class="toolbar" style="margin-top:6px"><select id="pm-cat" aria-label="Filter reason category"></select></div>
+      <div id="pm-list"></div>
     </details>
-    <h3>Recent scans</h3>
-    <div id="mon-recent" class="row"></div>
+    <details class="box"><summary id="rs-sum">Recent scans</summary>
+      <div id="mon-recent" class="rs"></div>
+    </details>
+  </section>
+
+  <section id="weekly">
+    <div class="shead"><h2>Weekly structure &amp; AOIs</h2>
+      <p class="sub" id="weekly-sub">Weekly &amp; daily structure, the week's bias and key AOIs ranked by freshness-weighted score.</p></div>
+    <div class="toolbar">
+      <div class="seg"><button id="wk-pri" class="on">Watch-list</button><button id="wk-all">All markets</button></div>
+      <input type="search" id="wk-q" placeholder="Filter pair…" aria-label="Filter pair">
+      <select id="wk-bias" aria-label="Filter by bias"><option value="">Any bias</option><option value="bullish">Bullish</option><option value="bearish">Bearish</option><option value="mixed">Mixed</option></select>
+    </div>
+    <details class="box" id="weekly-note-box" style="margin:0 0 12px"><summary>About this review &amp; how AOI scores work</summary><div class="txt" id="weekly-note"></div></details>
+    <div id="weekly-body" class="grid g2 g3"></div>
+    <details class="box" id="plans-box"><summary id="plans-sum">Week plan trades</summary><div id="plans-list" class="grid g2" style="margin-top:6px"></div></details>
   </section>
 
   <section id="log">
-    <h2>Entries log</h2>
-    <p class="sub">Every signal logged: valid, near-miss, out-of-session and the weekly plan trades.</p>
-    <div class="toolbar">
-      <select id="f-pair" aria-label="Pair"><option value="">All pairs</option></select>
-      <select id="f-type" aria-label="Type"><option value="">All types</option><option value="valid">Valid</option><option value="near_miss">Near-miss</option><option value="out_of_session">Out-of-session</option><option value="plan">Plan</option></select>
-      <select id="f-out" aria-label="Outcome"><option value="">All outcomes</option><option value="TP">TP</option><option value="SL">SL</option><option value="open">Open</option><option value="not triggered">Not triggered</option><option value="expired">Expired</option></select>
-      <select id="f-dir" aria-label="Direction"><option value="">Buy &amp; sell</option><option value="LONG">Buy</option><option value="SHORT">Sell</option></select>
-      <label class="mu sm"><input type="checkbox" id="f-sim" checked> include simulated outcomes</label>
-      <select id="f-sort" aria-label="Sort" class="mobile-only"></select>
-    </div>
+    <div class="shead"><h2>Entries log <span class="n" id="n-log"></span></h2>
+      <p class="sub">Every signal logged: valid, near-miss, out-of-session and the weekly plan trades.</p></div>
     <div class="stats" id="log-stats"></div>
-    <div id="log-note" class="note"></div>
+    <details class="box" style="margin:0 0 12px"><summary>Filter &amp; sort</summary>
+      <div class="filters" style="margin-top:6px">
+        <select id="f-pair" aria-label="Pair"><option value="">All pairs</option></select>
+        <select id="f-type" aria-label="Type"><option value="">All types</option><option value="valid">Valid</option><option value="near_miss">Near-miss</option><option value="out_of_session">Out-of-session</option><option value="plan">Plan</option></select>
+        <select id="f-out" aria-label="Outcome"><option value="">All outcomes</option><option value="TP">TP</option><option value="SL">SL</option><option value="open">Open</option><option value="not triggered">Not triggered</option><option value="expired">Expired</option></select>
+        <select id="f-dir" aria-label="Direction"><option value="">Buy &amp; sell</option><option value="LONG">Buy</option><option value="SHORT">Sell</option></select>
+        <select id="f-sort" aria-label="Sort"></select>
+        <label class="chk"><input type="checkbox" id="f-sim" checked> Include simulated outcomes</label>
+      </div>
+    </details>
     <div class="tbl"><table id="log-tbl"></table></div>
     <div class="cards" id="log-cards"></div>
+    <button class="more hidden" id="log-more"></button>
     <div id="log-empty" class="empty hidden">No entries match these filters.</div>
+    <details class="box" id="log-note-box"><summary>How outcomes are recorded</summary><div class="txt" id="log-note"></div><div id="log-summary"></div></details>
+
     <h3>Alex G called trades (backtest)</h3>
     <div id="called"></div>
+  </section>
+
+  <section id="outcomes" class="hidden">
+    <div class="shead"><h2>Signal outcomes <span class="n" id="n-outcomes"></span></h2>
+      <p class="sub" id="outcomes-sub"></p></div>
+    <div id="outcomes-body"></div>
+  </section>
+
+  <section id="backtest" class="hidden">
+    <details class="box"><summary id="backtest-sum">Backtest</summary><div id="backtest-body"></div></details>
+  </section>
+
+  <section id="variants" class="hidden">
+    <details class="box"><summary id="variants-sum">Backtest: variants</summary><div id="variants-body"></div></details>
+  </section>
+
+  <section id="about">
+    <details class="box"><summary>Data sources &amp; build info</summary><div id="meta-sources"></div></details>
   </section>
 </main>
 <footer>Alert/research only — not financial advice</footer>
 <div id="lb" role="dialog" aria-label="Chart"><img alt="chart"></div>
-
 <script>
 (function(){
 "use strict";
 var $=function(s,r){return (r||document).querySelector(s)};
 var esc=function(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})};
-var fx=function(v,dp){return (v==null||isNaN(v))?"–":Number(v).toFixed(dp==null?5:dp)};
+var fx=function(v,dp){return (v==null||v===""||isNaN(v))?"–":Number(v).toFixed(dp==null?5:dp)};
+var has=function(v){return v!=null&&v!==""&&!(Array.isArray(v)&&!v.length)};
 var D={meta:null,weekly:null,monitor:null,entries:null};
-var CATS={weekly_bias:"Weekly bias",daily_aoi:"Daily AOI",body_close:"4H body close",rr:"1:2 R:R",session:"Session window",other:"Other"};
-var dirTxt=function(d){return d==="LONG"?"Buy":d==="SHORT"?"Sell":(d||"–")};
-var dirCls=function(d){return d==="LONG"?"c-bull":d==="SHORT"?"c-bear":""};
-var chip=function(t,c){return '<span class="chip '+(c||"")+'">'+esc(t)+'</span>'};
-var stChip=function(s,lab){return s?chip((lab?lab+" ":"")+s,s):""};
+var CATS={weekly_bias:"Weekly bias",daily_aoi:"Daily AOI",body_close:"4H body close",rr:"1:2 R:R",session:"Session window",ema:"EMA",news:"News",other:"Other"};
+var dirTxt=function(d){var u=String(d||"").toUpperCase();return (u==="LONG"||u==="BUY")?"Buy":(u==="SHORT"||u==="SELL")?"Sell":(d||"–")};
+var dirCls=function(d){var u=String(d||"").toUpperCase();return (u==="LONG"||u==="BUY")?"long":(u==="SHORT"||u==="SELL")?"short":""};
+var pill=function(t,c){return '<span class="pill '+(c||"")+'">'+esc(t)+'</span>'};
+var dirPill=function(d){return d?pill(dirTxt(d),dirCls(d)):""};
+var tfPill=function(lab,s){return s?'<span class="tf '+esc(s)+'"><i>'+esc(lab)+'</i><b>'+esc(s)+'</b></span>':""};
+var cap=function(s){s=String(s||"").replace(/_/g," ");return s.charAt(0).toUpperCase()+s.slice(1)};
+var rrTxt=function(v){return v!=null&&v!==""&&!isNaN(v)?'1:'+fx(v,2):'–'};
 
 function load(name){
   return fetch("./data/"+name+"?v="+Date.now(),{cache:"no-store"}).then(function(r){
     if(!r.ok) throw new Error(name+" → HTTP "+r.status); return r.json();
   });
 }
-function showErr(msg){var e=$("#errors");e.insertAdjacentHTML("beforeend",'<div class="banner">'+msg+'</div>')}
+function showErr(msg){$("#errors").insertAdjacentHTML("beforeend",'<div class="banner">'+msg+'</div>')}
+function chartHtml(path,alt){
+  if(!path)return "";
+  return '<div class="thumbwrap"><img class="thumb" loading="lazy" src="./data/'+esc(path)+'" alt="'+esc(alt||"chart")+'" data-zoom="1"><span class="thumbhint">Tap chart to open full size</span></div>';
+}
+function kvHtml(rows){
+  var r=rows.filter(function(x){return has(x[1])});
+  if(!r.length)return "";
+  return '<dl class="kv">'+r.map(function(x){return '<dt>'+esc(x[0])+'</dt><dd>'+(x[2]?x[1]:esc(x[1]))+'</dd>'}).join("")+'</dl>';
+}
+function linkify(v){return /^https?:\/\//.test(v||"")?'<a href="'+esc(v)+'" target="_blank" rel="noopener noreferrer">'+esc(v)+'</a>':esc(v)}
 
 /* ---------- meta ---------- */
 function renderMeta(){
-  var m=D.meta; var el=$("#metaline");
-  if(!m){el.textContent="No meta.json – run the builder.";return}
-  var feats=m.upstream_features||{};
-  el.innerHTML='<span>Updated <b>'+esc(m.generated_uk||m.generated_utc)+' UK</b></span>'+
-   '<span>Last 4H close <b>'+esc(m.last_4h_close_uk||"–")+' UK</b></span>'+
-   '<span>Price data to <b>'+esc(m.price_data_through_utc||"–")+' UTC</b></span>';
+  var m=D.meta,el=$("#metaline");
+  if(!m){el.textContent="No meta.json";return}
+  var noYear=function(t){return String(t||"–").replace(/\s\d{4}(?=\s|$)/,"")};
+  el.innerHTML='Updated <b>'+esc(noYear(m.generated_uk||m.generated_utc))+'</b> UK<br>4H close <b>'+esc(noYear(m.last_4h_close_uk))+'</b> UK';
+  var src=m.sources||{};
+  var h=kvHtml([["Generated (UK)",m.generated_uk],["Generated (UTC)",m.generated_utc],["Last 4H close (UK)",m.last_4h_close_uk],["Last 4H close (UTC)",m.last_4h_close_utc],
+    ["Last scan",m.last_scan],["Shown scan",m.shown_scan],["Price data through (UTC)",m.price_data_through_utc],["Weekly structure as of",m.weekly_structure_asof_uk],["Schema version",m.schema_version]]);
+  var names=Object.keys(src);
+  if(names.length)h+='<div class="rs">'+names.map(function(n){var s=src[n]||{};return '<div class="r"><span><b>'+esc(n)+'</b><br><span class="mu" style="font-size:13px">'+esc(s.path||"")+(s.detail?' · '+esc(s.detail):'')+'</span></span><span>'+(s.found?pill("found","long"):pill("missing"))+'</span></div>'}).join("")+'</div>';
+  var uf=m.upstream_features||{},ct=m.counts||{};
+  h+=kvHtml(Object.keys(uf).map(function(k){return ["Feature: "+k,uf[k]?"yes":"no"]}).concat(Object.keys(ct).map(function(k){return ["Count: "+k.replace(/_/g," "),String(ct[k])]})));
+  $("#meta-sources").innerHTML=h;
 }
 
-/* ---------- weekly ---------- */
-var wkState={pri:true,q:"",bias:""};
-function aoiRow(a,dp,px){
-  var inside=px!=null&&px>=a.lo&&px<=a.hi;
-  var fr=a.freshness!=null?Math.round(a.freshness*100):null;
-  return '<div class="aoi'+(inside?" in":"")+'">'+
-   '<span class="tfb '+esc(a.tf)+'">'+esc(a.tf)+'</span>'+
-   '<span class="mono">'+fx(a.lo,dp)+' – '+fx(a.hi,dp)+(inside?' <span class="chip o-open">in zone</span>':'')+'</span>'+
-   '<span class="mono mu" title="body touches">'+(a.touches!=null?a.touches+'×':'–')+'</span>'+
-   '<span class="mono sm" title="last candle whose body touched the zone; age in days">'+(a.last_respected?esc(a.last_respected)+'<br><span class="mu">'+(a.age_days!=null?Math.round(a.age_days)+'d ago':'')+'</span>':'<span class="mu">n/a</span>')+'</span>'+
-   '<span class="bar fb" title="freshness"><i style="width:'+(fr!=null?fr:0)+'%"></i></span>'+
-   '<b class="mono" title="freshness-weighted score (0–100)">'+(a.score!=null?Math.round(a.score):'–')+'</b></div>';
-}
-function renderWeekly(){
-  var w=D.weekly,body=$("#weekly-body");
-  if(!w||!w.pairs||!w.pairs.length){body.innerHTML='<div class="empty">No weekly analysis data yet (weekly.json is empty). Run the Sunday review, then the builder.</div>';return}
-  $("#weekly-sub").innerHTML='Structure as of <b>'+esc(w.structure_asof_uk||"–")+'</b> (source: '+esc(w.source||"–")+'). AOIs sorted by freshness-weighted score.';
-  var n=$("#weekly-note");n.textContent=w.week_note||"";n.classList.toggle("hidden",!w.week_note);
-  var q=wkState.q.trim().toUpperCase();
-  var list=w.pairs.filter(function(p){
-    if(wkState.pri&&!p.priority)return false; if(q&&p.pair.indexOf(q)<0)return false;
-    if(wkState.bias&&p.bias!==wkState.bias)return false; return true;});
-  if(!list.length){body.innerHTML='<div class="empty">No pairs match.</div>';return}
-  body.innerHTML=list.map(function(p){
-    var aois=p.aois||[],top=aois.slice(0,4),rest=aois.slice(4);
-    var h='<div class="card"><div class="row"><span class="pair">'+esc(p.pair)+'</span>'+(p.priority?'<span class="star" title="watch-list">★</span>':'')+'<span class="sp"></span>'+
-      chip(p.bias==="mixed"?"Mixed bias":(p.bias==="bullish"?"Bullish bias":"Bearish bias"),p.bias)+'</div>'+
-      '<div class="row" style="margin-top:6px">'+stChip(p.weekly,"W")+stChip(p.daily,"D")+stChip(p.h4_now||p.h4_sunday,"4H")+'<span class="sm mu">'+esc(p.bias_basis||"")+'</span></div>'+
-      '<div class="sm mu" style="margin-top:6px">Price <b class="mono" style="color:var(--tx)">'+fx(p.price,p.dp)+'</b>'+(p.leg_weekly?' · weekly leg '+fx(p.leg_weekly[0],p.dp)+'→'+fx(p.leg_weekly[1],p.dp):'')+'</div>';
-    if(p.plan){var pl=p.plan;h+='<div class="plan"><b>Week plan: '+dirTxt(pl.direction)+'</b> · entry '+fx(pl.entry,p.dp)+' · SL '+fx(pl.sl,p.dp)+' · TP '+fx(pl.tp,p.dp)+' · R:R '+fx(pl.rr,2)+'</div>'}
-    h+='<h3 style="margin:12px 0 4px">Key AOIs</h3>';
-    if(!aois.length)h+='<div class="sm mu">No AOIs recorded.</div>';
-    else{
-      h+='<div class="aoi h"><span>TF</span><span>Zone (body)</span><span title="body touches">Tch</span><span>Last respected</span><span class="fb">Fresh</span><span>Score</span></div>'+top.map(function(a){return aoiRow(a,p.dp,p.price)}).join("");
-      if(rest.length)h+='<details><summary>'+rest.length+' more AOIs</summary>'+rest.map(function(a){return aoiRow(a,p.dp,p.price)}).join("")+'</details>';
-    }
-    return h+'</div>';
-  }).join("");
-}
-
-/* ---------- monitor ---------- */
-function failsHtml(f){
+/* ---------- failed conditions ---------- */
+function failPills(f){
   if(!f||!f.length)return "";
-  return '<div class="row" style="margin-top:8px">'+f.map(function(x){return chip(CATS[x.category]||x.category,"cat-"+x.category)}).join("")+'</div>'+
-   '<details><summary>Why — value vs threshold</summary>'+f.map(function(x){
-     return '<div class="fail"><b>'+esc(CATS[x.category]||x.category)+'</b>: '+esc(x.condition||"")+'<br><span class="mu">value</span> '+esc(x.value==null?"–":x.value)+' <span class="mu">vs threshold</span> '+esc(x.threshold==null?"–":x.threshold)+(x.detail?'<br><span class="mu sm">'+esc(x.detail)+'</span>':'')+'</div>'}).join("")+'</details>';
+  var seen={},out=[];
+  f.forEach(function(x){var k=x.category||"other";if(!seen[k]){seen[k]=1;out.push('<span class="pill fail">'+esc(CATS[k]||x.tag||cap(k))+'</span>')}});
+  return out.join("");
+}
+function failDetails(f,title){
+  if(!f||!f.length)return "";
+  return '<div style="margin-top:8px"><div class="mu" style="font-size:13px">'+esc(title||"Failed conditions")+'</div>'+f.map(function(x){
+    return '<div class="fail"><b>'+esc(CATS[x.category]||x.tag||cap(x.category))+'</b>'+(x.condition&&x.condition!==x.category?': '+esc(x.condition):'')+
+      '<br><span class="mu">value</span> '+esc(x.value==null?"–":x.value)+' <span class="mu">· threshold</span> '+esc(x.threshold==null?"–":x.threshold)+(x.detail?'<br><span class="mu">'+esc(x.detail)+'</span>':'')+'</div>'}).join("")+'</div>';
+}
+
+/* ---------- setup cards (valid / near-miss / out-of-session) ---------- */
+function levelsHtml(s,dp){
+  return '<div class="lv"><div><span>Entry</span><b class="mono">'+fx(s.entry,dp)+'</b></div><div class="s"><span>SL</span><b class="mono">'+fx(s.sl,dp)+'</b></div><div class="t"><span>TP</span><b class="mono">'+fx(s.tp,dp)+'</b></div><div><span>R:R</span><b>'+rrTxt(s.rr)+'</b></div></div>';
+}
+function labelsHtml(s){
+  var l=s.labels;if(!l)return "";
+  var out=[];Object.keys(l).forEach(function(k){if(has(l[k]))out.push(pill(k+": "+l[k]))});
+  return out.join("");
+}
+function tieredHtml(t,dp){
+  if(!t)return "";
+  var a=t.aoi||{};
+  var h='<div style="margin-top:10px"><div class="mu" style="font-size:13px">Tiered near-miss check'+(t.category?' · '+esc(cap(String(t.category).toLowerCase())):'')+'</div>';
+  h+=kvHtml([["AOI",(a.lo!=null?fx(a.lo,dp)+' – '+fx(a.hi,dp):"")+(a.tf?' ('+a.tf+')':'')+(a.touches!=null?' · '+a.touches+' touches':'')],
+    ["Entry / SL / TP",fx(t.entry,dp)+' / '+fx(t.sl,dp)+' / '+fx(t.tp,dp)],["R:R",t.rr!=null?String(t.rr):null]]);
+  h+=failDetails(t.failed,"Tiered failed conditions");
+  return h+'</div>';
 }
 function setupCard(s,kind){
   var dp=s.dp,a=s.aoi||{};
-  var h='<div class="card setup '+kind+'"><div class="row"><span class="pair">'+esc(s.pair)+'</span>'+chip(dirTxt(s.direction),dirCls(s.direction))+chip(s.timeframe||"4H")+
-    (s.setup?chip(s.setup):"")+'<span class="sp"></span><span class="sm mu">'+esc(s.bar_close_uk||"")+' UK</span></div>';
-  h+='<div class="sm mu" style="margin-top:6px">AOI <b class="mono" style="color:var(--tx)">'+fx(a.lo,dp)+' – '+fx(a.hi,dp)+'</b>'+(a.tf?' ('+esc(a.tf)+')':'')+(a.touches?' · '+a.touches+' touches':'')+'</div>';
-  h+='<div class="lv"><div class="e"><span>Entry</span><b class="mono">'+fx(s.entry,dp)+'</b></div><div class="s"><span>SL</span><b class="mono">'+fx(s.sl,dp)+'</b></div><div class="t"><span>TP</span><b class="mono">'+fx(s.tp,dp)+'</b></div><div><span>R:R</span><b>'+(s.rr!=null?'1:'+fx(s.rr,2):'–')+'</b></div></div>';
-  h+='<div class="row">'+stChip(s.W,"W")+stChip(s.D,"D")+stChip(s.H4,"4H")+(s.tier_score!=null?chip("score "+s.tier_score):"")+(s.in_session===false?chip("out of session","cat-session"):"")+'</div>';
-  if(s.structure_reason)h+='<div class="sm" style="margin-top:8px">'+esc(s.structure_reason)+'</div>';
-  if(s.trigger_text)h+='<div class="sm mu" style="margin-top:4px">'+esc(s.trigger_text)+'</div>';
-  h+=failsHtml(s.failed);
-  if(s.chart)h+='<img class="thumb" loading="lazy" src="./data/'+esc(s.chart)+'" alt="'+esc(s.pair)+' chart" data-zoom="1">';
+  var h='<div class="card setup '+kind+'">'+
+    '<div class="hd"><span class="pair">'+esc(s.pair)+'</span>'+dirPill(s.direction)+pill(s.timeframe||"4H")+
+    (s.in_session===false&&kind!=="oos"?pill("Out of session","oos"):"")+
+    '<span class="when">'+esc(s.bar_close_uk||"")+' UK</span></div>';
+  if(s.setup)h+='<div class="setupname">'+esc(s.setup)+'</div>';
+  if(kind!=="valid"&&s.failed&&s.failed.length)h+='<div class="row fails"><span class="lbl">Failed:</span>'+failPills(s.failed)+'</div>';
+  if(a.lo!=null||a.hi!=null)h+='<div class="aoiline"><span class="k">AOI</span><b class="mono">'+fx(a.lo,dp)+' – '+fx(a.hi,dp)+'</b>'+(a.tf?' <span class="mu">'+esc(a.tf)+'</span>':'')+(a.touches?' <span class="mu">· '+esc(a.touches)+' touches</span>':'')+'</div>';
+  h+=levelsHtml(s,dp);
+  var tfs=tfPill("W",s.W)+tfPill("D",s.D)+tfPill("4H",s.H4);
+  if(tfs)h+='<div class="row tfs">'+tfs+'</div>';
+  var det='';
+  if(s.structure_reason)det+='<div class="txt"><span class="mu">Structure:</span> '+esc(s.structure_reason)+'</div>';
+  if(s.trigger_text&&s.trigger_text!==s.structure_reason)det+='<div class="txt"><span class="mu">Trigger:</span> '+esc(String(s.trigger_text).replace(/^\s*trigger:\s*/i,""))+'</div>';
+  if(s.confluences&&s.confluences.length)det+='<div class="txt"><span class="mu">Confluences:</span> '+s.confluences.map(esc).join(" · ")+'</div>';
+  det+=failDetails(s.failed,"Value vs threshold");
+  det+=tieredHtml(s.tiered,dp);
+  var lab=labelsHtml(s);
+  det+=kvHtml([["EMA / news labels",lab,true],["AOI freshness",s.freshness!=null?Math.round(s.freshness*100)+"%":null],
+    ["Tier score",s.tier_score!=null?String(s.tier_score)+(s.tier_score_field?' ('+s.tier_score_field+')':''):null],
+    ["Session",s.tradable_note],["Session reason",s.session_reason],["Scanner status",s.scanner_status],["Source",s.source],["Bar close (UTC)",s.bar_close_utc],["ID",s.id]]);
+  det+=chartHtml(s.chart,s.pair+" chart");
+  if(det)h+='<details class="inline"><summary>Details'+(s.chart?' &amp; chart':'')+'</summary>'+det+'</details>';
   return h+'</div>';
 }
 function renderMonitor(){
   var m=D.monitor;
   if(!m||!m.latest_scan){$("#mon-head").innerHTML='<span class="mu">No 4H scan data yet (monitor.json empty).</span>';return}
+  if(m.categories)Object.keys(m.categories).forEach(function(k){if(!CATS[k])CATS[k]=m.categories[k]});
   var L=m.latest_scan,S=m.shown_scan||{};
-  $("#mon-head").innerHTML='<div class="row"><b style="font-size:16px">Latest 4H close: '+esc(L.bar_close_uk)+' UK</b>'+chip(L.in_session?"in session":"out of session",L.in_session?"bullish":"cat-session")+'<span class="sp"></span><span class="sm mu">scan run '+esc(L.run_uk||"")+' · '+esc(L.n_markets||"?")+' markets · '+esc(L.refresh||"")+'</span></div>'+
-    '<div class="row" style="margin-top:6px"><span class="chip bullish">'+m.valid.length+' valid</span><span class="chip cat-body_close">'+m.near_misses.length+' near-miss</span><span class="chip cat-session">'+m.out_of_session.length+' out-of-session (48h)</span>'+
-    '<span class="sm mu">Minimum R:R 1:'+esc(m.min_rr)+' · '+esc(m.session_rule||"")+'</span></div>'+(S.note?'<div class="note">'+esc(S.note)+' ('+esc(S.bar_close_uk)+' UK)</div>':'');
-  $("#mon-valid").innerHTML=m.valid.length?m.valid.map(function(s){return setupCard(s,"valid")}).join(""):'<div class="empty" style="grid-column:1/-1">No valid setup at the '+esc((S.bar_close_uk||L.bar_close_uk))+' close.</div>';
-  $("#mon-legend").innerHTML=Object.keys(CATS).map(function(k){return chip(CATS[k],"cat-"+k)}).join("");
-  $("#mon-near").innerHTML=m.near_misses.length?m.near_misses.map(function(s){return setupCard(s,"near")}).join(""):'<div class="empty" style="grid-column:1/-1">No near-misses at this close.</div>';
-  $("#mon-oos-sub").textContent="Triggers on closes outside the tradable window (22:00/02:00 closes, Fri–Sun), last 48h. Shown for information only — never counted as setups.";
-  $("#mon-oos").innerHTML=m.out_of_session.length?m.out_of_session.map(function(s){return setupCard(s,"oos")}).join(""):'<div class="empty" style="grid-column:1/-1">No out-of-session triggers in the last 48h.</div>';
+  var nv=m.valid.length,nn=m.near_misses.length,no=m.out_of_session.length;
+  $("#mon-head").innerHTML='<div class="hd"><span class="close-line">4H close '+esc(L.bar_close_uk)+' UK</span>'+pill(L.in_session?"In session":"Out of session",L.in_session?"ac":"oos")+'</div>'+
+    '<div class="strip"><a href="#monitor" class="v"><b>'+nv+'</b><span>Valid</span></a><a href="#near"><b>'+nn+'</b><span>Near-misses</span></a><a href="#oos"><b>'+no+'</b><span>Out of session (48h)</span></a></div>'+
+    (S.note?'<div class="txt">'+esc(S.note)+' ('+esc(S.bar_close_uk)+' UK)</div>':'')+
+    '<details class="inline"><summary>Scan details &amp; rules</summary>'+kvHtml([["Scan run (UK)",L.run_uk],["Markets scanned",L.n_markets],["Data refresh",L.refresh],
+      ["Stale markets",(L.stale_markets||[]).join(", ")],["Scan folder",L.scan],["Shown scan",S.scan&&S.scan!==L.scan?S.scan:null],["Minimum R:R",m.min_rr!=null?"1:"+m.min_rr:null],["Session rule",m.session_rule]])+'</details>';
+  $("#nav-valid").textContent=nv;$("#nav-near").textContent=nn;
+  $("#n-near").textContent="· "+nn;$("#n-oos").textContent="· "+no;$("#n-valid").textContent=nv?'· '+nv:"";
+  $("#mon-valid").innerHTML=nv?m.valid.map(function(s){return setupCard(s,"valid")}).join(""):'<div class="empty" style="grid-column:1/-1">No valid setup at the '+esc(S.bar_close_uk||L.bar_close_uk)+' close.</div>';
+  $("#mon-near").innerHTML=nn?m.near_misses.map(function(s){return setupCard(s,"near")}).join(""):'<div class="empty" style="grid-column:1/-1">No near-misses at this close.</div>';
+  $("#mon-oos-sub").textContent="Closes outside the tradable window (22:00/02:00, Fri–Sun), last 48h. For information only — never counted as setups.";
+  $("#mon-oos").innerHTML=no?m.out_of_session.map(function(s){return setupCard(s,"oos")}).join(""):'<div class="empty" style="grid-column:1/-1">No out-of-session triggers in the last 48h.</div>';
   // per market
-  var sel=$("#pm-cat");sel.innerHTML='<option value="">All reasons</option>'+Object.keys(CATS).map(function(k){return '<option value="'+k+'">'+CATS[k]+'</option>'}).join("");
+  var sel=$("#pm-cat");sel.innerHTML='<option value="">All reasons</option>'+Object.keys(CATS).map(function(k){return '<option value="'+esc(k)+'">'+esc(CATS[k])+'</option>'}).join("");
   sel.onchange=renderPM;renderPM();
-  $("#mon-recent").innerHTML=(m.recent_scans||[]).map(function(r){return '<span class="chip '+(r.in_session?"":"cat-session")+'" title="'+esc(r.scan)+'">'+esc(r.bar_close_uk)+' · '+r.n_valid+'v / '+r.n_near+'n'+(r.in_session?"":" · OOS")+'</span>'}).join("")||'<span class="mu">–</span>';
+  var rs=m.recent_scans||[];
+  $("#rs-sum").textContent='Recent scans ('+rs.length+')';
+  $("#mon-recent").innerHTML=rs.map(function(r){return '<div class="r"><span>'+esc(r.bar_close_uk)+' UK'+(r.in_session?"":' <span class="pill oos">Out of session</span>')+'<br><span class="mu" style="font-size:12.5px">run '+esc(r.run_uk||"")+' · '+esc(r.markets||"?")+' markets · '+esc(r.scan||"")+'</span></span><span class="mono" style="white-space:nowrap">'+esc(r.n_valid)+' valid · '+esc(r.n_near)+' near</span></div>'}).join("")||'<span class="mu">–</span>';
 }
-function reasonCell(x){
-  if(!x)return"";var c=x.flagged?"bullish":("cat-"+(x.category||"other"));
-  return (x.category?chip(CATS[x.category],c)+'<br>':(x.flagged?chip("flagged","bullish")+'<br>':''))+'<span class="mu sm">'+esc(x.text)+'</span>';
+function reasonHtml(x){
+  if(!x)return '<span class="mu">–</span>';
+  var c=x.flagged?pill("flagged","long"):(x.category?pill(CATS[x.category]||cap(x.category)):"");
+  return (c?'<div class="row" style="margin-bottom:3px">'+c+'</div>':'')+'<span class="mu">'+esc(x.text||"")+'</span>';
 }
 function renderPM(){
   var m=D.monitor,rows=(m&&m.per_market)||[],c=$("#pm-cat").value;
-  $("#pm-sum").textContent='Show per-market reasons ('+rows.length+' markets, scan '+(m&&m.per_market_scan||"–")+')';
+  $("#pm-sum").textContent='All markets: why nothing triggered ('+rows.length+' markets)';
   var f=rows.filter(function(r){return !c||(r.long&&r.long.category===c)||(r.short&&r.short.category===c)});
-  $("#pm-tbl").innerHTML='<thead><tr><th>Pair</th><th>W</th><th>D</th><th>4H</th><th>Buy: why not</th><th>Sell: why not</th></tr></thead><tbody>'+f.map(function(r){
-    return '<tr><td><b>'+esc(r.pair)+'</b>'+(r.priority?'<span class="star">★</span>':'')+'</td><td>'+stChip(r.w)+'</td><td>'+stChip(r.d)+'</td><td>'+stChip(r.h4)+'</td><td>'+reasonCell(r.long)+'</td><td>'+reasonCell(r.short)+'</td></tr>'}).join("")+'</tbody>';
+  $("#pm-list").innerHTML=f.map(function(r){
+    return '<div class="pm"><div class="hd"><b style="font-size:16px">'+esc(r.pair)+'</b>'+(r.priority?'<span class="star" title="watch-list">★</span>':'')+
+      '<span class="when">'+esc(r.last_closed_uk||"")+' UK</span></div>'+
+      '<div class="row" style="margin-top:6px">'+tfPill("W",r.w)+tfPill("D",r.d)+tfPill("4H",r.h4)+'</div>'+
+      '<div class="side"><span class="d">Buy</span><div>'+reasonHtml(r.long)+'</div></div>'+
+      '<div class="side"><span class="d">Sell</span><div>'+reasonHtml(r.short)+'</div></div></div>'}).join("")||'<div class="empty">No markets match.</div>';
+}
+
+/* ---------- weekly ---------- */
+var wkState={pri:true,q:"",bias:""},wkOpen={};
+function aoiHtml(a,dp,px){
+  var inside=String(a.position||"").toUpperCase()==="IN"||(px!=null&&px>=a.lo&&px<=a.hi);
+  var bits=[];
+  if(a.touches!=null)bits.push(a.touches+' touches');
+  if(a.width_pips!=null)bits.push(Math.round(a.width_pips)+' pips wide');
+  if(inside||a.position==="inside")bits.push('price inside zone');
+  else if(a.position)bits.push((a.dist_pips!=null?Math.round(a.dist_pips)+' pips ':'')+esc(a.position)+' price');
+  else if(a.dist_pips!=null)bits.push(Math.round(a.dist_pips)+' pips from price');
+  if(a.last_respected)bits.push('last body touch '+esc(a.last_respected)+(a.age_days!=null?' ('+Math.round(a.age_days)+'d ago)':''));
+  if(a.freshness!=null)bits.push('freshness '+Math.round(a.freshness*100)+'%');
+  if(a.recent_touches!=null)bits.push(a.recent_touches+' recent touches');
+  if(a.in_leg===false)bits.push('outside current leg');
+  return '<div class="aoi'+(inside?" in":"")+'"><div class="a1"><span class="tfb">'+esc(a.tf||"")+'</span><span class="z">'+fx(a.lo,dp)+' – '+fx(a.hi,dp)+'</span>'+(inside?pill("In zone","ac"):"")+
+    '<span class="sc"><small>score</small>'+(a.score!=null?Math.round(a.score):'–')+'</span></div>'+
+    (bits.length?'<div class="a2">'+bits.join(' · ')+'</div>':'')+'</div>';
+}
+function planHtml(pl,dp){
+  if(!pl)return "";
+  var a=pl.aoi||{};
+  return '<div class="plan"><div class="hd"><span class="t">Week plan'+(pl.n!=null?' #'+esc(pl.n):'')+'</span>'+dirPill(pl.direction)+'</div>'+
+    levelsHtml(pl,dp)+
+    kvHtml([["AOI",a.lo!=null?fx(a.lo,dp)+' – '+fx(a.hi,dp)+(a.tf?' ('+a.tf+')':'')+(a.touches!=null?' · '+a.touches+' touches':''):null],
+      ["Risk / reward",(pl.risk_pips!=null?pl.risk_pips+' pips risk':'')+(pl.reward_pips!=null?' · '+pl.reward_pips+' pips reward':''),false],
+      ["Spread",pl.spread_pips!=null?pl.spread_pips+' pips':null],["Basis",pl.basis]])+
+    chartHtml(pl.chart,pl.pair+" plan chart")+'</div>';
+}
+function px0(p,a){return !!a&&(String(a.position||"").toUpperCase()==="IN"||(p.price!=null&&p.price>=a.lo&&p.price<=a.hi))}
+function topAoi(p){
+  var aois=p.aois||[];if(!aois.length)return null;
+  return aois[0];
+}
+function renderWeekly(){
+  var w=D.weekly,body=$("#weekly-body");
+  if(!w||!w.pairs||!w.pairs.length){body.innerHTML='<div class="empty">No weekly analysis data yet (weekly.json is empty).</div>';return}
+  $("#weekly-sub").innerHTML='Structure as of <b>'+esc(w.structure_asof_uk||"–")+'</b>. Tap a pair for all AOIs and its plan. AOIs sorted by freshness-weighted score.';
+  var fp=w.freshness_params||{};
+  $("#weekly-note").innerHTML=(w.week_note?'<div>'+esc(w.week_note)+'</div>':'')+kvHtml([["Source",w.source],["Structure as of (UTC)",w.structure_asof_utc],
+    ["Freshness half-life",fp.half_life_days?Object.keys(fp.half_life_days).map(function(k){return k+' '+fp.half_life_days[k]+'d'}).join(" · "):null],
+    ["Timeframe weight",fp.tf_weight?Object.keys(fp.tf_weight).map(function(k){return k+' '+fp.tf_weight[k]}).join(" · "):null],
+    ["Watch-list pairs",Array.isArray(w.priority_pairs)?w.priority_pairs.join(", "):(w.priority_pairs!=null?String(w.priority_pairs):null)]]);
+  var q=wkState.q.trim().toUpperCase();
+  var list=w.pairs.filter(function(p){
+    if(wkState.pri&&!p.priority)return false; if(q&&p.pair.indexOf(q)<0)return false;
+    if(wkState.bias&&p.bias!==wkState.bias)return false; return true;});
+  if(!list.length){body.innerHTML='<div class="empty">No pairs match.</div>';}
+  else body.innerHTML=list.map(function(p){
+    var aois=p.aois||[],t=topAoi(p);
+    var h='<details class="wp" data-pair="'+esc(p.pair)+'"'+(wkOpen[p.pair]?" open":"")+'><summary>'+
+      '<div class="l1"><span class="pair">'+esc(p.pair)+'</span>'+(p.priority?'<span class="star" title="watch-list">★</span>':'')+
+      pill(p.bias==="mixed"?"Mixed bias":p.bias==="bullish"?"Bullish bias":p.bias==="bearish"?"Bearish bias":"Bias –",p.bias||"")+
+      '<span class="px mono">'+fx(p.price,p.dp)+'</span><span class="caret">'+aois.length+' AOI'+(aois.length===1?'':'s')+'</span></div>'+
+      '<div class="l2">'+tfPill("W",p.weekly)+tfPill("D",p.daily)+tfPill("4H",p.h4_now||p.h4_sunday)+(p.plan?pill("Plan: "+dirTxt(p.plan.direction),"ac"):"")+'</div>'+
+      '<div class="l3"><span class="k">Top AOI</span>'+(t?'<span class="tfb">'+esc(t.tf)+'</span><b class="mono">'+fx(t.lo,p.dp)+' – '+fx(t.hi,p.dp)+'</b>'+(px0(p,t)?'<span class="mu">price in zone</span>':(t.dist_pips!=null?'<span class="mu">'+Math.round(t.dist_pips)+' pips '+esc(t.position||"away")+'</span>':'')):'<span class="mu">none recorded</span>')+
+      '</div>'+
+      '</summary><div class="body">';
+    h+=kvHtml([["Bias basis",p.bias_basis],["4H on Sunday",p.h4_sunday],["4H now",p.h4_now],
+      ["Price as of (UTC)",p.price_asof_utc],["Sunday price",p.sunday_price!=null?fx(p.sunday_price,p.dp):null],
+      ["Weekly leg",p.leg_weekly?fx(p.leg_weekly[0],p.dp)+' → '+fx(p.leg_weekly[1],p.dp):null],
+      ["Daily leg",p.leg_daily?fx(p.leg_daily[0],p.dp)+' → '+fx(p.leg_daily[1],p.dp):null],
+      ["Pip size",p.pip],["Watch-list rank",p.priority_rank]]);
+    h+=planHtml(p.plan,p.dp);
+    h+='<h3>Key AOIs ('+aois.length+')</h3>';
+    h+=aois.length?'<div class="aois">'+aois.map(function(a){return aoiHtml(a,p.dp,p.price)}).join("")+'</div>':'<div class="mu">No AOIs recorded.</div>';
+    return h+'</div></details>';
+  }).join("");
+  // plans list
+  var plans=w.plans||[];
+  $("#plans-sum").textContent='Week plan trades ('+plans.length+')';
+  $("#plans-box").classList.toggle("hidden",!plans.length);
+  $("#plans-list").innerHTML=plans.map(function(pl){return '<div><div class="hd"><span class="pair" style="font-size:16px">'+esc(pl.pair)+'</span></div>'+planHtml(pl,pl.dp)+'</div>'}).join("");
 }
 
 /* ---------- entries log ---------- */
 var TYPES={valid:"Valid",near_miss:"Near-miss",out_of_session:"Out of session",plan:"Plan"};
-var sortKey="bar_close_utc",sortAsc=false;
+var sortKey="bar_close_utc",sortAsc=false,logShown=15;
 var COLS=[["bar_close_utc","Date (UK)"],["pair","Pair"],["direction","Dir"],["type","Type"],["entry","Entry"],["sl","SL"],["tp","TP"],["rr","R:R"],["status","Status"],["outcome","Outcome"],["r","R"]];
 function rOf(e){if(e.outcome==="TP")return e.outcome_r!=null?e.outcome_r:(e.rr!=null?e.rr:1);if(e.outcome==="SL")return e.outcome_r!=null?e.outcome_r:-1;return null}
+function rTxt(r){return r!=null?'<span class="res '+(r>0?"pos":r<0?"neg":"")+'">'+(r>0?"+":"")+r.toFixed(2)+'R</span>':""}
 function filtered(){
   var E=(D.entries&&D.entries.entries)||[];
   var p=$("#f-pair").value,t=$("#f-type").value,o=$("#f-out").value,d=$("#f-dir").value,sim=$("#f-sim").checked;
@@ -314,49 +592,61 @@ function sortRows(rows){
     return (x<y?-1:x>y?1:0)*dir;});
 }
 function dateUK(e){return e.date_uk||e.bar_close_utc||"–"}
-function outChip(e){var o=e.outcome||"unknown";var c=o==="TP"||o==="SL"||o==="open"?"o-"+o:"";return chip(o==="not triggered"?"not triggered":o,c)+(e.outcome_source==="simulated"?' <span class="chip" title="Simulated from 1h prices, not a recorded trade">sim</span>':'')}
+function outCls(o){return o==="TP"?"tp":o==="SL"?"sl":o==="open"?"open":""}
+function outPill(e){var o=e.outcome||"unknown";return pill(cap(o),outCls(o))+(e.outcome_source==="simulated"?' '+pill("sim"):"")}
+function typePill(e){return pill(TYPES[e.type]||cap(e.type))+(e.plan&&e.type!=="plan"?' '+pill("plan"):"")}
 function detailHtml(e){
   var h='';
-  if(e.aoi&&e.aoi.lo!=null)h+='<div class="sm mu">AOI '+fx(e.aoi.lo,e.dp)+' – '+fx(e.aoi.hi,e.dp)+'</div>';
-  if(e.reason)h+='<div class="sm" style="margin-top:4px">'+esc(e.reason)+'</div>';
-  if(e.note)h+='<div class="sm mu" style="margin-top:4px">'+esc(e.note)+'</div>';
-  if(e.exit_utc)h+='<div class="sm mu" style="margin-top:4px">Exit '+esc(e.exit_utc)+' UTC</div>';
-  if(e.seen_count>1)h+='<div class="sm mu" style="margin-top:4px">Seen at '+e.seen_count+' consecutive scans'+(e.last_seen_utc?' (last '+esc(e.last_seen_utc)+' UTC)':'')+'</div>';
-  h+=failsHtml(e.failed);
-  if(e.chart)h+='<img class="thumb" loading="lazy" src="./data/'+esc(e.chart)+'" alt="'+esc(e.pair)+' chart" data-zoom="1" style="max-width:520px">';
+  h+=kvHtml([["AOI",e.aoi&&e.aoi.lo!=null?fx(e.aoi.lo,e.dp)+' – '+fx(e.aoi.hi,e.dp)+(e.aoi.tf?' ('+e.aoi.tf+')':''):null],
+    ["Status",e.status],["Outcome source",e.outcome_source],["Exit (UTC)",e.exit_utc],["Timeframe",e.timeframe],["Bar close (UTC)",e.bar_close_utc],
+    ["Seen",e.seen_count>1?e.seen_count+' consecutive scans'+(e.last_seen_utc?' (last '+e.last_seen_utc+' UTC)':''):null],["ID",e.id]]);
+  if(e.reason)h+='<div class="txt"><span class="mu">Reason:</span> '+esc(e.reason)+'</div>';
+  if(e.note)h+='<div class="txt"><span class="mu">Note:</span> '+esc(e.note)+'</div>';
+  h+=failDetails(e.failed,"Failed conditions");
+  h+=chartHtml(e.chart,e.pair+" chart");
   return h;
 }
 function renderLog(){
   var E=D.entries;
   if(!E||!E.entries||!E.entries.length){$("#log-tbl").innerHTML="";$("#log-cards").innerHTML="";$("#log-empty").classList.remove("hidden");$("#log-empty").textContent="No entries logged yet (entries.json is empty).";return}
-  $("#log-note").textContent=E.outcome_note||"";$("#log-note").classList.toggle("hidden",!E.outcome_note);
+  $("#log-note").textContent=E.outcome_note||"";
+  var sm=E.summary||{},bt=sm.by_type||{};
+  var srow=function(name,s){if(!s)return "";return '<div class="r"><span>'+esc(name)+'</span><span class="mono" style="text-align:right">'+esc(s.count)+' entries · '+esc(s.closed)+' closed · '+esc(s.wins)+' wins · '+(s.win_rate!=null?Math.round(s.win_rate*100)+'%':'–')+' · avg '+(s.avg_r!=null?s.avg_r:'–')+'R · total '+(s.total_r!=null?s.total_r:'–')+'R</span></div>'};
+  $("#log-summary").innerHTML='<div class="rs">'+srow("All",sm.all)+srow("Logged only (not simulated)",sm.logged_only)+Object.keys(bt).map(function(k){return srow(TYPES[k]||cap(k),bt[k])}).join("")+'</div>';
   var rows=sortRows(filtered());
-  // stats
+  $("#n-log").textContent="· "+rows.length;
   var closed=rows.filter(function(e){return e.outcome==="TP"||e.outcome==="SL"});
   var wins=closed.filter(function(e){return e.outcome==="TP"}).length;
   var rs=closed.map(rOf),tot=rs.reduce(function(a,b){return a+b},0);
-  $("#log-stats").innerHTML=[["Entries",rows.length],["Closed (TP/SL)",closed.length],["Win rate",closed.length?Math.round(100*wins/closed.length)+"%":"–"],["Avg R",closed.length?(tot/closed.length).toFixed(2):"–"],["Total R",closed.length?tot.toFixed(2):"–"]].map(function(s){return '<div class="stat"><span>'+s[0]+'</span><b>'+s[1]+'</b></div>'}).join("");
+  $("#log-stats").innerHTML=[["Entries",rows.length],["Closed",closed.length],["Wins",wins],["Avg R",closed.length?(tot/closed.length).toFixed(2):"–"],["Total R",closed.length?(tot>0?"+":"")+tot.toFixed(2):"–"]].map(function(s){return '<div class="stat"><span>'+s[0]+'</span><b>'+s[1]+'</b></div>'}).join("");
   $("#log-empty").classList.toggle("hidden",rows.length>0);
+  var shown=rows.slice(0,logShown);
+  var more=$("#log-more");
+  more.classList.toggle("hidden",rows.length<=logShown);
+  more.textContent="Show more ("+(rows.length-shown.length)+" more)";
   var th='<thead><tr>'+COLS.map(function(c){return '<th data-k="'+c[0]+'" class="'+(sortKey===c[0]?"sorted"+(sortAsc?" asc":""):"")+'" tabindex="0">'+c[1]+'</th>'}).join("")+'</tr></thead>';
-  $("#log-tbl").innerHTML=th+'<tbody>'+rows.map(function(e,i){
+  $("#log-tbl").innerHTML=th+'<tbody>'+shown.map(function(e,i){
     var r=rOf(e);
-    return '<tr class="data" data-i="'+i+'"><td class="mono">'+esc(dateUK(e))+'</td><td><b>'+esc(e.pair)+'</b></td><td>'+chip(dirTxt(e.direction),dirCls(e.direction))+'</td><td class="t-'+e.type+'">'+esc(TYPES[e.type]||e.type)+(e.plan&&e.type!=="plan"?' <span class="chip cat-weekly_bias">plan</span>':'')+'</td>'+
-     '<td class="mono">'+fx(e.entry,e.dp)+'</td><td class="mono">'+fx(e.sl,e.dp)+'</td><td class="mono">'+fx(e.tp,e.dp)+'</td><td class="mono">'+(e.rr!=null?'1:'+fx(e.rr,2):'–')+'</td><td class="sm">'+esc(e.status||"")+'</td><td>'+outChip(e)+'</td><td class="mono">'+(r!=null?(r>0?"+":"")+r.toFixed(2)+'R':'–')+'</td></tr>'+
+    return '<tr class="data" data-i="'+i+'"><td class="mono">'+esc(dateUK(e))+'</td><td><b>'+esc(e.pair)+'</b></td><td>'+dirPill(e.direction)+'</td><td>'+typePill(e)+'</td>'+
+     '<td class="mono">'+fx(e.entry,e.dp)+'</td><td class="mono">'+fx(e.sl,e.dp)+'</td><td class="mono">'+fx(e.tp,e.dp)+'</td><td class="mono">'+rrTxt(e.rr)+'</td><td>'+esc(e.status||"")+'</td><td>'+outPill(e)+'</td><td class="mono">'+(r!=null?rTxt(r):'–')+'</td></tr>'+
      '<tr class="det hidden" data-d="'+i+'"><td colspan="'+COLS.length+'">'+detailHtml(e)+'</td></tr>'}).join("")+'</tbody>';
-  $("#log-cards").innerHTML=rows.map(function(e){
+  $("#log-cards").innerHTML=shown.map(function(e){
     var r=rOf(e);
-    return '<div class="card"><div class="row"><span class="pair">'+esc(e.pair)+'</span>'+chip(dirTxt(e.direction),dirCls(e.direction))+'<span class="chip t-'+e.type+'">'+esc(TYPES[e.type]||e.type)+'</span><span class="sp"></span>'+outChip(e)+'</div>'+
-     '<div class="sm mu" style="margin-top:4px">'+esc(dateUK(e))+' UK'+(r!=null?' · <b style="color:var(--tx)">'+(r>0?"+":"")+r.toFixed(2)+'R</b>':'')+'</div>'+
-     '<div class="lv"><div class="e"><span>Entry</span><b class="mono">'+fx(e.entry,e.dp)+'</b></div><div class="s"><span>SL</span><b class="mono">'+fx(e.sl,e.dp)+'</b></div><div class="t"><span>TP</span><b class="mono">'+fx(e.tp,e.dp)+'</b></div><div><span>R:R</span><b>'+(e.rr!=null?'1:'+fx(e.rr,2):'–')+'</b></div></div>'+
-     '<div class="sm mu">'+esc(e.status||"")+'</div><details><summary>Details</summary>'+detailHtml(e)+'</details></div>'}).join("");
+    return '<div class="le"><div class="hd"><span class="pair" style="font-size:17px">'+esc(e.pair)+'</span>'+dirPill(e.direction)+typePill(e)+
+      '<span class="when">'+outPill(e)+(r!=null?' '+rTxt(r):'')+'</span></div>'+
+      '<div class="mu" style="font-size:13px;margin-top:3px">'+esc(dateUK(e))+' UK</div>'+
+      levelsHtml(e,e.dp)+
+      (e.failed&&e.failed.length?'<div class="row fails"><span class="lbl">Failed:</span>'+failPills(e.failed)+'</div>':'')+
+      '<details class="inline"><summary>Details'+(e.chart?' &amp; chart':'')+'</summary>'+detailHtml(e)+'</details></div>'}).join("");
 }
 function initLog(){
   var E=(D.entries&&D.entries.entries)||[];
   var pairs=Array.from(new Set(E.map(function(e){return e.pair}))).sort();
   $("#f-pair").innerHTML='<option value="">All pairs</option>'+pairs.map(function(p){return '<option>'+esc(p)+'</option>'}).join("");
   $("#f-sort").innerHTML=COLS.map(function(c){return '<option value="'+c[0]+'">Sort: '+c[1]+'</option>'}).join("");
-  ["f-pair","f-type","f-out","f-dir","f-sim"].forEach(function(id){$("#"+id).addEventListener("change",renderLog)});
+  ["f-pair","f-type","f-out","f-dir","f-sim"].forEach(function(id){$("#"+id).addEventListener("change",function(){logShown=15;renderLog()})});
   $("#f-sort").addEventListener("change",function(){sortKey=this.value;sortAsc=false;renderLog()});
+  $("#log-more").onclick=function(){logShown+=15;renderLog()};
   $("#log-tbl").addEventListener("click",function(ev){
     var th=ev.target.closest("th");
     if(th){var k=th.getAttribute("data-k");if(sortKey===k)sortAsc=!sortAsc;else{sortKey=k;sortAsc=false}renderLog();return}
@@ -365,15 +655,287 @@ function initLog(){
   });
   $("#log-tbl").addEventListener("keydown",function(ev){if(ev.key==="Enter"&&ev.target.tagName==="TH")ev.target.click()});
 }
+
+/* ---------- Alex G called trades ---------- */
+function yesNo(v){var s=String(v==null?"":v).toLowerCase();return s==="true"||s==="1"||s==="yes"}
 function renderCalled(){
   var c=D.entries&&D.entries.alexg_called_trades,el=$("#called");
-  if(!c||!c.available){el.innerHTML='<div class="empty">Not available yet — <code>forward/alexg_called_trades.csv</code> has not been produced by the scanner upgrade.</div>';return}
+  if(!c||!c.available){el.innerHTML='<div class="empty">Not available yet — <code>forward/alexg_called_trades.csv</code> has not been produced.</div>';return}
   var h='';
-  if(c.caught)h+='<div class="stats"><div class="stat"><span>Called trades</span><b>'+c.caught.total+'</b></div><div class="stat"><span>Caught by scanner</span><b>'+c.caught.caught+'</b></div><div class="stat"><span>Catch rate</span><b>'+Math.round(c.caught.rate*100)+'%</b></div></div>';
-  if(c.caught_by&&(c.caught_by.caught_old||c.caught_by.caught_new_valid)){h+='<div class="stats">';[['caught_old','Old scanner VALID'],['caught_new_valid','New scanner VALID'],['caught_new','New VALID or near-miss']].forEach(function(k){var x=c.caught_by[k[0]];if(x)h+='<div class="stat"><span>'+k[1]+'</span><b>'+x.caught+'/'+x.total+' ('+Math.round(x.rate*100)+'%)</b></div>';});h+='</div>';}
-  var cols=c.columns.slice(0,10);
-  h+='<div class="pmwrap"><table class="pm"><thead><tr>'+cols.map(function(k){return '<th>'+esc(k)+'</th>'}).join("")+'</tr></thead><tbody>'+c.rows.slice(0,100).map(function(r){return '<tr>'+cols.map(function(k){var v=r[k];return '<td>'+(/^https?:\/\//.test(v||"")?'<a href="'+esc(v)+'" target="_blank" rel="noopener noreferrer">link</a>':esc(v))+'</td>'}).join("")+'</tr>'}).join("")+'</tbody></table></div>';
+  var stats=[];
+  var pct=function(r){return r!=null&&!isNaN(r)?' ('+Math.round(r*100)+'%)':''};
+  if(c.caught){stats.push(["Called trades",c.caught.total],["Caught by scanner",c.caught.caught+'/'+c.caught.total+pct(c.caught.rate)])}
+  var cb=c.caught_by||{};
+  [['caught_old','Old scanner VALID'],['caught_new_valid','New scanner VALID'],['caught_new','New VALID or near-miss']].forEach(function(k){var x=cb[k[0]];if(x)stats.push([k[1],x.caught+'/'+x.total+pct(x.rate)])});
+  if(stats.length)h+='<div class="stats" style="grid-template-columns:repeat(auto-fit,minmax(140px,1fr))">'+stats.map(function(s){return '<div class="stat"><span>'+esc(s[0])+'</span><b>'+esc(s[1])+'</b></div>'}).join("")+'</div>';
+  var cols=c.columns||[];
+  h+=(c.rows||[]).map(function(r){
+    var caught=yesNo(r.caught)||yesNo(r.caught_new);
+    return '<details class="ct"><summary><div class="ctb"><div class="hd"><b>'+esc(r.call_id||"")+'</b><span style="font-weight:750">'+esc(r.pair||"")+'</span>'+dirPill(r.direction)+
+      '<span class="when">'+esc(r.date_utc||"")+'</span></div>'+
+      '<div class="row" style="margin-top:6px;font-size:13px;color:var(--mu)">'+(r.old_result?'<span>Old: <b style="color:var(--tx)">'+esc(cap(String(r.old_result).toLowerCase()))+'</b></span>':'')+(r.new_result?'<span>New: <b style="color:var(--tx)">'+esc(cap(String(r.new_result).toLowerCase()))+'</b></span>':'')+'<span class="sp"></span>'+pill(caught?"Caught":"Not caught",caught?"long":"")+'</div></div></summary>'+
+      '<dl class="kv" style="padding-bottom:12px">'+cols.map(function(k){var v=r[k];return has(v)?'<dt>'+esc(k.replace(/_/g," "))+'</dt><dd>'+linkify(String(v))+'</dd>':''}).join("")+'</dl></details>'}).join("");
   el.innerHTML=h;
+}
+
+/* ---------- signal outcomes (data/outcomes.json, optional) ---------- */
+var OC={hit_target:["Hit target","tp"],stopped_out:["Stopped out","sl"],expired:["Expired","exp"],still_open:["Still open","open"],invalid:["Invalid","exp"]};
+function ocPill(o){var x=OC[o]||[cap(o),""];return '<span class="pill '+x[1]+'">'+esc(x[0])+'</span>'}
+var pctS=function(v){return v!=null&&!isNaN(v)?Math.round(v*100)+'%':'–'};
+var rS=function(v,sign){if(v==null||v===""||isNaN(v))return '–';v=Number(v);return (sign&&v>0?'+':'')+v.toFixed(2)+'R'};
+var SRC={signal:"Signal",tiered_valid:"Tiered valid",near_miss:"Near-miss"};
+var COH={strict_era:"Strict era",legacy:"Legacy"};
+function sumCard(title,s,extra){
+  if(!s)return "";
+  var ci=s.win_rate_ci95||[];
+  return '<div class="ocard"><div class="ot">'+esc(title)+'</div>'+
+   '<div class="obig">'+(s.win_rate!=null?'<span>'+pctS(s.win_rate)+'</span><small>win rate</small>':'<span class="mu" style="font-size:20px">No resolved trades</span>')+'</div>'+
+   (s.win_rate!=null&&ci[0]!=null&&ci[1]!=null?'<div class="omu">95% CI '+pctS(ci[0])+'–'+pctS(ci[1])+'</div>':'')+
+   '<div class="ogrid"><div><span>Avg R</span><b>'+rS(s.avg_r,true)+'</b></div><div><span>Total R</span><b>'+rS(s.total_r,true)+'</b></div>'+
+   '<div><span>Open</span><b>'+esc(s.still_open!=null?s.still_open:'–')+'</b></div><div><span>Signals</span><b>'+esc(s.count!=null?s.count:'–')+'</b></div></div>'+
+   '<div class="omu" style="margin-top:6px">'+esc(s.hit_target||0)+' hit target · '+esc(s.stopped_out||0)+' stopped · '+esc(s.expired||0)+' expired'+(s.invalid?' · '+esc(s.invalid)+' invalid':'')+(s.open_mark_r!=null&&s.still_open?' · open mark '+rS(s.open_mark_r,true):'')+(extra||'')+'</div></div>';
+}
+function genericTable(rows){
+  if(!rows||!rows.length)return "";
+  var cols=[];rows.forEach(function(r){Object.keys(r).forEach(function(k){if(cols.indexOf(k)<0)cols.push(k)})});
+  var fmt=function(k,v){if(v==null||v==="")return "–";if(typeof v==="number"){if(/win_rate$/.test(k))return pctS(v);if(/^(avg_r|total_r|shrunk_avg_r)$/.test(k))return (v>0?'+':'')+v.toFixed(2);if(/weight|confidence/.test(k))return v.toFixed(2);return String(v)}if(typeof v==="object")return esc(JSON.stringify(v));return esc(v)};
+  return '<div class="gt"><table><thead><tr>'+cols.map(function(k){return '<th>'+esc(k.replace(/_/g," "))+'</th>'}).join("")+'</tr></thead><tbody>'+
+    rows.map(function(r){return '<tr>'+cols.map(function(k){return '<td class="mono">'+fmt(k,r[k])+'</td>'}).join("")+'</tr>'}).join("")+'</tbody></table></div>';
+}
+function outcomeRow(o){
+  var dp=o.dp,a=o.aoi||{};
+  var h='<div class="le"><div class="hd"><span class="pair" style="font-size:17px">'+esc(o.pair)+'</span>'+dirPill(o.direction)+
+    (o.source&&o.source!=="signal"?pill(SRC[o.source]||cap(o.source)):"")+(o.cohort?pill(COH[o.cohort]||cap(o.cohort)):"")+(o.in_session===false?pill("Out of session","oos"):"")+
+    '<span class="when">'+ocPill(o.outcome)+(o.r!=null?' <span class="res '+(o.r>0?"pos":o.r<0?"neg":"")+'">'+rS(o.r,true)+'</span>':'')+'</span></div>'+
+    '<div class="mu" style="font-size:13px;margin-top:3px">'+esc(o.bar_close_uk||o.bar_close_utc||"")+' UK'+(o.setup?' · '+esc(o.setup):'')+'</div>'+
+    '<div class="lv"><div><span>Entry</span><b class="mono">'+fx(o.entry,dp)+'</b></div><div class="s"><span>SL</span><b class="mono">'+fx(o.sl,dp)+'</b></div><div class="t"><span>TP</span><b class="mono">'+fx(o.tp,dp)+'</b></div><div><span>Plan R:R</span><b>'+rrTxt(o.planned_rr)+'</b></div></div>';
+  if(o.failed_tags&&o.failed_tags.length)h+='<div class="row fails"><span class="lbl">Failed:</span>'+o.failed_tags.map(function(t){return '<span class="pill fail">'+esc(t)+'</span>'}).join("")+'</div>';
+  h+='<details class="inline"><summary>Details</summary>'+kvHtml([
+    ["AOI",a.lo!=null?fx(a.lo,dp)+' – '+fx(a.hi,dp)+(o.aoi_tf?' ('+o.aoi_tf+')':''):null],
+    ["AOI freshness",o.freshness!=null?Math.round(o.freshness*100)+'%'+(o.freshness_bucket?' · '+o.freshness_bucket:''):(o.freshness_bucket||null)],
+    ["Setup type",o.setup_type],["Session (UK close)",o.session],["Status flag",o.status_flag],
+    ["Fill / exit / mark",[o.fill_price,o.exit_price,o.mark_price].some(function(v){return v!=null})?fx(o.fill_price,dp)+' / '+fx(o.exit_price,dp)+' / '+fx(o.mark_price,dp):null],
+    ["Resolved (UTC)",o.resolved_utc],["Held",o.bars_held!=null?o.bars_held+' bars · '+o.hours_held+' h':null],
+    ["Hit by week end",o.hit_by_week_end==null?null:(o.hit_by_week_end?"yes":"no")],["Same-bar TP+SL",o.same_bar_tie?"yes":null],["Data gap",o.data_gap?"yes":null],
+    ["Window end (UTC)",o.window_end_utc],["Counts for weights",o.counts_for_weights==null?null:(o.counts_for_weights?"yes":"no")],["ID",o.id]])+'</details></div>';
+  return h;
+}
+var ocShown=10;
+function renderOutcomes(){
+  var o=D.outcomes,sec=$("#outcomes");
+  if(!o||typeof o!=="object"){sec.classList.add("hidden");return}
+  sec.classList.remove("hidden");
+  var sm=o.summary||{},list=o.outcomes||[];
+  $("#n-outcomes").textContent=list.length?"· "+list.length:"";
+  $("#outcomes-sub").textContent="Hypothetical signal results tracked from each 4H close (10 trading-day window). Ben has not necessarily taken these. Data through "+(o.data_through_utc||"–")+" UTC.";
+  var h='<div class="ogrid2">'+sumCard("Strict era",sm.strict_era)+sumCard("All signals",sm.all_signals)+'</div>';
+  var shown=list.slice(0,ocShown);
+  h+='<h3>Outcomes</h3><div class="cards oc-cards">'+shown.map(outcomeRow).join("")+'</div>';
+  if(list.length>ocShown)h+='<button class="more" id="oc-more">Show more ('+(list.length-ocShown)+' more)</button>';
+  // secondary summaries
+  var extra='';
+  var names={legacy:"Legacy (before 9 Dec)",counted_for_weights:"Counted for weights",near_misses:"Near-misses"};
+  var rows=Object.keys(names).filter(function(k){return sm[k]}).map(function(k){var s=sm[k];return '<div class="r"><span>'+names[k]+'</span><span class="mono" style="text-align:right">'+esc(s.count)+' signals · '+esc(s.resolved)+' resolved · win '+pctS(s.win_rate)+' · avg '+rS(s.avg_r,true)+' · total '+rS(s.total_r,true)+' · open '+esc(s.still_open)+'</span></div>'});
+  if(sm.hit_by_week_end!=null)rows.push('<div class="r"><span>Hit target by week end</span><span class="mono">'+esc(sm.hit_by_week_end)+'</span></div>');
+  (o.near_miss_by_failed_tag||[]).forEach(function(t){rows.push('<div class="r"><span>Near-miss · failed '+esc(t.failed_tag)+'</span><span class="mono" style="text-align:right">'+esc(t.count)+' · '+esc(t.resolved)+' resolved · '+esc(t.still_open)+' open'+(t.invalid?' · '+esc(t.invalid)+' invalid':'')+' · win '+pctS(t.win_rate)+'</span></div>')});
+  if(rows.length)extra+='<details class="box"><summary>Other cohorts &amp; near-misses by failed tag</summary><div class="rs">'+rows.join("")+'</div></details>';
+  var mt=o.method||{};
+  if(Object.keys(mt).length)extra+='<details class="box"><summary>How outcomes are measured</summary>'+kvHtml(Object.keys(mt).map(function(k){return [cap(k),typeof mt[k]==="object"?JSON.stringify(mt[k]):mt[k]]}).concat([["Generated (UTC)",o.generated_utc],["Data through (UTC)",o.data_through_utc]]))+'</details>';
+  var w=o.weights;
+  if(w){
+    var wh=kvHtml([["Generated (UTC)",w.generated_utc]].concat(Object.keys(w.method||{}).map(function(k){return [cap(k),typeof w.method[k]==="object"?JSON.stringify(w.method[k]):String(w.method[k])]})));
+    if(w.baseline){var b=w.baseline;wh+='<div class="txt"><span class="mu">Baseline:</span> '+esc(b.n)+' trades · '+esc(b.wins)+' wins · win '+pctS(b.win_rate)+' · avg '+rS(b.avg_r,true)+' · total '+rS(b.total_r,true)+'</div>'}
+    var tabs=w.tables||{};
+    (w.dims||Object.keys(tabs)).forEach(function(d){if(tabs[d]&&tabs[d].length)wh+='<h3>'+esc(d.replace(/_/g," "))+'</h3>'+genericTable(tabs[d])});
+    extra+='<details class="box"><summary>Performance weights</summary>'+wh+'</details>';
+  }
+  $("#outcomes-body").innerHTML=h+extra;
+  var mb=$("#oc-more");if(mb)mb.onclick=function(){ocShown+=10;renderOutcomes()};
+}
+
+/* ---------- backtest (data/backtest.json, optional) ---------- */
+var isObj=function(v){return v&&typeof v==="object"&&!Array.isArray(v)};
+function bval(k,v){
+  if(v==null||v==="")return null;
+  if(Array.isArray(v)){ if(v.length===2&&v.every(function(x){return typeof x==="number"}))return v.map(function(x){return /rate|pct/.test(k)&&Math.abs(x)<=1?(x*100).toFixed(1)+'%':String(x)}).join(" to "); return v.map(function(x){return typeof x==="object"?JSON.stringify(x):String(x)}).join(", ") }
+  if(typeof v==="number"){
+    if(/win_rate|shrunk_win_rate|^catch_rate/.test(k)&&Math.abs(v)<=1)return (v*100).toFixed(1)+'%';
+    if(/(_r|expectancy_r|avg_r_per_trade)$/.test(k))return ((v>0&&!/dd/.test(k))?'+':'')+v.toFixed(2)+'R';
+    if(/pct/.test(k))return v.toFixed(1)+'%';
+    return String(v);
+  }
+  if(typeof v==="boolean")return v?"yes":"no";
+  return String(v);
+}
+function objRowsToTable(o){   /* {rowKey: {..stats}} -> table with a leading name column */
+  var rows=Object.keys(o).map(function(k){var r={name:k};var v=o[k];if(isObj(v))Object.keys(v).forEach(function(kk){r[kk]=v[kk]});else r.value=v;return r});
+  var cols=[];rows.forEach(function(r){Object.keys(r).forEach(function(k){if(cols.indexOf(k)<0&&k!=="key")cols.push(k)})});
+  return '<div class="gt"><table><thead><tr>'+cols.map(function(k){return '<th>'+esc(k.replace(/_/g," "))+'</th>'}).join("")+'</tr></thead><tbody>'+
+    rows.map(function(r){return '<tr>'+cols.map(function(k){var v=bval(k,r[k]);return '<td class="mono">'+esc(v==null?'–':v)+'</td>'}).join("")+'</tr>'}).join("")+'</tbody></table></div>';
+}
+function btree(o,depth){
+  var scalars=[],blocks='';
+  Object.keys(o).forEach(function(k){
+    var v=o[k];
+    if(k==="equity_curve"&&Array.isArray(v)){blocks+='<div class="mu" style="font-size:13px;margin-top:6px">Equity curve: '+v.length+' points (chart below)</div>';return}
+    if(typeof v==="string"&&/\.(png|jpe?g|webp)$/i.test(v)){blocks+='<h3>'+esc(k.replace(/_/g," "))+'</h3>'+chartHtml(v,k);return}
+    if(Array.isArray(v)&&v.length&&isObj(v[0])){blocks+='<h3>'+esc(k.replace(/_/g," "))+' ('+v.length+')</h3>'+genericTable(v);return}
+    if(isObj(v)){
+      var vals=Object.keys(v).map(function(kk){return v[kk]});
+      if(vals.length&&vals.every(isObj)){
+        var inner=vals.some(function(x){return Object.keys(x).some(function(kk){return isObj(x[kk])})});
+        if(!inner){blocks+='<h3>'+esc(k.replace(/_/g," "))+'</h3>'+objRowsToTable(v);return}
+      }
+      blocks+='<h3>'+esc(k.replace(/_/g," "))+'</h3>'+(depth<3?btree(v,depth+1):'<div class="txt">'+esc(JSON.stringify(v))+'</div>');return}
+    if(Array.isArray(v)&&v.length&&typeof v[0]==="string"&&v.join("").length>160){blocks+='<h3>'+esc(k.replace(/_/g," "))+'</h3><ul class="bl">'+v.map(function(x){return '<li>'+esc(x)+'</li>'}).join("")+'</ul>';return}
+    var bv=bval(k,v); if(bv!=null)scalars.push([cap(k),bv]);
+  });
+  return kvHtml(scalars)+blocks;
+}
+function renderBacktest(){
+  var b=D.backtest,sec=$("#backtest");
+  if(!b||typeof b!=="object"){sec.classList.add("hidden");return}
+  sec.classList.remove("hidden");
+  var sm=b.summary||{};
+  var head='';
+  if(sm.trades!=null){
+    head='<div class="stats" style="grid-template-columns:repeat(3,1fr);margin-top:6px">'+
+      '<div class="stat"><span>Trades</span><b>'+esc(sm.trades)+'</b></div>'+
+      '<div class="stat"><span>Win rate</span><b>'+esc(bval("win_rate",sm.win_rate)||"–")+'</b></div>'+
+      '<div class="stat"><span>Avg R / trade</span><b>'+esc(bval("avg_r_per_trade",sm.avg_r_per_trade)||"–")+'</b></div>'+
+      '<div class="stat"><span>Total R</span><b>'+esc(bval("total_r",sm.total_r)||"–")+'</b></div>'+
+      '<div class="stat"><span>Profit factor</span><b>'+esc(sm.profit_factor!=null?sm.profit_factor:"–")+'</b></div>'+
+      '<div class="stat"><span>Max DD</span><b>'+esc(sm.max_dd_r!=null?Number(sm.max_dd_r).toFixed(1)+'R':"–")+'</b></div></div>';
+  }
+  var ac=b.alexg_catch;
+  if(ac&&ac.catch_rate!=null)head+='<div class="txt"><span class="mu">Alex G calls caught:</span> <b>'+esc(ac.caught_in_session)+'/'+esc(ac.evaluated)+'</b> in session ('+esc(bval("catch_rate",ac.catch_rate))+')'+(ac.caught_any_time!=null?' · '+esc(ac.caught_any_time)+'/'+esc(ac.evaluated)+' any time':'')+'</div>';
+  var rest={};Object.keys(b).forEach(function(k){if(k!=="summary")rest[k]=b[k]});
+  var full='<details class="inline"><summary>Full backtest details</summary>'+(sm&&Object.keys(sm).length?'<h3>Summary</h3>'+btree(sm,1):'')+btree(rest,0)+'</details>';
+  $("#backtest-body").innerHTML=head+full;
+  var per=b.period||{};
+  $("#backtest-sum").textContent='Backtest'+(per.trade_start?' ('+String(per.trade_start).slice(0,4)+'–'+String(per.data_end||"").slice(0,4)+')':'');
+}
+
+/* ---------- watchlist (data/watchlist.json, optional) + backtest variants (data/optimization.json, optional) ---------- */
+function pickArr(o,names){
+  if(Array.isArray(o))return o;
+  if(!isObj(o))return null;
+  for(var i=0;i<names.length;i++){var v=o[names[i]];if(Array.isArray(v))return v;if(isObj(v)){var inner=pickArr(v,["items","setups","rows","list","entries"]);if(inner)return inner}}
+  return null;
+}
+function normFailed(x){
+  var f=x.failed||x.failed_conditions||x.failed_tags||x.failed_rule||x.failed_rules;
+  if(!f)return [];
+  if(typeof f==="string")f=f.split(/\s*[;,|]\s*/);
+  return f.map(function(y){return typeof y==="string"?{category:TAGKEY(y),tag:y}:y});
+}
+function TAGKEY(t){var s=String(t||"").toLowerCase().trim();var m={"weekly bias":"weekly_bias","daily aoi":"daily_aoi","4h body close":"body_close","1:2 rr":"rr","1:2 r:r":"rr","session window":"session","ema":"ema","news":"news"};return m[s]||s.replace(/\s+/g,"_")}
+function tagPill(t){var k=TAGKEY(t);return '<span class="pill fail">'+esc(CATS[k]||t)+'</span>'}
+function genericDetails(x,skip){
+  var rows=[];
+  Object.keys(x).forEach(function(k){
+    if(skip.indexOf(k)>=0)return;var v=x[k];
+    if(v==null||v===""||(Array.isArray(v)&&!v.length))return;
+    if(typeof v==="object")v=JSON.stringify(v);
+    rows.push([cap(k.replace(/_/g," ")),String(v)]);
+  });
+  return kvHtml(rows);
+}
+function wlCard(x,pile){
+  if(!isObj(x))return '<div class="card">'+esc(x)+'</div>';
+  if(x.pair&&(x.entry!=null||x.aoi)){
+    var c=setupCard(x,pile===1?"valid":"near");
+    var fl=normFailed(x);
+    if(!x.failed&&fl.length)c=c.replace('<div class="aoiline">','<div class="row fails"><span class="lbl">Failed:</span>'+fl.map(function(f){return '<span class="pill fail">'+esc(CATS[f.category]||f.tag||cap(f.category))+'</span>'}).join("")+'</div><div class="aoiline">');
+    if(pile===2){
+      var tags=fl.length?fl.map(function(f){return '<span class="pill fail">'+esc(CATS[f.category]||f.tag||cap(f.category))+'</span>'}).join(""):"";
+          }
+    return c;
+  }
+  return '<div class="card">'+genericDetails(x,[])+'</div>';
+}
+function renderWatchlist(){
+  var w=D.watchlist,sec=$("#watchlist");
+  if(!w||typeof w!=="object"){sec.classList.add("hidden");return}
+  sec.classList.remove("hidden");
+  var piles=isObj(w.piles)?w.piles:w;
+  var p1=pickArr(piles,["pile_1","pile1","pile_1_strict","strict","strict_setups","trade_candidates","p1"])||[];
+  var p2=pickArr(piles,["pile_2","pile2","pile_2_near_miss","near_misses","near_miss","tracked","p2"])||[];
+  var rank=pickArr(w,["category_ranking","ranking","categories","failed_rule_ranking","near_miss_by_failed_tag","by_failed_rule"])||[];
+  var h='';
+  if(w.note||w.as_of_uk||w.generated_uk)$("#watchlist-sub").textContent=[w.note,w.as_of_uk||w.generated_uk].filter(Boolean).join(" · ");
+  h+='<h3 class="pileh p1h">Pile 1 · Strict setups <span class="n">· '+p1.length+'</span></h3>';
+  h+=p1.length?'<div class="grid g2">'+p1.map(function(x){return wlCard(x,1)}).join("")+'</div>':'<div class="empty">No strict setups on the watchlist right now.</div>';
+  h+='<h3 class="pileh">Pile 2 · Near-misses <span class="pill oos" style="text-transform:none;letter-spacing:0">Tracked, not traded</span></h3>';
+  h+=p2.length?'<div class="grid g2">'+p2.map(function(x){return wlCard(x,2)}).join("")+'</div>':'<div class="empty">No near-misses tracked right now.</div>';
+  h+='<h3 class="pileh">Category ranking</h3>';
+  if(rank.length){
+    h+='<div class="card" style="padding:4px 14px">'+rank.map(function(r){
+      var rule=r.failed_rule||r.failed_tag||r.category||r.rule||r.tag||r.name||"";
+      var promo=r.promotion_candidate===true||r.promotion===true||String(r.promotion_candidate||"").toLowerCase()==="true"||String(r.status||"").toLowerCase().indexOf("promotion")>=0;
+      var extra=Object.keys(r).filter(function(k){return ["failed_rule","failed_tag","category","rule","tag","name","n","count","win_rate","avg_r","promotion_candidate","promotion"].indexOf(k)<0&&r[k]!=null&&typeof r[k]!=="object"});
+      return '<div class="rk"><div class="row">'+tagPill(rule)+(promo?'<span class="pill ac">Promotion candidate</span>':'')+'</div>'+
+        '<div class="rknums"><span><i>n</i> <b>'+esc(r.n!=null?r.n:(r.count!=null?r.count:"–"))+'</b></span><span><i>Win rate</i> <b>'+pctS(r.win_rate)+'</b></span><span><i>Avg R</i> <b>'+rS(r.avg_r,true)+'</b></span>'+
+        extra.map(function(k){return '<span><i>'+esc(k.replace(/_/g," "))+'</i> <b>'+esc(r[k])+'</b></span>'}).join("")+'</div></div>'}).join("")+'</div>';
+  } else h+='<div class="empty">No category ranking yet.</div>';
+  // any other top-level data
+  var known=["pile_1","pile1","pile_1_strict","strict","strict_setups","trade_candidates","p1","pile_2","pile2","pile_2_near_miss","near_misses","near_miss","tracked","p2","piles","category_ranking","ranking","categories","failed_rule_ranking","near_miss_by_failed_tag","by_failed_rule","note","as_of_uk","generated_uk"];
+  var rest={};Object.keys(w).forEach(function(k){if(known.indexOf(k)<0)rest[k]=w[k]});
+  if(Object.keys(rest).length)h+='<details class="box"><summary>More watchlist data</summary>'+btree(rest,0)+'</details>';
+  $("#watchlist-body").innerHTML=h;
+}
+
+function renderVariants(){
+  var o=D.optimization,sec=$("#variants");
+  if(!o||typeof o!=="object"){sec.classList.add("hidden");return}
+  sec.classList.remove("hidden");
+  var rows=[];
+  var v=o.variants||o.results||o.comparison||o.rows||(Array.isArray(o)?o:null);
+  if(Array.isArray(v))rows=v.slice();
+  else if(isObj(v))rows=Object.keys(v).map(function(k){var r={};if(isObj(v[k]))Object.keys(v[k]).forEach(function(kk){r[kk]=v[k][kk]});r.__name=k;return r});
+  var nameOf=function(r){return r.variant||r.label||r.name||r.__name||r.key||"–"};
+  var get=function(r,names){for(var i=0;i<names.length;i++)if(r[names[i]]!=null)return r[names[i]];return null};
+  var topKeys=[];
+  var t=o.top_variants||o.top||o.best||o.top3;
+  if(Array.isArray(t))topKeys=t.map(function(x){return isObj(x)?String(nameOf(x)):String(x)});
+  else if(typeof t==="string")topKeys=[t];
+  var isTop=function(r,i){if(r.top===true||r.is_top===true||r.highlight===true)return true;if(topKeys.length)return topKeys.indexOf(String(nameOf(r)))>=0||topKeys.indexOf(String(r.__name))>=0||topKeys.indexOf(String(r.key))>=0;return false};
+  var cols=[["trades",["trades","n","count"]],["win rate",["win_rate"]],["avg R",["avg_r","avg_r_per_trade","expectancy_r"]],["total R",["total_r"]],["max DD",["max_dd_r","max_dd","max_drawdown_r","max_dd_pct","max_dd_pct_1pct_risk"]]];
+  var h='';
+  if(rows.length){
+    h+='<div class="gt vtable" style="margin-top:8px"><table class="vt"><thead><tr><th>Variant</th>'+cols.map(function(c){return '<th>'+esc(c[0])+(c[0]==="max DD"&&cols[5]===undefined&&get(rows[0],["max_dd_r"])==null&&get(rows[0],["max_dd_pct","max_dd_pct_1pct_risk"])!=null?' %':'')+'</th>'}).join("")+'</tr></thead><tbody>'+
+      rows.map(function(r,i){
+        var top=isTop(r,i);
+        return '<tr class="'+(top?"top":"")+'"><td>'+(top?'<span class="topdot" title="Top variant"></span>':'')+esc(nameOf(r))+'</td>'+cols.map(function(c){
+          var val=get(r,c[1]);var txt;
+          if(val==null)txt="–";
+          else if(c[0]==="win rate")txt=pctS(val>1?val/100:val);
+          else if(c[0]==="avg R"||c[0]==="total R")txt=rS(val,true);
+          else if(c[0]==="max DD")txt=Number(val).toFixed(c[1].indexOf(Object.keys(r).find(function(k){return c[1].indexOf(k)>=0&&/pct/.test(k)}))>=0?1:2)+(Object.keys(r).some(function(k){return /max_dd.*pct/.test(k)&&r[k]===val})?'%':'R');
+          else txt=String(val);
+          return '<td class="mono">'+esc(txt)+'</td>'}).join("")+'</tr>'}).join("")+'</tbody></table></div>';
+    h+='<div class="vcards">'+rows.map(function(r,i){
+      var top=isTop(r,i);
+      var cell=function(c){var val=get(r,c[1]);if(val==null)return "–";
+        if(c[0]==="win rate")return pctS(val>1?val/100:val);
+        if(c[0]==="avg R"||c[0]==="total R")return rS(val,true);
+        if(c[0]==="max DD"){var isPct=Object.keys(r).some(function(k){return /max_dd.*pct/.test(k)&&r[k]===val});return Number(val).toFixed(isPct?1:2)+(isPct?'%':'R')}
+        return String(val)};
+      return '<div class="vcard'+(top?" top":"")+'"><div class="hd"><b>'+esc(nameOf(r))+'</b>'+(top?'<span class="pill ac">Top variant</span>':'')+'</div>'+
+        '<div class="ogrid" style="grid-template-columns:repeat(3,1fr)">'+cols.map(function(c){return '<div><span>'+esc(c[0])+'</span><b>'+esc(cell(c))+'</b></div>'}).join("")+'</div></div>'}).join("")+'</div>';
+    var anyTop=rows.some(function(r,i){return isTop(r,i)});
+    if(anyTop)h+='<div class="mu vtable" style="font-size:12.5px;margin-top:6px"><span class="topdot"></span> Top variant</div>';
+    var used=["variant","label","name","__name","key","top","is_top","highlight","rank"];cols.forEach(function(c){used=used.concat(c[1])});
+    var extraCols=[];rows.forEach(function(r){Object.keys(r).forEach(function(k){if(used.indexOf(k)<0&&extraCols.indexOf(k)<0)extraCols.push(k)})});
+    if(extraCols.length){rows=rows.map(function(r){var c={};Object.keys(r).forEach(function(k){if(k!=="__name")c[k]=r[k]});c.__name=r.__name;return c});
+    h+='<details class="inline"><summary>All variant columns</summary>'+objRowsToTable(rows.reduce(function(a,r,i){var nm=nameOf(r);if(r.__name!=null&&(String(r.variant)===String(r.__name)||String(r.label)===String(r.__name)||String(r.name)===String(r.__name))){r=Object.assign({},r);delete r.__name}a[nm+(Object.keys(a).indexOf(nm)>=0?' #'+(i+1):'')]=r;return a},{}))+'</details>';}
+  } else h+='<div class="empty" style="margin-top:8px">No variant results yet.</div>';
+  var cav=o.caveat||o.caveats||o.note;
+  if(cav)h+='<div class="caveat">'+(Array.isArray(cav)?cav.map(esc).join(" "):esc(cav))+'</div>';
+  var known=["variants","results","comparison","rows","top_variants","top","best","top3","caveat","caveats","note"];
+  var rest={};if(!Array.isArray(o))Object.keys(o).forEach(function(k){if(known.indexOf(k)<0)rest[k]=o[k]});
+  if(Object.keys(rest).length)h+='<details class="inline"><summary>More optimisation data</summary>'+btree(rest,0)+'</details>';
+  $("#variants-body").innerHTML=h;
 }
 
 /* ---------- zoom ---------- */
@@ -390,13 +952,16 @@ function wire(){
   $("#wk-all").onclick=function(){wkState.pri=false;this.classList.add("on");$("#wk-pri").classList.remove("on");renderWeekly()};
   $("#wk-q").oninput=function(){wkState.q=this.value;renderWeekly()};
   $("#wk-bias").onchange=function(){wkState.bias=this.value;renderWeekly()};
+  $("#weekly-body").addEventListener("toggle",function(ev){var d=ev.target;if(d&&d.getAttribute&&d.getAttribute("data-pair"))wkOpen[d.getAttribute("data-pair")]=d.open},true);
 }
 wire();
 Promise.all(["meta","weekly","monitor","entries"].map(function(n){
   return load(n+".json").then(function(j){D[n]=j}).catch(function(e){
-    showErr('Could not load <b>data/'+n+'.json</b> ('+esc(e.message)+'). Serve this folder over HTTP (<code>python3 -m http.server</code>) — <code>file://</code> blocks fetch — and run <code>build_dashboard_data.py</code>.')});
-})).then(function(){
-  renderMeta();renderWeekly();renderMonitor();initLog();renderLog();renderCalled();
+    showErr('Could not load <b>data/'+n+'.json</b> ('+esc(e.message)+'). Serve this folder over HTTP and run <code>build_dashboard_data.py</code>.')});
+}).concat(["outcomes","backtest","watchlist","optimization"].map(function(n){   /* optional files: render nothing when missing */
+  return fetch("./data/"+n+".json?v="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.json():null}).then(function(j){D[n]=j}).catch(function(){D[n]=null});
+}))).then(function(){
+  renderMeta();renderMonitor();renderWeekly();initLog();renderLog();renderCalled();renderOutcomes();renderBacktest();renderWatchlist();renderVariants();
 }).catch(function(e){showErr("Unexpected error: "+esc(e.message))});
 })();
 </script>
