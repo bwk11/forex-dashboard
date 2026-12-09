@@ -3425,7 +3425,17 @@
    "tp",
    "stated_outcome",
    "levels_source",
-   "notes"
+   "notes",
+   "old_result",
+   "old_top_reason",
+   "new_result",
+   "new_first_uk",
+   "new_failed",
+   "new_failed_tags",
+   "caught_old",
+   "caught_new_valid",
+   "caught_new",
+   "caught"
   ],
   "rows": [
    {
@@ -3441,7 +3451,17 @@
     "tp": "",
     "stated_outcome": "up 1:5 RR, held to neckline break",
     "levels_source": "text",
-    "notes": "he calls it a counter-trend trade at the lowest point (Ben's rules forbid counter-trend)"
+    "notes": "he calls it a counter-trend trade at the lowest point (Ben's rules forbid counter-trend)",
+    "old_result": "REJECT",
+    "old_top_reason": "no price data for window",
+    "new_result": "NO_DATA",
+    "new_first_uk": "",
+    "new_failed": "",
+    "new_failed_tags": "",
+    "caught_old": "False",
+    "caught_new_valid": "False",
+    "caught_new": "False",
+    "caught": "False"
    },
    {
     "call_id": "X02",
@@ -3456,7 +3476,17 @@
     "tp": "1.7764",
     "stated_outcome": "full loss (post 14 Aug)",
     "levels_source": "chart image (approx)",
-    "notes": "weekly bullish, daily bearish, 4H bearish; waiting for daily wick / 4H retracement to sell"
+    "notes": "weekly bullish, daily bearish, 4H bearish; waiting for daily wick / 4H retracement to sell",
+    "old_result": "REJECT",
+    "old_top_reason": "no price data for window",
+    "new_result": "NO_DATA",
+    "new_first_uk": "",
+    "new_failed": "",
+    "new_failed_tags": "",
+    "caught_old": "False",
+    "caught_new_valid": "False",
+    "caught_new": "False",
+    "caught": "False"
    },
    {
     "call_id": "X03",
@@ -3471,7 +3501,17 @@
     "tp": "1.1454",
     "stated_outcome": "unknown",
     "levels_source": "chart image (approx; daily chart)",
-    "notes": "waiting for break and retest of AOI to sell"
+    "notes": "waiting for break and retest of AOI to sell",
+    "old_result": "REJECT",
+    "old_top_reason": "no price data for window",
+    "new_result": "NO_DATA",
+    "new_first_uk": "",
+    "new_failed": "",
+    "new_failed_tags": "",
+    "caught_old": "False",
+    "caught_new_valid": "False",
+    "caught_new": "False",
+    "caught": "False"
    },
    {
     "call_id": "X04",
@@ -3486,7 +3526,17 @@
     "tp": "0.8092",
     "stated_outcome": "unknown",
     "levels_source": "chart image (approx)",
-    "notes": "waiting for break and retest of H&S neckline to sell"
+    "notes": "waiting for break and retest of H&S neckline to sell",
+    "old_result": "REJECT",
+    "old_top_reason": "no price data for window",
+    "new_result": "NO_DATA",
+    "new_first_uk": "",
+    "new_failed": "",
+    "new_failed_tags": "",
+    "caught_old": "False",
+    "caught_new_valid": "False",
+    "caught_new": "False",
+    "caught": "False"
    },
    {
     "call_id": "X05",
@@ -3501,7 +3551,17 @@
     "tp": "0.5879",
     "stated_outcome": "floating +100k on 19 Aug",
     "levels_source": "chart image (approx)",
-    "notes": "rejection from AOI to sell (EMA rejection a bonus)"
+    "notes": "rejection from AOI to sell (EMA rejection a bonus)",
+    "old_result": "REJECT",
+    "old_top_reason": "no price data for window",
+    "new_result": "NO_DATA",
+    "new_first_uk": "",
+    "new_failed": "",
+    "new_failed_tags": "",
+    "caught_old": "False",
+    "caught_new_valid": "False",
+    "caught_new": "False",
+    "caught": "False"
    },
    {
     "call_id": "X06",
@@ -3516,7 +3576,17 @@
     "tp": "1.3765",
     "stated_outcome": "at 1:2 on 27 Aug, closed early (post 29 Aug)",
     "levels_source": "chart image 27 Aug (approx)",
-    "notes": "reaction from AOI to sell"
+    "notes": "reaction from AOI to sell",
+    "old_result": "REJECT",
+    "old_top_reason": "no price data for window",
+    "new_result": "NO_DATA",
+    "new_first_uk": "",
+    "new_failed": "",
+    "new_failed_tags": "",
+    "caught_old": "False",
+    "caught_new_valid": "False",
+    "caught_new": "False",
+    "caught": "False"
    },
    {
     "call_id": "X07",
@@ -3531,7 +3601,17 @@
     "tp": "",
     "stated_outcome": "won (post 29 Aug)",
     "levels_source": "text",
-    "notes": "triple top + H&S, wait for break and retest to sell"
+    "notes": "triple top + H&S, wait for break and retest to sell",
+    "old_result": "REJECT",
+    "old_top_reason": "no price data for window",
+    "new_result": "NO_DATA",
+    "new_first_uk": "",
+    "new_failed": "",
+    "new_failed_tags": "",
+    "caught_old": "False",
+    "caught_new_valid": "False",
+    "caught_new": "False",
+    "caught": "False"
    },
    {
     "call_id": "X08",
@@ -3546,7 +3626,17 @@
     "tp": "97.000",
     "stated_outcome": "TP hit 1:2 (post 19 Sep)",
     "levels_source": "text + chart (short position)",
-    "notes": "counter-trend sell into 97.000 retracement; later 'break and retest of the H&S neckline'"
+    "notes": "counter-trend sell into 97.000 retracement; later 'break and retest of the H&S neckline'",
+    "old_result": "REJECT",
+    "old_top_reason": "no price data for window",
+    "new_result": "NO_DATA",
+    "new_first_uk": "",
+    "new_failed": "",
+    "new_failed_tags": "",
+    "caught_old": "False",
+    "caught_new_valid": "False",
+    "caught_new": "False",
+    "caught": "False"
    },
    {
     "call_id": "X09",
@@ -3561,7 +3651,17 @@
     "tp": "",
     "stated_outcome": "final TP hit (he says he did not catch it himself)",
     "levels_source": "chart image (short position)",
-    "notes": "entry date uncertain"
+    "notes": "entry date uncertain",
+    "old_result": "REJECT",
+    "old_top_reason": "no price data for window",
+    "new_result": "NO_DATA",
+    "new_first_uk": "",
+    "new_failed": "",
+    "new_failed_tags": "",
+    "caught_old": "False",
+    "caught_new_valid": "False",
+    "caught_new": "False",
+    "caught": "False"
    },
    {
     "call_id": "X10",
@@ -3576,7 +3676,17 @@
     "tp": "1.1615",
     "stated_outcome": "unknown",
     "levels_source": "chart image (approx)",
-    "notes": "top-3 trade for the week"
+    "notes": "top-3 trade for the week",
+    "old_result": "REJECT",
+    "old_top_reason": "no price data for window",
+    "new_result": "NO_DATA",
+    "new_first_uk": "",
+    "new_failed": "",
+    "new_failed_tags": "",
+    "caught_old": "False",
+    "caught_new_valid": "False",
+    "caught_new": "False",
+    "caught": "False"
    },
    {
     "call_id": "X11",
@@ -3591,7 +3701,17 @@
     "tp": "0.6685",
     "stated_outcome": "unknown",
     "levels_source": "chart image (approx)",
-    "notes": "top-3 trade for the week"
+    "notes": "top-3 trade for the week",
+    "old_result": "REJECT",
+    "old_top_reason": "no price data for window",
+    "new_result": "NO_DATA",
+    "new_first_uk": "",
+    "new_failed": "",
+    "new_failed_tags": "",
+    "caught_old": "False",
+    "caught_new_valid": "False",
+    "caught_new": "False",
+    "caught": "False"
    },
    {
     "call_id": "X12",
@@ -3606,7 +3726,17 @@
     "tp": "0.8682",
     "stated_outcome": "unknown",
     "levels_source": "chart image (approx)",
-    "notes": "he labels it high risk"
+    "notes": "he labels it high risk",
+    "old_result": "REJECT",
+    "old_top_reason": "no price data for window",
+    "new_result": "NO_DATA",
+    "new_first_uk": "",
+    "new_failed": "",
+    "new_failed_tags": "",
+    "caught_old": "False",
+    "caught_new_valid": "False",
+    "caught_new": "False",
+    "caught": "False"
    },
    {
     "call_id": "X13",
@@ -3621,7 +3751,17 @@
     "tp": "",
     "stated_outcome": "+101k floating 4 Nov",
     "levels_source": "MT5 screenshot",
-    "notes": "'following the trend'"
+    "notes": "'following the trend'",
+    "old_result": "REJECT",
+    "old_top_reason": "no price data for window",
+    "new_result": "NO_DATA",
+    "new_first_uk": "",
+    "new_failed": "",
+    "new_failed_tags": "",
+    "caught_old": "False",
+    "caught_new_valid": "False",
+    "caught_new": "False",
+    "caught": "False"
    },
    {
     "call_id": "X14",
@@ -3636,7 +3776,17 @@
     "tp": "",
     "stated_outcome": "+243k on 19 Nov, +400k 21 Nov",
     "levels_source": "MT5 screenshot",
-    "notes": ""
+    "notes": "",
+    "old_result": "REJECT",
+    "old_top_reason": "no price data for window",
+    "new_result": "NO_DATA",
+    "new_first_uk": "",
+    "new_failed": "",
+    "new_failed_tags": "",
+    "caught_old": "False",
+    "caught_new_valid": "False",
+    "caught_new": "False",
+    "caught": "False"
    },
    {
     "call_id": "X15",
@@ -3651,7 +3801,17 @@
     "tp": "",
     "stated_outcome": "unknown",
     "levels_source": "text",
-    "notes": "SL under the AOI"
+    "notes": "SL under the AOI",
+    "old_result": "REJECT",
+    "old_top_reason": "no price data for window",
+    "new_result": "NO_DATA",
+    "new_first_uk": "",
+    "new_failed": "",
+    "new_failed_tags": "",
+    "caught_old": "False",
+    "caught_new_valid": "False",
+    "caught_new": "False",
+    "caught": "False"
    },
    {
     "call_id": "X16",
@@ -3666,7 +3826,17 @@
     "tp": "",
     "stated_outcome": "'still very solid' 7 Aug",
     "levels_source": "text",
-    "notes": "at AOI looking for buys, SL under 1.68500"
+    "notes": "at AOI looking for buys, SL under 1.68500",
+    "old_result": "REJECT",
+    "old_top_reason": "no price data for window",
+    "new_result": "NO_DATA",
+    "new_first_uk": "",
+    "new_failed": "",
+    "new_failed_tags": "",
+    "caught_old": "False",
+    "caught_new_valid": "False",
+    "caught_new": "False",
+    "caught": "False"
    },
    {
     "call_id": "X17",
@@ -3681,7 +3851,17 @@
     "tp": "",
     "stated_outcome": "closed in profit 1 Aug",
     "levels_source": "text",
-    "notes": "big bearish play; 15m LH entry"
+    "notes": "big bearish play; 15m LH entry",
+    "old_result": "REJECT",
+    "old_top_reason": "no price data for window",
+    "new_result": "NO_DATA",
+    "new_first_uk": "",
+    "new_failed": "",
+    "new_failed_tags": "",
+    "caught_old": "False",
+    "caught_new_valid": "False",
+    "caught_new": "False",
+    "caught": "False"
    },
    {
     "call_id": "X18",
@@ -3696,7 +3876,17 @@
     "tp": "",
     "stated_outcome": "unknown",
     "levels_source": "text",
-    "notes": "wait for rejections at the blue box; graded B-"
+    "notes": "wait for rejections at the blue box; graded B-",
+    "old_result": "REJECT",
+    "old_top_reason": "no price data for window",
+    "new_result": "NO_DATA",
+    "new_first_uk": "",
+    "new_failed": "",
+    "new_failed_tags": "",
+    "caught_old": "False",
+    "caught_new_valid": "False",
+    "caught_new": "False",
+    "caught": "False"
    },
    {
     "call_id": "X19",
@@ -3711,7 +3901,17 @@
     "tp": "",
     "stated_outcome": "unknown",
     "levels_source": "text",
-    "notes": "waiting for break and retest of AOI to go long"
+    "notes": "waiting for break and retest of AOI to go long",
+    "old_result": "REJECT",
+    "old_top_reason": "no price data for window",
+    "new_result": "NO_DATA",
+    "new_first_uk": "",
+    "new_failed": "",
+    "new_failed_tags": "",
+    "caught_old": "False",
+    "caught_new_valid": "False",
+    "caught_new": "False",
+    "caught": "False"
    },
    {
     "call_id": "X20",
@@ -3726,7 +3926,17 @@
     "tp": "",
     "stated_outcome": "loss (post 17 Aug 'after AUDJPY loss')",
     "levels_source": "text",
-    "notes": "all TFs bullish, daily engulfing, H&S neckline retest"
+    "notes": "all TFs bullish, daily engulfing, H&S neckline retest",
+    "old_result": "REJECT",
+    "old_top_reason": "no price data for window",
+    "new_result": "NO_DATA",
+    "new_first_uk": "",
+    "new_failed": "",
+    "new_failed_tags": "",
+    "caught_old": "False",
+    "caught_new_valid": "False",
+    "caught_new": "False",
+    "caught": "False"
    },
    {
     "call_id": "V01",
@@ -3741,7 +3951,17 @@
     "tp": "",
     "stated_outcome": "unknown",
     "levels_source": "transcript",
-    "notes": "taken with V02 and V03 the same day"
+    "notes": "taken with V02 and V03 the same day",
+    "old_result": "REJECT",
+    "old_top_reason": "no price data for window",
+    "new_result": "NO_DATA",
+    "new_first_uk": "",
+    "new_failed": "",
+    "new_failed_tags": "",
+    "caught_old": "False",
+    "caught_new_valid": "False",
+    "caught_new": "False",
+    "caught": "False"
    },
    {
     "call_id": "V02",
@@ -3756,7 +3976,17 @@
     "tp": "",
     "stated_outcome": "unknown",
     "levels_source": "transcript",
-    "notes": ""
+    "notes": "",
+    "old_result": "REJECT",
+    "old_top_reason": "no price data for window",
+    "new_result": "NO_DATA",
+    "new_first_uk": "",
+    "new_failed": "",
+    "new_failed_tags": "",
+    "caught_old": "False",
+    "caught_new_valid": "False",
+    "caught_new": "False",
+    "caught": "False"
    },
    {
     "call_id": "V03",
@@ -3771,7 +4001,17 @@
     "tp": "",
     "stated_outcome": "unknown",
     "levels_source": "transcript",
-    "notes": "direction not spoken"
+    "notes": "direction not spoken",
+    "old_result": "REJECT",
+    "old_top_reason": "no price data for window",
+    "new_result": "NO_DATA",
+    "new_first_uk": "",
+    "new_failed": "",
+    "new_failed_tags": "",
+    "caught_old": "False",
+    "caught_new_valid": "False",
+    "caught_new": "False",
+    "caught": "False"
    },
    {
     "call_id": "V04",
@@ -3786,10 +4026,44 @@
     "tp": "155.211",
     "stated_outcome": "wicked out, then came back (1:05:37)",
     "levels_source": "transcript",
-    "notes": "H&S neckline break and retest"
+    "notes": "H&S neckline break and retest",
+    "old_result": "REJECT",
+    "old_top_reason": "no price data for window",
+    "new_result": "NO_DATA",
+    "new_first_uk": "",
+    "new_failed": "",
+    "new_failed_tags": "",
+    "caught_old": "False",
+    "caught_new_valid": "False",
+    "caught_new": "False",
+    "caught": "False"
    }
   ],
-  "caught": null,
-  "caught_by": {}
+  "caught": {
+   "column": "caught",
+   "caught": 0,
+   "total": 24,
+   "rate": 0.0
+  },
+  "caught_by": {
+   "caught_new": {
+    "column": "caught_new",
+    "caught": 0,
+    "total": 24,
+    "rate": 0.0
+   },
+   "caught_old": {
+    "column": "caught_old",
+    "caught": 0,
+    "total": 24,
+    "rate": 0.0
+   },
+   "caught_new_valid": {
+    "column": "caught_new_valid",
+    "caught": 0,
+    "total": 24,
+    "rate": 0.0
+   }
+  }
  }
 }
