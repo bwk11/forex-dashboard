@@ -1,0 +1,68 @@
+{
+ "schema_version": 1,
+ "generated_utc": "2026-12-09 17:25:57",
+ "generated_uk": "Wed 09 Dec 2026 17:25",
+ "last_4h_close_utc": "2026-12-09 14:00",
+ "last_4h_close_uk": "Wed 09 Dec 14:00",
+ "last_scan": "scan4h_20261209_1725",
+ "shown_scan": "scan4h_20261209_1725",
+ "price_data_through_utc": "2026-12-09 17:00",
+ "weekly_structure_asof_uk": "Fri 04 Dec 22:00",
+ "sources": {
+  "scan4h": {
+   "path": "results/scan4h_20261209_1725",
+   "found": true,
+   "detail": "167 scan folders"
+  },
+  "near_misses_csv": {
+   "path": "forward/near_misses.csv",
+   "found": true,
+   "detail": "2 rows"
+  },
+  "sunday_data": {
+   "path": "results/sunday_20261206/data.json",
+   "found": true,
+   "detail": "weekly/daily structure + AOI zones"
+  },
+  "weekly_plans": {
+   "path": "results/rescan2_20261207/plans.json",
+   "found": true,
+   "detail": "7 plan trades"
+  },
+  "overrides": {
+   "path": "dashboard/overrides.json",
+   "found": true,
+   "detail": "manual status/outcome notes (dashboard/overrides.json)"
+  },
+  "candidates_csv": {
+   "path": "forward/candidates.csv",
+   "found": true,
+   "detail": "17 forward-log rows"
+  },
+  "scan4h_log": {
+   "path": "forward/scan4h_log.csv",
+   "found": true,
+   "detail": "129 rows"
+  },
+  "alexg_called_trades": {
+   "path": "forward/alexg_called_trades.csv",
+   "found": true,
+   "detail": "24 rows"
+  }
+ },
+ "upstream_features": {
+  "scan_summary_json": true,
+  "near_misses_csv": true,
+  "alexg_called_trades_csv": true,
+  "aoi_freshness_upstream": false
+ },
+ "counts": {
+  "pairs": 29,
+  "valid": 0,
+  "near_misses": 2,
+  "out_of_session_recent": 6,
+  "entries": 90,
+  "charts": 90
+ },
+ "disclaimer": "Alert/research only - not financial advice"
+}

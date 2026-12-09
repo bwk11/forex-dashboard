@@ -1,0 +1,970 @@
+#!/usr/bin/env python3
+"""Build dashboard/data/*.json from the fxscanner outputs.
+
+Run (idempotent, safe after every scan):
+    .venv/bin/python dashboard/build_dashboard_data.py
+
+Read-only with respect to the scanner: it only READS results/, forward/ and data/ and
+WRITES inside dashboard/data/ (JSON + copied chart PNGs). Any missing upstream file or
+field is skipped and reported in meta.json -> "sources" / "upstream_features".
+See SCHEMA.md for the output format.
+"""
+from __future__ import annotations
+
+import csv
+import glob
+import hashlib
+import json
+import math
+import os
+import re
+import shutil
+import sys
+from datetime import datetime, timedelta, timezone
+from zoneinfo import ZoneInfo
+
+try:
+    import pandas as pd
+except Exception:  # pandas is only needed for freshness + simulated outcomes
+    pd = None
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(HERE)            # /workspace/fxscanner
+OUT = os.path.join(HERE, "data")
+OUT_CHARTS = os.path.join(OUT, "charts")
+UK = ZoneInfo("Europe/London")
+UTC = timezone.utc
+
+# ----------------------------------------------------------------------------- config
+PRIORITY = [  # Ben's liked list (6 Dec) first, then the older Red list
+    "USDJPY", "AUDUSD", "USDCAD", "EURAUD", "GBPCHF", "AUDCHF", "CHFJPY", "GBPAUD",
+    "GBPJPY", "EURCHF", "EURNZD", "GBPNZD", "GBPUSD",
+    "AUDCAD", "CADCHF", "GBPCAD", "CADJPY", "EURUSD", "EURGBP", "EURJPY", "EURCAD", "NZDJPY",
+]
+MIN_RR = 2.0
+# Tradable 4H closes (UK local time): Mon-Thu at these hours. Everything else = out of session.
+SESSION_CLOSE_HOURS_UK = {6, 10, 14, 18}
+SESSION_DAYS = {0, 1, 2, 3}          # Mon..Thu
+# Freshness: half-life in days of a "last body touch" and timeframe weight
+HALF_LIFE_DAYS = {"W": 56.0, "D": 21.0}
+TF_WEIGHT = {"W": 1.0, "D": 0.85}
+SIM_MAX_DAYS = 7                     # simulated-outcome window
+PLAN_START_UTC = {"rescan2_20261207": "2026-12-07 22:00"}   # plan basis time (4H close the plan used)
+RECENT_OOS_HOURS = 48
+MAX_RECENT_SCANS = 12
+
+CATEGORIES = {
+    "weekly_bias": "Weekly bias",
+    "daily_aoi": "Daily AOI",
+    "body_close": "4H body close",
+    "rr": "1:2 R:R",
+    "session": "Session window",
+    "other": "Other",
+}
+
+SOURCES = {}          # name -> info, filled while running
+FEATURES = {}         # upstream feature -> bool
+
+
+# ----------------------------------------------------------------------------- helpers
+def p(*a):
+    return os.path.join(ROOT, *a)
+
+
+def rel(path):
+    return os.path.relpath(path, ROOT)
+
+
+def note_source(name, path, ok, detail=""):
+    SOURCES[name] = {"path": rel(path) if path else None, "found": bool(ok), "detail": detail}
+
+
+def read_json(path):
+    try:
+        with open(path, encoding="utf-8") as f:
+            return json.load(f)
+    except Exception as e:  # noqa
+        print(f"  ! cannot read {rel(path)}: {e}", file=sys.stderr)
+        return None
+
+
+def read_csv(path):
+    try:
+        with open(path, newline="", encoding="utf-8") as f:
+            return list(csv.DictReader(f))
+    except Exception as e:  # noqa
+        print(f"  ! cannot read {rel(path)}: {e}", file=sys.stderr)
+        return []
+
+
+def num(x, default=None):
+    try:
+        if x is None or x == "":
+            return default
+        v = float(x)
+        return default if math.isnan(v) or math.isinf(v) else v
+    except Exception:
+        return default
+
+
+def truthy(x):
+    return str(x).strip().lower() in ("1", "true", "yes", "y", "t")
+
+
+def parse_utc(s):
+    """'2026-12-09 14:00' / ISO / '...+00:00' -> aware UTC datetime or None."""
+    if not s:
+        return None
+    s = str(s).strip()
+    try:
+        d = datetime.fromisoformat(s.replace("Z", "+00:00"))
+    except Exception:
+        for fmt in ("%Y-%m-%d %H:%M", "%Y-%m-%d"):
+            try:
+                d = datetime.strptime(s, fmt)
+                break
+            except Exception:
+                d = None
+        if d is None:
+            return None
+    if d.tzinfo is None:
+        d = d.replace(tzinfo=UTC)
+    return d.astimezone(UTC)
+
+
+def fmt_utc(d):
+    return d.astimezone(UTC).strftime("%Y-%m-%d %H:%M") if d else None
+
+
+def fmt_uk(d):
+    return d.astimezone(UK).strftime("%a %d %b %H:%M") if d else None
+
+
+def digits(pair):
+    if pair == "XAUUSD":
+        return 2
+    return 3 if pair.endswith("JPY") else 5
+
+
+def norm_dir(x):
+    x = str(x or "").strip().upper()
+    if x in ("LONG", "BUY", "L", "BULL", "BULLISH"):
+        return "LONG"
+    if x in ("SHORT", "SELL", "S", "BEAR", "BEARISH"):
+        return "SHORT"
+    return x or None
+
+
+def structure(x):
+    x = str(x or "").lower()
+    if x.startswith("bull"):
+        return "bullish"
+    if x.startswith("bear"):
+        return "bearish"
+    return "range" if x else None
+
+
+def session_info(bar_close_utc, row=None):
+    """In-session = Mon-Thu 4H close at 06/10/14/18 UK. Honours an upstream tag if present."""
+    if row:
+        for k in ("session", "session_tag", "in_session", "out_of_session"):
+            if k in row and row[k] not in (None, ""):
+                v = row[k]
+                if k == "out_of_session":
+                    oos = truthy(v)
+                    return {"in_session": not oos, "reason": "upstream tag" if oos else None, "source": "upstream"}
+                if k == "in_session":
+                    return {"in_session": truthy(v), "reason": None if truthy(v) else "upstream tag", "source": "upstream"}
+                if "OUT_OF_SESSION" in str(v).upper():
+                    return {"in_session": False, "reason": "upstream tag OUT_OF_SESSION", "source": "upstream"}
+        for v in row.values():
+            if isinstance(v, str) and "OUT_OF_SESSION" in v.upper():
+                return {"in_session": False, "reason": "upstream tag OUT_OF_SESSION", "source": "upstream"}
+    if not bar_close_utc:
+        return {"in_session": True, "reason": None, "source": "unknown"}
+    uk = bar_close_utc.astimezone(UK)
+    if uk.weekday() not in SESSION_DAYS:
+        return {"in_session": False, "reason": "no trades on " + uk.strftime("%A"), "source": "builder"}
+    if uk.hour not in SESSION_CLOSE_HOURS_UK:
+        return {"in_session": False, "reason": f"{uk:%H:%M} UK close is outside the tradable closes", "source": "builder"}
+    return {"in_session": True, "reason": None, "source": "builder"}
+
+
+def classify(text):
+    t = (text or "").lower()
+    if re.search(r"session|friday|weekend|not tradable|out.of.session", t):
+        return "session"
+    if re.search(r"counter-trend|top-down|alignment|aligned|timeframes? (?:not|disagree)|\bw\+d\b", t):
+        return "weekly_bias"
+    if re.search(r"r:r|\brr\b|risk.?reward|\d:\d|opposing .*aoi only|next aoi giving|room", t):
+        return "rr"
+    if re.search(r"aoi retested|far side|whole zone|chop|weak break|body-close break|impulse|too wide|too narrow|touches|stale|fresh", t):
+        return "daily_aoi"
+    if re.search(r"trigger|engulf|rejection|doji|tiny|body|candle|past the aoi edge|entry not at|retest wick|no retest|waiting", t):
+        return "body_close"
+    if re.search(r"aoi|zone|break", t):
+        return "daily_aoi"
+    return "other"
+
+
+def strip_grade(text):
+    """Remove letter grades (A, A+, B...) from upstream strings: the dashboard never shows them."""
+    t = re.sub(r"\b(VERY_CLOSE|VALID|HEADS-UP)\s+A\+?(?=\b|\s|$)", lambda m: m.group(1), text or "")
+    t = re.sub(r"\bgrade\s+[ABC][+-]?\b", "", t, flags=re.I)
+    return t.strip()
+
+
+# ----------------------------------------------------------------------------- price data
+_PX = {}
+
+
+def load_1h(pair):
+    if pd is None:
+        return None
+    if pair in _PX:
+        return _PX[pair]
+    f = p("data", f"{pair}_1h.parquet")
+    df = None
+    if os.path.exists(f):
+        try:
+            df = pd.read_parquet(f)
+            if df.index.tz is None:
+                df.index = df.index.tz_localize("UTC")
+            else:
+                df.index = df.index.tz_convert("UTC")
+        except Exception as e:  # noqa
+            print(f"  ! cannot read {rel(f)}: {e}", file=sys.stderr)
+    _PX[pair] = df
+    return df
+
+
+def simulate(pair, direction, entry, sl, tp, start_utc, rr=None, max_days=SIM_MAX_DAYS):
+    """Walk 1h bars (bid) after start. Entry = first bar that trades through `entry`; then first of SL/TP.
+    Both in one bar -> SL. In the entry bar only SL is checked. Spread ignored. Returns dict or None."""
+    df = load_1h(pair)
+    if df is None or None in (entry, sl, tp) or start_utc is None:
+        return None
+    end = start_utc + timedelta(days=max_days)
+    w = df[(df.index >= pd.Timestamp(start_utc)) & (df.index < pd.Timestamp(end))]
+    if w.empty:
+        return None
+    long_ = direction == "LONG"
+    R = abs(tp - entry) / abs(entry - sl) if entry != sl else None
+    trig = None
+    for ts, r in w.iterrows():
+        if r["low"] <= entry <= r["high"]:
+            trig = ts
+            if (long_ and r["low"] <= sl) or (not long_ and r["high"] >= sl):
+                return {"outcome": "SL", "r": -1.0, "exit_utc": fmt_utc(ts.to_pydatetime())}
+            break
+    if trig is None:
+        data_end = df.index[-1] + timedelta(hours=1)
+        return {"outcome": "not triggered", "r": None, "exit_utc": None,
+                "window_open": bool(data_end < end)}
+    after = w[w.index > trig]
+    for ts, r in after.iterrows():
+        hit_sl = r["low"] <= sl if long_ else r["high"] >= sl
+        hit_tp = r["high"] >= tp if long_ else r["low"] <= tp
+        if hit_sl:
+            return {"outcome": "SL", "r": -1.0, "exit_utc": fmt_utc(ts.to_pydatetime())}
+        if hit_tp:
+            return {"outcome": "TP", "r": round(R, 2) if R else None, "exit_utc": fmt_utc(ts.to_pydatetime())}
+    data_end = df.index[-1] + timedelta(hours=1)
+    return {"outcome": "open" if data_end < end else "expired", "r": None, "exit_utc": None}
+
+
+# ----------------------------------------------------------------------------- charts
+_charts_used = set()
+
+
+def copy_chart(path):
+    """Copy a chart PNG (path relative to ROOT or absolute) into data/charts/. Returns the relative url or None."""
+    if not path:
+        return None
+    src = path if os.path.isabs(path) else p(path)
+    if not os.path.isfile(src):
+        return None
+    r = rel(src)
+    name = re.sub(r"[^A-Za-z0-9._-]+", "__", r.replace("results/", "").replace("forward/", "fw_"))
+    dst = os.path.join(OUT_CHARTS, name)
+    os.makedirs(OUT_CHARTS, exist_ok=True)
+    if not os.path.exists(dst) or os.path.getsize(dst) != os.path.getsize(src):
+        shutil.copy2(src, dst)
+    _charts_used.add(name)
+    return "charts/" + name
+
+
+# ----------------------------------------------------------------------------- near-miss derivation
+def aligned(direction, W, D, H4):
+    want = "bullish" if direction == "LONG" else "bearish"
+    W, D, H4 = structure(W), structure(D), structure(H4)
+    return (W == want and D == want) or (D == want and H4 == want)
+
+
+def derive_fails(r, in_session=True, session_reason=None):
+    """Failed conditions for a scanner row (valid or very_close), with value vs threshold."""
+    fails = []
+    d = norm_dir(r.get("direction"))
+    W, D, H4 = r.get("W"), r.get("D"), r.get("H4")
+    if d and (W or D or H4) and not aligned(d, W, D, H4):
+        fails.append({"category": "weekly_bias", "condition": "two consecutive timeframes with the trade",
+                      "value": f"W {structure(W)} / D {structure(D)} / 4H {structure(H4)}",
+                      "threshold": "W+D or D+4H both " + ("bullish" if d == "LONG" else "bearish")})
+    trig_none = r.get("trigger") in (None, "", "None") or (str(r.get("status")) == "very_close" and not r.get("trigger"))
+    if str(r.get("status")) == "very_close" and trig_none:
+        tt = r.get("trigger_text") or ""
+        m = re.search(r"last candle:\s*([^)]*\))", tt)
+        last = m.group(1) if m else "no qualifying trigger candle yet"
+        tl = num(r.get("trigger_level"))
+        fails.append({"category": "body_close", "condition": "engulfing/rejection 4H body close at the AOI edge",
+                      "value": last,
+                      "threshold": ("close " + ("above" if d == "LONG" else "below") + f" {tl}" if tl else "engulfing or rejection close"),
+                      "detail": tt or None})
+    rr = num(r.get("rr1"))
+    if rr is not None and rr < MIN_RR:
+        fails.append({"category": "rr", "condition": "minimum risk:reward from the realistic entry",
+                      "value": round(rr, 2), "threshold": MIN_RR})
+    if not in_session:
+        fails.append({"category": "session", "condition": "tradable 4H close (Mon-Thu 06/10/14/18 UK)",
+                      "value": session_reason or "outside window", "threshold": "in session"})
+    return fails
+
+
+def tp_of(r):
+    return num(r.get("tp1")) if r.get("tp1") not in (None, "") else num(r.get("tp"))
+
+
+def setup_dict(r, scan_dir=None):
+    bc = parse_utc(r.get("bar_close_utc"))
+    pair = r.get("pair")
+    d = norm_dir(r.get("direction"))
+    sess = session_info(bc, r)
+    entry, sl, tp = num(r.get("entry")), num(r.get("sl")), tp_of(r)
+    rr = num(r.get("rr1"), None)
+    if rr is None and None not in (entry, sl, tp) and entry != sl:
+        rr = round(abs(tp - entry) / abs(entry - sl), 2)
+    out = {
+        "id": f"{(bc.strftime('%Y%m%d_%H%M') if bc else 'na')}_{pair}_{d}",
+        "pair": pair, "dp": digits(pair), "direction": d,
+        "timeframe": r.get("timeframe") or "4H",
+        "bar_close_utc": fmt_utc(bc), "bar_close_uk": fmt_uk(bc),
+        "aoi": {"lo": num(r.get("zone_lo")), "hi": num(r.get("zone_hi")),
+                "tf": r.get("zone_tf") or None,
+                "touches": int(num(r.get("touches"))) if num(r.get("touches")) is not None else None},
+        "entry": entry, "sl": sl, "tp": tp, "rr": rr,
+        "structure_reason": strip_grade(r.get("structure_reason") or r.get("reasons") or "") or None,
+        "trigger_text": strip_grade(r.get("trigger_text") or "") or None,
+        "setup": r.get("setup") or None,
+        "confluences": r.get("confluences") if isinstance(r.get("confluences"), list) else None,
+        "W": structure(r.get("W")), "D": structure(r.get("D")), "H4": structure(r.get("H4")),
+        "tradable_note": r.get("tradable_note") or None,
+        "in_session": sess["in_session"], "session_reason": sess["reason"],
+        "scanner_status": r.get("status"),
+        "chart": r.get("chart") or None,      # source path; copied in finalize_charts()
+    }
+    for k in ("tier", "score", "total_score", "tiered_score"):   # upstream tiered score (no letter grades)
+        if r.get(k) not in (None, ""):
+            out["tier_score"] = r.get(k) if k != "tier" else f"tier {r.get(k)}"
+            out["tier_score_field"] = k
+            break
+    out["failed"] = derive_fails(r, sess["in_session"], sess["reason"])
+    return out
+
+
+# ----------------------------------------------------------------------------- upstream near_misses.csv
+ALIASES = {
+    "time": ["bar_close_utc", "bar_close", "time_utc", "timestamp", "ts", "scan_time", "flagged_at_utc"],
+    "pair": ["pair", "market", "symbol"],
+    "direction": ["direction", "side", "dir"],
+    "cond": ["failed_condition", "failed_conditions", "condition", "filter", "failed", "rule", "failed_filter"],
+    "value": ["value", "actual", "observed"],
+    "threshold": ["threshold", "required", "limit", "min"],
+    "tier": ["tier", "tier_score", "score", "total_score"],
+    "entry": ["entry"], "sl": ["sl"], "tp": ["tp", "tp1"],
+    "zone_lo": ["zone_lo", "aoi_lo"], "zone_hi": ["zone_hi", "aoi_hi"],
+    "detail": ["detail", "details", "note", "reason", "message"],
+    "chart": ["chart"], "oos": ["out_of_session", "session"],
+}
+
+
+def pick(row, key):
+    for a in ALIASES[key]:
+        if a in row and row[a] not in (None, ""):
+            return row[a]
+    return None
+
+
+_NM_CACHE = []
+
+
+def load_near_misses_csv():
+    if _NM_CACHE:
+        return _NM_CACHE[0]
+    res = _load_near_misses_csv()
+    _NM_CACHE.append(res)
+    return res
+
+
+def _load_near_misses_csv():
+    f = p("forward", "near_misses.csv")
+    FEATURES["near_misses_csv"] = os.path.exists(f)
+    if not os.path.exists(f):
+        note_source("near_misses_csv", f, False, "not produced yet - near-misses derived from scanner very_close rows only")
+        return []
+    rows = read_csv(f)
+    note_source("near_misses_csv", f, True, f"{len(rows)} rows")
+    grouped = {}
+    for r in rows:
+        bc = parse_utc(pick(r, "time"))
+        pair, d = pick(r, "pair"), norm_dir(pick(r, "direction"))
+        if not pair:
+            continue
+        key = (fmt_utc(bc), pair, d)
+        g = grouped.setdefault(key, {"row": r, "fails": [], "bc": bc})
+        conds = re.split(r"\s*[;|]\s*", str(pick(r, "cond") or ""))
+        for c in [c for c in conds if c] or [None]:
+            g["fails"].append({
+                "category": classify(f"{c or ''} {pick(r, 'detail') or ''}") if c or pick(r, "detail") else "other",
+                "condition": c or pick(r, "detail") or "unspecified",
+                "value": pick(r, "value"), "threshold": pick(r, "threshold"),
+                "detail": pick(r, "detail")})
+    out = []
+    for (t, pair, d), g in grouped.items():
+        r, bc = g["row"], g["bc"]
+        sess = session_info(bc, {"out_of_session": pick(r, "oos")} if pick(r, "oos") and "OUT" in str(pick(r, "oos")).upper() else None)
+        entry, sl, tp = num(pick(r, "entry")), num(pick(r, "sl")), num(pick(r, "tp"))
+        rr = round(abs(tp - entry) / abs(entry - sl), 2) if None not in (entry, sl, tp) and entry != sl else None
+        out.append({
+            "id": f"{(bc.strftime('%Y%m%d_%H%M') if bc else 'na')}_{pair}_{d}", "pair": pair, "dp": digits(pair), "direction": d,
+            "timeframe": "4H", "bar_close_utc": t, "bar_close_uk": fmt_uk(bc),
+            "aoi": {"lo": num(pick(r, "zone_lo")), "hi": num(pick(r, "zone_hi")), "tf": None, "touches": None},
+            "entry": entry, "sl": sl, "tp": tp, "rr": rr, "structure_reason": None, "trigger_text": None,
+            "setup": None, "confluences": None, "W": None, "D": None, "H4": None, "tradable_note": None,
+            "in_session": sess["in_session"], "session_reason": sess["reason"], "scanner_status": "near_miss",
+            "chart": pick(r, "chart"), "failed": g["fails"],
+            "tier_score": pick(r, "tier"), "source": "near_misses.csv"})
+    return out
+
+
+# ----------------------------------------------------------------------------- weekly
+def find_latest(pattern):
+    c = sorted(glob.glob(p(pattern)))
+    return c[-1] if c else None
+
+
+def daily_weekly_bars(pair):
+    """Daily (NY 17:00 close) and weekly bars from 1h data. Index = trading date."""
+    df = load_1h(pair)
+    if df is None:
+        return None, None
+    ny = df.tz_convert("America/New_York").tz_localize(None)     # naive NY wall-clock
+    d = ny.resample("1D", offset="17h").agg({"open": "first", "high": "max", "low": "min", "close": "last"}).dropna()
+    d.index = (d.index + pd.Timedelta(hours=7)).normalize()          # label = trading date (Mon..Fri)
+    d = d[d.index.day_of_week < 5]
+    w = d.resample("W-FRI").agg({"open": "first", "high": "max", "low": "min", "close": "last"}).dropna()
+    return d, w
+
+
+def freshness(pair, tf, lo, hi, asof, cache={}):
+    if pair not in cache:
+        cache[pair] = daily_weekly_bars(pair)
+    d, w = cache[pair]
+    bars = w if tf == "W" else d
+    if bars is None or bars.empty:
+        return None
+    bo = bars[["open", "close"]].max(axis=1)
+    bl = bars[["open", "close"]].min(axis=1)
+    hit = bars[(bo >= lo) & (bl <= hi)]
+    if hit.empty:
+        return {"last_respected": None, "age_days": None, "freshness": 0.0, "recent_touches": 0}
+    last = hit.index[-1]
+    asof_d = pd.Timestamp(asof).tz_convert('UTC').tz_localize(None).normalize() if asof is not None else bars.index[-1]
+    age = max(0.0, (asof_d - last).total_seconds() / 86400.0)
+    span = 182 if tf == "W" else 60
+    recent = hit[hit.index >= asof_d - pd.Timedelta(days=span)]
+    fr = 0.5 ** (age / HALF_LIFE_DAYS[tf])
+    return {"last_respected": last.strftime("%Y-%m-%d"), "age_days": round(age, 1),
+            "freshness": round(fr, 3), "recent_touches": int(len(recent))}
+
+
+def build_weekly(per_market_now):
+    sun = None
+    for f in sorted(glob.glob(p("results", "sunday_*", "data.json")), reverse=True):
+        j = read_json(f)
+        if isinstance(j, list) and j and "zones" in j[0]:
+            sun = (f, j)
+            break
+    plans_f = None
+    for f in sorted(glob.glob(p("results", "rescan*_*", "plans.json")), key=lambda x: os.path.basename(os.path.dirname(x)).split("_")[-1]):
+        plans_f = f
+    plans = read_json(plans_f) if plans_f else None
+    note_source("sunday_data", sun[0] if sun else None, bool(sun), "weekly/daily structure + AOI zones" if sun else "no results/sunday_*/data.json")
+    note_source("weekly_plans", plans_f, bool(plans), f"{len(plans or [])} plan trades" if plans else "no plans.json")
+    plan_by_pair = {}
+    plan_rows = []
+    if plans:
+        pdir = os.path.dirname(plans_f)
+        for pl in plans:
+            pair, d = pl.get("pair"), norm_dir(pl.get("dir"))
+            ch = copy_chart(os.path.join(pdir, f"{int(pl.get('n', 0)):02d}_{pair}_{pl.get('dir')}.png"))
+            row = {"n": pl.get("n"), "pair": pair, "dp": digits(pair), "direction": d,
+                   "entry": num(pl.get("entry")), "sl": num(pl.get("sl")), "tp": num(pl.get("tp")), "rr": num(pl.get("rr")),
+                   "aoi": {"lo": num(pl.get("lo")), "hi": num(pl.get("hi")), "tf": "W/D", "touches": None},
+                   "risk_pips": num(pl.get("risk_p")), "reward_pips": num(pl.get("reward_p")),
+                   "spread_pips": num(pl.get("spread")), "chart": ch, "basis": os.path.basename(pdir)}
+            plan_rows.append(row)
+            plan_by_pair[pair] = row
+    pairs = []
+    asof = None
+    if sun:
+        asof = parse_utc(sun[1][0].get("lastD") or sun[1][0].get("last1h"))   # structure date (Sunday review)
+        _df0 = load_1h(sun[1][0]["pair"])
+        fresh_asof = _df0.index[-1].to_pydatetime() if _df0 is not None and len(_df0) else asof   # freshness vs. latest data
+        for r in sun[1]:
+            pair = r["pair"]
+            pip = num(r.get("pip"), 0.0001)
+            aois = []
+            for z in r.get("zones", []):
+                tf = z.get("tf")
+                fr = None
+                try:
+                    if tf in ("W", "D") and pd is not None:
+                        fr = freshness(pair, tf, z["lo"], z["hi"], fresh_asof)
+                except Exception as e:  # noqa
+                    print(f"  ! freshness {pair}: {e}", file=sys.stderr)
+                # honour upstream freshness fields if the scanner provides them
+                up = {k: z[k] for k in ("freshness", "freshness_score", "last_respected", "last_touch", "weighted_score") if k in z}
+                if up:
+                    fr = fr or {}
+                    if "last_respected" in up or "last_touch" in up:
+                        fr["last_respected"] = str(up.get("last_respected") or up.get("last_touch"))[:10]
+                    fv = num(up.get("freshness", up.get("freshness_score")))
+                    if fv is not None:
+                        fr["freshness"] = fv if fv <= 1 else fv / 100
+                    FEATURES["aoi_freshness_upstream"] = True
+                touches = z.get("n")
+                strength = 0.5 + 0.5 * min(touches or 0, 8) / 8
+                leg = 1.0 if z.get("inleg") else 0.6
+                score = None
+                if fr is not None and fr.get("freshness") is not None:
+                    score = round(100 * fr["freshness"] * TF_WEIGHT.get(tf, 0.8) * strength * leg, 1)
+                if "weighted_score" in up and num(up["weighted_score"]) is not None:
+                    score = num(up["weighted_score"])
+                aois.append({
+                    "tf": tf, "lo": z["lo"], "hi": z["hi"], "touches": touches, "width_pips": z.get("w_pips"),
+                    "in_leg": bool(z.get("inleg")), "position": z.get("pos"), "dist_pips": z.get("dist_pips"),
+                    "last_respected": (fr or {}).get("last_respected"), "age_days": (fr or {}).get("age_days"),
+                    "freshness": (fr or {}).get("freshness"), "recent_touches": (fr or {}).get("recent_touches"),
+                    "score": score})
+            aois.sort(key=lambda a: (-(a["score"] if a["score"] is not None else -1), a.get("dist_pips") or 1e9))
+            W, D, H4 = structure(r.get("W")), structure(r.get("D")), structure(r.get("H4"))
+            bias, basis = "mixed", "weekly, daily and 4H disagree"
+            if W == D and W in ("bullish", "bearish"):
+                bias, basis = W, "weekly + daily in sync" + (" (4H also)" if H4 == W else "")
+            elif D == H4 and D in ("bullish", "bearish"):
+                bias, basis = D, "daily + 4H in sync (weekly against)"
+            now = per_market_now.get(pair, {})
+            df = load_1h(pair)
+            px = float(df["close"].iloc[-1]) if df is not None and len(df) else num(r.get("px"))
+            pairs.append({
+                "pair": pair, "dp": digits(pair), "priority": pair in PRIORITY,
+                "priority_rank": PRIORITY.index(pair) + 1 if pair in PRIORITY else None,
+                "weekly": W, "daily": D, "h4_sunday": H4, "h4_now": structure(now.get("h4")),
+                "bias": bias, "bias_basis": basis,
+                "price": px, "price_asof_utc": fmt_utc(df.index[-1].to_pydatetime() + timedelta(hours=1)) if df is not None and len(df) else None,
+                "sunday_price": num(r.get("px")), "pip": pip,
+                "leg_weekly": r.get("legW"), "leg_daily": r.get("legD"),
+                "plan": plan_by_pair.get(pair), "aois": aois})
+        pairs.sort(key=lambda x: (0 if x["priority"] else 1, x["priority_rank"] or 999, x["pair"]))
+    sun_dir = os.path.basename(os.path.dirname(sun[0])) if sun else None
+    return {
+        "source": sun_dir, "structure_asof_utc": fmt_utc(asof), "structure_asof_uk": fmt_uk(asof),
+        "week_note": ("Structure & AOIs are the Sunday review; prices refreshed from the latest 1h data. "
+                      "Freshness = 0.5^(age/half-life) of the last candle whose BODY touched the zone "
+                      f"(W half-life {int(HALF_LIFE_DAYS['W'])}d, D {int(HALF_LIFE_DAYS['D'])}d); score = freshness x timeframe weight x touch strength x in-leg factor, 0-100."),
+        "freshness_params": {"half_life_days": HALF_LIFE_DAYS, "tf_weight": TF_WEIGHT},
+        "priority_pairs": PRIORITY, "pairs": pairs, "plans": plan_rows}
+
+
+# ----------------------------------------------------------------------------- 4H monitor
+def scan_dirs():
+    out = []
+    for d in sorted(glob.glob(p("results", "scan4h_*"))):
+        if os.path.isfile(os.path.join(d, "summary.json")):
+            out.append(d)
+    return out
+
+
+def per_market_rows(scan_dir):
+    f = os.path.join(scan_dir, "per_market.csv")
+    rows = read_csv(f) if os.path.exists(f) else []
+    out = []
+    for r in rows:
+        tf = (r.get("tf") or "").split("/")
+        item = {"pair": r.get("pair"), "priority": r.get("pair") in PRIORITY, "last_closed_uk": r.get("last_closed_uk"),
+                "w": structure(tf[0]) if len(tf) == 3 else None, "d": structure(tf[1]) if len(tf) == 3 else None,
+                "h4": structure(tf[2]) if len(tf) == 3 else None}
+        for side in ("long", "short"):
+            txt = strip_grade(r.get(side) or "")
+            flagged = bool(re.match(r"^(VERY_CLOSE|VALID|HEADS-UP)\b", txt))
+            item[side] = {"text": "scanner flagged a setup - see setups above" if flagged else txt,
+                          "category": None if flagged else classify(txt), "flagged": flagged}
+        out.append(item)
+    out.sort(key=lambda x: (0 if x["priority"] else 1, PRIORITY.index(x["pair"]) if x["pair"] in PRIORITY else 99, x["pair"]))
+    return out
+
+
+def build_monitor():
+    dirs = scan_dirs()
+    FEATURES["scan_summary_json"] = bool(dirs)
+    if not dirs:
+        note_source("scan4h", None, False, "no results/scan4h_*/summary.json")
+        return {"latest_scan": None, "valid": [], "near_misses": [], "out_of_session": [], "per_market": [], "recent_scans": []}, []
+    note_source("scan4h", dirs[-1], True, f"{len(dirs)} scan folders")
+    scans = []
+    for d in dirs:
+        j = read_json(os.path.join(d, "summary.json"))
+        if not j:
+            continue
+        m = j.get("meta", {})
+        bcs = [parse_utc(r.get("bar_close_utc")) for r in j.get("valid", []) + j.get("very_close", []) if r.get("bar_close_utc")]
+        bc = bcs[0] if bcs else None
+        if bc is None and m.get("last_closed_uk"):
+            # 'Wed 09 Dec 14:00' (UK) -> UTC; year from asof
+            asof = parse_utc(m.get("asof_utc"))
+            try:
+                dt = datetime.strptime(f"{m['last_closed_uk']} {asof.year}", "%a %d %b %H:%M %Y").replace(tzinfo=UK)
+                bc = dt.astimezone(UTC)
+            except Exception:
+                bc = None
+        scans.append({"dir": d, "name": os.path.basename(d), "j": j, "meta": m, "bar_close": bc})
+    scans.sort(key=lambda s: (s["bar_close"] or datetime.min.replace(tzinfo=UTC), s["name"]))
+    latest = scans[-1]
+    for s in scans:
+        s["session"] = session_info(s["bar_close"])
+    # latest in-session scan drives the main panels
+    insess = [s for s in scans if s["session"]["in_session"]]
+    main = insess[-1] if insess else latest
+
+    def items(scan, status_filter=None):
+        out = []
+        for r in scan["j"].get("valid", []) + scan["j"].get("very_close", []):
+            out.append(r)
+        return out
+
+    valid, near = [], []
+    for r in items(main):
+        sd = setup_dict(r)
+        is_valid = r.get("status") == "valid" and not sd["failed"]
+        (valid if is_valid else near).append(sd)
+
+    # near_misses.csv (upstream) for the main bar close
+    csv_nm = load_near_misses_csv()
+    seen = {(x["pair"], x["direction"]) for x in valid + near}
+    main_bc = fmt_utc(main["bar_close"])
+    for x in csv_nm:
+        if x["bar_close_utc"] == main_bc and (x["pair"], x["direction"]) not in seen:
+            (near if x["in_session"] else []).append(x)
+
+    oos = []
+    cutoff = latest["bar_close"] - timedelta(hours=RECENT_OOS_HOURS) if latest["bar_close"] else None
+    for s in scans:
+        if s["session"]["in_session"] or (cutoff and s["bar_close"] and s["bar_close"] < cutoff):
+            continue
+        for r in items(s):
+            sd = setup_dict(r)
+            sd["in_session"] = False
+            sd["session_reason"] = sd["session_reason"] or s["session"]["reason"]
+            oos.append(sd)
+    for x in csv_nm:
+        bc = parse_utc(x["bar_close_utc"])
+        if not x["in_session"] and bc and cutoff and bc >= cutoff:
+            oos.append(x)
+
+    pm = per_market_rows(latest["dir"])
+    recent = []
+    for s in scans[-MAX_RECENT_SCANS:][::-1]:
+        recent.append({"scan": s["name"], "bar_close_utc": fmt_utc(s["bar_close"]), "bar_close_uk": fmt_uk(s["bar_close"]),
+                       "in_session": s["session"]["in_session"], "n_valid": len(s["j"].get("valid", [])),
+                       "n_near": len(s["j"].get("very_close", [])), "run_uk": s["meta"].get("run_uk"),
+                       "markets": s["meta"].get("n_markets")})
+    lm = latest["meta"]
+    mon = {
+        "latest_scan": {"scan": latest["name"], "bar_close_utc": fmt_utc(latest["bar_close"]), "bar_close_uk": fmt_uk(latest["bar_close"]),
+                        "in_session": latest["session"]["in_session"], "run_uk": lm.get("run_uk"),
+                        "n_markets": lm.get("n_markets"), "refresh": lm.get("refresh"), "stale_markets": lm.get("stale_markets")},
+        "shown_scan": {"scan": main["name"], "bar_close_utc": fmt_utc(main["bar_close"]), "bar_close_uk": fmt_uk(main["bar_close"]),
+                       "note": None if main is latest else "Latest scan was outside the tradable session; the panels below show the most recent in-session close."},
+        "session_rule": "Mon-Thu 4H closes at 06:00, 10:00, 14:00, 18:00 UK are tradable; other closes are out-of-session.",
+        "min_rr": MIN_RR, "categories": CATEGORIES,
+        "valid": valid, "near_misses": near, "out_of_session": oos,
+        "per_market": pm, "per_market_scan": latest["name"], "recent_scans": recent}
+    return mon, scans
+
+
+# ----------------------------------------------------------------------------- entries log
+def load_overrides():
+    f = os.path.join(HERE, "overrides.json")
+    j = read_json(f) if os.path.exists(f) else None
+    note_source("overrides", f, bool(j), "manual status/outcome notes (dashboard/overrides.json)")
+    return j or {}
+
+
+def candidates_rows():
+    f = p("forward", "candidates.csv")
+    rows = read_csv(f) if os.path.exists(f) else []
+    note_source("candidates_csv", f, bool(rows), f"{len(rows)} forward-log rows")
+    return rows
+
+
+def build_entries(scans, weekly, overrides):
+    entries = {}
+    cands = candidates_rows()
+    OUTMAP = {"won": "TP", "lost": "SL", "tp": "TP", "sl": "SL"}
+
+    def add(e):
+        k = (e["pair"], e["direction"], e["bar_close_utc"])
+        if k in entries:
+            old = entries[k]
+            # merge: keep forward-log outcome, sum the sightings
+            if old.get("outcome_source") != "forward_log" and e.get("outcome_source") == "forward_log":
+                entries[k] = e          # the forward log is the record; keep it (not a new sighting)
+            elif old.get("outcome_source") != "forward_log":
+                old["seen_count"] = old.get("seen_count", 1) + 1
+            return
+        e.setdefault("seen_count", 1)
+        entries[k] = e
+
+    # 1) forward candidates (real flagged trades with logged outcomes)
+    for r in cands:
+        bc = parse_utc(r.get("bar_close_utc"))
+        d = norm_dir(r.get("direction"))
+        entry, sl, tp = num(r.get("entry")), num(r.get("sl")), num(r.get("tp"))
+        rr = num(r.get("rr"))
+        sess = session_info(bc, r)
+        status = (r.get("status") or "").strip()
+        oc = OUTMAP.get((r.get("outcome") or "").strip().lower())
+        fails = []
+        if not sess["in_session"]:
+            fails.append({"category": "session", "condition": "tradable 4H close (Mon-Thu 06/10/14/18 UK)", "value": sess["reason"], "threshold": "in session"})
+        if rr is not None and rr < MIN_RR:
+            fails.append({"category": "rr", "condition": "minimum risk:reward", "value": rr, "threshold": MIN_RR})
+        if status in ("rejected_by_alignment_filter",) or "REJECTED" in (r.get("system_note") or "") and "alignment" in (r.get("system_note") or ""):
+            fails.append({"category": "weekly_bias", "condition": "two consecutive timeframes aligned", "value": "not aligned", "threshold": "W+D or D+4H"})
+        if status == "heads_up":
+            fails.append({"category": "other", "condition": "logged as a heads-up (below the strict spec)", "value": status, "threshold": "valid"})
+        typ = "out_of_session" if not sess["in_session"] else ("near_miss" if fails else "valid")
+        add({
+            "id": r.get("id"), "type": typ, "pair": r.get("pair"), "dp": digits(r.get("pair")), "direction": d,
+            "timeframe": "4H", "bar_close_utc": fmt_utc(bc), "date_uk": fmt_uk(bc),
+            "entry": entry, "sl": sl, "tp": tp, "rr": rr,
+            "aoi": {"lo": num(r.get("zone_lo")), "hi": num(r.get("zone_hi"))},
+            "status": status or "flagged", "outcome": oc or ("open" if not (r.get("outcome") or "").strip() else (r.get("outcome") or "").strip()),
+            "outcome_r": num(r.get("outcome_R")), "exit_utc": r.get("exit_time_utc") or None, "outcome_source": "forward_log",
+            "failed": fails, "note": strip_grade((r.get("ben_notes") or "").strip()) or None,
+            "reason": strip_grade(r.get("reasons") or "") or None, "chart": r.get("chart") or None, "plan": False})
+
+    # 2) scanner log: every valid / very_close ever flagged (deduped)
+    f = p("forward", "scan4h_log.csv")
+    log = read_csv(f) if os.path.exists(f) else []
+    note_source("scan4h_log", f, bool(log), f"{len(log)} rows")
+    # also pull very_close rows from per-scan summary.json (richer fields) for the failed-condition detail
+    rich = {}
+    for s in scans:
+        for r in s["j"].get("valid", []) + s["j"].get("very_close", []):
+            rich[(r.get("pair"), norm_dir(r.get("direction")), r.get("bar_close_utc"))] = r
+    for r in log:
+        rr_ = rich.get((r.get("pair"), norm_dir(r.get("direction")), r.get("bar_close_utc")), r)
+        merged = dict(r)
+        merged.update({k: v for k, v in rr_.items() if v not in (None, "")} if rr_ is not r else {})
+        if "status" in r:
+            merged["status"] = r["status"]
+        sd = setup_dict(merged)
+        sess_ok = sd["in_session"]
+        is_valid = r.get("status") == "valid" and not sd["failed"]
+        typ = "out_of_session" if not sess_ok else ("valid" if is_valid else "near_miss")
+        bc = parse_utc(r.get("bar_close_utc"))
+        add({
+            "id": sd["id"], "type": typ, "pair": sd["pair"], "dp": sd["dp"], "direction": sd["direction"], "timeframe": sd["timeframe"],
+            "bar_close_utc": sd["bar_close_utc"], "date_uk": sd["bar_close_uk"],
+            "entry": sd["entry"], "sl": sd["sl"], "tp": sd["tp"], "rr": sd["rr"], "aoi": {"lo": sd["aoi"]["lo"], "hi": sd["aoi"]["hi"]},
+            "status": "triggered" if r.get("status") == "valid" else "waiting for trigger (near-miss)",
+            "outcome": None, "outcome_r": None, "exit_utc": None, "outcome_source": None,
+            "failed": sd["failed"], "note": None, "reason": sd["structure_reason"] or sd["trigger_text"],
+            "chart": sd["chart"], "plan": False, "_bc": bc})
+
+    # 3) upstream near_misses.csv
+    for x in load_near_misses_csv():
+        bc = parse_utc(x["bar_close_utc"])
+        typ = "out_of_session" if not x["in_session"] else "near_miss"
+        add({"id": x["id"], "type": typ, "pair": x["pair"], "dp": x["dp"], "direction": x["direction"], "timeframe": "4H",
+             "bar_close_utc": x["bar_close_utc"], "date_uk": x["bar_close_uk"], "entry": x["entry"], "sl": x["sl"], "tp": x["tp"],
+             "rr": x["rr"], "aoi": {"lo": x["aoi"]["lo"], "hi": x["aoi"]["hi"]}, "status": "near-miss (upstream log)",
+             "outcome": None, "outcome_r": None, "exit_utc": None, "outcome_source": None,
+             "failed": x["failed"], "note": None, "reason": None, "chart": x["chart"], "plan": False, "_bc": bc})
+
+    # 4) weekly plan trades (merge into a matching forward-log trade when one exists)
+    plan_start = None
+    for pl in weekly.get("plans", []):
+        basis = pl.get("basis", "")
+        plan_start = parse_utc(PLAN_START_UTC.get(basis, "")) or datetime(2026, 12, 7, 22, 0, tzinfo=UTC)
+        matched = None
+        for e in entries.values():
+            if e["pair"] == pl["pair"] and e["direction"] == pl["direction"] and e.get("outcome_source") == "forward_log" \
+                    and e["bar_close_utc"] and parse_utc(e["bar_close_utc"]) >= plan_start and not e["plan"]:
+                matched = e
+        if matched:
+            matched["plan"] = True
+            matched["note"] = ((matched.get("note") or "") + " Part of the weekly plan.").strip()
+            matched["chart"] = matched["chart"] or pl.get("chart")
+            continue
+        add({"id": f"plan:{pl['pair']}:{pl['direction']}", "type": "plan", "pair": pl["pair"], "dp": pl["dp"], "direction": pl["direction"],
+             "timeframe": "W/D plan", "bar_close_utc": fmt_utc(plan_start), "date_uk": fmt_uk(plan_start),
+             "entry": pl["entry"], "sl": pl["sl"], "tp": pl["tp"], "rr": pl["rr"],
+             "aoi": {"lo": pl["aoi"]["lo"], "hi": pl["aoi"]["hi"]}, "status": "planned",
+             "outcome": None, "outcome_r": None, "exit_utc": None, "outcome_source": None,
+             "failed": [], "note": None, "reason": "Weekly plan trade (entry at the zone edge on a with-trend 4H trigger close).",
+             "chart": pl.get("chart"), "plan": True, "_bc": plan_start})
+
+    # 4b) collapse repeated sightings of the same near-miss zone (same pair/direction/AOI within 48h)
+    ents = sorted(entries.values(), key=lambda e: e["bar_close_utc"] or "")
+    keep, last = [], {}
+    for e in ents:
+        if e["type"] in ("near_miss", "out_of_session") and e.get("outcome_source") != "forward_log" and e["aoi"].get("lo") is not None:
+            k = (e["pair"], e["direction"], e["aoi"]["lo"], e["aoi"]["hi"])
+            prev = last.get(k)
+            bc, pbc = parse_utc(e["bar_close_utc"]), parse_utc(prev["bar_close_utc"]) if prev else None
+            if prev and bc - pbc <= timedelta(hours=48):
+                prev["seen_count"] = prev.get("seen_count", 1) + e.get("seen_count", 1)
+                prev["last_seen_utc"] = e["bar_close_utc"]
+                continue
+            last[k] = e
+        keep.append(e)
+    ents = keep
+    # 5) simulated outcomes where none were logged; then manual overrides
+    for e in ents:
+        if e.get("outcome_source") == "forward_log":
+            continue
+        bc = e.pop("_bc", None) or parse_utc(e["bar_close_utc"])
+        s = simulate(e["pair"], e["direction"], e["entry"], e["sl"], e["tp"], bc)
+        if s:
+            e["outcome"], e["outcome_r"], e["exit_utc"] = s["outcome"], s["r"], s["exit_utc"]
+            e["outcome_source"] = "simulated"
+        else:
+            e["outcome"], e["outcome_source"] = "unknown", None
+    for e in ents:
+        e.pop("_bc", None)
+        ov = overrides.get(e["id"])
+        if ov:
+            for k in ("status", "outcome", "outcome_r", "note", "type"):
+                if k in ov:
+                    e[k] = ov[k]
+            e["outcome_source"] = "manual"
+    ents.sort(key=lambda e: (e["bar_close_utc"] or "", e["pair"]), reverse=True)
+    # summary stats
+    def stats(rows):
+        done = [r for r in rows if r["outcome"] in ("TP", "SL")]
+        tp = sum(1 for r in done if r["outcome"] == "TP")
+        rs = [r["outcome_r"] if r["outcome_r"] is not None else (1.0 if r["outcome"] == "TP" else -1.0) for r in done]
+        return {"count": len(rows), "closed": len(done), "wins": tp, "win_rate": round(tp / len(done), 3) if done else None,
+                "avg_r": round(sum(rs) / len(rs), 2) if rs else None, "total_r": round(sum(rs), 2) if rs else 0}
+    summary = {"all": stats(ents), "logged_only": stats([e for e in ents if e["outcome_source"] in ("forward_log", "manual")]),
+               "by_type": {t: stats([e for e in ents if e["type"] == t]) for t in ("valid", "near_miss", "out_of_session", "plan")}}
+    return {"entries": ents, "summary": summary,
+            "outcome_note": ("Outcome source: 'forward_log' = recorded in forward/candidates.csv; 'manual' = dashboard/overrides.json; "
+                             "'simulated' = 1h bid-price walk from the signal (entry level touched, then first of SL/TP, SL first if both in one bar, no spread) - "
+                             "indicative only, not a record of what was traded.")}
+
+
+# ----------------------------------------------------------------------------- Alex G called trades (optional)
+def load_called_trades():
+    f = p("forward", "alexg_called_trades.csv")
+    FEATURES["alexg_called_trades_csv"] = os.path.exists(f)
+    if not os.path.exists(f):
+        note_source("alexg_called_trades", f, False, "not produced yet")
+        return {"available": False, "columns": [], "rows": [], "caught": None}
+    rows = read_csv(f)
+    note_source("alexg_called_trades", f, True, f"{len(rows)} rows")
+    cols = list(rows[0].keys()) if rows else []
+    caught = None
+    for c in ("caught", "scanner_flagged", "matched", "flagged", "bot_flagged", "would_catch", "caught_by_scanner"):
+        if c in cols:
+            vals = [truthy(r[c]) for r in rows if r.get(c) not in (None, "")]
+            if vals:
+                caught = {"column": c, "caught": sum(vals), "total": len(vals), "rate": round(sum(vals) / len(vals), 3)}
+            break
+    return {"available": True, "columns": cols, "rows": rows[:300], "caught": caught}
+
+
+# ----------------------------------------------------------------------------- main
+def write_json(name, obj):
+    os.makedirs(OUT, exist_ok=True)
+    path = os.path.join(OUT, name)
+    txt = json.dumps(obj, indent=1, ensure_ascii=False, sort_keys=False) + "\n"
+    if os.path.exists(path) and open(path, encoding="utf-8").read() == txt:
+        return False
+    tmp = path + ".tmp"
+    with open(tmp, "w", encoding="utf-8") as f:
+        f.write(txt)
+    os.replace(tmp, path)
+    return True
+
+
+def finalize_charts(monitor, entries):
+    """Copy only the charts that are actually referenced by the final JSON; rewrite paths to ./charts/..."""
+    def fix(rows):
+        for r in rows:
+            c = r.get("chart")
+            if c and not c.startswith("charts/"):
+                r["chart"] = copy_chart(c)
+    fix(monitor["valid"]); fix(monitor["near_misses"]); fix(monitor["out_of_session"]); fix(entries["entries"])
+
+
+def main():
+    print("building dashboard data from", ROOT)
+    monitor, scans = build_monitor()
+    pm_now = {x["pair"]: x for x in monitor.get("per_market", [])}
+    weekly = build_weekly(pm_now)
+    overrides = load_overrides()
+    entries = build_entries(scans, weekly, overrides)
+    entries["alexg_called_trades"] = load_called_trades()
+    finalize_charts(monitor, entries)
+    # monitor needs weekly plan rows' charts copied already; prune stale charts
+    os.makedirs(OUT_CHARTS, exist_ok=True)
+    for fn in os.listdir(OUT_CHARTS):
+        if fn not in _charts_used and fn.lower().endswith(".png"):
+            os.remove(os.path.join(OUT_CHARTS, fn))
+    FEATURES.setdefault("aoi_freshness_upstream", False)
+    ls = monitor.get("latest_scan") or {}
+    data_end = None
+    df = load_1h("EURUSD")
+    if df is not None and len(df):
+        data_end = df.index[-1].to_pydatetime() + timedelta(hours=1)
+    meta = {
+        "schema_version": 1,
+        "generated_utc": datetime.now(UTC).strftime("%Y-%m-%d %H:%M:%S"),
+        "generated_uk": datetime.now(UK).strftime("%a %d %b %Y %H:%M"),
+        "last_4h_close_utc": ls.get("bar_close_utc"), "last_4h_close_uk": ls.get("bar_close_uk"),
+        "last_scan": ls.get("scan"), "shown_scan": (monitor.get("shown_scan") or {}).get("scan"),
+        "price_data_through_utc": fmt_utc(data_end),
+        "weekly_structure_asof_uk": weekly.get("structure_asof_uk"),
+        "sources": SOURCES, "upstream_features": FEATURES,
+        "counts": {"pairs": len(weekly["pairs"]), "valid": len(monitor["valid"]), "near_misses": len(monitor["near_misses"]),
+                   "out_of_session_recent": len(monitor["out_of_session"]), "entries": len(entries["entries"]),
+                   "charts": len(_charts_used)},
+        "disclaimer": "Alert/research only - not financial advice",
+    }
+    changed = [write_json("weekly.json", weekly), write_json("monitor.json", monitor), write_json("entries.json", entries)]
+    # meta carries the timestamp; keep it stable when nothing else changed
+    old = read_json(os.path.join(OUT, "meta.json")) if os.path.exists(os.path.join(OUT, "meta.json")) else None
+    if old and not any(changed):
+        for k in ("generated_utc", "generated_uk"):
+            meta[k] = old.get(k, meta[k])
+    write_json("meta.json", meta)
+    print(json.dumps(meta["counts"]), "| features:", FEATURES)
+    for k, v in SOURCES.items():
+        print(f"  {'ok ' if v['found'] else 'MISSING'} {k}: {v['detail']}")
+
+
+if __name__ == "__main__":
+    main()

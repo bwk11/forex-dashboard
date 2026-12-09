@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="data:,">
+<title>FX Dashboard – Alex G method</title>
+<style>
+:root{--bg:#0b0f17;--card:#121826;--card2:#171f31;--bd:#222d44;--tx:#e6edf7;--mu:#8a97ad;--gr:#2fd38a;--rd:#ff5d6c;--am:#f5b84b;--bl:#5aa2ff;--pu:#a98bff;--or:#ff9a52;--r:14px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--tx);font:14px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;padding-bottom:env(safe-area-inset-bottom)}
+a{color:var(--bl)}
+header.top{position:sticky;top:0;z-index:20;background:rgba(11,15,23,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--bd)}
+.wrap{max-width:1200px;margin:0 auto;padding:0 14px}
+.top .wrap{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center;padding-top:10px;padding-bottom:10px}
+.brand{font-weight:700;font-size:16px;letter-spacing:.2px}
+.brand small{color:var(--mu);font-weight:500;margin-left:6px}
+nav{display:flex;gap:4px;margin-left:auto}
+nav a{color:var(--mu);text-decoration:none;padding:6px 10px;border-radius:8px;font-weight:600}
+nav a:hover{background:var(--card);color:var(--tx)}
+.metaline{width:100%;color:var(--mu);font-size:12px;display:flex;flex-wrap:wrap;gap:4px 14px}
+.metaline b{color:var(--tx);font-weight:600}
+main{padding:14px 0 40px}
+section{margin:22px 0 34px;scroll-margin-top:96px}
+h2{font-size:19px;margin:0 0 4px}
+h3{font-size:14px;margin:18px 0 8px;color:var(--mu);text-transform:uppercase;letter-spacing:.7px}
+.sub{color:var(--mu);margin:0 0 12px;font-size:13px}
+.card{min-width:0;overflow-wrap:anywhere;background:var(--card);border:1px solid var(--bd);border-radius:var(--r);padding:12px 14px}
+.grid{display:grid;gap:12px}
+.g-weekly{grid-template-columns:1fr}
+.g-set{grid-template-columns:1fr}
+@media(max-width:600px){.top .wrap{padding-top:6px;padding-bottom:6px;gap:2px 10px}.brand small,.metaline span:nth-child(3){display:none}.metaline{font-size:11px}nav a{padding:4px 8px}}
+@media(min-width:760px){.g-weekly{grid-template-columns:1fr 1fr}.g-set{grid-template-columns:1fr 1fr}}
+@media(min-width:1100px){.g-weekly{grid-template-columns:1fr 1fr 1fr}}
+.chip{display:inline-block;padding:2px 9px;border-radius:999px;font-size:11.5px;font-weight:600;border:1px solid var(--bd);background:var(--card2);color:var(--mu);white-space:nowrap}
+.bullish,.c-bull{color:var(--gr);border-color:rgba(47,211,138,.4);background:rgba(47,211,138,.08)}
+.bearish,.c-bear{color:var(--rd);border-color:rgba(255,93,108,.4);background:rgba(255,93,108,.08)}
+.range,.mixed{color:var(--am);border-color:rgba(245,184,75,.4);background:rgba(245,184,75,.08)}
+.cat-weekly_bias{color:var(--pu);border-color:rgba(169,139,255,.45);background:rgba(169,139,255,.1)}
+.cat-daily_aoi{color:var(--bl);border-color:rgba(90,162,255,.45);background:rgba(90,162,255,.1)}
+.cat-body_close{color:var(--am);border-color:rgba(245,184,75,.45);background:rgba(245,184,75,.1)}
+.cat-rr{color:var(--rd);border-color:rgba(255,93,108,.45);background:rgba(255,93,108,.1)}
+.cat-session{color:var(--or);border-color:rgba(255,154,82,.45);background:rgba(255,154,82,.1)}
+.cat-other{color:var(--mu)}
+.o-TP{color:var(--gr);border-color:rgba(47,211,138,.4);background:rgba(47,211,138,.08)}
+.o-SL{color:var(--rd);border-color:rgba(255,93,108,.4);background:rgba(255,93,108,.08)}
+.o-open{color:var(--bl);border-color:rgba(90,162,255,.4);background:rgba(90,162,255,.08)}
+.t-valid{color:var(--gr)}.t-near_miss{color:var(--am)}.t-out_of_session{color:var(--or)}.t-plan{color:var(--pu)}
+.pair{font-weight:800;font-size:16px;letter-spacing:.3px}
+.star{color:var(--am);margin-left:4px}
+.row{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.sp{flex:1}
+.mu{color:var(--mu)}.sm{font-size:12px}
+.mono{font-variant-numeric:tabular-nums;font-feature-settings:"tnum"}
+.toolbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 12px}
+button,select,input[type=search]{background:var(--card);color:var(--tx);border:1px solid var(--bd);border-radius:10px;padding:7px 11px;font:inherit}
+button{cursor:pointer;font-weight:600}
+button.on{background:var(--bl);color:#06101f;border-color:var(--bl)}
+button:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid var(--bl);outline-offset:2px}
+.lv{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:10px 0}
+.lv div{background:var(--card2);border:1px solid var(--bd);border-radius:10px;padding:6px 8px;text-align:center}
+.lv span{display:block;color:var(--mu);font-size:10.5px;text-transform:uppercase;letter-spacing:.6px}
+.lv b{font-size:14px}
+.lv .e b{color:var(--bl)}.lv .s b{color:var(--rd)}.lv .t b{color:var(--gr)}
+.setup.valid{border-color:rgba(47,211,138,.55);box-shadow:0 0 0 1px rgba(47,211,138,.15) inset}
+.setup.near{border-left:3px solid var(--am)}
+.setup.oos{border-left:3px solid var(--or)}
+.thumb{display:block;width:100%;max-height:230px;object-fit:cover;object-position:top;border-radius:10px;border:1px solid var(--bd);margin-top:8px;cursor:zoom-in;background:#0a0e16}
+details>summary{cursor:pointer;color:var(--bl);font-weight:600;font-size:12.5px;list-style:none;margin-top:8px}
+details>summary::-webkit-details-marker{display:none}
+details>summary::before{content:"▸ ";}
+details[open]>summary::before{content:"▾ ";}
+.fail{border:1px dashed var(--bd);border-radius:10px;padding:6px 9px;margin-top:6px;font-size:12.5px;background:var(--card2)}
+.fail b{font-weight:700}
+.empty{color:var(--mu);padding:14px;border:1px dashed var(--bd);border-radius:var(--r);text-align:center}
+.banner{background:rgba(255,93,108,.1);border:1px solid rgba(255,93,108,.4);color:#ffb3bb;padding:10px 12px;border-radius:12px;margin:10px 0}
+.note{background:rgba(245,184,75,.08);border:1px solid rgba(245,184,75,.35);color:#f3d28f;padding:8px 12px;border-radius:12px;margin:8px 0;font-size:12.5px}
+/* AOI rows */
+.aoi{display:grid;grid-template-columns:30px minmax(120px,1.6fr) 34px 78px 1fr 40px;gap:6px;align-items:center;padding:5px 0;border-top:1px solid var(--bd);font-size:12.5px}
+.aoi.h{color:var(--mu);font-size:10.5px;text-transform:uppercase;letter-spacing:.5px;border-top:0}
+.aoi>*{min-width:0}.aoi .chip{white-space:normal}
+@media(max-width:600px){.aoi{grid-template-columns:26px minmax(0,1fr) 26px 64px 28px}.aoi .fb{display:none}.lv b{font-size:13px}}
+.aoi.in{background:rgba(90,162,255,.08);border-radius:8px}
+.bar{height:7px;border-radius:5px;background:var(--card2);overflow:hidden;min-width:40px}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,#3b6fd6,var(--gr))}
+.tfb{font-weight:800;font-size:11px;padding:1px 6px;border-radius:6px;background:var(--card2);text-align:center}
+.tfb.W{color:var(--pu)}.tfb.D{color:var(--bl)}
+.plan{border:1px solid rgba(169,139,255,.4);background:rgba(169,139,255,.07);border-radius:10px;padding:8px 10px;margin-top:8px;font-size:12.5px}
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:8px;margin:0 0 12px}
+.stat{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:8px 10px}
+.stat span{display:block;color:var(--mu);font-size:11px;text-transform:uppercase;letter-spacing:.5px}
+.stat b{font-size:19px}
+/* log table / cards */
+table{width:100%;border-collapse:collapse}
+th,td{padding:7px 8px;text-align:left;border-bottom:1px solid var(--bd);font-size:12.5px;vertical-align:top}
+th{color:var(--mu);font-size:11px;text-transform:uppercase;letter-spacing:.5px;white-space:nowrap;position:sticky;top:0;background:var(--bg);cursor:pointer;user-select:none}
+th.sorted::after{content:" ↓"}th.sorted.asc::after{content:" ↑"}
+tr.data{cursor:pointer}tr.data:hover td{background:var(--card)}
+.tbl{display:none;overflow-x:auto;border:1px solid var(--bd);border-radius:var(--r)}
+.cards{display:grid;gap:10px}
+@media(min-width:860px){.tbl{display:block}.cards{display:none}}
+.pm td,.pm th{white-space:normal}
+.pmwrap{overflow-x:auto;border:1px solid var(--bd);border-radius:var(--r)}
+footer{border-top:1px solid var(--bd);padding:18px 14px 26px;text-align:center;color:var(--mu);font-size:12.5px}
+#lb{position:fixed;inset:0;background:rgba(0,0,0,.88);display:none;align-items:center;justify-content:center;z-index:50;padding:10px}
+#lb.on{display:flex}#lb img{max-width:100%;max-height:100%;border-radius:8px}
+.hidden{display:none!important}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <div class="brand">FX Dashboard<small>Alex G method</small></div>
+    <nav aria-label="Sections"><a href="#weekly">Weekly</a><a href="#monitor">4H monitor</a><a href="#log">Entries log</a></nav>
+    <div class="metaline" id="metaline">Loading…</div>
+  </div>
+</header>
+<main class="wrap">
+  <div id="errors"></div>
+
+  <section id="weekly">
+    <h2>Sunday weekly analysis</h2>
+    <p class="sub" id="weekly-sub">Weekly &amp; daily structure, the week's bias and key AOIs ranked by freshness-weighted score.</p>
+    <div class="toolbar">
+      <button id="wk-pri" class="on">Watch-list pairs</button><button id="wk-all">All markets</button>
+      <input type="search" id="wk-q" placeholder="Filter pair…" aria-label="Filter pair" size="10">
+      <select id="wk-bias" aria-label="Filter by bias"><option value="">Any bias</option><option value="bullish">Bullish</option><option value="bearish">Bearish</option><option value="mixed">Mixed</option></select>
+    </div>
+    <div id="weekly-note" class="note hidden"></div>
+    <div id="weekly-body" class="grid g-weekly"></div>
+  </section>
+
+  <section id="monitor">
+    <h2>Live 4H monitor</h2>
+    <p class="sub">Refreshes at each 4H close (06:00, 10:00, 14:00, 18:00 UK, Mon–Thu are the tradable closes). Re-run the builder after every scan.</p>
+    <div id="mon-head" class="card"></div>
+    <h3>Valid setups</h3>
+    <div id="mon-valid" class="grid g-set"></div>
+    <h3>Near-misses — which filter failed</h3>
+    <div id="mon-legend" class="row" style="margin-bottom:8px"></div>
+    <div id="mon-near" class="grid g-set"></div>
+    <h3>Out-of-session triggers <span class="chip cat-session" style="text-transform:none;letter-spacing:0">kept separate</span></h3>
+    <p class="sub" id="mon-oos-sub"></p>
+    <div id="mon-oos" class="grid g-set"></div>
+    <h3>All markets — why nothing triggered</h3>
+    <details class="card"><summary id="pm-sum">Show per-market reasons</summary>
+      <div class="toolbar" style="margin-top:10px"><select id="pm-cat" aria-label="Filter reason category"></select></div>
+      <div class="pmwrap"><table class="pm" id="pm-tbl"></table></div>
+    </details>
+    <h3>Recent scans</h3>
+    <div id="mon-recent" class="row"></div>
+  </section>
+
+  <section id="log">
+    <h2>Entries log</h2>
+    <p class="sub">Every signal logged: valid, near-miss, out-of-session and the weekly plan trades.</p>
+    <div class="toolbar">
+      <select id="f-pair" aria-label="Pair"><option value="">All pairs</option></select>
+      <select id="f-type" aria-label="Type"><option value="">All types</option><option value="valid">Valid</option><option value="near_miss">Near-miss</option><option value="out_of_session">Out-of-session</option><option value="plan">Plan</option></select>
+      <select id="f-out" aria-label="Outcome"><option value="">All outcomes</option><option value="TP">TP</option><option value="SL">SL</option><option value="open">Open</option><option value="not triggered">Not triggered</option><option value="expired">Expired</option></select>
+      <select id="f-dir" aria-label="Direction"><option value="">Buy &amp; sell</option><option value="LONG">Buy</option><option value="SHORT">Sell</option></select>
+      <label class="mu sm"><input type="checkbox" id="f-sim" checked> include simulated outcomes</label>
+      <select id="f-sort" aria-label="Sort" class="mobile-only"></select>
+    </div>
+    <div class="stats" id="log-stats"></div>
+    <div id="log-note" class="note"></div>
+    <div class="tbl"><table id="log-tbl"></table></div>
+    <div class="cards" id="log-cards"></div>
+    <div id="log-empty" class="empty hidden">No entries match these filters.</div>
+    <h3>Alex G called trades (backtest)</h3>
+    <div id="called"></div>
+  </section>
+</main>
+<footer>Alert/research only — not financial advice</footer>
+<div id="lb" role="dialog" aria-label="Chart"><img alt="chart"></div>
+
+<script>
+(function(){
+"use strict";
+var $=function(s,r){return (r||document).querySelector(s)};
+var esc=function(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})};
+var fx=function(v,dp){return (v==null||isNaN(v))?"–":Number(v).toFixed(dp==null?5:dp)};
+var D={meta:null,weekly:null,monitor:null,entries:null};
+var CATS={weekly_bias:"Weekly bias",daily_aoi:"Daily AOI",body_close:"4H body close",rr:"1:2 R:R",session:"Session window",other:"Other"};
+var dirTxt=function(d){return d==="LONG"?"Buy":d==="SHORT"?"Sell":(d||"–")};
+var dirCls=function(d){return d==="LONG"?"c-bull":d==="SHORT"?"c-bear":""};
+var chip=function(t,c){return '<span class="chip '+(c||"")+'">'+esc(t)+'</span>'};
+var stChip=function(s,lab){return s?chip((lab?lab+" ":"")+s,s):""};
+
+function load(name){
+  return fetch("./data/"+name+"?v="+Date.now(),{cache:"no-store"}).then(function(r){
+    if(!r.ok) throw new Error(name+" → HTTP "+r.status); return r.json();
+  });
+}
+function showErr(msg){var e=$("#errors");e.insertAdjacentHTML("beforeend",'<div class="banner">'+msg+'</div>')}
+
+/* ---------- meta ---------- */
+function renderMeta(){
+  var m=D.meta; var el=$("#metaline");
+  if(!m){el.textContent="No meta.json – run the builder.";return}
+  var feats=m.upstream_features||{};
+  el.innerHTML='<span>Updated <b>'+esc(m.generated_uk||m.generated_utc)+' UK</b></span>'+
+   '<span>Last 4H close <b>'+esc(m.last_4h_close_uk||"–")+' UK</b></span>'+
+   '<span>Price data to <b>'+esc(m.price_data_through_utc||"–")+' UTC</b></span>';
+}
+
+/* ---------- weekly ---------- */
+var wkState={pri:true,q:"",bias:""};
+function aoiRow(a,dp,px){
+  var inside=px!=null&&px>=a.lo&&px<=a.hi;
+  var fr=a.freshness!=null?Math.round(a.freshness*100):null;
+  return '<div class="aoi'+(inside?" in":"")+'">'+
+   '<span class="tfb '+esc(a.tf)+'">'+esc(a.tf)+'</span>'+
+   '<span class="mono">'+fx(a.lo,dp)+' – '+fx(a.hi,dp)+(inside?' <span class="chip o-open">in zone</span>':'')+'</span>'+
+   '<span class="mono mu" title="body touches">'+(a.touches!=null?a.touches+'×':'–')+'</span>'+
+   '<span class="mono sm" title="last candle whose body touched the zone; age in days">'+(a.last_respected?esc(a.last_respected)+'<br><span class="mu">'+(a.age_days!=null?Math.round(a.age_days)+'d ago':'')+'</span>':'<span class="mu">n/a</span>')+'</span>'+
+   '<span class="bar fb" title="freshness"><i style="width:'+(fr!=null?fr:0)+'%"></i></span>'+
+   '<b class="mono" title="freshness-weighted score (0–100)">'+(a.score!=null?Math.round(a.score):'–')+'</b></div>';
+}
+function renderWeekly(){
+  var w=D.weekly,body=$("#weekly-body");
+  if(!w||!w.pairs||!w.pairs.length){body.innerHTML='<div class="empty">No weekly analysis data yet (weekly.json is empty). Run the Sunday review, then the builder.</div>';return}
+  $("#weekly-sub").innerHTML='Structure as of <b>'+esc(w.structure_asof_uk||"–")+'</b> (source: '+esc(w.source||"–")+'). AOIs sorted by freshness-weighted score.';
+  var n=$("#weekly-note");n.textContent=w.week_note||"";n.classList.toggle("hidden",!w.week_note);
+  var q=wkState.q.trim().toUpperCase();
+  var list=w.pairs.filter(function(p){
+    if(wkState.pri&&!p.priority)return false; if(q&&p.pair.indexOf(q)<0)return false;
+    if(wkState.bias&&p.bias!==wkState.bias)return false; return true;});
+  if(!list.length){body.innerHTML='<div class="empty">No pairs match.</div>';return}
+  body.innerHTML=list.map(function(p){
+    var aois=p.aois||[],top=aois.slice(0,4),rest=aois.slice(4);
+    var h='<div class="card"><div class="row"><span class="pair">'+esc(p.pair)+'</span>'+(p.priority?'<span class="star" title="watch-list">★</span>':'')+'<span class="sp"></span>'+
+      chip(p.bias==="mixed"?"Mixed bias":(p.bias==="bullish"?"Bullish bias":"Bearish bias"),p.bias)+'</div>'+
+      '<div class="row" style="margin-top:6px">'+stChip(p.weekly,"W")+stChip(p.daily,"D")+stChip(p.h4_now||p.h4_sunday,"4H")+'<span class="sm mu">'+esc(p.bias_basis||"")+'</span></div>'+
+      '<div class="sm mu" style="margin-top:6px">Price <b class="mono" style="color:var(--tx)">'+fx(p.price,p.dp)+'</b>'+(p.leg_weekly?' · weekly leg '+fx(p.leg_weekly[0],p.dp)+'→'+fx(p.leg_weekly[1],p.dp):'')+'</div>';
+    if(p.plan){var pl=p.plan;h+='<div class="plan"><b>Week plan: '+dirTxt(pl.direction)+'</b> · entry '+fx(pl.entry,p.dp)+' · SL '+fx(pl.sl,p.dp)+' · TP '+fx(pl.tp,p.dp)+' · R:R '+fx(pl.rr,2)+'</div>'}
+    h+='<h3 style="margin:12px 0 4px">Key AOIs</h3>';
+    if(!aois.length)h+='<div class="sm mu">No AOIs recorded.</div>';
+    else{
+      h+='<div class="aoi h"><span>TF</span><span>Zone (body)</span><span title="body touches">Tch</span><span>Last respected</span><span class="fb">Fresh</span><span>Score</span></div>'+top.map(function(a){return aoiRow(a,p.dp,p.price)}).join("");
+      if(rest.length)h+='<details><summary>'+rest.length+' more AOIs</summary>'+rest.map(function(a){return aoiRow(a,p.dp,p.price)}).join("")+'</details>';
+    }
+    return h+'</div>';
+  }).join("");
+}
+
+/* ---------- monitor ---------- */
+function failsHtml(f){
+  if(!f||!f.length)return "";
+  return '<div class="row" style="margin-top:8px">'+f.map(function(x){return chip(CATS[x.category]||x.category,"cat-"+x.category)}).join("")+'</div>'+
+   '<details><summary>Why — value vs threshold</summary>'+f.map(function(x){
+     return '<div class="fail"><b>'+esc(CATS[x.category]||x.category)+'</b>: '+esc(x.condition||"")+'<br><span class="mu">value</span> '+esc(x.value==null?"–":x.value)+' <span class="mu">vs threshold</span> '+esc(x.threshold==null?"–":x.threshold)+(x.detail?'<br><span class="mu sm">'+esc(x.detail)+'</span>':'')+'</div>'}).join("")+'</details>';
+}
+function setupCard(s,kind){
+  var dp=s.dp,a=s.aoi||{};
+  var h='<div class="card setup '+kind+'"><div class="row"><span class="pair">'+esc(s.pair)+'</span>'+chip(dirTxt(s.direction),dirCls(s.direction))+chip(s.timeframe||"4H")+
+    (s.setup?chip(s.setup):"")+'<span class="sp"></span><span class="sm mu">'+esc(s.bar_close_uk||"")+' UK</span></div>';
+  h+='<div class="sm mu" style="margin-top:6px">AOI <b class="mono" style="color:var(--tx)">'+fx(a.lo,dp)+' – '+fx(a.hi,dp)+'</b>'+(a.tf?' ('+esc(a.tf)+')':'')+(a.touches?' · '+a.touches+' touches':'')+'</div>';
+  h+='<div class="lv"><div class="e"><span>Entry</span><b class="mono">'+fx(s.entry,dp)+'</b></div><div class="s"><span>SL</span><b class="mono">'+fx(s.sl,dp)+'</b></div><div class="t"><span>TP</span><b class="mono">'+fx(s.tp,dp)+'</b></div><div><span>R:R</span><b>'+(s.rr!=null?'1:'+fx(s.rr,2):'–')+'</b></div></div>';
+  h+='<div class="row">'+stChip(s.W,"W")+stChip(s.D,"D")+stChip(s.H4,"4H")+(s.tier_score!=null?chip("score "+s.tier_score):"")+(s.in_session===false?chip("out of session","cat-session"):"")+'</div>';
+  if(s.structure_reason)h+='<div class="sm" style="margin-top:8px">'+esc(s.structure_reason)+'</div>';
+  if(s.trigger_text)h+='<div class="sm mu" style="margin-top:4px">'+esc(s.trigger_text)+'</div>';
+  h+=failsHtml(s.failed);
+  if(s.chart)h+='<img class="thumb" loading="lazy" src="./data/'+esc(s.chart)+'" alt="'+esc(s.pair)+' chart" data-zoom="1">';
+  return h+'</div>';
+}
+function renderMonitor(){
+  var m=D.monitor;
+  if(!m||!m.latest_scan){$("#mon-head").innerHTML='<span class="mu">No 4H scan data yet (monitor.json empty).</span>';return}
+  var L=m.latest_scan,S=m.shown_scan||{};
+  $("#mon-head").innerHTML='<div class="row"><b style="font-size:16px">Latest 4H close: '+esc(L.bar_close_uk)+' UK</b>'+chip(L.in_session?"in session":"out of session",L.in_session?"bullish":"cat-session")+'<span class="sp"></span><span class="sm mu">scan run '+esc(L.run_uk||"")+' · '+esc(L.n_markets||"?")+' markets · '+esc(L.refresh||"")+'</span></div>'+
+    '<div class="row" style="margin-top:6px"><span class="chip bullish">'+m.valid.length+' valid</span><span class="chip cat-body_close">'+m.near_misses.length+' near-miss</span><span class="chip cat-session">'+m.out_of_session.length+' out-of-session (48h)</span>'+
+    '<span class="sm mu">Minimum R:R 1:'+esc(m.min_rr)+' · '+esc(m.session_rule||"")+'</span></div>'+(S.note?'<div class="note">'+esc(S.note)+' ('+esc(S.bar_close_uk)+' UK)</div>':'');
+  $("#mon-valid").innerHTML=m.valid.length?m.valid.map(function(s){return setupCard(s,"valid")}).join(""):'<div class="empty" style="grid-column:1/-1">No valid setup at the '+esc((S.bar_close_uk||L.bar_close_uk))+' close.</div>';
+  $("#mon-legend").innerHTML=Object.keys(CATS).map(function(k){return chip(CATS[k],"cat-"+k)}).join("");
+  $("#mon-near").innerHTML=m.near_misses.length?m.near_misses.map(function(s){return setupCard(s,"near")}).join(""):'<div class="empty" style="grid-column:1/-1">No near-misses at this close.</div>';
+  $("#mon-oos-sub").textContent="Triggers on closes outside the tradable window (22:00/02:00 closes, Fri–Sun), last 48h. Shown for information only — never counted as setups.";
+  $("#mon-oos").innerHTML=m.out_of_session.length?m.out_of_session.map(function(s){return setupCard(s,"oos")}).join(""):'<div class="empty" style="grid-column:1/-1">No out-of-session triggers in the last 48h.</div>';
+  // per market
+  var sel=$("#pm-cat");sel.innerHTML='<option value="">All reasons</option>'+Object.keys(CATS).map(function(k){return '<option value="'+k+'">'+CATS[k]+'</option>'}).join("");
+  sel.onchange=renderPM;renderPM();
+  $("#mon-recent").innerHTML=(m.recent_scans||[]).map(function(r){return '<span class="chip '+(r.in_session?"":"cat-session")+'" title="'+esc(r.scan)+'">'+esc(r.bar_close_uk)+' · '+r.n_valid+'v / '+r.n_near+'n'+(r.in_session?"":" · OOS")+'</span>'}).join("")||'<span class="mu">–</span>';
+}
+function reasonCell(x){
+  if(!x)return"";var c=x.flagged?"bullish":("cat-"+(x.category||"other"));
+  return (x.category?chip(CATS[x.category],c)+'<br>':(x.flagged?chip("flagged","bullish")+'<br>':''))+'<span class="mu sm">'+esc(x.text)+'</span>';
+}
+function renderPM(){
+  var m=D.monitor,rows=(m&&m.per_market)||[],c=$("#pm-cat").value;
+  $("#pm-sum").textContent='Show per-market reasons ('+rows.length+' markets, scan '+(m&&m.per_market_scan||"–")+')';
+  var f=rows.filter(function(r){return !c||(r.long&&r.long.category===c)||(r.short&&r.short.category===c)});
+  $("#pm-tbl").innerHTML='<thead><tr><th>Pair</th><th>W</th><th>D</th><th>4H</th><th>Buy: why not</th><th>Sell: why not</th></tr></thead><tbody>'+f.map(function(r){
+    return '<tr><td><b>'+esc(r.pair)+'</b>'+(r.priority?'<span class="star">★</span>':'')+'</td><td>'+stChip(r.w)+'</td><td>'+stChip(r.d)+'</td><td>'+stChip(r.h4)+'</td><td>'+reasonCell(r.long)+'</td><td>'+reasonCell(r.short)+'</td></tr>'}).join("")+'</tbody>';
+}
+
+/* ---------- entries log ---------- */
+var TYPES={valid:"Valid",near_miss:"Near-miss",out_of_session:"Out of session",plan:"Plan"};
+var sortKey="bar_close_utc",sortAsc=false;
+var COLS=[["bar_close_utc","Date (UK)"],["pair","Pair"],["direction","Dir"],["type","Type"],["entry","Entry"],["sl","SL"],["tp","TP"],["rr","R:R"],["status","Status"],["outcome","Outcome"],["r","R"]];
+function rOf(e){if(e.outcome==="TP")return e.outcome_r!=null?e.outcome_r:(e.rr!=null?e.rr:1);if(e.outcome==="SL")return e.outcome_r!=null?e.outcome_r:-1;return null}
+function filtered(){
+  var E=(D.entries&&D.entries.entries)||[];
+  var p=$("#f-pair").value,t=$("#f-type").value,o=$("#f-out").value,d=$("#f-dir").value,sim=$("#f-sim").checked;
+  return E.filter(function(e){return (!p||e.pair===p)&&(!t||e.type===t)&&(!o||e.outcome===o)&&(!d||e.direction===d)&&(sim||e.outcome_source!=="simulated")});
+}
+function sortRows(rows){
+  var k=sortKey,dir=sortAsc?1:-1;
+  return rows.slice().sort(function(a,b){
+    var x=k==="r"?rOf(a):a[k],y=k==="r"?rOf(b):b[k];
+    if(x==null&&y==null)return 0;if(x==null)return 1;if(y==null)return -1;
+    return (x<y?-1:x>y?1:0)*dir;});
+}
+function dateUK(e){return e.date_uk||e.bar_close_utc||"–"}
+function outChip(e){var o=e.outcome||"unknown";var c=o==="TP"||o==="SL"||o==="open"?"o-"+o:"";return chip(o==="not triggered"?"not triggered":o,c)+(e.outcome_source==="simulated"?' <span class="chip" title="Simulated from 1h prices, not a recorded trade">sim</span>':'')}
+function detailHtml(e){
+  var h='';
+  if(e.aoi&&e.aoi.lo!=null)h+='<div class="sm mu">AOI '+fx(e.aoi.lo,e.dp)+' – '+fx(e.aoi.hi,e.dp)+'</div>';
+  if(e.reason)h+='<div class="sm" style="margin-top:4px">'+esc(e.reason)+'</div>';
+  if(e.note)h+='<div class="sm mu" style="margin-top:4px">'+esc(e.note)+'</div>';
+  if(e.exit_utc)h+='<div class="sm mu" style="margin-top:4px">Exit '+esc(e.exit_utc)+' UTC</div>';
+  if(e.seen_count>1)h+='<div class="sm mu" style="margin-top:4px">Seen at '+e.seen_count+' consecutive scans'+(e.last_seen_utc?' (last '+esc(e.last_seen_utc)+' UTC)':'')+'</div>';
+  h+=failsHtml(e.failed);
+  if(e.chart)h+='<img class="thumb" loading="lazy" src="./data/'+esc(e.chart)+'" alt="'+esc(e.pair)+' chart" data-zoom="1" style="max-width:520px">';
+  return h;
+}
+function renderLog(){
+  var E=D.entries;
+  if(!E||!E.entries||!E.entries.length){$("#log-tbl").innerHTML="";$("#log-cards").innerHTML="";$("#log-empty").classList.remove("hidden");$("#log-empty").textContent="No entries logged yet (entries.json is empty).";return}
+  $("#log-note").textContent=E.outcome_note||"";$("#log-note").classList.toggle("hidden",!E.outcome_note);
+  var rows=sortRows(filtered());
+  // stats
+  var closed=rows.filter(function(e){return e.outcome==="TP"||e.outcome==="SL"});
+  var wins=closed.filter(function(e){return e.outcome==="TP"}).length;
+  var rs=closed.map(rOf),tot=rs.reduce(function(a,b){return a+b},0);
+  $("#log-stats").innerHTML=[["Entries",rows.length],["Closed (TP/SL)",closed.length],["Win rate",closed.length?Math.round(100*wins/closed.length)+"%":"–"],["Avg R",closed.length?(tot/closed.length).toFixed(2):"–"],["Total R",closed.length?tot.toFixed(2):"–"]].map(function(s){return '<div class="stat"><span>'+s[0]+'</span><b>'+s[1]+'</b></div>'}).join("");
+  $("#log-empty").classList.toggle("hidden",rows.length>0);
+  var th='<thead><tr>'+COLS.map(function(c){return '<th data-k="'+c[0]+'" class="'+(sortKey===c[0]?"sorted"+(sortAsc?" asc":""):"")+'" tabindex="0">'+c[1]+'</th>'}).join("")+'</tr></thead>';
+  $("#log-tbl").innerHTML=th+'<tbody>'+rows.map(function(e,i){
+    var r=rOf(e);
+    return '<tr class="data" data-i="'+i+'"><td class="mono">'+esc(dateUK(e))+'</td><td><b>'+esc(e.pair)+'</b></td><td>'+chip(dirTxt(e.direction),dirCls(e.direction))+'</td><td class="t-'+e.type+'">'+esc(TYPES[e.type]||e.type)+(e.plan&&e.type!=="plan"?' <span class="chip cat-weekly_bias">plan</span>':'')+'</td>'+
+     '<td class="mono">'+fx(e.entry,e.dp)+'</td><td class="mono">'+fx(e.sl,e.dp)+'</td><td class="mono">'+fx(e.tp,e.dp)+'</td><td class="mono">'+(e.rr!=null?'1:'+fx(e.rr,2):'–')+'</td><td class="sm">'+esc(e.status||"")+'</td><td>'+outChip(e)+'</td><td class="mono">'+(r!=null?(r>0?"+":"")+r.toFixed(2)+'R':'–')+'</td></tr>'+
+     '<tr class="det hidden" data-d="'+i+'"><td colspan="'+COLS.length+'">'+detailHtml(e)+'</td></tr>'}).join("")+'</tbody>';
+  $("#log-cards").innerHTML=rows.map(function(e){
+    var r=rOf(e);
+    return '<div class="card"><div class="row"><span class="pair">'+esc(e.pair)+'</span>'+chip(dirTxt(e.direction),dirCls(e.direction))+'<span class="chip t-'+e.type+'">'+esc(TYPES[e.type]||e.type)+'</span><span class="sp"></span>'+outChip(e)+'</div>'+
+     '<div class="sm mu" style="margin-top:4px">'+esc(dateUK(e))+' UK'+(r!=null?' · <b style="color:var(--tx)">'+(r>0?"+":"")+r.toFixed(2)+'R</b>':'')+'</div>'+
+     '<div class="lv"><div class="e"><span>Entry</span><b class="mono">'+fx(e.entry,e.dp)+'</b></div><div class="s"><span>SL</span><b class="mono">'+fx(e.sl,e.dp)+'</b></div><div class="t"><span>TP</span><b class="mono">'+fx(e.tp,e.dp)+'</b></div><div><span>R:R</span><b>'+(e.rr!=null?'1:'+fx(e.rr,2):'–')+'</b></div></div>'+
+     '<div class="sm mu">'+esc(e.status||"")+'</div><details><summary>Details</summary>'+detailHtml(e)+'</details></div>'}).join("");
+}
+function initLog(){
+  var E=(D.entries&&D.entries.entries)||[];
+  var pairs=Array.from(new Set(E.map(function(e){return e.pair}))).sort();
+  $("#f-pair").innerHTML='<option value="">All pairs</option>'+pairs.map(function(p){return '<option>'+esc(p)+'</option>'}).join("");
+  $("#f-sort").innerHTML=COLS.map(function(c){return '<option value="'+c[0]+'">Sort: '+c[1]+'</option>'}).join("");
+  ["f-pair","f-type","f-out","f-dir","f-sim"].forEach(function(id){$("#"+id).addEventListener("change",renderLog)});
+  $("#f-sort").addEventListener("change",function(){sortKey=this.value;sortAsc=false;renderLog()});
+  $("#log-tbl").addEventListener("click",function(ev){
+    var th=ev.target.closest("th");
+    if(th){var k=th.getAttribute("data-k");if(sortKey===k)sortAsc=!sortAsc;else{sortKey=k;sortAsc=false}renderLog();return}
+    var tr=ev.target.closest("tr.data");
+    if(tr){var d=$('tr[data-d="'+tr.getAttribute("data-i")+'"]',this);if(d)d.classList.toggle("hidden")}
+  });
+  $("#log-tbl").addEventListener("keydown",function(ev){if(ev.key==="Enter"&&ev.target.tagName==="TH")ev.target.click()});
+}
+function renderCalled(){
+  var c=D.entries&&D.entries.alexg_called_trades,el=$("#called");
+  if(!c||!c.available){el.innerHTML='<div class="empty">Not available yet — <code>forward/alexg_called_trades.csv</code> has not been produced by the scanner upgrade.</div>';return}
+  var h='';
+  if(c.caught)h+='<div class="stats"><div class="stat"><span>Called trades</span><b>'+c.caught.total+'</b></div><div class="stat"><span>Caught by scanner</span><b>'+c.caught.caught+'</b></div><div class="stat"><span>Catch rate</span><b>'+Math.round(c.caught.rate*100)+'%</b></div></div>';
+  var cols=c.columns.slice(0,10);
+  h+='<div class="pmwrap"><table class="pm"><thead><tr>'+cols.map(function(k){return '<th>'+esc(k)+'</th>'}).join("")+'</tr></thead><tbody>'+c.rows.slice(0,100).map(function(r){return '<tr>'+cols.map(function(k){var v=r[k];return '<td>'+(/^https?:\/\//.test(v||"")?'<a href="'+esc(v)+'" target="_blank" rel="noopener noreferrer">link</a>':esc(v))+'</td>'}).join("")+'</tr>'}).join("")+'</tbody></table></div>';
+  el.innerHTML=h;
+}
+
+/* ---------- zoom ---------- */
+document.addEventListener("click",function(ev){
+  var t=ev.target;
+  if(t&&t.getAttribute&&t.getAttribute("data-zoom")){var lb=$("#lb");$("img",lb).src=t.src;lb.classList.add("on");return}
+  if(t&&t.closest&&t.closest("#lb"))$("#lb").classList.remove("on");
+});
+document.addEventListener("keydown",function(e){if(e.key==="Escape")$("#lb").classList.remove("on")});
+
+/* ---------- boot ---------- */
+function wire(){
+  $("#wk-pri").onclick=function(){wkState.pri=true;this.classList.add("on");$("#wk-all").classList.remove("on");renderWeekly()};
+  $("#wk-all").onclick=function(){wkState.pri=false;this.classList.add("on");$("#wk-pri").classList.remove("on");renderWeekly()};
+  $("#wk-q").oninput=function(){wkState.q=this.value;renderWeekly()};
+  $("#wk-bias").onchange=function(){wkState.bias=this.value;renderWeekly()};
+}
+wire();
+Promise.all(["meta","weekly","monitor","entries"].map(function(n){
+  return load(n+".json").then(function(j){D[n]=j}).catch(function(e){
+    showErr('Could not load <b>data/'+n+'.json</b> ('+esc(e.message)+'). Serve this folder over HTTP (<code>python3 -m http.server</code>) — <code>file://</code> blocks fetch — and run <code>build_dashboard_data.py</code>.')});
+})).then(function(){
+  renderMeta();renderWeekly();renderMonitor();initLog();renderLog();renderCalled();
+}).catch(function(e){showErr("Unexpected error: "+esc(e.message))});
+})();
+</script>
+</body>
+</html>

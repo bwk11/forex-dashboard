@@ -1,0 +1,3795 @@
+{
+ "entries": [
+  {
+   "id": "20261209_1400_EURCHF_BUY",
+   "type": "near_miss",
+   "pair": "EURCHF",
+   "dp": 5,
+   "direction": "LONG",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-12-09 14:00",
+   "date_uk": "Wed 09 Dec 14:00",
+   "entry": 0.93,
+   "sl": 0.92606,
+   "tp": 0.93742,
+   "rr": 1.79,
+   "aoi": {
+    "lo": 0.92647,
+    "hi": 0.92912
+   },
+   "status": "flagged",
+   "outcome": "open",
+   "outcome_r": null,
+   "exit_utc": null,
+   "outcome_source": "forward_log",
+   "failed": [
+    {
+     "category": "rr",
+     "condition": "minimum risk:reward",
+     "value": 1.79,
+     "threshold": 2.0
+    }
+   ],
+   "note": null,
+   "reason": "W/D/4H bull; D AOI 0.92647-0.92912 (6 touches) broken Tue 08 Dec 18:00, retested; 2-body bullish engulfing closed 0.93000. Single TP at first real level 0.93742 = 1.79R incl 2p spread; next AOI 0.9422 (2.95R) has 0.937 in the way. SNB Thu 08:30 UK, FOMC Wed 19:00 UK.",
+   "chart": "charts/scan4h_20261209_1413__charts__EURCHF_LONG_4H.png",
+   "plan": false,
+   "seen_count": 1
+  },
+  {
+   "id": "20261209_1400_AUDNZD_SHORT",
+   "type": "near_miss",
+   "pair": "AUDNZD",
+   "dp": 5,
+   "direction": "SHORT",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-12-09 14:00",
+   "date_uk": "Wed 09 Dec 14:00",
+   "entry": 1.21423,
+   "sl": 1.22044,
+   "tp": 1.21253,
+   "rr": 0.22,
+   "aoi": {
+    "lo": 1.2155,
+    "hi": 1.21827
+   },
+   "status": "near-miss (upstream log)",
+   "outcome": "open",
+   "outcome_r": null,
+   "exit_utc": null,
+   "outcome_source": "simulated",
+   "failed": [
+    {
+     "category": "daily_aoi",
+     "tag": "daily AOI",
+     "condition": "aoi",
+     "value": "D zone, in current leg True, last body reaction 24.0w ago, opposing D/W AOI 0.2R away",
+     "threshold": "inside current W/D leg, reaction <= 26w, not trading into an opposing AOI (< 1R)",
+     "detail": null
+    },
+    {
+     "category": "rr",
+     "tag": "1:2 RR",
+     "condition": "rr",
+     "value": "0.22 (TP capped by opposing D/W AOI)",
+     "threshold": ">= 2.0 from the trigger close",
+     "detail": null
+    }
+   ],
+   "note": null,
+   "reason": null,
+   "chart": null,
+   "plan": false,
+   "seen_count": 1
+  },
+  {
+   "id": "20261209_0600_GBPUSD_SELL",
+   "type": "valid",
+   "pair": "GBPUSD",
+   "dp": 5,
+   "direction": "SHORT",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-12-09 06:00",
+   "date_uk": "Wed 09 Dec 06:00",
+   "entry": 1.30102,
+   "sl": 1.305,
+   "tp": 1.2925,
+   "rr": 2.03,
+   "aoi": {
+    "lo": 1.301,
+    "hi": 1.304
+   },
+   "status": "lost",
+   "outcome": "SL",
+   "outcome_r": -1.0,
+   "exit_utc": "2026-12-09 14:00",
+   "outcome_source": "forward_log",
+   "failed": [],
+   "note": "Ben said 09 Dec 10:11 he took no trades Part of the weekly plan.",
+   "reason": "W/D/4H bear; retest of broken 1.3010-1.3040 floor from below; 4H bearish engulfing closed 1.30102 at zone bottom; TP Dec 4 low",
+   "chart": "charts/scan4h_20261209_0608__charts__01_GBPUSD_SELL.png",
+   "plan": true,
+   "seen_count": 1
+  },
+  {
+   "id": "20261208_2200_EURUSD_SHORT",
+   "type": "out_of_session",
+   "pair": "EURUSD",
+   "dp": 5,
+   "direction": "SHORT",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-12-08 22:00",
+   "date_uk": "Tue 08 Dec 22:00",
+   "entry": 1.08625,
+   "sl": 1.08899,
+   "tp": 1.07897,
+   "rr": 2.53,
+   "aoi": {
+    "lo": 1.08708,
+    "hi": 1.08845
+   },
+   "status": "waiting for trigger (near-miss)",
+   "outcome": "SL",
+   "outcome_r": -1.0,
+   "exit_utc": "2026-12-09 15:00",
+   "outcome_source": "simulated",
+   "failed": [
+    {
+     "category": "body_close",
+     "condition": "engulfing/rejection 4H body close at the AOI edge",
+     "value": "not a true engulfing or clean pin (body 0.24 ATR)",
+     "threshold": "close below 1.08625",
+     "detail": "WAITING for trigger: a 4H candle CLOSING below 1.08625 as a true bearish engulfing (covering the prior body) or a clean bearish rejection pin from the AOI; last candle: not a true engulfing or clean pin (body 0.24 ATR). SL then beyond the trigger wick if it goes past 1.08899"
+    },
+    {
+     "category": "session",
+     "condition": "tradable 4H close (Mon-Thu 06/10/14/18 UK)",
+     "value": "22:00 UK close is outside the tradable closes",
+     "threshold": "in session"
+    }
+   ],
+   "note": null,
+   "reason": "weekly bearish, daily bearish, 4H bearish (3/3 aligned, W+D ideal); 4H AOI 1.08708-1.08845 (3 touches) broken by a 4H body close on Tue 01 Dec 18:00 UK, 8 retest wick(s) back to the AOI edge, 0 chop crossings",
+   "chart": "charts/scan4h_20261208_2209__charts__EURUSD_SHORT_4H.png",
+   "plan": false,
+   "seen_count": 1
+  },
+  {
+   "id": "20261208_2200_EURJPY_SHORT",
+   "type": "out_of_session",
+   "pair": "EURJPY",
+   "dp": 3,
+   "direction": "SHORT",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-12-08 22:00",
+   "date_uk": "Tue 08 Dec 22:00",
+   "entry": 174.595,
+   "sl": 175.02363,
+   "tp": 173.669,
+   "rr": 2.02,
+   "aoi": {
+    "lo": 174.605,
+    "hi": 174.936
+   },
+   "status": "waiting for trigger (near-miss)",
+   "outcome": "SL",
+   "outcome_r": -1.0,
+   "exit_utc": "2026-12-09 06:00",
+   "outcome_source": "simulated",
+   "failed": [
+    {
+     "category": "body_close",
+     "condition": "engulfing/rejection 4H body close at the AOI edge",
+     "value": "no qualifying trigger candle yet",
+     "threshold": "close below 174.595",
+     "detail": "WAITING for trigger: a 4H candle CLOSING below 174.595 as a true bearish engulfing (covering the prior body) or a clean bearish rejection pin from the AOI; last candle: closed back inside the zone. SL then beyond the trigger wick if it goes past 175.024"
+    },
+    {
+     "category": "session",
+     "condition": "tradable 4H close (Mon-Thu 06/10/14/18 UK)",
+     "value": "22:00 UK close is outside the tradable closes",
+     "threshold": "in session"
+    }
+   ],
+   "note": null,
+   "reason": "weekly bearish, daily bearish, 4H bullish (2/3 aligned, W+D ideal); 4H AOI 174.605-174.936 (9 touches) broken by a 4H body close on Wed 02 Dec 18:00 UK, 2 retest wick(s) back to the AOI edge, 0 chop crossings",
+   "chart": "charts/scan4h_20261208_2209__charts__EURJPY_SHORT_4H.png",
+   "plan": false,
+   "seen_count": 1
+  },
+  {
+   "id": "20261208_1800_GBPNZD_LONG",
+   "type": "near_miss",
+   "pair": "GBPNZD",
+   "dp": 5,
+   "direction": "LONG",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-12-08 18:00",
+   "date_uk": "Tue 08 Dec 18:00",
+   "entry": 2.40503,
+   "sl": 2.39926,
+   "tp": 2.41776,
+   "rr": 2.02,
+   "aoi": {
+    "lo": 2.40053,
+    "hi": 2.40477
+   },
+   "status": "waiting for trigger (near-miss)",
+   "outcome": "SL",
+   "outcome_r": -1.0,
+   "exit_utc": "2026-12-09 01:00",
+   "outcome_source": "simulated",
+   "failed": [
+    {
+     "category": "body_close",
+     "condition": "engulfing/rejection 4H body close at the AOI edge",
+     "value": "doji / tiny candle (body 0.12 ATR, 14% of range)",
+     "threshold": "close above 2.40503",
+     "detail": "WAITING for trigger: a 4H candle CLOSING above 2.40503 as a true bullish engulfing (covering the prior body) or a clean bullish rejection pin from the AOI; last candle: doji / tiny candle (body 0.12 ATR, 14% of range). SL then beyond the trigger wick if it goes past 2.39926"
+    }
+   ],
+   "note": null,
+   "reason": "weekly bullish, daily bullish, 4H bullish (3/3 aligned, W+D ideal); 4H AOI 2.40053-2.40477 (8 touches) broken by a 4H body close on Fri 04 Dec 06:00 UK, 8 retest wick(s) back to the AOI edge, 3 chop crossings",
+   "chart": "charts/scan4h_20261208_1809__charts__GBPNZD_LONG_4H.png",
+   "plan": false,
+   "seen_count": 2,
+   "last_seen_utc": "2026-12-08 22:00"
+  },
+  {
+   "id": "20261208_1400_GBPUSD_SHORT",
+   "type": "near_miss",
+   "pair": "GBPUSD",
+   "dp": 5,
+   "direction": "SHORT",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-12-08 14:00",
+   "date_uk": "Tue 08 Dec 14:00",
+   "entry": 1.2988,
+   "sl": 1.30263,
+   "tp": 1.29068,
+   "rr": 2.0,
+   "aoi": {
+    "lo": 1.29919,
+    "hi": 1.30158
+   },
+   "status": "waiting for trigger (near-miss)",
+   "outcome": "SL",
+   "outcome_r": -1.0,
+   "exit_utc": "2026-12-09 07:00",
+   "outcome_source": "simulated",
+   "failed": [
+    {
+     "category": "body_close",
+     "condition": "engulfing/rejection 4H body close at the AOI edge",
+     "value": "doji / tiny candle (body 0.08 ATR, 6% of range)",
+     "threshold": "close below 1.2988",
+     "detail": "WAITING for trigger: a 4H candle CLOSING below 1.29880 as a true bearish engulfing (covering the prior body) or a clean bearish rejection pin from the AOI; last candle: doji / tiny candle (body 0.08 ATR, 6% of range). SL then beyond the trigger wick if it goes past 1.30263"
+    }
+   ],
+   "note": null,
+   "reason": "weekly bearish, daily bearish, 4H bearish (3/3 aligned, W+D ideal); 4H AOI 1.29919-1.30158 (6 touches) broken by a 4H body close on Thu 03 Dec 06:00 UK, 11 retest wick(s) back to the AOI edge, 1 chop crossings",
+   "chart": "charts/scan4h_20261208_1408__charts__GBPUSD_SHORT_4H.png",
+   "plan": false,
+   "seen_count": 2,
+   "last_seen_utc": "2026-12-08 18:00"
+  },
+  {
+   "id": "20261208_1000_GBPUSD_SHORT",
+   "type": "near_miss",
+   "pair": "GBPUSD",
+   "dp": 5,
+   "direction": "SHORT",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-12-08 10:00",
+   "date_uk": "Tue 08 Dec 10:00",
+   "entry": 1.29856,
+   "sl": 1.30262,
+   "tp": 1.28999,
+   "rr": 2.0,
+   "aoi": {
+    "lo": 1.29968,
+    "hi": 1.30158
+   },
+   "status": "waiting for trigger (near-miss)",
+   "outcome": "SL",
+   "outcome_r": -1.0,
+   "exit_utc": "2026-12-09 07:00",
+   "outcome_source": "simulated",
+   "failed": [
+    {
+     "category": "body_close",
+     "condition": "engulfing/rejection 4H body close at the AOI edge",
+     "value": "doji / tiny candle (body 0.10 ATR, 13% of range)",
+     "threshold": "close below 1.29856",
+     "detail": "WAITING for trigger: a 4H candle CLOSING below 1.29856 as a true bearish engulfing (covering the prior body) or a clean bearish rejection pin from the AOI; last candle: doji / tiny candle (body 0.10 ATR, 13% of range). SL then beyond the trigger wick if it goes past 1.30262"
+    }
+   ],
+   "note": null,
+   "reason": "weekly bearish, daily bearish, 4H bearish (3/3 aligned, W+D ideal); 4H AOI 1.29968-1.30158 (5 touches) broken by a 4H body close on Thu 03 Dec 06:00 UK, 8 retest wick(s) back to the AOI edge, 1 chop crossings",
+   "chart": "charts/scan4h_20261208_1008__charts__GBPUSD_SHORT_4H.png",
+   "plan": false,
+   "seen_count": 2,
+   "last_seen_utc": "2026-12-08 22:00"
+  },
+  {
+   "id": "20261208_1000_GBPAUD_LONG",
+   "type": "near_miss",
+   "pair": "GBPAUD",
+   "dp": 5,
+   "direction": "LONG",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-12-08 10:00",
+   "date_uk": "Tue 08 Dec 10:00",
+   "entry": 1.97663,
+   "sl": 1.97128,
+   "tp": 1.99311,
+   "rr": 2.83,
+   "aoi": {
+    "lo": 1.97257,
+    "hi": 1.97653
+   },
+   "status": "waiting for trigger (near-miss)",
+   "outcome": "open",
+   "outcome_r": null,
+   "exit_utc": null,
+   "outcome_source": "simulated",
+   "failed": [
+    {
+     "category": "body_close",
+     "condition": "engulfing/rejection 4H body close at the AOI edge",
+     "value": "no qualifying trigger candle yet",
+     "threshold": "close above 1.97663",
+     "detail": "WAITING for trigger: a 4H candle CLOSING above 1.97663 as a true bullish engulfing (covering the prior body) or a clean bullish rejection pin from the AOI; last candle: closed back inside the zone. SL then beyond the trigger wick if it goes past 1.97128"
+    }
+   ],
+   "note": null,
+   "reason": "weekly bullish, daily bullish, 4H bullish (3/3 aligned, W+D ideal); 4H AOI 1.97257-1.97653 (6 touches) broken by a 4H body close on Tue 08 Dec 02:00 UK, 2 retest wick(s) back to the AOI edge, 1 chop crossings",
+   "chart": "charts/scan4h_20261208_1008__charts__GBPAUD_LONG_4H.png",
+   "plan": false,
+   "seen_count": 3,
+   "last_seen_utc": "2026-12-09 06:00"
+  },
+  {
+   "id": "20261208_0600_CADCHF_LONG",
+   "type": "near_miss",
+   "pair": "CADCHF",
+   "dp": 5,
+   "direction": "LONG",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-12-08 06:00",
+   "date_uk": "Tue 08 Dec 06:00",
+   "entry": 0.59848,
+   "sl": 0.59592,
+   "tp": 0.60436,
+   "rr": 2.0,
+   "aoi": {
+    "lo": 0.59631,
+    "hi": 0.5978
+   },
+   "status": "waiting for trigger (near-miss)",
+   "outcome": "open",
+   "outcome_r": null,
+   "exit_utc": null,
+   "outcome_source": "simulated",
+   "failed": [],
+   "note": null,
+   "reason": "weekly bullish, daily bullish, 4H bullish (3/3 aligned, W+D ideal); 4H AOI 0.59631-0.59780 (4 touches) broken by a 4H body close on Fri 04 Dec 14:00 UK, 5 retest wick(s) back to the AOI edge, 3 chop crossings",
+   "chart": "charts/scan4h_20261208_0606__charts__CADCHF_LONG_4H.png",
+   "plan": false,
+   "seen_count": 1
+  },
+  {
+   "id": "plan:XAUUSD:SHORT",
+   "type": "plan",
+   "pair": "XAUUSD",
+   "dp": 2,
+   "direction": "SHORT",
+   "timeframe": "W/D plan",
+   "bar_close_utc": "2026-12-07 22:00",
+   "date_uk": "Mon 07 Dec 22:00",
+   "entry": 3865.0,
+   "sl": 3900.0,
+   "tp": 3755.0,
+   "rr": 3.11,
+   "aoi": {
+    "lo": 3850.0,
+    "hi": 3890.0
+   },
+   "status": "missed",
+   "outcome": "not triggered",
+   "outcome_r": null,
+   "exit_utc": null,
+   "outcome_source": "manual",
+   "failed": [],
+   "note": null,
+   "reason": "Weekly plan trade (entry at the zone edge on a with-trend 4H trigger close).",
+   "chart": "charts/rescan2_20261207__03_XAUUSD_SELL.png",
+   "plan": true,
+   "seen_count": 1
+  },
+  {
+   "id": "plan:NZDJPY:SHORT",
+   "type": "plan",
+   "pair": "NZDJPY",
+   "dp": 3,
+   "direction": "SHORT",
+   "timeframe": "W/D plan",
+   "bar_close_utc": "2026-12-07 22:00",
+   "date_uk": "Mon 07 Dec 22:00",
+   "entry": 87.08,
+   "sl": 87.37,
+   "tp": 86.35,
+   "rr": 2.24,
+   "aoi": {
+    "lo": 87.08,
+    "hi": 87.27
+   },
+   "status": "scrapped - 02:00 close 87.64 above the zone",
+   "outcome": "not triggered",
+   "outcome_r": -1.0,
+   "exit_utc": "2026-12-09 01:00",
+   "outcome_source": "manual",
+   "failed": [],
+   "note": null,
+   "reason": "Weekly plan trade (entry at the zone edge on a with-trend 4H trigger close).",
+   "chart": "charts/rescan2_20261207__06_NZDJPY_SELL.png",
+   "plan": true,
+   "seen_count": 1
+  },
+  {
+   "id": "plan:GBPNZD:LONG",
+   "type": "plan",
+   "pair": "GBPNZD",
+   "dp": 5,
+   "direction": "LONG",
+   "timeframe": "W/D plan",
+   "bar_close_utc": "2026-12-07 22:00",
+   "date_uk": "Mon 07 Dec 22:00",
+   "entry": 2.4035,
+   "sl": 2.3995,
+   "tp": 2.4145,
+   "rr": 2.45,
+   "aoi": {
+    "lo": 2.4005,
+    "hi": 2.4035
+   },
+   "status": "scrapped Wed 06:00 - 02:00 body close 2.3902 below the zone",
+   "outcome": "not triggered",
+   "outcome_r": -1.0,
+   "exit_utc": "2026-12-09 01:00",
+   "outcome_source": "manual",
+   "failed": [],
+   "note": null,
+   "reason": "Weekly plan trade (entry at the zone edge on a with-trend 4H trigger close).",
+   "chart": "charts/rescan2_20261207__02_GBPNZD_BUY.png",
+   "plan": true,
+   "seen_count": 1
+  },
+  {
+   "id": "plan:GBPAUD:LONG",
+   "type": "plan",
+   "pair": "GBPAUD",
+   "dp": 5,
+   "direction": "LONG",
+   "timeframe": "W/D plan",
+   "bar_close_utc": "2026-12-07 22:00",
+   "date_uk": "Mon 07 Dec 22:00",
+   "entry": 1.96,
+   "sl": 1.9546,
+   "tp": 1.976,
+   "rr": 2.72,
+   "aoi": {
+    "lo": 1.9565,
+    "hi": 1.962
+   },
+   "status": "missed",
+   "outcome": "not triggered",
+   "outcome_r": null,
+   "exit_utc": null,
+   "outcome_source": "manual",
+   "failed": [],
+   "note": null,
+   "reason": "Weekly plan trade (entry at the zone edge on a with-trend 4H trigger close).",
+   "chart": "charts/rescan2_20261207__04_GBPAUD_BUY.png",
+   "plan": true,
+   "seen_count": 1
+  },
+  {
+   "id": "plan:CHFJPY:SHORT",
+   "type": "plan",
+   "pair": "CHFJPY",
+   "dp": 3,
+   "direction": "SHORT",
+   "timeframe": "W/D plan",
+   "bar_close_utc": "2026-12-07 22:00",
+   "date_uk": "Mon 07 Dec 22:00",
+   "entry": 188.7,
+   "sl": 189.05,
+   "tp": 187.8,
+   "rr": 2.33,
+   "aoi": {
+    "lo": 188.6,
+    "hi": 189.1
+   },
+   "status": "waiting - re-approaching the zone, needs a bearish 4H close at/below ~188.65",
+   "outcome": "not triggered",
+   "outcome_r": null,
+   "exit_utc": null,
+   "outcome_source": "manual",
+   "failed": [],
+   "note": null,
+   "reason": "Weekly plan trade (entry at the zone edge on a with-trend 4H trigger close).",
+   "chart": "charts/rescan2_20261207__05_CHFJPY_SELL.png",
+   "plan": true,
+   "seen_count": 1
+  },
+  {
+   "id": "20261207_1400_USDJPY_LONG",
+   "type": "near_miss",
+   "pair": "USDJPY",
+   "dp": 3,
+   "direction": "LONG",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-12-07 14:00",
+   "date_uk": "Mon 07 Dec 14:00",
+   "entry": 160.511,
+   "sl": 160.09443,
+   "tp": 161.478,
+   "rr": 2.24,
+   "aoi": {
+    "lo": 160.195,
+    "hi": 160.501
+   },
+   "status": "waiting for trigger (near-miss)",
+   "outcome": "open",
+   "outcome_r": null,
+   "exit_utc": null,
+   "outcome_source": "simulated",
+   "failed": [
+    {
+     "category": "body_close",
+     "condition": "engulfing/rejection 4H body close at the AOI edge",
+     "value": "no qualifying trigger candle yet",
+     "threshold": "close above 160.511",
+     "detail": "WAITING for trigger: a 4H candle CLOSING above 160.511 as a true bullish engulfing (covering the prior body) or a clean bullish rejection pin from the AOI; last candle: closed back inside the zone. SL then beyond the trigger wick if it goes past 160.094"
+    }
+   ],
+   "note": null,
+   "reason": "weekly bullish, daily bullish, 4H bearish (2/3 aligned, W+D ideal); 4H AOI 160.195-160.501 (4 touches) broken by a 4H body close on Tue 01 Dec 18:00 UK, 8 retest wick(s) back to the AOI edge, 3 chop crossings",
+   "chart": "charts/scan4h_20261207_1408__charts__USDJPY_LONG_4H.png",
+   "plan": false,
+   "seen_count": 4,
+   "last_seen_utc": "2026-12-07 22:00"
+  },
+  {
+   "id": "20261207_1000_EURJPY_SHORT",
+   "type": "near_miss",
+   "pair": "EURJPY",
+   "dp": 3,
+   "direction": "SHORT",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-12-07 10:00",
+   "date_uk": "Mon 07 Dec 10:00",
+   "entry": 174.01,
+   "sl": 174.54853,
+   "tp": 172.87294,
+   "rr": 2.0,
+   "aoi": {
+    "lo": 174.134,
+    "hi": 174.452
+   },
+   "status": "waiting for trigger (near-miss)",
+   "outcome": "SL",
+   "outcome_r": -1.0,
+   "exit_utc": "2026-12-08 05:00",
+   "outcome_source": "simulated",
+   "failed": [
+    {
+     "category": "body_close",
+     "condition": "engulfing/rejection 4H body close at the AOI edge",
+     "value": "doji / tiny candle (body 0.17 ATR, 17% of range)",
+     "threshold": "close below 174.01",
+     "detail": "WAITING for trigger: a 4H candle CLOSING below 174.010 as a true bearish engulfing (covering the prior body) or a clean bearish rejection pin from the AOI; last candle: doji / tiny candle (body 0.17 ATR, 17% of range). SL then beyond the trigger wick if it goes past 174.549"
+    }
+   ],
+   "note": null,
+   "reason": "weekly bearish, daily bearish, 4H bearish (3/3 aligned, W+D ideal); 4H AOI 174.134-174.452 (6 touches) broken by a 4H body close on Thu 03 Dec 06:00 UK, 8 retest wick(s) back to the AOI edge, 3 chop crossings",
+   "chart": "charts/scan4h_20261207_1005__charts__EURJPY_SHORT_4H.png",
+   "plan": false,
+   "seen_count": 3,
+   "last_seen_utc": "2026-12-07 18:00"
+  },
+  {
+   "id": "20261207_1000_CHFJPY_SHORT",
+   "type": "near_miss",
+   "pair": "CHFJPY",
+   "dp": 3,
+   "direction": "SHORT",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-12-07 10:00",
+   "date_uk": "Mon 07 Dec 10:00",
+   "entry": 188.297,
+   "sl": 188.93633,
+   "tp": 169.512,
+   "rr": 28.24,
+   "aoi": {
+    "lo": 188.535,
+    "hi": 188.832
+   },
+   "status": "waiting for trigger (near-miss)",
+   "outcome": "open",
+   "outcome_r": null,
+   "exit_utc": null,
+   "outcome_source": "simulated",
+   "failed": [],
+   "note": null,
+   "reason": "weekly bearish, daily bearish, 4H bearish (3/3 aligned, consecutive W+D); 4H H&S neck retest: LS 190.025, head 192.182, RS 190.337; neck 4H AOI 188.535-188.832 (9 touches) broken Fri 04 Dec 22:00 UK, then retested. Trigger: rejection pin (clean rejection wick into the zone (heads-up until engulfed)).",
+   "chart": "charts/scan4h_20261207_1005__charts__CHFJPY_SHORT_4H.png",
+   "plan": false,
+   "seen_count": 1
+  },
+  {
+   "id": "20261202_2200_AUDJPY_SHORT",
+   "type": "out_of_session",
+   "pair": "AUDJPY",
+   "dp": 3,
+   "direction": "SHORT",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-12-02 22:00",
+   "date_uk": "Wed 02 Dec 22:00",
+   "entry": 106.8,
+   "sl": 107.52479,
+   "tp": 105.2,
+   "rr": 2.12,
+   "aoi": {
+    "lo": 106.972,
+    "hi": 107.338
+   },
+   "status": "waiting for trigger (near-miss)",
+   "outcome": "TP",
+   "outcome_r": 2.21,
+   "exit_utc": "2026-12-08 00:00",
+   "outcome_source": "simulated",
+   "failed": [
+    {
+     "category": "body_close",
+     "condition": "engulfing/rejection 4H body close at the AOI edge",
+     "value": "doji / tiny candle (body 0.19 ATR, 57% of range)",
+     "threshold": "close below 106.8",
+     "detail": "WAITING for trigger: a 4H candle CLOSING below 106.800 as a true bearish engulfing (covering the prior body) or a clean bearish rejection pin from the AOI; last candle: doji / tiny candle (body 0.19 ATR, 57% of range). SL then beyond the trigger wick if it goes past 107.525"
+    },
+    {
+     "category": "session",
+     "condition": "tradable 4H close (Mon-Thu 06/10/14/18 UK)",
+     "value": "22:00 UK close is outside the tradable closes",
+     "threshold": "in session"
+    }
+   ],
+   "note": null,
+   "reason": "weekly bearish, daily bearish, 4H bullish (2/3 aligned, W+D ideal); 4H AOI 106.972-107.338 (5 touches) broken by a 4H body close on Wed 18 Nov 22:00 UK, 7 retest wick(s) back to the AOI edge, 0 chop crossings",
+   "chart": "charts/scan4h_20261202_2209__charts__AUDJPY_SHORT_4H.png",
+   "plan": false,
+   "seen_count": 1
+  },
+  {
+   "id": "20261202_1000_USDCAD_LONG",
+   "type": "near_miss",
+   "pair": "USDCAD",
+   "dp": 5,
+   "direction": "LONG",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-12-02 10:00",
+   "date_uk": "Wed 02 Dec 10:00",
+   "entry": 1.42616,
+   "sl": 1.42288,
+   "tp": 1.4351,
+   "rr": 2.56,
+   "aoi": {
+    "lo": 1.42346,
+    "hi": 1.42575
+   },
+   "status": "waiting for trigger (near-miss)",
+   "outcome": "SL",
+   "outcome_r": -1.0,
+   "exit_utc": "2026-12-02 14:00",
+   "outcome_source": "simulated",
+   "failed": [
+    {
+     "category": "body_close",
+     "condition": "engulfing/rejection 4H body close at the AOI edge",
+     "value": "no qualifying trigger candle yet",
+     "threshold": "close above 1.42616",
+     "detail": "WAITING for trigger: a 4H candle CLOSING above 1.42616 as a true bullish engulfing (covering the prior body) or a clean bullish rejection pin from the AOI; last candle: closed back inside the zone. SL then beyond the trigger wick if it goes past 1.42288"
+    }
+   ],
+   "note": null,
+   "reason": "weekly bullish, daily bullish, 4H bearish (2/3 aligned, W+D ideal); 4H AOI 1.42346-1.42575 (16 touches) broken by a 4H body close on Mon 30 Nov 02:00 UK, 9 retest wick(s) back to the AOI edge, 3 chop crossings",
+   "chart": "charts/scan4h_20261202_1008__charts__USDCAD_LONG_4H.png",
+   "plan": false,
+   "seen_count": 2,
+   "last_seen_utc": "2026-12-02 14:00"
+  },
+  {
+   "id": "20261201_1000_GBPAUD_LONG",
+   "type": "near_miss",
+   "pair": "GBPAUD",
+   "dp": 5,
+   "direction": "LONG",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-12-01 10:00",
+   "date_uk": "Tue 01 Dec 10:00",
+   "entry": 1.96753,
+   "sl": 1.96207,
+   "tp": 1.99311,
+   "rr": 4.35,
+   "aoi": {
+    "lo": 1.96388,
+    "hi": 1.96743
+   },
+   "status": "waiting for trigger (near-miss)",
+   "outcome": "SL",
+   "outcome_r": -1.0,
+   "exit_utc": "2026-12-01 12:00",
+   "outcome_source": "simulated",
+   "failed": [
+    {
+     "category": "body_close",
+     "condition": "engulfing/rejection 4H body close at the AOI edge",
+     "value": "no qualifying trigger candle yet",
+     "threshold": "close above 1.96753",
+     "detail": "WAITING for trigger: a 4H candle CLOSING above 1.96753 as a true bullish engulfing (covering the prior body) or a clean bullish rejection pin from the AOI; last candle: closed back inside the zone. SL then beyond the trigger wick if it goes past 1.96207"
+    }
+   ],
+   "note": null,
+   "reason": "weekly bullish, daily bullish, 4H bullish (3/3 aligned, W+D ideal); 4H AOI 1.96388-1.96743 (5 touches) broken by a 4H body close on Fri 20 Nov 10:00 UK, 14 retest wick(s) back to the AOI edge, 0 chop crossings",
+   "chart": "charts/scan4h_20261201_1007__charts__GBPAUD_LONG_4H.png",
+   "plan": false,
+   "seen_count": 1
+  },
+  {
+   "id": "GBPAUD_L_202611301000",
+   "type": "near_miss",
+   "pair": "GBPAUD",
+   "dp": 5,
+   "direction": "LONG",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-11-30 10:00",
+   "date_uk": "Mon 30 Nov 10:00",
+   "entry": 1.97547,
+   "sl": 1.9665,
+   "tp": 1.99311,
+   "rr": 1.96,
+   "aoi": {
+    "lo": 1.96709,
+    "hi": 1.97004
+   },
+   "status": "lost",
+   "outcome": "SL",
+   "outcome_r": -1.005,
+   "exit_utc": "2026-12-01 04:00",
+   "outcome_source": "forward_log",
+   "failed": [
+    {
+     "category": "rr",
+     "condition": "minimum risk:reward",
+     "value": 1.96,
+     "threshold": 2.0
+    }
+   ],
+   "note": "Approved pullback limit ~1.9710 plan via widget",
+   "reason": "Sunday 30 Nov watch-list buy. W/D/4H bullish. Zone 1.96709-1.97004 tagged (lows 1.96743/1.96846/1.96918). 06:00-10:00 4H bullish engulfing O 1.97130 H 1.97774 L 1.96918 C 1.97547 closed above zone, engulfing 06:00 doji. Entry at close is chased: TP1 1.97873 only 0.36R; TP2 1.99311 1.96R with SL 1.96650. Better: limit ~1.9710 retest, SL 1.9665, TP1 1.97873 (1.7R) TP2 1.99311 (4.9R).",
+   "chart": "charts/scan4h_20261130_1006__charts__wl_GBPAUD.png",
+   "plan": false,
+   "seen_count": 1
+  },
+  {
+   "id": "20261127_1000_GBPAUD_LONG",
+   "type": "out_of_session",
+   "pair": "GBPAUD",
+   "dp": 5,
+   "direction": "LONG",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-11-27 10:00",
+   "date_uk": "Fri 27 Nov 10:00",
+   "entry": 1.96732,
+   "sl": 1.96222,
+   "tp": 1.97878,
+   "rr": 2.04,
+   "aoi": {
+    "lo": 1.96388,
+    "hi": 1.96709
+   },
+   "status": "waiting for trigger (near-miss)",
+   "outcome": "SL",
+   "outcome_r": -1.0,
+   "exit_utc": "2026-12-01 12:00",
+   "outcome_source": "simulated",
+   "failed": [
+    {
+     "category": "body_close",
+     "condition": "engulfing/rejection 4H body close at the AOI edge",
+     "value": "no qualifying trigger candle yet",
+     "threshold": "close above 1.96732",
+     "detail": "WAITING for trigger: a 4H candle CLOSING above 1.96732 as a true bullish engulfing (covering the prior body) or a clean bullish rejection pin from the AOI; last candle: closed back inside the zone. SL then beyond the trigger wick if it goes past 1.96222"
+    },
+    {
+     "category": "session",
+     "condition": "tradable 4H close (Mon-Thu 06/10/14/18 UK)",
+     "value": "no trades on Friday",
+     "threshold": "in session"
+    }
+   ],
+   "note": null,
+   "reason": "weekly bullish, daily bullish, 4H bullish (3/3 aligned, W+D ideal); 4H AOI 1.96388-1.96709 (3 touches) broken by a 4H body close on Fri 20 Nov 10:00 UK, 10 retest wick(s) back to the AOI edge, 0 chop crossings",
+   "chart": "charts/scan4h_20261127_1014__charts__GBPAUD_LONG_4H.png",
+   "plan": false,
+   "seen_count": 1
+  },
+  {
+   "id": "20261126_1800_GBPJPY_SHORT",
+   "type": "near_miss",
+   "pair": "GBPJPY",
+   "dp": 3,
+   "direction": "SHORT",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-11-26 18:00",
+   "date_uk": "Thu 26 Nov 18:00",
+   "entry": 208.649,
+   "sl": 209.30517,
+   "tp": 207.26,
+   "rr": 2.0,
+   "aoi": {
+    "lo": 208.659,
+    "hi": 209.147
+   },
+   "status": "waiting for trigger (near-miss)",
+   "outcome": "SL",
+   "outcome_r": -1.0,
+   "exit_utc": "2026-11-27 09:00",
+   "outcome_source": "simulated",
+   "failed": [
+    {
+     "category": "body_close",
+     "condition": "engulfing/rejection 4H body close at the AOI edge",
+     "value": "no qualifying trigger candle yet",
+     "threshold": "close below 208.649",
+     "detail": "WAITING for trigger: a 4H candle CLOSING below 208.649 as a true bearish engulfing (covering the prior body) or a clean bearish rejection pin from the AOI; last candle: closed back inside the zone. SL then beyond the trigger wick if it goes past 209.305"
+    }
+   ],
+   "note": null,
+   "reason": "weekly bearish, daily bearish, 4H bullish (2/3 aligned, W+D ideal); 4H AOI 208.659-209.147 (17 touches) broken by a 4H body close on Fri 20 Nov 02:00 UK, 14 retest wick(s) back to the AOI edge, 2 chop crossings",
+   "chart": "charts/scan4h_20261126_1812__charts__GBPJPY_SHORT_4H.png",
+   "plan": false,
+   "seen_count": 2,
+   "last_seen_utc": "2026-11-26 22:00"
+  },
+  {
+   "id": "20261126_1000_GBPUSD_SHORT",
+   "type": "near_miss",
+   "pair": "GBPUSD",
+   "dp": 5,
+   "direction": "SHORT",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-11-26 10:00",
+   "date_uk": "Thu 26 Nov 10:00",
+   "entry": 1.31008,
+   "sl": 1.31507,
+   "tp": 1.29965,
+   "rr": 2.0,
+   "aoi": {
+    "lo": 1.31149,
+    "hi": 1.31347
+   },
+   "status": "waiting for trigger (near-miss)",
+   "outcome": "TP",
+   "outcome_r": 2.09,
+   "exit_utc": "2026-12-03 01:00",
+   "outcome_source": "simulated",
+   "failed": [
+    {
+     "category": "body_close",
+     "condition": "engulfing/rejection 4H body close at the AOI edge",
+     "value": "not a true engulfing or clean pin (body 0.25 ATR)",
+     "threshold": "close below 1.31008",
+     "detail": "WAITING for trigger: a 4H candle CLOSING below 1.31008 as a true bearish engulfing (covering the prior body) or a clean bearish rejection pin from the AOI; last candle: not a true engulfing or clean pin (body 0.25 ATR). SL then beyond the trigger wick if it goes past 1.31507"
+    }
+   ],
+   "note": null,
+   "reason": "weekly bearish, daily bearish, 4H bearish (3/3 aligned, W+D ideal); 4H AOI 1.31149-1.31347 (5 touches) broken by a 4H body close on Thu 19 Nov 18:00 UK, 15 retest wick(s) back to the AOI edge, 0 chop crossings",
+   "chart": "charts/scan4h_20261126_1015__charts__GBPUSD_SHORT_4H.png",
+   "plan": false,
+   "seen_count": 6,
+   "last_seen_utc": "2026-11-27 10:00"
+  },
+  {
+   "id": "GBPNZD_L_202611261000",
+   "type": "valid",
+   "pair": "GBPNZD",
+   "dp": 5,
+   "direction": "LONG",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-11-26 10:00",
+   "date_uk": "Thu 26 Nov 10:00",
+   "entry": 2.39246,
+   "sl": 2.3836,
+   "tp": 2.41776,
+   "rr": 2.71,
+   "aoi": {
+    "lo": 2.38477,
+    "hi": 2.38858
+   },
+   "status": "flagged",
+   "outcome": "SL",
+   "outcome_r": -1.005,
+   "exit_utc": "2026-11-27 03:00",
+   "outcome_source": "forward_log",
+   "failed": [],
+   "note": null,
+   "reason": "W/D bullish, 4H bearish (2/3). 4H AOI 2.38477-2.38858 (8 touches) broken 20 Nov 18:00, 3 retests. Trigger 06:00-10:00 4H true bullish engulfing O 2.38983 H 2.39282 L 2.38948 C 2.39246. Week-long 2.388-2.400 range; resistance 2.396-2.400 just above. TP1 2.41776 (prev swing), no TP2.",
+   "chart": "charts/scan4h_20261126_1015__adapted__GBPNZD_LONG_4H.png",
+   "plan": false,
+   "seen_count": 1
+  },
+  {
+   "id": "20261126_1000_EURJPY_SHORT",
+   "type": "near_miss",
+   "pair": "EURJPY",
+   "dp": 3,
+   "direction": "SHORT",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-11-26 10:00",
+   "date_uk": "Thu 26 Nov 10:00",
+   "entry": 174.442,
+   "sl": 175.15494,
+   "tp": 172.95611,
+   "rr": 2.0,
+   "aoi": {
+    "lo": 174.657,
+    "hi": 174.89
+   },
+   "status": "waiting for trigger (near-miss)",
+   "outcome": "SL",
+   "outcome_r": -1.0,
+   "exit_utc": "2026-12-02 09:00",
+   "outcome_source": "simulated",
+   "failed": [
+    {
+     "category": "body_close",
+     "condition": "engulfing/rejection 4H body close at the AOI edge",
+     "value": "no qualifying trigger candle yet",
+     "threshold": "close below 174.442",
+     "detail": "WAITING for trigger: a 4H candle CLOSING below 174.442 as a true bearish engulfing (covering the prior body) or a clean bearish rejection pin from the AOI; last candle: closed back inside the zone. SL then beyond the trigger wick if it goes past 175.155"
+    }
+   ],
+   "note": null,
+   "reason": "weekly bearish, daily bearish, 4H bearish (3/3 aligned, W+D ideal); 4H AOI 174.657-174.890 (5 touches) broken by a 4H body close on Fri 20 Nov 10:00 UK, 9 retest wick(s) back to the AOI edge, 0 chop crossings",
+   "chart": "charts/scan4h_20261126_1015__charts__EURJPY_SHORT_4H.png",
+   "plan": false,
+   "seen_count": 4,
+   "last_seen_utc": "2026-11-26 22:00"
+  },
+  {
+   "id": "20261126_0600_USDCAD_LONG",
+   "type": "near_miss",
+   "pair": "USDCAD",
+   "dp": 5,
+   "direction": "LONG",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-11-26 06:00",
+   "date_uk": "Thu 26 Nov 06:00",
+   "entry": 1.42228,
+   "sl": 1.4181,
+   "tp": 1.43159,
+   "rr": 2.12,
+   "aoi": {
+    "lo": 1.41878,
+    "hi": 1.42131
+   },
+   "status": "waiting for trigger (near-miss)",
+   "outcome": "expired",
+   "outcome_r": null,
+   "exit_utc": null,
+   "outcome_source": "simulated",
+   "failed": [
+    {
+     "category": "body_close",
+     "condition": "engulfing/rejection 4H body close at the AOI edge",
+     "value": "doji / tiny candle (body 0.07 ATR, 14% of range)",
+     "threshold": "close above 1.42228",
+     "detail": "WAITING for trigger: a 4H candle CLOSING above 1.42228 as a true bullish engulfing (covering the prior body) or a clean bullish rejection pin from the AOI; last candle: doji / tiny candle (body 0.07 ATR, 14% of range). SL then beyond the trigger wick if it goes past 1.41810"
+    }
+   ],
+   "note": null,
+   "reason": "weekly bullish, daily bullish, 4H bearish (2/3 aligned, W+D ideal); 4H AOI 1.41878-1.42131 (16 touches) broken by a 4H body close on Wed 11 Nov 10:00 UK, 4 retest wick(s) back to the AOI edge, 0 chop crossings",
+   "chart": "charts/scan4h_20261126_0608__charts__USDCAD_LONG_4H.png",
+   "plan": false,
+   "seen_count": 1
+  },
+  {
+   "id": "20261126_0600_GBPNZD_LONG",
+   "type": "near_miss",
+   "pair": "GBPNZD",
+   "dp": 5,
+   "direction": "LONG",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-11-26 06:00",
+   "date_uk": "Thu 26 Nov 06:00",
+   "entry": 2.39008,
+   "sl": 2.38358,
+   "tp": 2.40482,
+   "rr": 2.1,
+   "aoi": {
+    "lo": 2.38477,
+    "hi": 2.38858
+   },
+   "status": "waiting for trigger (near-miss)",
+   "outcome": "SL",
+   "outcome_r": -1.0,
+   "exit_utc": "2026-11-27 02:00",
+   "outcome_source": "simulated",
+   "failed": [
+    {
+     "category": "body_close",
+     "condition": "engulfing/rejection 4H body close at the AOI edge",
+     "value": "doji / tiny candle (body 0.04 ATR, 6% of range)",
+     "threshold": "close above 2.39008",
+     "detail": "WAITING for trigger: a 4H candle CLOSING above 2.39008 as a true bullish engulfing (covering the prior body) or a clean bullish rejection pin from the AOI; last candle: doji / tiny candle (body 0.04 ATR, 6% of range). SL then beyond the trigger wick if it goes past 2.38358"
+    }
+   ],
+   "note": null,
+   "reason": "weekly bullish, daily bullish, 4H bearish (2/3 aligned, W+D ideal); 4H AOI 2.38477-2.38858 (8 touches) broken by a 4H body close on Fri 20 Nov 18:00 UK, 3 retest wick(s) back to the AOI edge, 1 chop crossings",
+   "chart": "charts/scan4h_20261126_0608__charts__GBPNZD_LONG_4H.png",
+   "plan": false,
+   "seen_count": 1
+  },
+  {
+   "id": "20261126_0600_CHFJPY_SHORT",
+   "type": "near_miss",
+   "pair": "CHFJPY",
+   "dp": 3,
+   "direction": "SHORT",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-11-26 06:00",
+   "date_uk": "Thu 26 Nov 06:00",
+   "entry": 191.28,
+   "sl": 192.31948,
+   "tp": 189.081,
+   "rr": 2.04,
+   "aoi": {
+    "lo": 191.483,
+    "hi": 192.026
+   },
+   "status": "waiting for trigger (near-miss)",
+   "outcome": "TP",
+   "outcome_r": 2.12,
+   "exit_utc": "2026-12-01 14:00",
+   "outcome_source": "simulated",
+   "failed": [
+    {
+     "category": "body_close",
+     "condition": "engulfing/rejection 4H body close at the AOI edge",
+     "value": "doji / tiny candle (body 0.06 ATR, 14% of range)",
+     "threshold": "close below 191.28",
+     "detail": "WAITING for trigger: a 4H candle CLOSING below 191.280 as a true bearish engulfing (covering the prior body) or a clean bearish rejection pin from the AOI; last candle: doji / tiny candle (body 0.06 ATR, 14% of range). SL then beyond the trigger wick if it goes past 192.319"
+    }
+   ],
+   "note": null,
+   "reason": "weekly bearish, daily bearish, 4H bullish (2/3 aligned, W+D ideal); 4H AOI 191.483-192.026 (18 touches) broken by a 4H body close on Thu 12 Nov 18:00 UK, 6 retest wick(s) back to the AOI edge, 2 chop crossings",
+   "chart": "charts/scan4h_20261126_0608__charts__CHFJPY_SHORT_4H.png",
+   "plan": false,
+   "seen_count": 1
+  },
+  {
+   "id": "20261125_2200_USDCHF_LONG",
+   "type": "out_of_session",
+   "pair": "USDCHF",
+   "dp": 5,
+   "direction": "LONG",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-11-25 22:00",
+   "date_uk": "Wed 25 Nov 22:00",
+   "entry": 0.83094,
+   "sl": 0.82712,
+   "tp": 0.8375,
+   "rr": 1.62,
+   "aoi": {
+    "lo": 0.82778,
+    "hi": 0.82923
+   },
+   "status": "triggered",
+   "outcome": "TP",
+   "outcome_r": 1.72,
+   "exit_utc": "2026-11-30 01:00",
+   "outcome_source": "simulated",
+   "failed": [
+    {
+     "category": "rr",
+     "condition": "minimum risk:reward from the realistic entry",
+     "value": 1.62,
+     "threshold": 2.0
+    },
+    {
+     "category": "session",
+     "condition": "tradable 4H close (Mon-Thu 06/10/14/18 UK)",
+     "value": "22:00 UK close is outside the tradable closes",
+     "threshold": "in session"
+    }
+   ],
+   "note": null,
+   "reason": "weekly bullish, daily bullish, 4H bearish (2/3 aligned, consecutive W+D); 4H inverse H&S neck retest: LS 0.82176, head 0.81912, RS 0.81932; neck D AOI 0.82778-0.82923 (3 touches) broken Wed 11 Nov 14:00 UK, then retested. Trigger: true engulfing (body fully covers the previous candle body).",
+   "chart": "charts/scan4h_20261125_2205__charts__USDCHF_LONG_4H.png",
+   "plan": false,
+   "seen_count": 1
+  },
+  {
+   "id": "20261125_2200_USDCAD_LONG",
+   "type": "out_of_session",
+   "pair": "USDCAD",
+   "dp": 5,
+   "direction": "LONG",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-11-25 22:00",
+   "date_uk": "Wed 25 Nov 22:00",
+   "entry": 1.42161,
+   "sl": 1.41675,
+   "tp": 1.43356,
+   "rr": 2.36,
+   "aoi": {
+    "lo": 1.41747,
+    "hi": 1.42029
+   },
+   "status": "waiting for trigger (near-miss)",
+   "outcome": "expired",
+   "outcome_r": null,
+   "exit_utc": null,
+   "outcome_source": "simulated",
+   "failed": [
+    {
+     "category": "body_close",
+     "condition": "engulfing/rejection 4H body close at the AOI edge",
+     "value": "not a true engulfing or clean pin (body 0.51 ATR)",
+     "threshold": "close above 1.42161",
+     "detail": "WAITING for trigger: a 4H candle CLOSING above 1.42161 as a true bullish engulfing (covering the prior body) or a clean bullish rejection pin from the AOI; last candle: not a true engulfing or clean pin (body 0.51 ATR). SL then beyond the trigger wick if it goes past 1.41675"
+    },
+    {
+     "category": "session",
+     "condition": "tradable 4H close (Mon-Thu 06/10/14/18 UK)",
+     "value": "22:00 UK close is outside the tradable closes",
+     "threshold": "in session"
+    }
+   ],
+   "note": null,
+   "reason": "weekly bullish, daily bullish, 4H bearish (2/3 aligned, W+D ideal); 4H AOI 1.41747-1.42029 (18 touches) broken by a 4H body close on Wed 11 Nov 06:00 UK, 3 retest wick(s) back to the AOI edge, 0 chop crossings",
+   "chart": "charts/scan4h_20261125_2205__charts__USDCAD_LONG_4H.png",
+   "plan": false,
+   "seen_count": 1
+  },
+  {
+   "id": "GBPUSD_S_202611252200",
+   "type": "out_of_session",
+   "pair": "GBPUSD",
+   "dp": 5,
+   "direction": "SHORT",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-11-25 22:00",
+   "date_uk": "Wed 25 Nov 22:00",
+   "entry": 1.31132,
+   "sl": 1.31513,
+   "tp": 1.30106,
+   "rr": 2.55,
+   "aoi": {
+    "lo": 1.31187,
+    "hi": 1.31347
+   },
+   "status": "flagged",
+   "outcome": "TP",
+   "outcome_r": 2.562,
+   "exit_utc": "2026-12-02 17:00",
+   "outcome_source": "forward_log",
+   "failed": [
+    {
+     "category": "session",
+     "condition": "tradable 4H close (Mon-Thu 06/10/14/18 UK)",
+     "value": "22:00 UK close is outside the tradable closes",
+     "threshold": "in session"
+    }
+   ],
+   "note": null,
+   "reason": "AOI 1.31187–1.31347 with 4 touches; body-close break 1.01 ATR beyond the zone on 19 Nov 22:00 UTC; 9 retest wick(s) back into the zone; confirmation: true bearish pin; close 0.18 ATR past the AOI edge (<= 0.5); timeframes: weekly bearish, daily bearish, 4H bearish (adj); chop crossings 0 (< 4); HTF with trend; SL beyond retest wicks + zone + buffer; TP at previous price/next AOI; R:R 2.55 net of spread",
+   "chart": "charts/scan4h_20261125_2205__charts__GBPUSD_SHORT_4H.png",
+   "plan": false,
+   "seen_count": 1
+  },
+  {
+   "id": "20261125_2200_GBPNZD_LONG",
+   "type": "out_of_session",
+   "pair": "GBPNZD",
+   "dp": 5,
+   "direction": "LONG",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-11-25 22:00",
+   "date_uk": "Wed 25 Nov 22:00",
+   "entry": 2.39144,
+   "sl": 2.38562,
+   "tp": 2.40482,
+   "rr": 2.11,
+   "aoi": {
+    "lo": 2.39008,
+    "hi": 2.39134
+   },
+   "status": "waiting for trigger (near-miss)",
+   "outcome": "SL",
+   "outcome_r": -1.0,
+   "exit_utc": "2026-11-27 01:00",
+   "outcome_source": "simulated",
+   "failed": [
+    {
+     "category": "body_close",
+     "condition": "engulfing/rejection 4H body close at the AOI edge",
+     "value": "no qualifying trigger candle yet",
+     "threshold": "close above 2.39144",
+     "detail": "WAITING for trigger: a 4H candle CLOSING above 2.39144 as a true bullish engulfing (covering the prior body) or a clean bullish rejection pin from the AOI; last candle: closed back inside the zone. SL then beyond the trigger wick if it goes past 2.38562"
+    },
+    {
+     "category": "session",
+     "condition": "tradable 4H close (Mon-Thu 06/10/14/18 UK)",
+     "value": "22:00 UK close is outside the tradable closes",
+     "threshold": "in session"
+    }
+   ],
+   "note": null,
+   "reason": "weekly bullish, daily bullish, 4H bearish (2/3 aligned, W+D ideal); 4H AOI 2.39008-2.39134 (3 touches) broken by a 4H body close on Mon 23 Nov 02:00 UK, 9 retest wick(s) back to the AOI edge, 2 chop crossings",
+   "chart": "charts/scan4h_20261125_2205__charts__GBPNZD_LONG_4H.png",
+   "plan": false,
+   "seen_count": 1
+  },
+  {
+   "id": "20261125_2200_EURJPY_SHORT",
+   "type": "out_of_session",
+   "pair": "EURJPY",
+   "dp": 3,
+   "direction": "SHORT",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-11-25 22:00",
+   "date_uk": "Wed 25 Nov 22:00",
+   "entry": 174.531,
+   "sl": 175.16238,
+   "tp": 173.187,
+   "rr": 2.03,
+   "aoi": {
+    "lo": 174.705,
+    "hi": 174.89
+   },
+   "status": "waiting for trigger (near-miss)",
+   "outcome": "SL",
+   "outcome_r": -1.0,
+   "exit_utc": "2026-12-02 09:00",
+   "outcome_source": "simulated",
+   "failed": [
+    {
+     "category": "body_close",
+     "condition": "engulfing/rejection 4H body close at the AOI edge",
+     "value": "not a true engulfing or clean pin (body 0.25 ATR)",
+     "threshold": "close below 174.531",
+     "detail": "WAITING for trigger: a 4H candle CLOSING below 174.531 as a true bearish engulfing (covering the prior body) or a clean bearish rejection pin from the AOI; last candle: not a true engulfing or clean pin (body 0.25 ATR). SL then beyond the trigger wick if it goes past 175.162"
+    },
+    {
+     "category": "session",
+     "condition": "tradable 4H close (Mon-Thu 06/10/14/18 UK)",
+     "value": "22:00 UK close is outside the tradable closes",
+     "threshold": "in session"
+    }
+   ],
+   "note": null,
+   "reason": "weekly bearish, daily bearish, 4H bearish (3/3 aligned, W+D ideal); 4H AOI 174.705-174.890 (4 touches) broken by a 4H body close on Fri 20 Nov 02:00 UK, 7 retest wick(s) back to the AOI edge, 1 chop crossings",
+   "chart": "charts/scan4h_20261125_2205__charts__EURJPY_SHORT_4H.png",
+   "plan": false,
+   "seen_count": 1
+  },
+  {
+   "id": "20261125_2200_CHFJPY_SHORT",
+   "type": "out_of_session",
+   "pair": "CHFJPY",
+   "dp": 3,
+   "direction": "SHORT",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-11-25 22:00",
+   "date_uk": "Wed 25 Nov 22:00",
+   "entry": 191.412,
+   "sl": 192.32852,
+   "tp": 189.483,
+   "rr": 2.02,
+   "aoi": {
+    "lo": 191.422,
+    "hi": 192.005
+   },
+   "status": "waiting for trigger (near-miss)",
+   "outcome": "TP",
+   "outcome_r": 2.1,
+   "exit_utc": "2026-11-30 14:00",
+   "outcome_source": "simulated",
+   "failed": [
+    {
+     "category": "body_close",
+     "condition": "engulfing/rejection 4H body close at the AOI edge",
+     "value": "no qualifying trigger candle yet",
+     "threshold": "close below 191.412",
+     "detail": "WAITING for trigger: a 4H candle CLOSING below 191.412 as a true bearish engulfing (covering the prior body) or a clean bearish rejection pin from the AOI; last candle: closed back inside the zone. SL then beyond the trigger wick if it goes past 192.329"
+    },
+    {
+     "category": "session",
+     "condition": "tradable 4H close (Mon-Thu 06/10/14/18 UK)",
+     "value": "22:00 UK close is outside the tradable closes",
+     "threshold": "in session"
+    }
+   ],
+   "note": null,
+   "reason": "weekly bearish, daily bearish, 4H bullish (2/3 aligned, W+D ideal); 4H AOI 191.422-192.005 (19 touches) broken by a 4H body close on Thu 12 Nov 18:00 UK, 7 retest wick(s) back to the AOI edge, 2 chop crossings",
+   "chart": "charts/scan4h_20261125_2205__charts__CHFJPY_SHORT_4H.png",
+   "plan": false,
+   "seen_count": 1
+  },
+  {
+   "id": "20261125_1800_CHFJPY_SHORT",
+   "type": "near_miss",
+   "pair": "CHFJPY",
+   "dp": 3,
+   "direction": "SHORT",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-11-25 18:00",
+   "date_uk": "Wed 25 Nov 18:00",
+   "entry": 191.412,
+   "sl": 192.33404,
+   "tp": 189.483,
+   "rr": 2.01,
+   "aoi": {
+    "lo": 191.422,
+    "hi": 192.026
+   },
+   "status": "waiting for trigger (near-miss)",
+   "outcome": "TP",
+   "outcome_r": 2.09,
+   "exit_utc": "2026-11-30 14:00",
+   "outcome_source": "simulated",
+   "failed": [
+    {
+     "category": "body_close",
+     "condition": "engulfing/rejection 4H body close at the AOI edge",
+     "value": "no qualifying trigger candle yet",
+     "threshold": "close below 191.412",
+     "detail": "WAITING for trigger: a 4H candle CLOSING below 191.412 as a true bearish engulfing (covering the prior body) or a clean bearish rejection pin from the AOI; last candle: closed back inside the zone. SL then beyond the trigger wick if it goes past 192.334"
+    }
+   ],
+   "note": null,
+   "reason": "weekly bearish, daily bearish, 4H bullish (2/3 aligned, W+D ideal); 4H AOI 191.422-192.026 (20 touches) broken by a 4H body close on Thu 12 Nov 18:00 UK, 6 retest wick(s) back to the AOI edge, 2 chop crossings",
+   "chart": "charts/scan4h_20261125_1813__charts__CHFJPY_SHORT_4H.png",
+   "plan": false,
+   "seen_count": 1
+  },
+  {
+   "id": "20261125_1000_USDCAD_LONG",
+   "type": "near_miss",
+   "pair": "USDCAD",
+   "dp": 5,
+   "direction": "LONG",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-11-25 10:00",
+   "date_uk": "Wed 25 Nov 10:00",
+   "entry": 1.42916,
+   "sl": 1.42538,
+   "tp": 1.43843,
+   "rr": 2.32,
+   "aoi": {
+    "lo": 1.4265,
+    "hi": 1.42847
+   },
+   "status": "waiting for trigger (near-miss)",
+   "outcome": "SL",
+   "outcome_r": -1.0,
+   "exit_utc": "2026-11-25 12:00",
+   "outcome_source": "simulated",
+   "failed": [
+    {
+     "category": "body_close",
+     "condition": "engulfing/rejection 4H body close at the AOI edge",
+     "value": "not a true engulfing or clean pin (body 0.50 ATR)",
+     "threshold": "close above 1.42916",
+     "detail": "WAITING for trigger: a 4H candle CLOSING above 1.42916 as a true bullish engulfing (covering the prior body) or a clean bullish rejection pin from the AOI; last candle: not a true engulfing or clean pin (body 0.50 ATR). SL then beyond the trigger wick if it goes past 1.42538"
+    }
+   ],
+   "note": null,
+   "reason": "weekly bullish, daily bullish, 4H bearish (2/3 aligned, W+D ideal); 4H AOI 1.42650-1.42847 (8 touches) broken by a 4H body close on Mon 16 Nov 10:00 UK, 10 retest wick(s) back to the AOI edge, 2 chop crossings",
+   "chart": "charts/scan4h_20261125_1010__charts__USDCAD_LONG_4H.png",
+   "plan": false,
+   "seen_count": 1
+  },
+  {
+   "id": "GBPUSD_S_202611251000",
+   "type": "valid",
+   "pair": "GBPUSD",
+   "dp": 5,
+   "direction": "SHORT",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-11-25 10:00",
+   "date_uk": "Wed 25 Nov 10:00",
+   "entry": 1.3057,
+   "sl": 1.31316,
+   "tp": 1.29063,
+   "rr": 2.02,
+   "aoi": {
+    "lo": 1.3069,
+    "hi": 1.31
+   },
+   "status": "flagged",
+   "outcome": "SL",
+   "outcome_r": -1.007,
+   "exit_utc": "2026-11-27 04:00",
+   "outcome_source": "forward_log",
+   "failed": [],
+   "note": null,
+   "reason": "Ben's own AOI ~1.3052-1.3102 (bot tightened to 1.3069-1.3100, broken W/D low 1.30688-1.30764). W/D/4H all bearish. Retest rejected ~1.3124 Tue; 06:00-10:00 4H bearish marubozu O 1.30849 H 1.30855 L 1.30556 C 1.30570 closed below 1.3069. Ben SL 1.31316, TP 1.29063 (2.02R from close); partial 1.3011.",
+   "chart": null,
+   "plan": false,
+   "seen_count": 1
+  },
+  {
+   "id": "USDCAD_L_202611250600",
+   "type": "valid",
+   "pair": "USDCAD",
+   "dp": 5,
+   "direction": "LONG",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-11-25 06:00",
+   "date_uk": "Wed 25 Nov 06:00",
+   "entry": 1.4279,
+   "sl": 1.42496,
+   "tp": 1.4351,
+   "rr": 2.28,
+   "aoi": {
+    "lo": 1.4265,
+    "hi": 1.42847
+   },
+   "status": "flagged",
+   "outcome": "SL",
+   "outcome_r": -1.016,
+   "exit_utc": "2026-11-25 14:00",
+   "outcome_source": "forward_log",
+   "failed": [],
+   "note": null,
+   "reason": "W/D bullish, 4H bearish (2/3). 4H AOI 1.42650-1.42847 (8 touches) broken 16 Nov 10:00, retested after 24 Nov 14:00 50-pip drop. Trigger 02:00-06:00 4H O 1.42689 H 1.42791 L 1.42596 C 1.42790 - small 10-pip bull candle engulfing two dojis. TP1 1.43510, TP2 1.43843 (3.4R).",
+   "chart": "charts/scan4h_20261125_0609__charts__USDCAD_LONG_4H.png",
+   "plan": false,
+   "seen_count": 1
+  },
+  {
+   "id": "GBPJPY_S_202611250600",
+   "type": "near_miss",
+   "pair": "GBPJPY",
+   "dp": 3,
+   "direction": "SHORT",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-11-25 06:00",
+   "date_uk": "Wed 25 Nov 06:00",
+   "entry": 208.586,
+   "sl": 209.278,
+   "tp": 207.28,
+   "rr": 1.89,
+   "aoi": {
+    "lo": 208.743,
+    "hi": 208.838
+   },
+   "status": "flagged",
+   "outcome": "SL",
+   "outcome_r": -1.007,
+   "exit_utc": "2026-11-27 09:00",
+   "outcome_source": "forward_log",
+   "failed": [
+    {
+     "category": "rr",
+     "condition": "minimum risk:reward",
+     "value": 1.89,
+     "threshold": 2.0
+    }
+   ],
+   "note": "Ben entered after 06:06 UK hit-entry message (fill not given), moved SL to breakeven; 08:50 UK said it hit BE (scratch ~0R). Re-entry advice: sell limit 208.743 (not filled by 10:00 close, high 208.647).",
+   "reason": "Watch-list sell (23 Nov plan). W/D bearish, 4H bullish (2/3). Tagged daily zone 208.743-208.838 on 18:00/22:00/02:00 4H (highs 209.025/208.910/208.838); 02:00-06:00 4H bearish close O 208.746 H 208.838 L 208.416 C 208.586 - rejection close below zone, NOT a true engulfing. SL 209.278 (plan) beyond 209.025 wick+zone. TP1 207.280 (1.89R from close), TP2 206.479 (3.04R). Ben was told at 06:06 UK it hit entry.",
+   "chart": "charts/..__..__home__box__agent-data__agents__8C4F70B8-E52B-49CA-A385-7A499705F2CD__attachments__c59f913633a38943f6ef6e14c3dd6a0ad82e14f0dd909dd11d5a32aa4aa7e721.jpg",
+   "plan": false,
+   "seen_count": 1
+  },
+  {
+   "id": "20261124_2200_USDCAD_LONG",
+   "type": "out_of_session",
+   "pair": "USDCAD",
+   "dp": 5,
+   "direction": "LONG",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-11-24 22:00",
+   "date_uk": "Tue 24 Nov 22:00",
+   "entry": 1.42857,
+   "sl": 1.42542,
+   "tp": 1.43559,
+   "rr": 2.08,
+   "aoi": {
+    "lo": 1.42604,
+    "hi": 1.42847
+   },
+   "status": "waiting for trigger (near-miss)",
+   "outcome": "SL",
+   "outcome_r": -1.0,
+   "exit_utc": "2026-11-25 12:00",
+   "outcome_source": "simulated",
+   "failed": [
+    {
+     "category": "body_close",
+     "condition": "engulfing/rejection 4H body close at the AOI edge",
+     "value": "no qualifying trigger candle yet",
+     "threshold": "close above 1.42857",
+     "detail": "WAITING for trigger: a 4H candle CLOSING above 1.42857 as a true bullish engulfing (covering the prior body) or a clean bullish rejection pin from the AOI; last candle: closed back inside the zone. SL then beyond the trigger wick if it goes past 1.42542"
+    },
+    {
+     "category": "session",
+     "condition": "tradable 4H close (Mon-Thu 06/10/14/18 UK)",
+     "value": "22:00 UK close is outside the tradable closes",
+     "threshold": "in session"
+    }
+   ],
+   "note": null,
+   "reason": "weekly bullish, daily bullish, 4H bearish (2/3 aligned, W+D ideal); 4H AOI 1.42604-1.42847 (9 touches) broken by a 4H body close on Mon 16 Nov 10:00 UK, 7 retest wick(s) back to the AOI edge, 1 chop crossings",
+   "chart": "charts/scan4h_20261124_2209__charts__USDCAD_LONG_4H.png",
+   "plan": false,
+   "seen_count": 1
+  },
+  {
+   "id": "20261124_2200_EURJPY_SHORT",
+   "type": "out_of_session",
+   "pair": "EURJPY",
+   "dp": 3,
+   "direction": "SHORT",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-11-24 22:00",
+   "date_uk": "Tue 24 Nov 22:00",
+   "entry": 174.612,
+   "sl": 175.17203,
+   "tp": 173.187,
+   "rr": 2.42,
+   "aoi": {
+    "lo": 174.741,
+    "hi": 174.89
+   },
+   "status": "waiting for trigger (near-miss)",
+   "outcome": "expired",
+   "outcome_r": null,
+   "exit_utc": null,
+   "outcome_source": "simulated",
+   "failed": [
+    {
+     "category": "body_close",
+     "condition": "engulfing/rejection 4H body close at the AOI edge",
+     "value": "doji / tiny candle (body 0.16 ATR, 40% of range)",
+     "threshold": "close below 174.612",
+     "detail": "WAITING for trigger: a 4H candle CLOSING below 174.612 as a true bearish engulfing (covering the prior body) or a clean bearish rejection pin from the AOI; last candle: doji / tiny candle (body 0.16 ATR, 40% of range). SL then beyond the trigger wick if it goes past 175.172"
+    },
+    {
+     "category": "session",
+     "condition": "tradable 4H close (Mon-Thu 06/10/14/18 UK)",
+     "value": "22:00 UK close is outside the tradable closes",
+     "threshold": "in session"
+    }
+   ],
+   "note": null,
+   "reason": "weekly bearish, daily bearish, 4H bearish (3/3 aligned, W+D ideal); 4H AOI 174.741-174.890 (3 touches) broken by a 4H body close on Fri 20 Nov 02:00 UK, 6 retest wick(s) back to the AOI edge, 1 chop crossings",
+   "chart": "charts/scan4h_20261124_2209__charts__EURJPY_SHORT_4H.png",
+   "plan": false,
+   "seen_count": 1
+  },
+  {
+   "id": "20261124_2200_CHFJPY_SHORT",
+   "type": "out_of_session",
+   "pair": "CHFJPY",
+   "dp": 3,
+   "direction": "SHORT",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-11-24 22:00",
+   "date_uk": "Tue 24 Nov 22:00",
+   "entry": 190.444,
+   "sl": 190.99766,
+   "tp": 189.244,
+   "rr": 2.03,
+   "aoi": {
+    "lo": 190.454,
+    "hi": 190.872
+   },
+   "status": "waiting for trigger (near-miss)",
+   "outcome": "SL",
+   "outcome_r": -1.0,
+   "exit_utc": "2026-11-25 08:00",
+   "outcome_source": "simulated",
+   "failed": [
+    {
+     "category": "body_close",
+     "condition": "engulfing/rejection 4H body close at the AOI edge",
+     "value": "no qualifying trigger candle yet",
+     "threshold": "close below 190.444",
+     "detail": "WAITING for trigger: a 4H candle CLOSING below 190.444 as a true bearish engulfing (covering the prior body) or a clean bearish rejection pin from the AOI; last candle: closed back inside the zone. SL then beyond the trigger wick if it goes past 190.998"
+    },
+    {
+     "category": "session",
+     "condition": "tradable 4H close (Mon-Thu 06/10/14/18 UK)",
+     "value": "22:00 UK close is outside the tradable closes",
+     "threshold": "in session"
+    }
+   ],
+   "note": null,
+   "reason": "weekly bearish, daily bearish, 4H bullish (2/3 aligned, W+D ideal); 4H AOI 190.454-190.872 (9 touches) broken by a 4H body close on Fri 13 Nov 22:00 UK, 3 retest wick(s) back to the AOI edge, 0 chop crossings",
+   "chart": "charts/scan4h_20261124_2209__charts__CHFJPY_SHORT_4H.png",
+   "plan": false,
+   "seen_count": 2,
+   "last_seen_utc": "2026-11-25 06:00"
+  },
+  {
+   "id": "20261124_1800_USDCHF_LONG",
+   "type": "near_miss",
+   "pair": "USDCHF",
+   "dp": 5,
+   "direction": "LONG",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-11-24 18:00",
+   "date_uk": "Tue 24 Nov 18:00",
+   "entry": 0.83751,
+   "sl": 0.83372,
+   "tp": 0.84554,
+   "rr": 2.0,
+   "aoi": {
+    "lo": 0.83461,
+    "hi": 0.83663
+   },
+   "status": "waiting for trigger (near-miss)",
+   "outcome": "TP",
+   "outcome_r": 2.12,
+   "exit_utc": "2026-12-01 14:00",
+   "outcome_source": "simulated",
+   "failed": [
+    {
+     "category": "body_close",
+     "condition": "engulfing/rejection 4H body close at the AOI edge",
+     "value": "no qualifying trigger candle yet",
+     "threshold": "close above 0.83751",
+     "detail": "WAITING for trigger: a 4H candle CLOSING above 0.83751 as a true bullish engulfing (covering the prior body) or a clean bullish rejection pin from the AOI; last candle: closed back inside the zone. SL then beyond the trigger wick if it goes past 0.83372"
+    }
+   ],
+   "note": null,
+   "reason": "weekly bullish, daily bullish, 4H bearish (2/3 aligned, W+D ideal); 4H AOI 0.83461-0.83663 (5 touches) broken by a 4H body close on Fri 13 Nov 10:00 UK, 3 retest wick(s) back to the AOI edge, 1 chop crossings",
+   "chart": "charts/scan4h_20261124_1809__charts__USDCHF_LONG_4H.png",
+   "plan": false,
+   "seen_count": 1
+  },
+  {
+   "id": "20261124_1400_EURCAD_SHORT",
+   "type": "near_miss",
+   "pair": "EURCAD",
+   "dp": 5,
+   "direction": "SHORT",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-11-24 14:00",
+   "date_uk": "Tue 24 Nov 14:00",
+   "entry": 1.56825,
+   "sl": 1.57196,
+   "tp": 1.55905,
+   "rr": 2.26,
+   "aoi": {
+    "lo": 1.56836,
+    "hi": 1.57117
+   },
+   "status": "waiting for trigger (near-miss)",
+   "outcome": "TP",
+   "outcome_r": 2.48,
+   "exit_utc": "2026-11-25 13:00",
+   "outcome_source": "simulated",
+   "failed": [
+    {
+     "category": "body_close",
+     "condition": "engulfing/rejection 4H body close at the AOI edge",
+     "value": "no qualifying trigger candle yet",
+     "threshold": "close below 1.56825",
+     "detail": "WAITING for trigger: a 4H candle CLOSING below 1.56825 as a true bearish engulfing (covering the prior body) or a clean bearish rejection pin from the AOI; last candle: closed back inside the zone. SL then beyond the trigger wick if it goes past 1.57196"
+    }
+   ],
+   "note": null,
+   "reason": "weekly bearish, daily bearish, 4H bearish (3/3 aligned, W+D ideal); 4H AOI 1.56836-1.57117 (7 touches) broken by a 4H body close on Mon 23 Nov 18:00 UK, 2 retest wick(s) back to the AOI edge, 3 chop crossings",
+   "chart": "charts/scan4h_20261124_1411__charts__EURCAD_SHORT_4H.png",
+   "plan": false,
+   "seen_count": 1
+  },
+  {
+   "id": "20261124_1000_GBPCAD_LONG",
+   "type": "near_miss",
+   "pair": "GBPCAD",
+   "dp": 5,
+   "direction": "LONG",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-11-24 10:00",
+   "date_uk": "Tue 24 Nov 10:00",
+   "entry": 1.87413,
+   "sl": 1.869,
+   "tp": 1.88354,
+   "rr": 1.65,
+   "aoi": {
+    "lo": 1.87091,
+    "hi": 1.87397
+   },
+   "status": "triggered",
+   "outcome": "SL",
+   "outcome_r": -1.0,
+   "exit_utc": "2026-11-25 03:00",
+   "outcome_source": "simulated",
+   "failed": [
+    {
+     "category": "rr",
+     "condition": "minimum risk:reward from the realistic entry",
+     "value": 1.65,
+     "threshold": 2.0
+    }
+   ],
+   "note": null,
+   "reason": "weekly bullish, daily bullish, 4H bearish (2/3 aligned, consecutive W+D); 4H inverse H&S neck retest: LS 1.86782, head 1.86154, RS 1.86665; neck D AOI 1.87091-1.87397 (3 touches) broken Mon 02 Nov 10:00 UK, then retested. Trigger: true engulfing (body fully covers the previous candle body).",
+   "chart": "charts/scan4h_20261124_1006__charts__GBPCAD_LONG_4H.png",
+   "plan": false,
+   "seen_count": 1
+  },
+  {
+   "id": "20261123_1000_USDCHF_LONG",
+   "type": "near_miss",
+   "pair": "USDCHF",
+   "dp": 5,
+   "direction": "LONG",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-11-23 10:00",
+   "date_uk": "Mon 23 Nov 10:00",
+   "entry": 0.83938,
+   "sl": 0.83606,
+   "tp": 0.84648,
+   "rr": 2.0,
+   "aoi": {
+    "lo": 0.83663,
+    "hi": 0.83834
+   },
+   "status": "waiting for trigger (near-miss)",
+   "outcome": "SL",
+   "outcome_r": -1.0,
+   "exit_utc": "2026-11-24 14:00",
+   "outcome_source": "simulated",
+   "failed": [
+    {
+     "category": "body_close",
+     "condition": "engulfing/rejection 4H body close at the AOI edge",
+     "value": "doji / tiny candle (body 0.07 ATR, 5% of range)",
+     "threshold": "close above 0.83938",
+     "detail": "WAITING for trigger: a 4H candle CLOSING above 0.83938 as a true bullish engulfing (covering the prior body) or a clean bullish rejection pin from the AOI; last candle: doji / tiny candle (body 0.07 ATR, 5% of range). SL then beyond the trigger wick if it goes past 0.83606"
+    }
+   ],
+   "note": null,
+   "reason": "weekly bullish, daily bullish, 4H bullish (3/3 aligned, W+D ideal); 4H AOI 0.83663-0.83834 (4 touches) broken by a 4H body close on Fri 13 Nov 18:00 UK, 12 retest wick(s) back to the AOI edge, 0 chop crossings",
+   "chart": "charts/scan4h_20261123_1011__charts__USDCHF_LONG_4H.png",
+   "plan": false,
+   "seen_count": 1
+  },
+  {
+   "id": "20261123_1000_CHFJPY_SHORT",
+   "type": "near_miss",
+   "pair": "CHFJPY",
+   "dp": 3,
+   "direction": "SHORT",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-11-23 10:00",
+   "date_uk": "Mon 23 Nov 10:00",
+   "entry": 189.612,
+   "sl": 190.53931,
+   "tp": 187.72,
+   "rr": 1.96,
+   "aoi": {
+    "lo": 189.884,
+    "hi": 190.318
+   },
+   "status": "waiting for trigger (near-miss)",
+   "outcome": "SL",
+   "outcome_r": -1.0,
+   "exit_utc": "2026-11-24 15:00",
+   "outcome_source": "simulated",
+   "failed": [
+    {
+     "category": "rr",
+     "condition": "minimum risk:reward from the realistic entry",
+     "value": 1.96,
+     "threshold": 2.0
+    }
+   ],
+   "note": null,
+   "reason": "weekly bearish, daily bearish, 4H bearish (3/3 aligned, consecutive W+D); 4H H&S neck retest: LS 190.547, head 192.065, RS 190.782; neck 4H AOI 189.884-190.318 (15 touches) broken Mon 16 Nov 10:00 UK, then retested. Trigger: rejection pin (clean rejection wick into the zone (heads-up until engulfed)).",
+   "chart": "charts/scan4h_20261123_1011__charts__CHFJPY_SHORT_4H.png",
+   "plan": false,
+   "seen_count": 2,
+   "last_seen_utc": "2026-11-24 14:00"
+  },
+  {
+   "id": "20261120_1000_USDCHF_LONG",
+   "type": "out_of_session",
+   "pair": "USDCHF",
+   "dp": 5,
+   "direction": "LONG",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-11-20 10:00",
+   "date_uk": "Fri 20 Nov 10:00",
+   "entry": 0.84233,
+   "sl": 0.83986,
+   "tp": 0.84773,
+   "rr": 2.0,
+   "aoi": {
+    "lo": 0.84036,
+    "hi": 0.84178
+   },
+   "status": "waiting for trigger (near-miss)",
+   "outcome": "SL",
+   "outcome_r": -1.0,
+   "exit_utc": "2026-11-20 13:00",
+   "outcome_source": "simulated",
+   "failed": [
+    {
+     "category": "body_close",
+     "condition": "engulfing/rejection 4H body close at the AOI edge",
+     "value": "no qualifying trigger candle yet",
+     "threshold": "close above 0.84233",
+     "detail": "WAITING for trigger: a 4H candle CLOSING above 0.84233 as a true bullish engulfing (covering the prior body) or a clean bullish rejection pin from the AOI; last candle: closed back inside the zone. SL then beyond the trigger wick if it goes past 0.83986"
+    },
+    {
+     "category": "session",
+     "condition": "tradable 4H close (Mon-Thu 06/10/14/18 UK)",
+     "value": "no trades on Friday",
+     "threshold": "in session"
+    }
+   ],
+   "note": null,
+   "reason": "weekly bullish, daily bullish, 4H bullish (3/3 aligned, W+D ideal); 4H AOI 0.84036-0.84178 (4 touches) broken by a 4H body close on Wed 18 Nov 14:00 UK, 5 retest wick(s) back to the AOI edge, 1 chop crossings",
+   "chart": "charts/scan4h_20261120_1013__charts__USDCHF_LONG_4H.png",
+   "plan": false,
+   "seen_count": 1
+  },
+  {
+   "id": "20261120_0600_GBPCAD_LONG",
+   "type": "out_of_session",
+   "pair": "GBPCAD",
+   "dp": 5,
+   "direction": "LONG",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-11-20 06:00",
+   "date_uk": "Fri 20 Nov 06:00",
+   "entry": 1.87733,
+   "sl": 1.87423,
+   "tp": 1.88354,
+   "rr": 1.7,
+   "aoi": {
+    "lo": 1.8751,
+    "hi": 1.87826
+   },
+   "status": "triggered",
+   "outcome": "SL",
+   "outcome_r": -1.0,
+   "exit_utc": "2026-11-23 14:00",
+   "outcome_source": "simulated",
+   "failed": [
+    {
+     "category": "rr",
+     "condition": "minimum risk:reward from the realistic entry",
+     "value": 1.7,
+     "threshold": 2.0
+    },
+    {
+     "category": "session",
+     "condition": "tradable 4H close (Mon-Thu 06/10/14/18 UK)",
+     "value": "no trades on Friday",
+     "threshold": "in session"
+    }
+   ],
+   "note": null,
+   "reason": "weekly bullish, daily bullish, 4H bearish (2/3 aligned, consecutive W+D); 4H inverse H&S neck retest: LS 1.86782, head 1.86154, RS 1.86665; neck D AOI 1.87510-1.87826 (9 touches) broken Tue 03 Nov 22:00 UK, then retested. Trigger: bullish engulfing (2-body) (body covers the last two candle bodies).",
+   "chart": "charts/scan4h_20261120_0613__charts__GBPCAD_LONG_4H.png",
+   "plan": false,
+   "seen_count": 2,
+   "last_seen_utc": "2026-11-20 22:00"
+  },
+  {
+   "id": "20261119_1400_NZDJPY_SHORT",
+   "type": "near_miss",
+   "pair": "NZDJPY",
+   "dp": 3,
+   "direction": "SHORT",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-11-19 14:00",
+   "date_uk": "Thu 19 Nov 14:00",
+   "entry": 88.278,
+   "sl": 88.59833,
+   "tp": 87.539,
+   "rr": 2.07,
+   "aoi": {
+    "lo": 88.297,
+    "hi": 88.528
+   },
+   "status": "waiting for trigger (near-miss)",
+   "outcome": "TP",
+   "outcome_r": 2.31,
+   "exit_utc": "2026-11-19 21:00",
+   "outcome_source": "simulated",
+   "failed": [
+    {
+     "category": "body_close",
+     "condition": "engulfing/rejection 4H body close at the AOI edge",
+     "value": "no qualifying trigger candle yet",
+     "threshold": "close below 88.278",
+     "detail": "WAITING for trigger: a 4H candle CLOSING below 88.278 as a true bearish engulfing (covering the prior body) or a clean bearish rejection pin from the AOI; last candle: closed back inside the zone. SL then beyond the trigger wick if it goes past 88.598"
+    }
+   ],
+   "note": null,
+   "reason": "weekly bearish, daily bearish, 4H bearish (3/3 aligned, W+D ideal); 4H AOI 88.297-88.528 (11 touches) broken by a 4H body close on Fri 13 Nov 22:00 UK, 4 retest wick(s) back to the AOI edge, 1 chop crossings",
+   "chart": "charts/scan4h_20261119_1407__charts__NZDJPY_SHORT_4H.png",
+   "plan": false,
+   "seen_count": 1
+  },
+  {
+   "id": "20261119_1400_GBPJPY_SHORT",
+   "type": "near_miss",
+   "pair": "GBPJPY",
+   "dp": 3,
+   "direction": "SHORT",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-11-19 14:00",
+   "date_uk": "Thu 19 Nov 14:00",
+   "entry": 210.328,
+   "sl": 210.89282,
+   "tp": 209.237,
+   "rr": 1.81,
+   "aoi": {
+    "lo": 210.311,
+    "hi": 210.508
+   },
+   "status": "waiting for trigger (near-miss)",
+   "outcome": "TP",
+   "outcome_r": 1.93,
+   "exit_utc": "2026-11-19 17:00",
+   "outcome_source": "simulated",
+   "failed": [
+    {
+     "category": "rr",
+     "condition": "minimum risk:reward from the realistic entry",
+     "value": 1.81,
+     "threshold": 2.0
+    }
+   ],
+   "note": null,
+   "reason": "weekly bearish, daily bearish, 4H bearish (3/3 aligned, consecutive W+D); 4H H&S neck retest: LS 211.949, head 213.766, RS 212.648; neck D AOI 210.311-210.508 (4 touches) broken Mon 16 Nov 22:00 UK, then retested. Trigger: rejection pin (clean rejection wick into the zone (heads-up until engulfed)).",
+   "chart": "charts/scan4h_20261119_1407__charts__GBPJPY_SHORT_4H.png",
+   "plan": false,
+   "seen_count": 1
+  },
+  {
+   "id": "20261119_0600_GBPCAD_LONG",
+   "type": "near_miss",
+   "pair": "GBPCAD",
+   "dp": 5,
+   "direction": "LONG",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-11-19 06:00",
+   "date_uk": "Thu 19 Nov 06:00",
+   "entry": 1.88437,
+   "sl": 1.8796,
+   "tp": 1.89501,
+   "rr": 2.01,
+   "aoi": {
+    "lo": 1.88131,
+    "hi": 1.88427
+   },
+   "status": "waiting for trigger (near-miss)",
+   "outcome": "SL",
+   "outcome_r": -1.0,
+   "exit_utc": "2026-11-19 13:00",
+   "outcome_source": "simulated",
+   "failed": [
+    {
+     "category": "body_close",
+     "condition": "engulfing/rejection 4H body close at the AOI edge",
+     "value": "no qualifying trigger candle yet",
+     "threshold": "close above 1.88437",
+     "detail": "WAITING for trigger: a 4H candle CLOSING above 1.88437 as a true bullish engulfing (covering the prior body) or a clean bullish rejection pin from the AOI; last candle: closed back inside the zone. SL then beyond the trigger wick if it goes past 1.87960"
+    }
+   ],
+   "note": null,
+   "reason": "weekly bullish, daily bullish, 4H bearish (2/3 aligned, W+D ideal); 4H AOI 1.88131-1.88427 (28 touches) broken by a 4H body close on Thu 05 Nov 18:00 UK, 20 retest wick(s) back to the AOI edge, 0 chop crossings",
+   "chart": "charts/scan4h_20261119_0612__charts__GBPCAD_LONG_4H.png",
+   "plan": false,
+   "seen_count": 1
+  },
+  {
+   "id": "20261119_0600_EURGBP_SHORT",
+   "type": "near_miss",
+   "pair": "EURGBP",
+   "dp": 5,
+   "direction": "SHORT",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-11-19 06:00",
+   "date_uk": "Thu 19 Nov 06:00",
+   "entry": 0.83463,
+   "sl": 0.83545,
+   "tp": 0.83223,
+   "rr": 2.16,
+   "aoi": {
+    "lo": 0.83474,
+    "hi": 0.83515
+   },
+   "status": "waiting for trigger (near-miss)",
+   "outcome": "SL",
+   "outcome_r": -1.0,
+   "exit_utc": "2026-11-19 09:00",
+   "outcome_source": "simulated",
+   "failed": [
+    {
+     "category": "body_close",
+     "condition": "engulfing/rejection 4H body close at the AOI edge",
+     "value": "no qualifying trigger candle yet",
+     "threshold": "close below 0.83463",
+     "detail": "WAITING for trigger: a 4H candle CLOSING below 0.83463 as a true bearish engulfing (covering the prior body) or a clean bearish rejection pin from the AOI; last candle: closed back inside the zone. SL then beyond the trigger wick if it goes past 0.83545"
+    }
+   ],
+   "note": null,
+   "reason": "weekly bearish, daily bearish, 4H bearish (3/3 aligned, W+D ideal); 4H AOI 0.83474-0.83515 (10 touches) broken by a 4H body close on Fri 13 Nov 22:00 UK, 6 retest wick(s) back to the AOI edge, 1 chop crossings",
+   "chart": "charts/scan4h_20261119_0612__charts__EURGBP_SHORT_4H.png",
+   "plan": false,
+   "seen_count": 1
+  },
+  {
+   "id": "EURAUD_L_202611181800",
+   "type": "valid",
+   "pair": "EURAUD",
+   "dp": 5,
+   "direction": "LONG",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-11-18 18:00",
+   "date_uk": "Wed 18 Nov 18:00",
+   "entry": 1.63336,
+   "sl": 1.62599,
+   "tp": 1.65362,
+   "rr": 2.63,
+   "aoi": {
+    "lo": 1.6283,
+    "hi": 1.6313
+   },
+   "status": "skipped",
+   "outcome": "TP",
+   "outcome_r": 2.593,
+   "exit_utc": "2026-11-20 17:00",
+   "outcome_source": "forward_log",
+   "failed": [],
+   "note": "Wed 18 Nov 18:30 UK: Ben skipped. Not A+ for his funded challenge (choppy 2.5-day neck retest, TP1 under 2R, weekly bearish).",
+   "reason": "4H inverse H&S: LS 1.60152, head 1.57750, RS 1.59931; neck = daily AOI 1.62830-1.63130 (6 touches), body-close break Mon 16 Nov 06:00; retest lows 1.62845 (18 Nov 10:00) / 1.62908; trigger 18 Nov 14:00-18:00 4H true bullish engulfing O 1.62918 H 1.63473 L 1.62908 C 1.63336 (body ~42 pips vs prior 15). W/D/4H = DN/UP/UP (2/3, D+4H). TP1 1.64623 (1.66R), TP2 1.65362 (2.63R).",
+   "chart": "charts/fw_charts__EURAUD_LONG_4H_20261118_1800.png",
+   "plan": false,
+   "seen_count": 1
+  },
+  {
+   "id": "20261118_1400_GBPCAD_LONG",
+   "type": "near_miss",
+   "pair": "GBPCAD",
+   "dp": 5,
+   "direction": "LONG",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-11-18 14:00",
+   "date_uk": "Wed 18 Nov 14:00",
+   "entry": 1.88549,
+   "sl": 1.87959,
+   "tp": 1.89961,
+   "rr": 2.2,
+   "aoi": {
+    "lo": 1.88131,
+    "hi": 1.88435
+   },
+   "status": "waiting for trigger (near-miss)",
+   "outcome": "SL",
+   "outcome_r": -1.0,
+   "exit_utc": "2026-11-19 13:00",
+   "outcome_source": "simulated",
+   "failed": [
+    {
+     "category": "body_close",
+     "condition": "engulfing/rejection 4H body close at the AOI edge",
+     "value": "no qualifying trigger candle yet",
+     "threshold": "close above 1.88549",
+     "detail": "WAITING for trigger: a 4H candle CLOSING above 1.88549 as a true bullish engulfing (covering the prior body) or a clean bullish rejection pin from the AOI; last candle: closed back inside the zone. SL then beyond the trigger wick if it goes past 1.87959"
+    }
+   ],
+   "note": null,
+   "reason": "weekly bullish, daily bullish, 4H bearish (2/3 aligned, W+D ideal); 4H AOI 1.88131-1.88435 (29 touches) broken by a 4H body close on Thu 05 Nov 18:00 UK, 16 retest wick(s) back to the AOI edge, 0 chop crossings",
+   "chart": "charts/scan4h_20261118_1406__charts__GBPCAD_LONG_4H.png",
+   "plan": false,
+   "seen_count": 3,
+   "last_seen_utc": "2026-11-18 22:00"
+  },
+  {
+   "id": "20261118_0600_NZDCAD_SHORT",
+   "type": "near_miss",
+   "pair": "NZDCAD",
+   "dp": 5,
+   "direction": "SHORT",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-11-18 06:00",
+   "date_uk": "Wed 18 Nov 06:00",
+   "entry": 0.78578,
+   "sl": 0.78883,
+   "tp": 0.77831,
+   "rr": 2.18,
+   "aoi": {
+    "lo": 0.7866,
+    "hi": 0.78837
+   },
+   "status": "waiting for trigger (near-miss)",
+   "outcome": "SL",
+   "outcome_r": -1.0,
+   "exit_utc": "2026-11-19 08:00",
+   "outcome_source": "simulated",
+   "failed": [
+    {
+     "category": "body_close",
+     "condition": "engulfing/rejection 4H body close at the AOI edge",
+     "value": "doji / tiny candle (body 0.10 ATR, 20% of range)",
+     "threshold": "close below 0.78578",
+     "detail": "WAITING for trigger: a 4H candle CLOSING below 0.78578 as a true bearish engulfing (covering the prior body) or a clean bearish rejection pin from the AOI; last candle: doji / tiny candle (body 0.10 ATR, 20% of range). SL then beyond the trigger wick if it goes past 0.78883"
+    }
+   ],
+   "note": null,
+   "reason": "weekly bearish, daily bearish, 4H bearish (3/3 aligned, W+D ideal); 4H AOI 0.78660-0.78837 (7 touches) broken by a 4H body close on Mon 16 Nov 22:00 UK, 3 retest wick(s) back to the AOI edge, 1 chop crossings",
+   "chart": "charts/scan4h_20261118_0611__charts__NZDCAD_SHORT_4H.png",
+   "plan": false,
+   "seen_count": 4,
+   "last_seen_utc": "2026-11-19 06:00"
+  },
+  {
+   "id": "GBPJPY_S_202611180600",
+   "type": "valid",
+   "pair": "GBPJPY",
+   "dp": 3,
+   "direction": "SHORT",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-11-18 06:00",
+   "date_uk": "Wed 18 Nov 06:00",
+   "entry": 210.14,
+   "sl": 210.9,
+   "tp": 207.09,
+   "rr": 4.01,
+   "aoi": {
+    "lo": 210.08,
+    "hi": 210.508
+   },
+   "status": "closed",
+   "outcome": "TP",
+   "outcome_r": 3.798,
+   "exit_utc": "2026-11-23 23:00",
+   "outcome_source": "forward_log",
+   "failed": [],
+   "note": "Ben ENTERED live at 210.140 (time not given; likely on/after the Wed 18 Nov 06:00 UK 4H close). SL 210.900, TP1 208.360 (2.34R) and TP2 207.090 (4.01R) are SCANNER SUGGESTIONS — Ben has not given his SL/TP. SL is 13 pips beyond the retest HL wick 210.771 (not the original RS 212.648, which would fail 1:2). TP1 = 14 Oct swing low 208.358. TP2 = 8 Sep swing low 207.093. Track every 4H close. | Ben MT5: 0.69 lots, opened 06:25 UK (server 08:25), his SL moved to BE 210.135, his TP 208.841; CLOSED manually 18:22 server (~16:22 UK) at 209.279 for +GBP281.88 net (~1:1.5 on his terms). outcome_R vs suggested SL 210.900.",
+   "reason": "4H H&S: LS 211.987 (22 Oct), Head 213.766 (4 Nov), RS 212.648 (10 Nov). Neck/AOI 210.080-210.508 (daily 4-touch 210.311-210.508 + 12-touch 4H 210.080-210.389). Neck body-close break 17 Nov 10:00 (C 209.805). Retest HL 210.771 (18 Nov 02:00 4H). Trigger 18 Nov 06:00 4H true bearish engulfing O 210.539 H 210.617 L 210.015 C 210.113. Ben fill 210.140. W/D/4H = DN/UP/DN (2/3, W+4H). SL/TP are SCANNER SUGGESTIONS.",
+   "chart": "charts/gbpjpy_20261118/GBPJPY_4H.png",
+   "plan": false,
+   "seen_count": 1
+  },
+  {
+   "id": "20261117_1000_USDCHF_LONG",
+   "type": "near_miss",
+   "pair": "USDCHF",
+   "dp": 5,
+   "direction": "LONG",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-11-17 10:00",
+   "date_uk": "Tue 17 Nov 10:00",
+   "entry": 0.83856,
+   "sl": 0.83607,
+   "tp": 0.84399,
+   "rr": 2.0,
+   "aoi": {
+    "lo": 0.83663,
+    "hi": 0.83834
+   },
+   "status": "waiting for trigger (near-miss)",
+   "outcome": "TP",
+   "outcome_r": 2.18,
+   "exit_utc": "2026-11-18 19:00",
+   "outcome_source": "simulated",
+   "failed": [
+    {
+     "category": "body_close",
+     "condition": "engulfing/rejection 4H body close at the AOI edge",
+     "value": "no qualifying trigger candle yet",
+     "threshold": "close above 0.83856",
+     "detail": "WAITING for trigger: a 4H candle CLOSING above 0.83856 as a true bullish engulfing (covering the prior body) or a clean bullish rejection pin from the AOI; last candle: closed back inside the zone. SL then beyond the trigger wick if it goes past 0.83607"
+    }
+   ],
+   "note": null,
+   "reason": "weekly bullish, daily bullish, 4H bullish (3/3 aligned, W+D ideal); 4H AOI 0.83663-0.83834 (3 touches) broken by a 4H body close on Fri 13 Nov 18:00 UK, 5 retest wick(s) back to the AOI edge, 1 chop crossings",
+   "chart": "charts/scan4h_20261117_1010__charts__USDCHF_LONG_4H.png",
+   "plan": false,
+   "seen_count": 1
+  },
+  {
+   "id": "20261117_0600_NZDCAD_SHORT",
+   "type": "near_miss",
+   "pair": "NZDCAD",
+   "dp": 5,
+   "direction": "SHORT",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-11-17 06:00",
+   "date_uk": "Tue 17 Nov 06:00",
+   "entry": 0.78601,
+   "sl": 0.78844,
+   "tp": 0.77831,
+   "rr": 2.78,
+   "aoi": {
+    "lo": 0.7866,
+    "hi": 0.78801
+   },
+   "status": "waiting for trigger (near-miss)",
+   "outcome": "SL",
+   "outcome_r": -1.0,
+   "exit_utc": "2026-11-19 03:00",
+   "outcome_source": "simulated",
+   "failed": [
+    {
+     "category": "body_close",
+     "condition": "engulfing/rejection 4H body close at the AOI edge",
+     "value": "not a true engulfing or clean pin (body 0.21 ATR)",
+     "threshold": "close below 0.78601",
+     "detail": "WAITING for trigger: a 4H candle CLOSING below 0.78601 as a true bearish engulfing (covering the prior body) or a clean bearish rejection pin from the AOI; last candle: not a true engulfing or clean pin (body 0.21 ATR). SL then beyond the trigger wick if it goes past 0.78844"
+    }
+   ],
+   "note": null,
+   "reason": "weekly bearish, daily bearish, 4H bearish (3/3 aligned, W+D ideal); 4H AOI 0.78660-0.78801 (6 touches) broken by a 4H body close on Mon 16 Nov 22:00 UK, 1 retest wick(s) back to the AOI edge, 1 chop crossings",
+   "chart": "charts/scan4h_20261117_0616__charts__NZDCAD_SHORT_4H.png",
+   "plan": false,
+   "seen_count": 4,
+   "last_seen_utc": "2026-11-18 22:00"
+  },
+  {
+   "id": "20261117_0600_EURCAD_SHORT",
+   "type": "near_miss",
+   "pair": "EURCAD",
+   "dp": 5,
+   "direction": "SHORT",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-11-17 06:00",
+   "date_uk": "Tue 17 Nov 06:00",
+   "entry": 1.57297,
+   "sl": 1.57716,
+   "tp": 1.56063,
+   "rr": 2.72,
+   "aoi": {
+    "lo": 1.57401,
+    "hi": 1.5765
+   },
+   "status": "waiting for trigger (near-miss)",
+   "outcome": "expired",
+   "outcome_r": null,
+   "exit_utc": null,
+   "outcome_source": "simulated",
+   "failed": [
+    {
+     "category": "body_close",
+     "condition": "engulfing/rejection 4H body close at the AOI edge",
+     "value": "no qualifying trigger candle yet",
+     "threshold": "close below 1.57297",
+     "detail": "WAITING for trigger: a 4H candle CLOSING below 1.57297 as a true bearish engulfing (covering the prior body) or a clean bearish rejection pin from the AOI; last candle: closed back inside the zone. SL then beyond the trigger wick if it goes past 1.57716"
+    }
+   ],
+   "note": null,
+   "reason": "weekly bearish, daily bearish, 4H bullish (2/3 aligned, W+D ideal); 4H AOI 1.57401-1.57650 (5 touches) broken by a 4H body close on Fri 13 Nov 18:00 UK, 4 retest wick(s) back to the AOI edge, 3 chop crossings",
+   "chart": "charts/scan4h_20261117_0616__charts__EURCAD_SHORT_4H.png",
+   "plan": false,
+   "seen_count": 1
+  },
+  {
+   "id": "20261116_2200_AUDNZD_SHORT",
+   "type": "out_of_session",
+   "pair": "AUDNZD",
+   "dp": 5,
+   "direction": "SHORT",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-11-16 22:00",
+   "date_uk": "Mon 16 Nov 22:00",
+   "entry": 1.22485,
+   "sl": 1.227,
+   "tp": 1.21827,
+   "rr": 2.64,
+   "aoi": {
+    "lo": 1.22507,
+    "hi": 1.22639
+   },
+   "status": "waiting for trigger (near-miss)",
+   "outcome": "SL",
+   "outcome_r": -1.0,
+   "exit_utc": "2026-11-17 02:00",
+   "outcome_source": "simulated",
+   "failed": [
+    {
+     "category": "body_close",
+     "condition": "engulfing/rejection 4H body close at the AOI edge",
+     "value": "no qualifying trigger candle yet",
+     "threshold": "close below 1.22485",
+     "detail": "WAITING for trigger: a 4H candle CLOSING below 1.22485 as a true bearish engulfing (covering the prior body) or a clean bearish rejection pin from the AOI; last candle: closed back inside the zone. SL then beyond the trigger wick if it goes past 1.22700"
+    },
+    {
+     "category": "session",
+     "condition": "tradable 4H close (Mon-Thu 06/10/14/18 UK)",
+     "value": "22:00 UK close is outside the tradable closes",
+     "threshold": "in session"
+    }
+   ],
+   "note": null,
+   "reason": "weekly bearish, daily bearish, 4H bearish (3/3 aligned, W+D ideal); 4H AOI 1.22507-1.22639 (4 touches) broken by a 4H body close on Mon 16 Nov 02:00 UK, 4 retest wick(s) back to the AOI edge, 2 chop crossings",
+   "chart": "charts/scan4h_20261116_2213__charts__AUDNZD_SHORT_4H.png",
+   "plan": false,
+   "seen_count": 1
+  },
+  {
+   "id": "20261116_1800_XAUUSD_SHORT",
+   "type": "near_miss",
+   "pair": "XAUUSD",
+   "dp": 2,
+   "direction": "SHORT",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-11-16 18:00",
+   "date_uk": "Mon 16 Nov 18:00",
+   "entry": 3856.098,
+   "sl": 3897.39189,
+   "tp": 3772.61023,
+   "rr": 2.0,
+   "aoi": {
+    "lo": 3869.055,
+    "hi": 3880.838
+   },
+   "status": "waiting for trigger (near-miss)",
+   "outcome": "TP",
+   "outcome_r": 2.02,
+   "exit_utc": "2026-11-18 07:00",
+   "outcome_source": "simulated",
+   "failed": [],
+   "note": null,
+   "reason": "weekly bearish, daily bearish, 4H bearish (3/3 aligned, W+D ideal); 4H AOI 3869.05-3880.84 (3 touches) broken by a 4H body close on Mon 16 Nov 02:00 UK, 3 retest wick(s) back to the AOI edge, 3 chop crossings",
+   "chart": "charts/scan4h_20261116_1812__charts__XAUUSD_SHORT_4H.png",
+   "plan": false,
+   "seen_count": 2,
+   "last_seen_utc": "2026-11-16 22:00"
+  },
+  {
+   "id": "NZDCHF_S_202611161400",
+   "type": "near_miss",
+   "pair": "NZDCHF",
+   "dp": 5,
+   "direction": "SHORT",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-11-16 14:00",
+   "date_uk": "Mon 16 Nov 14:00",
+   "entry": 0.46251,
+   "sl": 0.4642,
+   "tp": 0.458,
+   "rr": 2.67,
+   "aoi": {
+    "lo": 0.4635,
+    "hi": 0.46591
+   },
+   "status": "heads_up",
+   "outcome": "SL",
+   "outcome_r": -1.032,
+   "exit_utc": "2026-11-19 07:00",
+   "outcome_source": "forward_log",
+   "failed": [
+    {
+     "category": "other",
+     "condition": "logged as a heads-up (below the strict spec)",
+     "value": "heads_up",
+     "threshold": "valid"
+    }
+   ],
+   "note": null,
+   "reason": "14:00 4H bearish engulfing (2-body) opened at zone low 0.46350 (H 0.46354); close 0.46267 is 0.69 ATR below edge, live 0.46251 is 0.82 ATR (borderline/slight chase); SL 0.46420 still not beyond full zone 0.46591; TP1 0.46060 (1.13R), TP2 0.45800 (2.67R); do not take with CADCHF (both long CHF)",
+   "chart": "charts/scan_20261116_1400/NZDCHF_4H.png",
+   "plan": false,
+   "seen_count": 1
+  },
+  {
+   "id": "CADCHF_S_202611161400",
+   "type": "valid",
+   "pair": "CADCHF",
+   "dp": 5,
+   "direction": "SHORT",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-11-16 14:00",
+   "date_uk": "Mon 16 Nov 14:00",
+   "entry": 0.58696,
+   "sl": 0.5888,
+   "tp": 0.57927,
+   "rr": 4.18,
+   "aoi": {
+    "lo": 0.58579,
+    "hi": 0.58821
+   },
+   "status": "lost",
+   "outcome": "SL",
+   "outcome_r": -1.028,
+   "exit_utc": "2026-11-18 00:00",
+   "outcome_source": "forward_log",
+   "failed": [],
+   "note": "Ben ENTERED live on MT5 ~14:15 UK, 1% risk; entry ~0.58696 (exact fill not given), SL 0.58880, TP1 0.58219, TP2 0.57927. Track every 4H close. Wed 18 Nov 10:17 UK: Ben confirmed the stop was hit, -1R.",
+   "reason": "W/D down (4H up); 14:00 4H bearish engulfing (2-body) IN weekly ceiling 0.58579-0.58821 after soft CAD CPI; O 0.58819 H 0.58847 L 0.58662 C 0.58709; live 0.58696 inside zone (no chase); SL 0.58880 beyond wick 0.58847, Friday high 0.58859 and zone; TP1 0.58219 (2.59R), TP2 0.57927 (4.18R); 14:00 1H was a doji",
+   "chart": "charts/scan_20261116_1400/CADCHF_4H.png",
+   "plan": false,
+   "seen_count": 1
+  },
+  {
+   "id": "20261116_1000_GBPCAD_LONG",
+   "type": "near_miss",
+   "pair": "GBPCAD",
+   "dp": 5,
+   "direction": "LONG",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-11-16 10:00",
+   "date_uk": "Mon 16 Nov 10:00",
+   "entry": 1.88526,
+   "sl": 1.87963,
+   "tp": 1.89961,
+   "rr": 2.34,
+   "aoi": {
+    "lo": 1.88131,
+    "hi": 1.88415
+   },
+   "status": "waiting for trigger (near-miss)",
+   "outcome": "SL",
+   "outcome_r": -1.0,
+   "exit_utc": "2026-11-19 13:00",
+   "outcome_source": "simulated",
+   "failed": [
+    {
+     "category": "body_close",
+     "condition": "engulfing/rejection 4H body close at the AOI edge",
+     "value": "no qualifying trigger candle yet",
+     "threshold": "close above 1.88526",
+     "detail": "WAITING for trigger: a 4H candle CLOSING above 1.88526 as a true bullish engulfing (covering the prior body) or a clean bullish rejection pin from the AOI; last candle: closed back inside the zone. SL then beyond the trigger wick if it goes past 1.87963"
+    }
+   ],
+   "note": null,
+   "reason": "weekly bullish, daily bullish, 4H bearish (2/3 aligned, W+D ideal); 4H AOI 1.88131-1.88415 (27 touches) broken by a 4H body close on Thu 05 Nov 18:00 UK, 10 retest wick(s) back to the AOI edge, 0 chop crossings",
+   "chart": "charts/scan4h_20261116_1006__charts__GBPCAD_LONG_4H.png",
+   "plan": false,
+   "seen_count": 1
+  },
+  {
+   "id": "NZDCHF_S_202611160600",
+   "type": "near_miss",
+   "pair": "NZDCHF",
+   "dp": 5,
+   "direction": "SHORT",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-11-16 06:00",
+   "date_uk": "Mon 16 Nov 06:00",
+   "entry": 0.46282,
+   "sl": 0.4642,
+   "tp": 0.458,
+   "rr": 3.49,
+   "aoi": {
+    "lo": 0.4635,
+    "hi": 0.46591
+   },
+   "status": "heads_up",
+   "outcome": "SL",
+   "outcome_r": -1.037,
+   "exit_utc": "2026-11-19 07:00",
+   "outcome_source": "forward_log",
+   "failed": [
+    {
+     "category": "other",
+     "condition": "logged as a heads-up (below the strict spec)",
+     "value": "heads_up",
+     "threshold": "valid"
+    }
+   ],
+   "note": null,
+   "reason": "W/D down (4H up); 06:00 4H wicked into 0.46350-0.46591 (H 0.46377) and closed 0.46290 bearish (not engulf); 06:00 1H 99.9% bearish engulf; live 0.54 ATR below zone edge; SL 0.46420 beyond Fri high 0.46401 but NOT beyond full zone; TP1 0.46060 (1.6R), TP2 0.45800 (3.5R)",
+   "chart": "charts/scan_20261116_0600/NZDCHF_4H.png",
+   "plan": false,
+   "seen_count": 1
+  },
+  {
+   "id": "20261113_1800_GBPCAD_LONG",
+   "type": "out_of_session",
+   "pair": "GBPCAD",
+   "dp": 5,
+   "direction": "LONG",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-11-13 18:00",
+   "date_uk": "Fri 13 Nov 18:00",
+   "entry": 1.88514,
+   "sl": 1.87961,
+   "tp": 1.89961,
+   "rr": 2.4,
+   "aoi": {
+    "lo": 1.88078,
+    "hi": 1.88369
+   },
+   "status": "waiting for trigger (near-miss)",
+   "outcome": "SL",
+   "outcome_r": -1.0,
+   "exit_utc": "2026-11-19 13:00",
+   "outcome_source": "simulated",
+   "failed": [
+    {
+     "category": "body_close",
+     "condition": "engulfing/rejection 4H body close at the AOI edge",
+     "value": "not a true engulfing or clean pin (body 0.38 ATR)",
+     "threshold": "close above 1.88514",
+     "detail": "WAITING for trigger: a 4H candle CLOSING above 1.88514 as a true bullish engulfing (covering the prior body) or a clean bullish rejection pin from the AOI; last candle: not a true engulfing or clean pin (body 0.38 ATR). SL then beyond the trigger wick if it goes past 1.87961"
+    },
+    {
+     "category": "session",
+     "condition": "tradable 4H close (Mon-Thu 06/10/14/18 UK)",
+     "value": "no trades on Friday",
+     "threshold": "in session"
+    }
+   ],
+   "note": null,
+   "reason": "weekly bullish, daily bullish, 4H bearish (2/3 aligned, W+D ideal); 4H AOI 1.88078-1.88369 (27 touches) broken by a 4H body close on Thu 05 Nov 18:00 UK, 6 retest wick(s) back to the AOI edge, 0 chop crossings",
+   "chart": "charts/scan4h_20261113_1812__charts__GBPCAD_LONG_4H.png",
+   "plan": false,
+   "seen_count": 2,
+   "last_seen_utc": "2026-11-13 22:00"
+  },
+  {
+   "id": "20261113_1400_GBPCAD_LONG",
+   "type": "out_of_session",
+   "pair": "GBPCAD",
+   "dp": 5,
+   "direction": "LONG",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-11-13 14:00",
+   "date_uk": "Fri 13 Nov 14:00",
+   "entry": 1.88683,
+   "sl": 1.88339,
+   "tp": 1.89501,
+   "rr": 2.07,
+   "aoi": {
+    "lo": 1.88415,
+    "hi": 1.8867
+   },
+   "status": "waiting for trigger (near-miss)",
+   "outcome": "SL",
+   "outcome_r": -1.0,
+   "exit_utc": "2026-11-16 10:00",
+   "outcome_source": "simulated",
+   "failed": [
+    {
+     "category": "body_close",
+     "condition": "engulfing/rejection 4H body close at the AOI edge",
+     "value": "no qualifying trigger candle yet",
+     "threshold": "close above 1.88683",
+     "detail": "WAITING for trigger: a 4H candle CLOSING above 1.88683 as a true bullish engulfing (covering the prior body) or a clean bullish rejection pin from the AOI; last candle: closed back inside the zone. SL then beyond the trigger wick if it goes past 1.88339"
+    },
+    {
+     "category": "session",
+     "condition": "tradable 4H close (Mon-Thu 06/10/14/18 UK)",
+     "value": "no trades on Friday",
+     "threshold": "in session"
+    }
+   ],
+   "note": null,
+   "reason": "weekly bullish, daily bullish, 4H bearish (2/3 aligned, W+D ideal); 4H AOI 1.88415-1.88670 (14 touches) broken by a 4H body close on Mon 09 Nov 06:00 UK, 8 retest wick(s) back to the AOI edge, 1 chop crossings",
+   "chart": "charts/scan4h_20261113_1407__charts__GBPCAD_LONG_4H.png",
+   "plan": false,
+   "seen_count": 1
+  },
+  {
+   "id": "GBPCAD_L_202611131000",
+   "type": "out_of_session",
+   "pair": "GBPCAD",
+   "dp": 5,
+   "direction": "LONG",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-11-13 10:00",
+   "date_uk": "Fri 13 Nov 10:00",
+   "entry": 1.88671,
+   "sl": 1.88339,
+   "tp": 1.89501,
+   "rr": 2.17,
+   "aoi": {
+    "lo": 1.88415,
+    "hi": 1.8867
+   },
+   "status": "flagged",
+   "outcome": "SL",
+   "outcome_r": -1.013,
+   "exit_utc": "2026-11-13 16:00",
+   "outcome_source": "forward_log",
+   "failed": [
+    {
+     "category": "session",
+     "condition": "tradable 4H close (Mon-Thu 06/10/14/18 UK)",
+     "value": "no trades on Friday",
+     "threshold": "in session"
+    }
+   ],
+   "note": null,
+   "reason": "AOI 1.88415–1.88670 with 14 touches; body-close break 0.75 ATR beyond the zone on 09 Nov 10:00 UTC; 6 retest wick(s) back into the zone; confirmation: true bullish engulfing; close 0.00 ATR past the AOI edge (<= 0.5); timeframes: weekly bullish, daily bullish, 4H bearish (adj); chop crossings 0 (< 4); HTF with trend; SL beyond retest wicks + zone + buffer; TP at previous price/next AOI; R:R 2.17 net of spread",
+   "chart": "charts/scan4h_20261113_1012__charts__GBPCAD_LONG_4H.png",
+   "plan": false,
+   "seen_count": 1
+  },
+  {
+   "id": "20261112_2200_GBPCAD_LONG",
+   "type": "out_of_session",
+   "pair": "GBPCAD",
+   "dp": 5,
+   "direction": "LONG",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-11-12 22:00",
+   "date_uk": "Thu 12 Nov 22:00",
+   "entry": 1.8879,
+   "sl": 1.88413,
+   "tp": 1.89961,
+   "rr": 2.75,
+   "aoi": {
+    "lo": 1.88495,
+    "hi": 1.8878
+   },
+   "status": "waiting for trigger (near-miss)",
+   "outcome": "SL",
+   "outcome_r": -1.0,
+   "exit_utc": "2026-11-13 14:00",
+   "outcome_source": "simulated",
+   "failed": [
+    {
+     "category": "body_close",
+     "condition": "engulfing/rejection 4H body close at the AOI edge",
+     "value": "no qualifying trigger candle yet",
+     "threshold": "close above 1.8879",
+     "detail": "WAITING for trigger: a 4H candle CLOSING above 1.88790 as a true bullish engulfing (covering the prior body) or a clean bullish rejection pin from the AOI; last candle: closed back inside the zone. SL then beyond the trigger wick if it goes past 1.88413"
+    },
+    {
+     "category": "session",
+     "condition": "tradable 4H close (Mon-Thu 06/10/14/18 UK)",
+     "value": "22:00 UK close is outside the tradable closes",
+     "threshold": "in session"
+    }
+   ],
+   "note": null,
+   "reason": "weekly bullish, daily bullish, 4H bearish (2/3 aligned, W+D ideal); 4H AOI 1.88495-1.88780 (13 touches) broken by a 4H body close on Mon 09 Nov 10:00 UK, 3 retest wick(s) back to the AOI edge, 2 chop crossings",
+   "chart": "charts/scan4h_20261112_2214__charts__GBPCAD_LONG_4H.png",
+   "plan": false,
+   "seen_count": 2,
+   "last_seen_utc": "2026-11-13 06:00"
+  },
+  {
+   "id": "20261111_2200_GBPCAD_LONG",
+   "type": "out_of_session",
+   "pair": "GBPCAD",
+   "dp": 5,
+   "direction": "LONG",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-11-11 22:00",
+   "date_uk": "Wed 11 Nov 22:00",
+   "entry": 1.89165,
+   "sl": 1.88782,
+   "tp": 1.90063,
+   "rr": 2.07,
+   "aoi": {
+    "lo": 1.8886,
+    "hi": 1.89155
+   },
+   "status": "waiting for trigger (near-miss)",
+   "outcome": "SL",
+   "outcome_r": -1.0,
+   "exit_utc": "2026-11-12 13:00",
+   "outcome_source": "simulated",
+   "failed": [
+    {
+     "category": "body_close",
+     "condition": "engulfing/rejection 4H body close at the AOI edge",
+     "value": "no qualifying trigger candle yet",
+     "threshold": "close above 1.89165",
+     "detail": "WAITING for trigger: a 4H candle CLOSING above 1.89165 as a true bullish engulfing (covering the prior body) or a clean bullish rejection pin from the AOI; last candle: closed back inside the zone. SL then beyond the trigger wick if it goes past 1.88782"
+    },
+    {
+     "category": "session",
+     "condition": "tradable 4H close (Mon-Thu 06/10/14/18 UK)",
+     "value": "22:00 UK close is outside the tradable closes",
+     "threshold": "in session"
+    }
+   ],
+   "note": null,
+   "reason": "weekly bullish, daily bullish, 4H bearish (2/3 aligned, W+D ideal); 4H AOI 1.88860-1.89155 (11 touches) broken by a 4H body close on Mon 09 Nov 14:00 UK, 7 retest wick(s) back to the AOI edge, 1 chop crossings",
+   "chart": "charts/scan4h_20261111_2210__charts__GBPCAD_LONG_4H.png",
+   "plan": false,
+   "seen_count": 2,
+   "last_seen_utc": "2026-11-12 10:00"
+  },
+  {
+   "id": "20261111_1400_GBPNZD_LONG",
+   "type": "near_miss",
+   "pair": "GBPNZD",
+   "dp": 5,
+   "direction": "LONG",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-11-11 14:00",
+   "date_uk": "Wed 11 Nov 14:00",
+   "entry": 2.38569,
+   "sl": 2.37645,
+   "tp": 2.40816,
+   "rr": 2.31,
+   "aoi": {
+    "lo": 2.37892,
+    "hi": 2.38317
+   },
+   "status": "waiting for trigger (near-miss)",
+   "outcome": "expired",
+   "outcome_r": null,
+   "exit_utc": null,
+   "outcome_source": "simulated",
+   "failed": [
+    {
+     "category": "body_close",
+     "condition": "engulfing/rejection 4H body close at the AOI edge",
+     "value": "no qualifying trigger candle yet",
+     "threshold": "close above 2.38569",
+     "detail": "WAITING for trigger: a 4H candle CLOSING above 2.38569 as a true bullish engulfing (covering the prior body) or a clean bullish rejection pin from the AOI; last candle: closed back inside the zone. SL then beyond the trigger wick if it goes past 2.37645"
+    }
+   ],
+   "note": null,
+   "reason": "weekly bullish, daily bullish, 4H bearish (2/3 aligned, W+D ideal); 4H AOI 2.37892-2.38317 (4 touches) broken by a 4H body close on Mon 02 Nov 06:00 UK, 15 retest wick(s) back to the AOI edge, 2 chop crossings",
+   "chart": "charts/scan4h_20261111_1412__charts__GBPNZD_LONG_4H.png",
+   "plan": false,
+   "seen_count": 3,
+   "last_seen_utc": "2026-11-11 22:00"
+  },
+  {
+   "id": "20261111_0600_AUDJPY_SHORT",
+   "type": "near_miss",
+   "pair": "AUDJPY",
+   "dp": 3,
+   "direction": "SHORT",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-11-11 06:00",
+   "date_uk": "Wed 11 Nov 06:00",
+   "entry": 109.192,
+   "sl": 109.83153,
+   "tp": 107.85293,
+   "rr": 2.0,
+   "aoi": {
+    "lo": 109.362,
+    "hi": 109.73
+   },
+   "status": "waiting for trigger (near-miss)",
+   "outcome": "TP",
+   "outcome_r": 2.09,
+   "exit_utc": "2026-11-16 05:00",
+   "outcome_source": "simulated",
+   "failed": [
+    {
+     "category": "body_close",
+     "condition": "engulfing/rejection 4H body close at the AOI edge",
+     "value": "not a true engulfing or clean pin (body 0.35 ATR)",
+     "threshold": "close below 109.192",
+     "detail": "WAITING for trigger: a 4H candle CLOSING below 109.192 as a true bearish engulfing (covering the prior body) or a clean bearish rejection pin from the AOI; last candle: not a true engulfing or clean pin (body 0.35 ATR). SL then beyond the trigger wick if it goes past 109.832"
+    }
+   ],
+   "note": null,
+   "reason": "weekly bearish, daily bearish, 4H bearish (3/3 aligned, W+D ideal); 4H AOI 109.362-109.730 (4 touches) broken by a 4H body close on Thu 05 Nov 22:00 UK, 8 retest wick(s) back to the AOI edge, 1 chop crossings",
+   "chart": "charts/scan4h_20261111_0605__charts__AUDJPY_SHORT_4H.png",
+   "plan": false,
+   "seen_count": 1
+  },
+  {
+   "id": "20261110_1800_GBPNZD_LONG",
+   "type": "near_miss",
+   "pair": "GBPNZD",
+   "dp": 5,
+   "direction": "LONG",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-11-10 18:00",
+   "date_uk": "Tue 10 Nov 18:00",
+   "entry": 2.38614,
+   "sl": 2.37805,
+   "tp": 2.40816,
+   "rr": 2.57,
+   "aoi": {
+    "lo": 2.37964,
+    "hi": 2.38317
+   },
+   "status": "waiting for trigger (near-miss)",
+   "outcome": "expired",
+   "outcome_r": null,
+   "exit_utc": null,
+   "outcome_source": "simulated",
+   "failed": [
+    {
+     "category": "body_close",
+     "condition": "engulfing/rejection 4H body close at the AOI edge",
+     "value": "not a true engulfing or clean pin (body 0.36 ATR)",
+     "threshold": "close above 2.38614",
+     "detail": "WAITING for trigger: a 4H candle CLOSING above 2.38614 as a true bullish engulfing (covering the prior body) or a clean bullish rejection pin from the AOI; last candle: not a true engulfing or clean pin (body 0.36 ATR). SL then beyond the trigger wick if it goes past 2.37805"
+    }
+   ],
+   "note": null,
+   "reason": "weekly bullish, daily bullish, 4H bearish (2/3 aligned, W+D ideal); 4H AOI 2.37964-2.38317 (3 touches) broken by a 4H body close on Mon 02 Nov 06:00 UK, 10 retest wick(s) back to the AOI edge, 0 chop crossings",
+   "chart": "charts/scan4h_20261110_2214__charts__GBPNZD_LONG_4H.png",
+   "plan": false,
+   "seen_count": 2,
+   "last_seen_utc": "2026-11-10 22:00"
+  },
+  {
+   "id": "20261110_1800_EURJPY_SHORT",
+   "type": "near_miss",
+   "pair": "EURJPY",
+   "dp": 3,
+   "direction": "SHORT",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-11-10 18:00",
+   "date_uk": "Tue 10 Nov 18:00",
+   "entry": 177.168,
+   "sl": 177.81626,
+   "tp": 175.685,
+   "rr": 2.19,
+   "aoi": {
+    "lo": 177.302,
+    "hi": 177.706
+   },
+   "status": "waiting for trigger (near-miss)",
+   "outcome": "TP",
+   "outcome_r": 2.29,
+   "exit_utc": "2026-11-16 05:00",
+   "outcome_source": "simulated",
+   "failed": [
+    {
+     "category": "body_close",
+     "condition": "engulfing/rejection 4H body close at the AOI edge",
+     "value": "not a true engulfing or clean pin (body 0.35 ATR)",
+     "threshold": "close below 177.168",
+     "detail": "WAITING for trigger: a 4H candle CLOSING below 177.168 as a true bearish engulfing (covering the prior body) or a clean bearish rejection pin from the AOI; last candle: not a true engulfing or clean pin (body 0.35 ATR). SL then beyond the trigger wick if it goes past 177.816"
+    }
+   ],
+   "note": null,
+   "reason": "weekly bearish, daily bearish, 4H bearish (3/3 aligned, W+D ideal); 4H AOI 177.302-177.706 (12 touches) broken by a 4H body close on Thu 05 Nov 18:00 UK, 5 retest wick(s) back to the AOI edge, 1 chop crossings",
+   "chart": "charts/scan4h_20261110_2214__charts__EURJPY_SHORT_4H.png",
+   "plan": false,
+   "seen_count": 1
+  },
+  {
+   "id": "GBPNZD_L_202611101400",
+   "type": "valid",
+   "pair": "GBPNZD",
+   "dp": 5,
+   "direction": "LONG",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-11-10 14:00",
+   "date_uk": "Tue 10 Nov 14:00",
+   "entry": 2.38604,
+   "sl": 2.37805,
+   "tp": 2.40816,
+   "rr": 2.61,
+   "aoi": {
+    "lo": 2.37964,
+    "hi": 2.38317
+   },
+   "status": "flagged",
+   "outcome": "SL",
+   "outcome_r": -1.006,
+   "exit_utc": "2026-11-10 23:00",
+   "outcome_source": "forward_log",
+   "failed": [],
+   "note": null,
+   "reason": "AOI 2.37964–2.38317 with 3 touches; body-close break 1.24 ATR beyond the zone on 04 Nov 14:00 UTC; 2 retest wick(s) back into the zone; confirmation: true bullish engulfing; close 0.45 ATR past the AOI edge (<= 0.5); timeframes: weekly bullish, daily bullish, 4H bearish (adj); chop crossings 0 (< 4); HTF with trend; SL beyond retest wicks + zone + buffer; TP at previous price/next AOI; R:R 2.61 net of spread",
+   "chart": "charts/scan4h_20261110_1408__charts__GBPNZD_LONG_4H.png",
+   "plan": false,
+   "seen_count": 1
+  },
+  {
+   "id": "20261110_0600_EURJPY_SHORT",
+   "type": "near_miss",
+   "pair": "EURJPY",
+   "dp": 3,
+   "direction": "SHORT",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-11-10 06:00",
+   "date_uk": "Tue 10 Nov 06:00",
+   "entry": 177.323,
+   "sl": 177.80561,
+   "tp": 176.293,
+   "rr": 2.01,
+   "aoi": {
+    "lo": 177.333,
+    "hi": 177.706
+   },
+   "status": "waiting for trigger (near-miss)",
+   "outcome": "TP",
+   "outcome_r": 2.13,
+   "exit_utc": "2026-11-12 16:00",
+   "outcome_source": "simulated",
+   "failed": [
+    {
+     "category": "body_close",
+     "condition": "engulfing/rejection 4H body close at the AOI edge",
+     "value": "no qualifying trigger candle yet",
+     "threshold": "close below 177.323",
+     "detail": "WAITING for trigger: a 4H candle CLOSING below 177.323 as a true bearish engulfing (covering the prior body) or a clean bearish rejection pin from the AOI; last candle: closed back inside the zone. SL then beyond the trigger wick if it goes past 177.806"
+    }
+   ],
+   "note": null,
+   "reason": "weekly bearish, daily bearish, 4H bearish (3/3 aligned, W+D ideal); 4H AOI 177.333-177.706 (11 touches) broken by a 4H body close on Thu 05 Nov 18:00 UK, 2 retest wick(s) back to the AOI edge, 1 chop crossings",
+   "chart": "charts/scan4h_20261110_0606__charts__EURJPY_SHORT_4H.png",
+   "plan": false,
+   "seen_count": 6,
+   "last_seen_utc": "2026-11-11 18:00"
+  },
+  {
+   "id": "20261109_1000_GBPNZD_LONG",
+   "type": "near_miss",
+   "pair": "GBPNZD",
+   "dp": 5,
+   "direction": "LONG",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-11-09 10:00",
+   "date_uk": "Mon 09 Nov 10:00",
+   "entry": 2.39182,
+   "sl": 2.38265,
+   "tp": 2.41776,
+   "rr": 2.69,
+   "aoi": {
+    "lo": 2.38555,
+    "hi": 2.39109
+   },
+   "status": "waiting for trigger (near-miss)",
+   "outcome": "SL",
+   "outcome_r": -1.0,
+   "exit_utc": "2026-11-10 08:00",
+   "outcome_source": "simulated",
+   "failed": [
+    {
+     "category": "body_close",
+     "condition": "engulfing/rejection 4H body close at the AOI edge",
+     "value": "doji / tiny candle (body 0.19 ATR, 17% of range)",
+     "threshold": "close above 2.39182",
+     "detail": "WAITING for trigger: a 4H candle CLOSING above 2.39182 as a true bullish engulfing (covering the prior body) or a clean bullish rejection pin from the AOI; last candle: doji / tiny candle (body 0.19 ATR, 17% of range). SL then beyond the trigger wick if it goes past 2.38265"
+    }
+   ],
+   "note": null,
+   "reason": "weekly bullish, daily bullish, 4H bullish (3/3 aligned, W+D ideal); 4H AOI 2.38555-2.39109 (4 touches) broken by a 4H body close on Tue 03 Nov 22:00 UK, 7 retest wick(s) back to the AOI edge, 1 chop crossings",
+   "chart": "charts/scan4h_20261109_1417__charts__GBPNZD_LONG_4H.png",
+   "plan": false,
+   "seen_count": 4,
+   "last_seen_utc": "2026-11-09 22:00"
+  },
+  {
+   "id": "20261109_0600_AUDUSD_SHORT",
+   "type": "near_miss",
+   "pair": "AUDUSD",
+   "dp": 5,
+   "direction": "SHORT",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-11-09 06:00",
+   "date_uk": "Mon 09 Nov 06:00",
+   "entry": 0.6884,
+   "sl": 0.69085,
+   "tp": 0.68078,
+   "rr": 2.88,
+   "aoi": {
+    "lo": 0.6885,
+    "hi": 0.68935
+   },
+   "status": "waiting for trigger (near-miss)",
+   "outcome": "SL",
+   "outcome_r": -1.0,
+   "exit_utc": "2026-11-09 16:00",
+   "outcome_source": "simulated",
+   "failed": [
+    {
+     "category": "body_close",
+     "condition": "engulfing/rejection 4H body close at the AOI edge",
+     "value": "no qualifying trigger candle yet",
+     "threshold": "close below 0.6884",
+     "detail": "WAITING for trigger: a 4H candle CLOSING below 0.68840 as a true bearish engulfing (covering the prior body) or a clean bearish rejection pin from the AOI; last candle: closed back inside the zone. SL then beyond the trigger wick if it goes past 0.69085"
+    }
+   ],
+   "note": null,
+   "reason": "weekly bearish, daily bearish, 4H bearish (3/3 aligned, W+D ideal); 4H AOI 0.68850-0.68935 (6 touches) broken by a 4H body close on Fri 06 Nov 10:00 UK, 3 retest wick(s) back to the AOI edge, 3 chop crossings",
+   "chart": "charts/scan4h_20261109_0613__charts__AUDUSD_SHORT_4H.png",
+   "plan": false,
+   "seen_count": 1
+  },
+  {
+   "id": "20261109_0600_AUDJPY_SHORT",
+   "type": "near_miss",
+   "pair": "AUDJPY",
+   "dp": 3,
+   "direction": "SHORT",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-11-09 06:00",
+   "date_uk": "Mon 09 Nov 06:00",
+   "entry": 108.934,
+   "sl": 109.48429,
+   "tp": 107.77342,
+   "rr": 2.0,
+   "aoi": {
+    "lo": 108.944,
+    "hi": 109.362
+   },
+   "status": "waiting for trigger (near-miss)",
+   "outcome": "SL",
+   "outcome_r": -1.0,
+   "exit_utc": "2026-11-11 15:00",
+   "outcome_source": "simulated",
+   "failed": [
+    {
+     "category": "body_close",
+     "condition": "engulfing/rejection 4H body close at the AOI edge",
+     "value": "no qualifying trigger candle yet",
+     "threshold": "close below 108.934",
+     "detail": "WAITING for trigger: a 4H candle CLOSING below 108.934 as a true bearish engulfing (covering the prior body) or a clean bearish rejection pin from the AOI; last candle: closed back inside the zone. SL then beyond the trigger wick if it goes past 109.484"
+    }
+   ],
+   "note": null,
+   "reason": "weekly bearish, daily bearish, 4H bearish (3/3 aligned, W+D ideal); 4H AOI 108.944-109.362 (4 touches) broken by a 4H body close on Fri 06 Nov 06:00 UK, 4 retest wick(s) back to the AOI edge, 1 chop crossings",
+   "chart": "charts/scan4h_20261109_0613__charts__AUDJPY_SHORT_4H.png",
+   "plan": false,
+   "seen_count": 5,
+   "last_seen_utc": "2026-11-09 22:00"
+  },
+  {
+   "id": "20261106_1400_AUDJPY_SHORT",
+   "type": "out_of_session",
+   "pair": "AUDJPY",
+   "dp": 3,
+   "direction": "SHORT",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-11-06 14:00",
+   "date_uk": "Fri 06 Nov 14:00",
+   "entry": 108.73,
+   "sl": 109.48566,
+   "tp": 105.321,
+   "rr": 4.37,
+   "aoi": {
+    "lo": 108.944,
+    "hi": 109.362
+   },
+   "status": "waiting for trigger (near-miss)",
+   "outcome": "SL",
+   "outcome_r": -1.0,
+   "exit_utc": "2026-11-11 15:00",
+   "outcome_source": "simulated",
+   "failed": [
+    {
+     "category": "body_close",
+     "condition": "engulfing/rejection 4H body close at the AOI edge",
+     "value": "doji / tiny candle (body 0.05 ATR, 8% of range)",
+     "threshold": "close below 108.73",
+     "detail": "WAITING for trigger: a 4H candle CLOSING below 108.730 as a true bearish engulfing (covering the prior body) or a clean bearish rejection pin from the AOI; last candle: doji / tiny candle (body 0.05 ATR, 8% of range). SL then beyond the trigger wick if it goes past 109.486"
+    },
+    {
+     "category": "session",
+     "condition": "tradable 4H close (Mon-Thu 06/10/14/18 UK)",
+     "value": "no trades on Friday",
+     "threshold": "in session"
+    }
+   ],
+   "note": null,
+   "reason": "weekly bearish, daily bearish, 4H bearish (3/3 aligned, W+D ideal); 4H AOI 108.944-109.362 (4 touches) broken by a 4H body close on Fri 06 Nov 06:00 UK, 1 retest wick(s) back to the AOI edge, 1 chop crossings",
+   "chart": "charts/scan4h_20261106_1421__charts__AUDJPY_SHORT_4H.png",
+   "plan": false,
+   "seen_count": 1
+  },
+  {
+   "id": "20261103_2200_EURJPY_SHORT",
+   "type": "out_of_session",
+   "pair": "EURJPY",
+   "dp": 3,
+   "direction": "SHORT",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-11-03 22:00",
+   "date_uk": "Tue 03 Nov 22:00",
+   "entry": 177.292,
+   "sl": 177.79072,
+   "tp": 176.215,
+   "rr": 2.04,
+   "aoi": {
+    "lo": 177.302,
+    "hi": 177.69
+   },
+   "status": "waiting for trigger (near-miss)",
+   "outcome": "SL",
+   "outcome_r": -1.0,
+   "exit_utc": "2026-11-04 01:00",
+   "outcome_source": "simulated",
+   "failed": [
+    {
+     "category": "body_close",
+     "condition": "engulfing/rejection 4H body close at the AOI edge",
+     "value": "no qualifying trigger candle yet",
+     "threshold": "close below 177.292",
+     "detail": "WAITING for trigger: a 4H candle CLOSING below 177.292 as a true bearish engulfing (covering the prior body) or a clean bearish rejection pin from the AOI; last candle: closed back inside the zone. SL then beyond the trigger wick if it goes past 177.791"
+    },
+    {
+     "category": "session",
+     "condition": "tradable 4H close (Mon-Thu 06/10/14/18 UK)",
+     "value": "22:00 UK close is outside the tradable closes",
+     "threshold": "in session"
+    }
+   ],
+   "note": null,
+   "reason": "weekly bearish, daily bearish, 4H bullish (2/3 aligned, W+D ideal); 4H AOI 177.302-177.690 (10 touches) broken by a 4H body close on Thu 22 Oct 10:00 UK, 2 retest wick(s) back to the AOI edge, 1 chop crossings",
+   "chart": "charts/scan4h_20261103_2219__charts__EURJPY_SHORT_4H.png",
+   "plan": false,
+   "seen_count": 2,
+   "last_seen_utc": "2026-11-04 06:00"
+  },
+  {
+   "id": "20261103_2200_AUDUSD_LONG",
+   "type": "out_of_session",
+   "pair": "AUDUSD",
+   "dp": 5,
+   "direction": "LONG",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-11-03 22:00",
+   "date_uk": "Tue 03 Nov 22:00",
+   "entry": 0.69719,
+   "sl": 0.69478,
+   "tp": 0.70259,
+   "rr": 2.05,
+   "aoi": {
+    "lo": 0.69528,
+    "hi": 0.69689
+   },
+   "status": "waiting for trigger (near-miss)",
+   "outcome": "SL",
+   "outcome_r": -1.0,
+   "exit_utc": "2026-11-05 18:00",
+   "outcome_source": "simulated",
+   "failed": [
+    {
+     "category": "body_close",
+     "condition": "engulfing/rejection 4H body close at the AOI edge",
+     "value": "no qualifying trigger candle yet",
+     "threshold": "close above 0.69719",
+     "detail": "WAITING for trigger: a 4H candle CLOSING above 0.69719 as a true bullish engulfing (covering the prior body) or a clean bullish rejection pin from the AOI; last candle: closed back inside the zone. SL then beyond the trigger wick if it goes past 0.69478"
+    },
+    {
+     "category": "session",
+     "condition": "tradable 4H close (Mon-Thu 06/10/14/18 UK)",
+     "value": "22:00 UK close is outside the tradable closes",
+     "threshold": "in session"
+    }
+   ],
+   "note": null,
+   "reason": "weekly bullish, daily bullish, 4H bearish (2/3 aligned, W+D ideal); 4H AOI 0.69528-0.69689 (12 touches) broken by a 4H body close on Mon 19 Oct 06:00 UK, 5 retest wick(s) back to the AOI edge, 0 chop crossings",
+   "chart": "charts/scan4h_20261103_2219__charts__AUDUSD_LONG_4H.png",
+   "plan": false,
+   "seen_count": 1
+  },
+  {
+   "id": "20261103_1000_EURAUD_SHORT",
+   "type": "near_miss",
+   "pair": "EURAUD",
+   "dp": 5,
+   "direction": "SHORT",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-11-03 10:00",
+   "date_uk": "Tue 03 Nov 10:00",
+   "entry": 1.60141,
+   "sl": 1.60859,
+   "tp": 1.58469,
+   "rr": 2.22,
+   "aoi": {
+    "lo": 1.60151,
+    "hi": 1.6059
+   },
+   "status": "waiting for trigger (near-miss)",
+   "outcome": "SL",
+   "outcome_r": -1.0,
+   "exit_utc": "2026-11-03 23:00",
+   "outcome_source": "simulated",
+   "failed": [
+    {
+     "category": "body_close",
+     "condition": "engulfing/rejection 4H body close at the AOI edge",
+     "value": "no qualifying trigger candle yet",
+     "threshold": "close below 1.60141",
+     "detail": "WAITING for trigger: a 4H candle CLOSING below 1.60141 as a true bearish engulfing (covering the prior body) or a clean bearish rejection pin from the AOI; last candle: closed back inside the zone. SL then beyond the trigger wick if it goes past 1.60859"
+    }
+   ],
+   "note": null,
+   "reason": "weekly bearish, daily bearish, 4H bullish (2/3 aligned, W+D ideal); 4H AOI 1.60151-1.60590 (10 touches) broken by a 4H body close on Wed 21 Oct 02:00 UK, 7 retest wick(s) back to the AOI edge, 1 chop crossings",
+   "chart": "charts/scan4h_20261103_1014__charts__EURAUD_SHORT_4H.png",
+   "plan": false,
+   "seen_count": 4,
+   "last_seen_utc": "2026-11-03 22:00"
+  },
+  {
+   "id": "AUDNZD_L_202611021800",
+   "type": "valid",
+   "pair": "AUDNZD",
+   "dp": 5,
+   "direction": "LONG",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-11-02 18:00",
+   "date_uk": "Mon 02 Nov 18:00",
+   "entry": 1.24623,
+   "sl": 1.24236,
+   "tp": 1.25551,
+   "rr": 2.19,
+   "aoi": {
+    "lo": 1.24319,
+    "hi": 1.2461
+   },
+   "status": "flagged",
+   "outcome": "SL",
+   "outcome_r": -1.012,
+   "exit_utc": "2026-11-03 04:00",
+   "outcome_source": "forward_log",
+   "failed": [],
+   "note": null,
+   "reason": "AOI 1.24319–1.24610 with 13 touches; body-close break 2.44 ATR beyond the zone on 28 Oct 05:00 UTC; 6 retest wick(s) back into the zone; confirmation: true bullish engulfing; close 0.04 ATR past the AOI edge (<= 0.5); timeframes: weekly bullish, daily bullish, 4H bearish (adj); chop crossings 1 (< 4); HTF with trend; SL beyond retest wicks + zone + buffer; TP at previous price/next AOI; R:R 2.19 net of spread",
+   "chart": "charts/scan4h_20261102_1808__charts__AUDNZD_LONG_4H.png",
+   "plan": false,
+   "seen_count": 1
+  },
+  {
+   "id": "20261102_1400_EURJPY_SHORT",
+   "type": "near_miss",
+   "pair": "EURJPY",
+   "dp": 3,
+   "direction": "SHORT",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-11-02 14:00",
+   "date_uk": "Mon 02 Nov 14:00",
+   "entry": 176.98,
+   "sl": 177.45485,
+   "tp": 175.606,
+   "rr": 2.74,
+   "aoi": {
+    "lo": 177.058,
+    "hi": 177.333
+   },
+   "status": "waiting for trigger (near-miss)",
+   "outcome": "SL",
+   "outcome_r": -1.0,
+   "exit_utc": "2026-11-03 17:00",
+   "outcome_source": "simulated",
+   "failed": [
+    {
+     "category": "body_close",
+     "condition": "engulfing/rejection 4H body close at the AOI edge",
+     "value": "not a true engulfing or clean pin (body 0.41 ATR)",
+     "threshold": "close below 176.98",
+     "detail": "WAITING for trigger: a 4H candle CLOSING below 176.980 as a true bearish engulfing (covering the prior body) or a clean bearish rejection pin from the AOI; last candle: not a true engulfing or clean pin (body 0.41 ATR). SL then beyond the trigger wick if it goes past 177.455"
+    }
+   ],
+   "note": null,
+   "reason": "weekly bearish, daily bearish, 4H bullish (2/3 aligned, W+D ideal); 4H AOI 177.058-177.333 (3 touches) broken by a 4H body close on Thu 22 Oct 10:00 UK, 2 retest wick(s) back to the AOI edge, 0 chop crossings",
+   "chart": "charts/scan4h_20261102_1450__charts__EURJPY_SHORT_4H.png",
+   "plan": false,
+   "seen_count": 1
+  },
+  {
+   "id": "20261102_1400_AUDNZD_LONG",
+   "type": "near_miss",
+   "pair": "AUDNZD",
+   "dp": 5,
+   "direction": "LONG",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-11-02 14:00",
+   "date_uk": "Mon 02 Nov 14:00",
+   "entry": 1.2462,
+   "sl": 1.24234,
+   "tp": 1.25551,
+   "rr": 2.2,
+   "aoi": {
+    "lo": 1.24319,
+    "hi": 1.2461
+   },
+   "status": "waiting for trigger (near-miss)",
+   "outcome": "SL",
+   "outcome_r": -1.0,
+   "exit_utc": "2026-11-03 03:00",
+   "outcome_source": "simulated",
+   "failed": [
+    {
+     "category": "body_close",
+     "condition": "engulfing/rejection 4H body close at the AOI edge",
+     "value": "no qualifying trigger candle yet",
+     "threshold": "close above 1.2462",
+     "detail": "WAITING for trigger: a 4H candle CLOSING above 1.24620 as a true bullish engulfing (covering the prior body) or a clean bullish rejection pin from the AOI; last candle: closed back inside the zone. SL then beyond the trigger wick if it goes past 1.24234"
+    }
+   ],
+   "note": null,
+   "reason": "weekly bullish, daily bullish, 4H bearish (2/3 aligned, W+D ideal); 4H AOI 1.24319-1.24610 (13 touches) broken by a 4H body close on Wed 28 Oct 05:00 UK, 5 retest wick(s) back to the AOI edge, 1 chop crossings",
+   "chart": "charts/scan4h_20261102_1613__charts__AUDNZD_LONG_4H.png",
+   "plan": false,
+   "seen_count": 2,
+   "last_seen_utc": "2026-11-02 22:00"
+  },
+  {
+   "id": "USDCHF_L_202610291300",
+   "type": "out_of_session",
+   "pair": "USDCHF",
+   "dp": 5,
+   "direction": "LONG",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-10-29 13:00",
+   "date_uk": "Thu 29 Oct 13:00",
+   "entry": 0.82866,
+   "sl": 0.82613,
+   "tp": 0.83463,
+   "rr": 2.17,
+   "aoi": {
+    "lo": 0.8266,
+    "hi": 0.82787
+   },
+   "status": "rejected_by_alignment_filter",
+   "outcome": "SL",
+   "outcome_r": -1.018,
+   "exit_utc": "2026-10-29 16:00",
+   "outcome_source": "forward_log",
+   "failed": [
+    {
+     "category": "session",
+     "condition": "tradable 4H close (Mon-Thu 06/10/14/18 UK)",
+     "value": "13:00 UK close is outside the tradable closes",
+     "threshold": "in session"
+    },
+    {
+     "category": "weekly_bias",
+     "condition": "two consecutive timeframes aligned",
+     "value": "not aligned",
+     "threshold": "W+D or D+4H"
+    }
+   ],
+   "note": "Ben (29 Oct, via chat): good trade but it should be a SELL; min 2 timeframes (4H/daily/weekly) must align.",
+   "reason": "AOI 0.82660–0.82787 with 6 touches; body-close break 0.32 ATR beyond the zone on 27 Oct 13:00 UTC; 5 retest wick(s) back into the zone; confirmation: true bullish engulfing; close 0.42 ATR past the AOI edge (<= 0.5); chop crossings 1 (< 4); HTF with trend; SL beyond retest wicks + zone + buffer; TP at previous price/next AOI; R:R 2.17 net of spread",
+   "chart": "charts/fw_charts__USDCHF_L_202610291300.png",
+   "plan": false,
+   "seen_count": 1
+  }
+ ],
+ "summary": {
+  "all": {
+   "count": 90,
+   "closed": 73,
+   "wins": 18,
+   "win_rate": 0.247,
+   "avg_r": -0.2,
+   "total_r": -14.35
+  },
+  "logged_only": {
+   "count": 22,
+   "closed": 16,
+   "wins": 3,
+   "win_rate": 0.188,
+   "avg_r": -0.26,
+   "total_r": -4.23
+  },
+  "by_type": {
+   "valid": {
+    "count": 9,
+    "closed": 9,
+    "wins": 2,
+    "win_rate": 0.222,
+    "avg_r": -0.08,
+    "total_r": -0.68
+   },
+   "near_miss": {
+    "count": 51,
+    "closed": 41,
+    "wins": 12,
+    "win_rate": 0.293,
+    "avg_r": -0.08,
+    "total_r": -3.23
+   },
+   "out_of_session": {
+    "count": 25,
+    "closed": 23,
+    "wins": 4,
+    "win_rate": 0.174,
+    "avg_r": -0.45,
+    "total_r": -10.44
+   },
+   "plan": {
+    "count": 5,
+    "closed": 0,
+    "wins": 0,
+    "win_rate": null,
+    "avg_r": null,
+    "total_r": 0
+   }
+  }
+ },
+ "outcome_note": "Outcome source: 'forward_log' = recorded in forward/candidates.csv; 'manual' = dashboard/overrides.json; 'simulated' = 1h bid-price walk from the signal (entry level touched, then first of SL/TP, SL first if both in one bar, no spread) - indicative only, not a record of what was traded.",
+ "alexg_called_trades": {
+  "available": true,
+  "columns": [
+   "call_id",
+   "source",
+   "source_type",
+   "date_utc",
+   "date_confidence",
+   "pair",
+   "direction",
+   "entry",
+   "sl",
+   "tp",
+   "stated_outcome",
+   "levels_source",
+   "notes"
+  ],
+  "rows": [
+   {
+    "call_id": "X01",
+    "source": "https://x.com/FXAlexGI/status/1953452638990664046",
+    "source_type": "X post",
+    "date_utc": "2025-08-07",
+    "date_confidence": "posted-in-trade (entry a few days earlier)",
+    "pair": "GBPCHF",
+    "direction": "LONG",
+    "entry": "",
+    "sl": "",
+    "tp": "",
+    "stated_outcome": "up 1:5 RR, held to neckline break",
+    "levels_source": "text",
+    "notes": "he calls it a counter-trend trade at the lowest point (Ben's rules forbid counter-trend)"
+   },
+   {
+    "call_id": "X02",
+    "source": "https://x.com/FXAlexGI/status/1954651980296790419",
+    "source_type": "X post",
+    "date_utc": "2025-08-11",
+    "date_confidence": "idea posted Sun 10 Aug; entry expected Mon-Tue",
+    "pair": "EURAUD",
+    "direction": "SHORT",
+    "entry": "1.7850",
+    "sl": "1.7939",
+    "tp": "1.7764",
+    "stated_outcome": "full loss (post 14 Aug)",
+    "levels_source": "chart image (approx)",
+    "notes": "weekly bullish, daily bearish, 4H bearish; waiting for daily wick / 4H retracement to sell"
+   },
+   {
+    "call_id": "X03",
+    "source": "https://x.com/FXAlexGI/status/1954660391621144805",
+    "source_type": "X post",
+    "date_utc": "2025-08-11",
+    "date_confidence": "idea posted Sun 10 Aug",
+    "pair": "EURUSD",
+    "direction": "SHORT",
+    "entry": "1.1626",
+    "sl": "1.1671",
+    "tp": "1.1454",
+    "stated_outcome": "unknown",
+    "levels_source": "chart image (approx; daily chart)",
+    "notes": "waiting for break and retest of AOI to sell"
+   },
+   {
+    "call_id": "X04",
+    "source": "https://x.com/FXAlexGI/status/1957210883534319760",
+    "source_type": "X post",
+    "date_utc": "2025-08-18",
+    "date_confidence": "idea posted Sun 17 Aug",
+    "pair": "NZDCAD",
+    "direction": "SHORT",
+    "entry": "0.8166",
+    "sl": "0.8193",
+    "tp": "0.8092",
+    "stated_outcome": "unknown",
+    "levels_source": "chart image (approx)",
+    "notes": "waiting for break and retest of H&S neckline to sell"
+   },
+   {
+    "call_id": "X05",
+    "source": "https://x.com/FXAlexGI/status/1957218560285253783",
+    "source_type": "X post",
+    "date_utc": "2025-08-18",
+    "date_confidence": "idea posted Sun 17 Aug; 19 Aug 'floating 100k'",
+    "pair": "NZDUSD",
+    "direction": "SHORT",
+    "entry": "0.5932",
+    "sl": "0.5954",
+    "tp": "0.5879",
+    "stated_outcome": "floating +100k on 19 Aug",
+    "levels_source": "chart image (approx)",
+    "notes": "rejection from AOI to sell (EMA rejection a bonus)"
+   },
+   {
+    "call_id": "X06",
+    "source": "https://x.com/FXAlexGI/status/1960063364585164811",
+    "source_type": "X post",
+    "date_utc": "2025-08-26",
+    "date_confidence": "idea posted Mon 25 Aug evening; 27 Aug near TP",
+    "pair": "USDCAD",
+    "direction": "SHORT",
+    "entry": "1.3844",
+    "sl": "1.3874",
+    "tp": "1.3765",
+    "stated_outcome": "at 1:2 on 27 Aug, closed early (post 29 Aug)",
+    "levels_source": "chart image 27 Aug (approx)",
+    "notes": "reaction from AOI to sell"
+   },
+   {
+    "call_id": "X07",
+    "source": "https://x.com/FXAlexGI/status/1960074372518937049",
+    "source_type": "X post",
+    "date_utc": "2025-08-26",
+    "date_confidence": "idea posted Mon 25 Aug; 29 Aug 'another one' (won)",
+    "pair": "GBPCAD",
+    "direction": "SHORT",
+    "entry": "",
+    "sl": "",
+    "tp": "",
+    "stated_outcome": "won (post 29 Aug)",
+    "levels_source": "text",
+    "notes": "triple top + H&S, wait for break and retest to sell"
+   },
+   {
+    "call_id": "X08",
+    "source": "https://x.com/FXAlexGI/status/1967410826509426791",
+    "source_type": "X post",
+    "date_utc": "2025-09-15",
+    "date_confidence": "idea posted 15 Sep 02:11 UTC; TP hit 19 Sep",
+    "pair": "AUDJPY",
+    "direction": "SHORT",
+    "entry": "",
+    "sl": "",
+    "tp": "97.000",
+    "stated_outcome": "TP hit 1:2 (post 19 Sep)",
+    "levels_source": "text + chart (short position)",
+    "notes": "counter-trend sell into 97.000 retracement; later 'break and retest of the H&S neckline'"
+   },
+   {
+    "call_id": "X09",
+    "source": "https://x.com/FXAlexGI/status/1973039938997502213",
+    "source_type": "X post",
+    "date_utc": "2025-09-26",
+    "date_confidence": "TP-hit post 30 Sep; entry date not stated (chart shows ~week of 22-29 Sep)",
+    "pair": "GBPAUD",
+    "direction": "SHORT",
+    "entry": "",
+    "sl": "",
+    "tp": "",
+    "stated_outcome": "final TP hit (he says he did not catch it himself)",
+    "levels_source": "chart image (short position)",
+    "notes": "entry date uncertain"
+   },
+   {
+    "call_id": "X10",
+    "source": "https://x.com/FXAlexGI/status/1975085125923926401",
+    "source_type": "X post",
+    "date_utc": "2025-10-06",
+    "date_confidence": "posted Mon 6 Oct 06:26 UTC",
+    "pair": "EURUSD",
+    "direction": "SHORT",
+    "entry": "1.1709",
+    "sl": "1.1759",
+    "tp": "1.1615",
+    "stated_outcome": "unknown",
+    "levels_source": "chart image (approx)",
+    "notes": "top-3 trade for the week"
+   },
+   {
+    "call_id": "X11",
+    "source": "https://x.com/FXAlexGI/status/1975085125923926401",
+    "source_type": "X post",
+    "date_utc": "2025-10-06",
+    "date_confidence": "posted Mon 6 Oct 06:26 UTC",
+    "pair": "AUDUSD",
+    "direction": "LONG",
+    "entry": "0.6602",
+    "sl": "0.6572",
+    "tp": "0.6685",
+    "stated_outcome": "unknown",
+    "levels_source": "chart image (approx)",
+    "notes": "top-3 trade for the week"
+   },
+   {
+    "call_id": "X12",
+    "source": "https://x.com/FXAlexGI/status/1975085125923926401",
+    "source_type": "X post",
+    "date_utc": "2025-10-06",
+    "date_confidence": "posted Mon 6 Oct 06:26 UTC",
+    "pair": "EURGBP",
+    "direction": "SHORT",
+    "entry": "0.8713",
+    "sl": "0.8727",
+    "tp": "0.8682",
+    "stated_outcome": "unknown",
+    "levels_source": "chart image (approx)",
+    "notes": "he labels it high risk"
+   },
+   {
+    "call_id": "X13",
+    "source": "https://x.com/FXAlexGI/status/1985755305477579154",
+    "source_type": "X post",
+    "date_utc": "2025-11-04",
+    "date_confidence": "in-trade screenshot 4 Nov (asked for tips before 'fullport sells' 3 Nov)",
+    "pair": "XAUUSD",
+    "direction": "SHORT",
+    "entry": "3989.91",
+    "sl": "",
+    "tp": "",
+    "stated_outcome": "+101k floating 4 Nov",
+    "levels_source": "MT5 screenshot",
+    "notes": "'following the trend'"
+   },
+   {
+    "call_id": "X14",
+    "source": "https://x.com/FXAlexGI/status/1991220311862173999",
+    "source_type": "X post",
+    "date_utc": "2025-11-18",
+    "date_confidence": "in-trade screenshot 19 Nov; entry 1.15839 (date of entry not stated)",
+    "pair": "EURUSD",
+    "direction": "SHORT",
+    "entry": "1.15839",
+    "sl": "",
+    "tp": "",
+    "stated_outcome": "+243k on 19 Nov, +400k 21 Nov",
+    "levels_source": "MT5 screenshot",
+    "notes": ""
+   },
+   {
+    "call_id": "X15",
+    "source": "https://x.com/FXAlexGI/status/1675879209690955778",
+    "source_type": "X post",
+    "date_utc": "2023-07-03",
+    "date_confidence": "posted 'just entered' 3 Jul 2023",
+    "pair": "GBPCAD",
+    "direction": "LONG",
+    "entry": "",
+    "sl": "",
+    "tp": "",
+    "stated_outcome": "unknown",
+    "levels_source": "text",
+    "notes": "SL under the AOI"
+   },
+   {
+    "call_id": "X16",
+    "source": "https://x.com/FXAlexGI/status/1684825959877206017",
+    "source_type": "X post",
+    "date_utc": "2023-07-28",
+    "date_confidence": "posted 28 Jul 2023 07:19 UTC",
+    "pair": "GBPCAD",
+    "direction": "LONG",
+    "entry": "",
+    "sl": "1.68500",
+    "tp": "",
+    "stated_outcome": "'still very solid' 7 Aug",
+    "levels_source": "text",
+    "notes": "at AOI looking for buys, SL under 1.68500"
+   },
+   {
+    "call_id": "X17",
+    "source": "https://x.com/FXAlexGI/status/1686006118370226178",
+    "source_type": "X post",
+    "date_utc": "2023-07-31",
+    "date_confidence": "posted 31 Jul 2023 13:29 UTC",
+    "pair": "AUDCAD",
+    "direction": "SHORT",
+    "entry": "",
+    "sl": "",
+    "tp": "",
+    "stated_outcome": "closed in profit 1 Aug",
+    "levels_source": "text",
+    "notes": "big bearish play; 15m LH entry"
+   },
+   {
+    "call_id": "X18",
+    "source": "https://x.com/FXAlexGI/status/1688738031753138176",
+    "source_type": "X post",
+    "date_utc": "2023-08-08",
+    "date_confidence": "posted 8 Aug 2023 02:24 UTC",
+    "pair": "AUDCAD",
+    "direction": "SHORT",
+    "entry": "",
+    "sl": "",
+    "tp": "",
+    "stated_outcome": "unknown",
+    "levels_source": "text",
+    "notes": "wait for rejections at the blue box; graded B-"
+   },
+   {
+    "call_id": "X19",
+    "source": "https://x.com/FXAlexGI/status/1691071370552090624",
+    "source_type": "X post",
+    "date_utc": "2023-08-14",
+    "date_confidence": "posted 14 Aug 2023",
+    "pair": "EURGBP",
+    "direction": "LONG",
+    "entry": "",
+    "sl": "",
+    "tp": "",
+    "stated_outcome": "unknown",
+    "levels_source": "text",
+    "notes": "waiting for break and retest of AOI to go long"
+   },
+   {
+    "call_id": "X20",
+    "source": "https://x.com/FXAlexGI/status/1691442085847502848",
+    "source_type": "X post",
+    "date_utc": "2023-08-15",
+    "date_confidence": "posted 15 Aug 2023 (adding entries)",
+    "pair": "AUDJPY",
+    "direction": "LONG",
+    "entry": "",
+    "sl": "",
+    "tp": "",
+    "stated_outcome": "loss (post 17 Aug 'after AUDJPY loss')",
+    "levels_source": "text",
+    "notes": "all TFs bullish, daily engulfing, H&S neckline retest"
+   },
+   {
+    "call_id": "V01",
+    "source": "rJcbnxIkpAs @0:32:48",
+    "source_type": "YouTube video (upload 12 Nov 2026)",
+    "date_utc": "2026-09-28",
+    "date_confidence": "inferred: only dates where EURGBP>0.8575 and NZDCAD>0.8014 and GBPNZD<2.384 before the 2 Oct payout",
+    "pair": "EURGBP",
+    "direction": "LONG",
+    "entry": "",
+    "sl": "0.85751",
+    "tp": "",
+    "stated_outcome": "unknown",
+    "levels_source": "transcript",
+    "notes": "taken with V02 and V03 the same day"
+   },
+   {
+    "call_id": "V02",
+    "source": "rJcbnxIkpAs @0:33:15",
+    "source_type": "YouTube video (upload 12 Nov 2026)",
+    "date_utc": "2026-09-28",
+    "date_confidence": "inferred (see V01)",
+    "pair": "NZDCAD",
+    "direction": "LONG",
+    "entry": "",
+    "sl": "0.80136",
+    "tp": "",
+    "stated_outcome": "unknown",
+    "levels_source": "transcript",
+    "notes": ""
+   },
+   {
+    "call_id": "V03",
+    "source": "rJcbnxIkpAs @0:32:48",
+    "source_type": "YouTube video (upload 12 Nov 2026)",
+    "date_utc": "2026-09-28",
+    "date_confidence": "inferred (see V01); direction inferred from SL 2.3840 being above price",
+    "pair": "GBPNZD",
+    "direction": "SHORT",
+    "entry": "",
+    "sl": "2.3840",
+    "tp": "",
+    "stated_outcome": "unknown",
+    "levels_source": "transcript",
+    "notes": "direction not spoken"
+   },
+   {
+    "call_id": "V04",
+    "source": "rJcbnxIkpAs @0:49:16",
+    "source_type": "YouTube video (upload 12 Nov 2026)",
+    "date_utc": "2026-09-30",
+    "date_confidence": "inferred: USDJPY between 155.2 and 157.87 in the week before the 2 Oct payout",
+    "pair": "USDJPY",
+    "direction": "SHORT",
+    "entry": "",
+    "sl": "157.870",
+    "tp": "155.211",
+    "stated_outcome": "wicked out, then came back (1:05:37)",
+    "levels_source": "transcript",
+    "notes": "H&S neckline break and retest"
+   }
+  ],
+  "caught": null,
+  "caught_by": {}
+ }
+}

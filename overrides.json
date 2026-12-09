@@ -1,0 +1,9 @@
+{
+  "_readme": "Manual status/outcome notes keyed by entry id (see entries.json). Allowed keys: status, outcome (TP/SL/open/not triggered), outcome_r, note, type. Edit by hand; the builder applies them every run.",
+  "plan:USDJPY:LONG": {"status": "missed - price ran away without a retest", "outcome": "not triggered", "note": "Plan 7 Dec; ran to 161+ without retesting 159.85."},
+  "plan:GBPNZD:LONG": {"status": "scrapped Wed 06:00 - 02:00 body close 2.3902 below the zone", "outcome": "not triggered"},
+  "plan:XAUUSD:SHORT": {"status": "missed", "outcome": "not triggered"},
+  "plan:GBPAUD:LONG": {"status": "missed", "outcome": "not triggered"},
+  "plan:CHFJPY:SHORT": {"status": "waiting - re-approaching the zone, needs a bearish 4H close at/below ~188.65", "outcome": "not triggered"},
+  "plan:NZDJPY:SHORT": {"status": "scrapped - 02:00 close 87.64 above the zone", "outcome": "not triggered"}
+}
