@@ -199,55 +199,6 @@
    "in_session": false,
    "session_reason": "22:00 UK close is outside the tradable closes",
    "scanner_status": "very_close",
-   "chart": "charts/scan4h_20261207_2209__charts__USDJPY_LONG_4H.png",
-   "failed": [
-    {
-     "category": "body_close",
-     "condition": "engulfing/rejection 4H body close at the AOI edge",
-     "value": "no qualifying trigger candle yet",
-     "threshold": "close above 160.511",
-     "detail": "WAITING for trigger: a 4H candle CLOSING above 160.511 as a true bullish engulfing (covering the prior body) or a clean bullish rejection pin from the AOI; last candle: closed back inside the zone. SL then beyond the trigger wick if it goes past 160.099"
-    },
-    {
-     "category": "session",
-     "condition": "tradable 4H close (Mon-Thu 06/10/14/18 UK)",
-     "value": "22:00 UK close is outside the tradable closes",
-     "threshold": "in session"
-    }
-   ]
-  },
-  {
-   "id": "20261207_2200_USDJPY_LONG",
-   "pair": "USDJPY",
-   "dp": 3,
-   "direction": "LONG",
-   "timeframe": "4H",
-   "bar_close_utc": "2026-12-07 22:00",
-   "bar_close_uk": "Mon 07 Dec 22:00",
-   "aoi": {
-    "lo": 160.195,
-    "hi": 160.501,
-    "tf": "4H",
-    "touches": 4
-   },
-   "entry": 160.511,
-   "sl": 160.09921,
-   "tp": 161.478,
-   "rr": 2.27,
-   "structure_reason": "weekly bullish, daily bullish, 4H bearish (2/3 aligned, W+D ideal); 4H AOI 160.195-160.501 (4 touches) broken by a 4H body close on Tue 01 Dec 18:00 UK, 10 retest wick(s) back to the AOI edge, 3 chop crossings",
-   "trigger_text": "WAITING for trigger: a 4H candle CLOSING above 160.511 as a true bullish engulfing (covering the prior body) or a clean bullish rejection pin from the AOI; last candle: closed back inside the zone. SL then beyond the trigger wick if it goes past 160.099",
-   "setup": null,
-   "confluences": [
-    "round number 160.500 at the AOI",
-    "multi-timeframe AOI overlap (D 3t)"
-   ],
-   "W": "bullish",
-   "D": "bullish",
-   "H4": "bearish",
-   "tradable_note": "not tradable per your rules (candle closed 22:00 UK, outside 06:00-21:00 - informational only)",
-   "in_session": false,
-   "session_reason": "22:00 UK close is outside the tradable closes",
-   "scanner_status": "very_close",
    "chart": null,
    "failed": [
     {

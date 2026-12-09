@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_utc": "2026-12-09 17:50:07",
- "generated_uk": "Wed 09 Dec 2026 17:50",
+ "generated_utc": "2026-12-09 17:54:30",
+ "generated_uk": "Wed 09 Dec 2026 17:54",
  "last_4h_close_utc": "2026-12-09 14:00",
  "last_4h_close_uk": "Wed 09 Dec 14:00",
  "last_scan": "scan4h_20261209_1725",
@@ -60,9 +60,9 @@
   "pairs": 29,
   "valid": 0,
   "near_misses": 2,
-  "out_of_session_recent": 6,
+  "out_of_session_recent": 5,
   "entries": 90,
-  "charts": 90
+  "charts": 89
  },
  "disclaimer": "Alert/research only - not financial advice"
 }
