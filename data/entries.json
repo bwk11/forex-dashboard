@@ -48,7 +48,7 @@
   },
   {
    "id": "NZDUSD_S_202612091800",
-   "type": "valid",
+   "type": "invalidated",
    "pair": "NZDUSD",
    "dp": 5,
    "direction": "SHORT",
@@ -63,17 +63,18 @@
     "lo": 0.54318,
     "hi": 0.54464
    },
-   "status": "flagged",
+   "status": "invalidated",
    "outcome": "open",
    "outcome_r": null,
    "exit_utc": null,
    "outcome_source": "forward_log",
    "failed": [],
-   "note": null,
+   "note": "INVALIDATED: Not a true bearish engulfing: small bearish candle after a large bullish candle (rejection-pin path passed). Ben: entries need a with-trend 4H engulfing body close.",
    "reason": "AOI 0.54318–0.54464 with 4 touches; body-close break 2.22 ATR beyond the zone on 03 Dec 18:00 UTC; 4 retest wick(s) back into the zone; confirmation: true bearish pin; close 0.16 ATR past the AOI edge (<= 0.5); timeframes: weekly bearish, daily bearish, 4H bearish (adj); chop crossings 2 (< 4); HTF with trend; SL beyond retest wicks + zone + buffer; TP at previous price/next AOI; R:R 2.72 net of spread",
    "chart": "charts/scan4h_20261209_1813__charts__NZDUSD_SHORT_4H.png",
    "plan": false,
-   "seen_count": 1
+   "seen_count": 1,
+   "invalidated": true
   },
   {
    "id": "20261209_1400_EURCHF_BUY",
@@ -3434,7 +3435,7 @@
  ],
  "summary": {
   "all": {
-   "count": 92,
+   "count": 91,
    "closed": 73,
    "wins": 18,
    "win_rate": 0.247,
@@ -3442,7 +3443,7 @@
    "total_r": -14.35
   },
   "logged_only": {
-   "count": 23,
+   "count": 22,
    "closed": 16,
    "wins": 3,
    "win_rate": 0.188,
@@ -3451,7 +3452,7 @@
   },
   "by_type": {
    "valid": {
-    "count": 10,
+    "count": 9,
     "closed": 9,
     "wins": 2,
     "win_rate": 0.222,

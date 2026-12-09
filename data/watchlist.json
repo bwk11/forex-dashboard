@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_utc": "2026-12-09 18:28",
+ "generated_utc": "2026-12-09 18:36",
  "note": "Pile 1 = strict setups (real candidates) · Pile 2 = failed exactly one rule (tracked, not traded)",
  "scan": {
   "scan": "scan4h_20261209_1813",
@@ -872,7 +872,7 @@
    "source": "replay"
   },
   {
-   "id": "P2_NZDCAD_S_202612090600",
+   "id": "",
    "pair": "NZDCAD",
    "dp": 5,
    "direction": "SHORT",
@@ -1070,7 +1070,7 @@
    "source": "replay"
   },
   {
-   "id": "P2_GBPNZD_L_202612031800",
+   "id": "",
    "pair": "GBPNZD",
    "dp": 5,
    "direction": "LONG",
@@ -1124,7 +1124,7 @@
    "source": "replay"
   },
   {
-   "id": "P2_USDCAD_L_202612030600",
+   "id": "",
    "pair": "USDCAD",
    "dp": 5,
    "direction": "LONG",
@@ -1142,7 +1142,7 @@
    "source": "replay"
   },
   {
-   "id": "P2_USDJPY_L_202612030600",
+   "id": "",
    "pair": "USDJPY",
    "dp": 3,
    "direction": "LONG",
@@ -1160,7 +1160,7 @@
    "source": "replay"
   },
   {
-   "id": "P2_GBPNZD_L_202612030200",
+   "id": "",
    "pair": "GBPNZD",
    "dp": 5,
    "direction": "LONG",
@@ -1196,7 +1196,7 @@
    "source": "replay"
   },
   {
-   "id": "P2_EURJPY_S_202612021800",
+   "id": "",
    "pair": "EURJPY",
    "dp": 3,
    "direction": "SHORT",
@@ -1214,7 +1214,7 @@
    "source": "replay"
   },
   {
-   "id": "P2_AUDJPY_S_202612021400",
+   "id": "",
    "pair": "AUDJPY",
    "dp": 3,
    "direction": "SHORT",
@@ -1232,7 +1232,7 @@
    "source": "replay"
   },
   {
-   "id": "P2_EURJPY_S_202612021400",
+   "id": "",
    "pair": "EURJPY",
    "dp": 3,
    "direction": "SHORT",
@@ -1250,7 +1250,7 @@
    "source": "replay"
   },
   {
-   "id": "P2_EURUSD_S_202612021400",
+   "id": "",
    "pair": "EURUSD",
    "dp": 5,
    "direction": "SHORT",
@@ -1268,7 +1268,7 @@
    "source": "replay"
   },
   {
-   "id": "P2_GBPNZD_L_202612021400",
+   "id": "",
    "pair": "GBPNZD",
    "dp": 5,
    "direction": "LONG",
@@ -1322,7 +1322,7 @@
    "source": "replay"
   },
   {
-   "id": "P2_GBPNZD_L_202612011800",
+   "id": "",
    "pair": "GBPNZD",
    "dp": 5,
    "direction": "LONG",
@@ -1358,7 +1358,7 @@
    "source": "replay"
   },
   {
-   "id": "P2_EURCAD_S_202612011400",
+   "id": "",
    "pair": "EURCAD",
    "dp": 5,
    "direction": "SHORT",
@@ -1394,7 +1394,7 @@
    "source": "replay"
   },
   {
-   "id": "P2_GBPAUD_L_202611271400",
+   "id": "",
    "pair": "GBPAUD",
    "dp": 5,
    "direction": "LONG",
@@ -1412,7 +1412,7 @@
    "source": "replay"
   },
   {
-   "id": "P2_CHFJPY_S_202611261800",
+   "id": "",
    "pair": "CHFJPY",
    "dp": 3,
    "direction": "SHORT",
@@ -1430,7 +1430,7 @@
    "source": "replay"
   },
   {
-   "id": "P2_CADCHF_S_202611261400",
+   "id": "",
    "pair": "CADCHF",
    "dp": 5,
    "direction": "SHORT",
@@ -1448,7 +1448,7 @@
    "source": "replay"
   },
   {
-   "id": "P2_CHFJPY_S_202611261000",
+   "id": "",
    "pair": "CHFJPY",
    "dp": 3,
    "direction": "SHORT",
@@ -1466,7 +1466,7 @@
    "source": "replay"
   },
   {
-   "id": "P2_NZDUSD_S_202611261000",
+   "id": "",
    "pair": "NZDUSD",
    "dp": 5,
    "direction": "SHORT",
@@ -1502,7 +1502,7 @@
    "source": "replay"
   },
   {
-   "id": "P2_GBPUSD_S_202611260600",
+   "id": "",
    "pair": "GBPUSD",
    "dp": 5,
    "direction": "SHORT",
@@ -1520,7 +1520,7 @@
    "source": "replay"
   },
   {
-   "id": "P2_EURJPY_S_202611260200",
+   "id": "",
    "pair": "EURJPY",
    "dp": 3,
    "direction": "SHORT",
@@ -1556,7 +1556,7 @@
    "source": "replay"
   },
   {
-   "id": "P2_NZDCAD_S_202611251000",
+   "id": "",
    "pair": "NZDCAD",
    "dp": 5,
    "direction": "SHORT",
@@ -1574,7 +1574,7 @@
    "source": "replay"
   },
   {
-   "id": "P2_USDCAD_L_202611251000",
+   "id": "",
    "pair": "USDCAD",
    "dp": 5,
    "direction": "LONG",
@@ -1592,7 +1592,7 @@
    "source": "replay"
   },
   {
-   "id": "P2_EURJPY_S_202611250600",
+   "id": "",
    "pair": "EURJPY",
    "dp": 3,
    "direction": "SHORT",
@@ -1610,7 +1610,7 @@
    "source": "replay"
   },
   {
-   "id": "P2_NZDUSD_S_202611250600",
+   "id": "",
    "pair": "NZDUSD",
    "dp": 5,
    "direction": "SHORT",
@@ -1628,7 +1628,7 @@
    "source": "replay"
   },
   {
-   "id": "P2_EURCAD_S_202611241800",
+   "id": "",
    "pair": "EURCAD",
    "dp": 5,
    "direction": "SHORT",
@@ -1646,7 +1646,7 @@
    "source": "replay"
   },
   {
-   "id": "P2_GBPAUD_L_202611241800",
+   "id": "",
    "pair": "GBPAUD",
    "dp": 5,
    "direction": "LONG",
@@ -1664,7 +1664,7 @@
    "source": "replay"
   },
   {
-   "id": "P2_GBPAUD_L_202611241400",
+   "id": "",
    "pair": "GBPAUD",
    "dp": 5,
    "direction": "LONG",
@@ -1682,7 +1682,7 @@
    "source": "replay"
   },
   {
-   "id": "P2_NZDCAD_S_202611231800",
+   "id": "",
    "pair": "NZDCAD",
    "dp": 5,
    "direction": "SHORT",
@@ -1700,7 +1700,7 @@
    "source": "replay"
   },
   {
-   "id": "P2_USDCHF_L_202611231800",
+   "id": "",
    "pair": "USDCHF",
    "dp": 5,
    "direction": "LONG",
@@ -1718,7 +1718,7 @@
    "source": "replay"
   },
   {
-   "id": "P2_NZDCAD_S_202611231400",
+   "id": "",
    "pair": "NZDCAD",
    "dp": 5,
    "direction": "SHORT",
@@ -1736,7 +1736,7 @@
    "source": "replay"
   },
   {
-   "id": "P2_EURCHF_S_202611231000",
+   "id": "",
    "pair": "EURCHF",
    "dp": 5,
    "direction": "SHORT",
@@ -1754,7 +1754,7 @@
    "source": "replay"
   },
   {
-   "id": "P2_NZDCAD_S_202611231000",
+   "id": "",
    "pair": "NZDCAD",
    "dp": 5,
    "direction": "SHORT",
@@ -1772,7 +1772,7 @@
    "source": "replay"
   },
   {
-   "id": "P2_NZDUSD_S_202611201800",
+   "id": "",
    "pair": "NZDUSD",
    "dp": 5,
    "direction": "SHORT",
@@ -1790,7 +1790,7 @@
    "source": "replay"
   },
   {
-   "id": "P2_USDCAD_L_202611201800",
+   "id": "",
    "pair": "USDCAD",
    "dp": 5,
    "direction": "LONG",
@@ -1808,7 +1808,7 @@
    "source": "replay"
   },
   {
-   "id": "P2_GBPNZD_L_202611201400",
+   "id": "",
    "pair": "GBPNZD",
    "dp": 5,
    "direction": "LONG",
@@ -1826,7 +1826,7 @@
    "source": "replay"
   },
   {
-   "id": "P2_NZDCAD_S_202611201400",
+   "id": "",
    "pair": "NZDCAD",
    "dp": 5,
    "direction": "SHORT",
@@ -1844,7 +1844,7 @@
    "source": "replay"
   },
   {
-   "id": "P2_EURCAD_S_202611201000",
+   "id": "",
    "pair": "EURCAD",
    "dp": 5,
    "direction": "SHORT",
@@ -1862,7 +1862,7 @@
    "source": "replay"
   },
   {
-   "id": "P2_GBPNZD_L_202611200200",
+   "id": "",
    "pair": "GBPNZD",
    "dp": 5,
    "direction": "LONG",
@@ -1880,7 +1880,7 @@
    "source": "replay"
   },
   {
-   "id": "P2_AUDJPY_S_202611191800",
+   "id": "",
    "pair": "AUDJPY",
    "dp": 3,
    "direction": "SHORT",
@@ -1898,7 +1898,7 @@
    "source": "replay"
   },
   {
-   "id": "P2_GBPUSD_S_202611191800",
+   "id": "",
    "pair": "GBPUSD",
    "dp": 5,
    "direction": "SHORT",
@@ -1916,7 +1916,7 @@
    "source": "replay"
   },
   {
-   "id": "P2_NZDCAD_S_202611191800",
+   "id": "",
    "pair": "NZDCAD",
    "dp": 5,
    "direction": "SHORT",
@@ -1934,7 +1934,7 @@
    "source": "replay"
   },
   {
-   "id": "P2_NZDJPY_S_202611191800",
+   "id": "",
    "pair": "NZDJPY",
    "dp": 3,
    "direction": "SHORT",
@@ -1952,7 +1952,7 @@
    "source": "replay"
   },
   {
-   "id": "P2_CHFJPY_S_202611181800",
+   "id": "",
    "pair": "CHFJPY",
    "dp": 3,
    "direction": "SHORT",
@@ -1970,7 +1970,7 @@
    "source": "replay"
   },
   {
-   "id": "P2_GBPCAD_L_202611181800",
+   "id": "",
    "pair": "GBPCAD",
    "dp": 5,
    "direction": "LONG",
@@ -1988,7 +1988,7 @@
    "source": "replay"
   },
   {
-   "id": "P2_EURCAD_S_202611181400",
+   "id": "",
    "pair": "EURCAD",
    "dp": 5,
    "direction": "SHORT",
@@ -2006,7 +2006,7 @@
    "source": "replay"
   },
   {
-   "id": "P2_GBPUSD_S_202611181400",
+   "id": "",
    "pair": "GBPUSD",
    "dp": 5,
    "direction": "SHORT",
@@ -2024,7 +2024,7 @@
    "source": "replay"
   },
   {
-   "id": "P2_USDCHF_L_202611181400",
+   "id": "",
    "pair": "USDCHF",
    "dp": 5,
    "direction": "LONG",
@@ -2042,7 +2042,7 @@
    "source": "replay"
   },
   {
-   "id": "P2_EURCAD_S_202611181000",
+   "id": "",
    "pair": "EURCAD",
    "dp": 5,
    "direction": "SHORT",
@@ -2060,7 +2060,7 @@
    "source": "replay"
   },
   {
-   "id": "P2_EURJPY_S_202611181000",
+   "id": "",
    "pair": "EURJPY",
    "dp": 3,
    "direction": "SHORT",
@@ -2078,7 +2078,7 @@
    "source": "replay"
   },
   {
-   "id": "P2_GBPUSD_S_202611181000",
+   "id": "",
    "pair": "GBPUSD",
    "dp": 5,
    "direction": "SHORT",
@@ -2096,7 +2096,7 @@
    "source": "replay"
   },
   {
-   "id": "P2_GBPUSD_S_202611180600",
+   "id": "",
    "pair": "GBPUSD",
    "dp": 5,
    "direction": "SHORT",
@@ -2114,7 +2114,7 @@
    "source": "replay"
   },
   {
-   "id": "P2_USDCAD_L_202611180600",
+   "id": "",
    "pair": "USDCAD",
    "dp": 5,
    "direction": "LONG",
@@ -2132,7 +2132,7 @@
    "source": "replay"
   },
   {
-   "id": "P2_GBPCAD_L_202611180200",
+   "id": "",
    "pair": "GBPCAD",
    "dp": 5,
    "direction": "LONG",
@@ -2150,7 +2150,7 @@
    "source": "replay"
   },
   {
-   "id": "P2_USDCAD_L_202611172200",
+   "id": "",
    "pair": "USDCAD",
    "dp": 5,
    "direction": "LONG",
@@ -2168,7 +2168,7 @@
    "source": "replay"
   },
   {
-   "id": "P2_XAUUSD_S_202611172200",
+   "id": "",
    "pair": "XAUUSD",
    "dp": 2,
    "direction": "SHORT",
@@ -2186,7 +2186,7 @@
    "source": "replay"
   },
   {
-   "id": "P2_EURCAD_S_202611171400",
+   "id": "",
    "pair": "EURCAD",
    "dp": 5,
    "direction": "SHORT",
@@ -2204,7 +2204,7 @@
    "source": "replay"
   },
   {
-   "id": "P2_GBPCHF_L_202611171400",
+   "id": "",
    "pair": "GBPCHF",
    "dp": 5,
    "direction": "LONG",
@@ -2222,7 +2222,7 @@
    "source": "replay"
   },
   {
-   "id": "P2_GBPUSD_S_202611171400",
+   "id": "",
    "pair": "GBPUSD",
    "dp": 5,
    "direction": "SHORT",
@@ -2240,7 +2240,7 @@
    "source": "replay"
   },
   {
-   "id": "P2_USDCHF_L_202611171400",
+   "id": "",
    "pair": "USDCHF",
    "dp": 5,
    "direction": "LONG",
@@ -2258,7 +2258,7 @@
    "source": "replay"
   },
   {
-   "id": "P2_GBPCAD_L_202611170600",
+   "id": "",
    "pair": "GBPCAD",
    "dp": 5,
    "direction": "LONG",

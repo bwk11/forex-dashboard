@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_utc": "2026-12-09 18:27:06",
+ "generated_utc": "2026-12-09 18:36:38",
  "latest_scan": {
   "scan": "scan4h_20261209_1813",
   "close_utc": "2026-12-09 18:00",
@@ -22,37 +22,7 @@
  "legend": "Ready: all rules · Near miss: 1 away · Missed: earlier valid",
  "source": "tiered",
  "sections": {
-  "ready": [
-   {
-    "pair": "NZDUSD",
-    "dp": 5,
-    "direction": "SHORT",
-    "side": "Sell",
-    "bar_close_utc": "2026-12-09 18:00",
-    "bar_close_uk": "Wed 09 Dec 18:00",
-    "scan": "scan4h_20261209_1813",
-    "in_session": true,
-    "aoi": {
-     "lo": 0.54318,
-     "hi": 0.54464,
-     "tf": "4H",
-     "touches": 4
-    },
-    "entry": 0.54289,
-    "sl": 0.5452,
-    "tp": 0.53605,
-    "rr": 2.72,
-    "trigger": "rejection candle",
-    "reason": "W bear/D bear/4H bear (3/3) · rejection candle",
-    "labels": {
-     "EMA": "against (price on wrong side of 4H EMA50)",
-     "news": "high-impact event within -2h/+1h"
-    },
-    "tiered_category": "VALID",
-    "n_failed": 0,
-    "chart": "charts/scan4h_20261209_1813__charts__NZDUSD_SHORT_4H.png"
-   }
-  ],
+  "ready": [],
   "near_miss": [
    {
     "pair": "USDCAD",
@@ -108,6 +78,15 @@
    "rule": "both sides counter-trend or no AOI retested, and not listed above"
   }
  },
+ "invalidated": [
+  {
+   "pair": "NZDUSD",
+   "direction": "SHORT",
+   "bar_close_utc": "2026-12-09 18:00",
+   "reason": "Not a true bearish engulfing: small bearish candle after a large bullish candle (rejection-pin path passed). Ben: entries need a with-trend 4H engulfing body close.",
+   "rule": "4H true engulfing"
+  }
+ ],
  "pile2_ranking": [
   {
    "category": "other",

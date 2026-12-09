@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_utc": "2026-12-09 18:14:25",
+ "generated_utc": "2026-12-09 18:36:38",
  "method": {
   "window": "10 trading days after the 4H close (expired / still_open)",
   "entry": "market fill at the 4H close; LONG pays the ask (+spread), SHORT fills at the bid",
@@ -240,7 +240,7 @@
    "sl": 0.5452,
    "tp": 0.53605,
    "planned_rr": 2.72,
-   "status_flag": "flagged",
+   "status_flag": "rejected_invalidated",
    "failed_tags": [],
    "outcome": "still_open",
    "r": null,

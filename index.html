@@ -442,7 +442,7 @@ footer{display:none}
     <details class="box" style="margin:0 0 12px"><summary>Filter &amp; sort</summary>
       <div class="filters" style="margin-top:6px">
         <select id="f-pair" aria-label="Pair"><option value="">All pairs</option></select>
-        <select id="f-type" aria-label="Type"><option value="">All types</option><option value="valid">Valid</option><option value="near_miss">Near-miss</option><option value="out_of_session">Out-of-session</option><option value="plan">Plan</option></select>
+        <select id="f-type" aria-label="Type"><option value="">All types</option><option value="valid">Valid</option><option value="near_miss">Near-miss</option><option value="out_of_session">Out-of-session</option><option value="plan">Plan</option><option value="invalidated">Invalidated</option></select>
         <select id="f-out" aria-label="Outcome"><option value="">All outcomes</option><option value="TP">TP</option><option value="SL">SL</option><option value="open">Open</option><option value="not triggered">Not triggered</option><option value="expired">Expired</option></select>
         <select id="f-dir" aria-label="Direction"><option value="">Buy &amp; sell</option><option value="LONG">Buy</option><option value="SHORT">Sell</option></select>
         <select id="f-sort" aria-label="Sort"></select>
@@ -696,7 +696,7 @@ function renderWeekly(){
 }
 
 /* ---------- entries log ---------- */
-var TYPES={valid:"Valid",near_miss:"Near-miss",out_of_session:"Out of session",plan:"Plan"};
+var TYPES={valid:"Valid",near_miss:"Near-miss",out_of_session:"Out of session",plan:"Plan",invalidated:"Invalidated"};
 var sortKey="bar_close_utc",sortAsc=false,logShown=15;
 var COLS=[["bar_close_utc","Date (UK)"],["pair","Pair"],["direction","Dir"],["type","Type"],["entry","Entry"],["sl","SL"],["tp","TP"],["rr","R:R"],["status","Status"],["outcome","Outcome"],["r","R"]];
 function rOf(e){if(e.outcome==="TP")return e.outcome_r!=null?e.outcome_r:(e.rr!=null?e.rr:1);if(e.outcome==="SL")return e.outcome_r!=null?e.outcome_r:-1;return null}
@@ -715,7 +715,7 @@ function sortRows(rows){
 }
 function dateUK(e){return e.date_uk||e.bar_close_utc||"–"}
 function outCls(o){return o==="TP"?"tp":o==="SL"?"sl":o==="open"?"open":""}
-function outPill(e){var o=e.outcome||"unknown";return pill(cap(o),outCls(o))+(e.outcome_source==="simulated"?' '+pill("sim"):"")}
+function outPill(e){if(e.invalidated)return pill("Invalidated");var o=e.outcome||"unknown";return pill(cap(o),outCls(o))+(e.outcome_source==="simulated"?' '+pill("sim"):"")}
 function typePill(e){return pill(TYPES[e.type]||cap(e.type))+(e.plan&&e.type!=="plan"?' '+pill("plan"):"")}
 function detailHtml(e){
   var h='';
