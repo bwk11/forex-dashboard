@@ -293,6 +293,36 @@
      "recent_touches": 0,
      "score": 0.0
     }
+   ],
+   "top_aois": [
+    {
+     "role": "primary",
+     "tf": "D",
+     "lo": 160.166,
+     "hi": 160.39,
+     "touches": 3,
+     "position": "below",
+     "dist_pips": 29.2,
+     "score": 56.6,
+     "freshness": 0.968,
+     "last_respected": "2026-12-08",
+     "in_trend_direction": true,
+     "reason": "D support 29 pips below · 3 touches · last body touch 2026-12-08"
+    },
+    {
+     "role": "secondary",
+     "tf": "D",
+     "lo": 159.605,
+     "hi": 159.896,
+     "touches": 9,
+     "position": "below",
+     "dist_pips": 78.6,
+     "score": 65.3,
+     "freshness": 0.768,
+     "last_respected": "2026-12-01",
+     "in_trend_direction": true,
+     "reason": "D support 79 pips below · 9 touches · last body touch 2026-12-01"
+    }
    ]
   },
   {
@@ -575,6 +605,36 @@
      "recent_touches": 0,
      "score": 0.0
     }
+   ],
+   "top_aois": [
+    {
+     "role": "primary",
+     "tf": "D",
+     "lo": 0.66032,
+     "hi": 0.6618,
+     "touches": 3,
+     "position": "above",
+     "dist_pips": 20.8,
+     "score": 49.6,
+     "freshness": 0.848,
+     "last_respected": "2026-12-04",
+     "in_trend_direction": true,
+     "reason": "D resistance 21 pips above · 3 touches · last body touch 2026-12-04"
+    },
+    {
+     "role": "secondary",
+     "tf": "D",
+     "lo": 0.66495,
+     "hi": 0.66756,
+     "touches": 5,
+     "position": "above",
+     "dist_pips": 67.1,
+     "score": 51.3,
+     "freshness": 0.743,
+     "last_respected": "2026-11-30",
+     "in_trend_direction": true,
+     "reason": "D resistance 67 pips above · 5 touches · last body touch 2026-11-30"
+    }
    ]
   },
   {
@@ -842,6 +902,36 @@
      "recent_touches": 0,
      "score": 0.0
     }
+   ],
+   "top_aois": [
+    {
+     "role": "primary",
+     "tf": "D",
+     "lo": 1.4203,
+     "hi": 1.42331,
+     "touches": 5,
+     "position": "IN",
+     "dist_pips": 0.0,
+     "score": 64.6,
+     "freshness": 0.936,
+     "last_respected": "2026-12-07",
+     "in_trend_direction": true,
+     "reason": "D zone, price inside · 5 touches · last body touch 2026-12-07"
+    },
+    {
+     "role": "secondary",
+     "tf": "D",
+     "lo": 1.3977,
+     "hi": 1.40094,
+     "touches": 5,
+     "position": "below",
+     "dist_pips": 221.4,
+     "score": 22.5,
+     "freshness": 0.326,
+     "last_respected": "2026-11-05",
+     "in_trend_direction": true,
+     "reason": "D support 221 pips below · 5 touches · last body touch 2026-11-05"
+    }
    ]
   },
   {
@@ -1063,6 +1153,36 @@
      "freshness": 0.045,
      "recent_touches": 0,
      "score": 1.9
+    }
+   ],
+   "top_aois": [
+    {
+     "role": "primary",
+     "tf": "W",
+     "lo": 1.64235,
+     "hi": 1.64509,
+     "touches": 4,
+     "position": "IN",
+     "dist_pips": 0.0,
+     "score": 75.0,
+     "freshness": 1.0,
+     "last_respected": "2026-12-11",
+     "in_trend_direction": true,
+     "reason": "W zone, price inside · 4 touches · last body touch 2026-12-11"
+    },
+    {
+     "role": "secondary",
+     "tf": "D",
+     "lo": 1.63969,
+     "hi": 1.64317,
+     "touches": 5,
+     "position": "below",
+     "dist_pips": 1.5,
+     "score": 64.6,
+     "freshness": 0.936,
+     "last_respected": "2026-12-07",
+     "in_trend_direction": true,
+     "reason": "D support 2 pips below · 5 touches · last body touch 2026-12-07"
     }
    ]
   },
@@ -1436,6 +1556,36 @@
      "recent_touches": 0,
      "score": 0.0
     }
+   ],
+   "top_aois": [
+    {
+     "role": "primary",
+     "tf": "W",
+     "lo": 1.10502,
+     "hi": 1.10819,
+     "touches": 3,
+     "position": "IN",
+     "dist_pips": 0.0,
+     "score": 68.8,
+     "freshness": 1.0,
+     "last_respected": "2026-12-11",
+     "in_trend_direction": true,
+     "reason": "W zone, price inside · 3 touches · last body touch 2026-12-11"
+    },
+    {
+     "role": "secondary",
+     "tf": "W",
+     "lo": 1.1088,
+     "hi": 1.11202,
+     "touches": 8,
+     "position": "above",
+     "dist_pips": 17.5,
+     "score": 60.0,
+     "freshness": 1.0,
+     "last_respected": "2026-12-11",
+     "in_trend_direction": true,
+     "reason": "W resistance 18 pips above · 8 touches · last body touch 2026-12-11"
+    }
    ]
   },
   {
@@ -1763,6 +1913,36 @@
      "recent_touches": 0,
      "score": 0.0
     }
+   ],
+   "top_aois": [
+    {
+     "role": "primary",
+     "tf": "W",
+     "lo": 0.56113,
+     "hi": 0.56426,
+     "touches": 6,
+     "position": "IN",
+     "dist_pips": 0.0,
+     "score": 87.5,
+     "freshness": 1.0,
+     "last_respected": "2026-12-11",
+     "in_trend_direction": true,
+     "reason": "W zone, price inside · 6 touches · last body touch 2026-12-11"
+    },
+    {
+     "role": "secondary",
+     "tf": "D",
+     "lo": 0.55882,
+     "hi": 0.56182,
+     "touches": 12,
+     "position": "IN",
+     "dist_pips": 0.0,
+     "score": 82.3,
+     "freshness": 0.968,
+     "last_respected": "2026-12-08",
+     "in_trend_direction": true,
+     "reason": "D zone, price inside · 12 touches · last body touch 2026-12-08"
+    }
    ]
   },
   {
@@ -1959,6 +2139,36 @@
      "freshness": 0.0,
      "recent_touches": 0,
      "score": 0.0
+    }
+   ],
+   "top_aois": [
+    {
+     "role": "primary",
+     "tf": "D",
+     "lo": 191.48,
+     "hi": 191.827,
+     "touches": 3,
+     "position": "above",
+     "dist_pips": 302.4,
+     "score": 36.8,
+     "freshness": 0.63,
+     "last_respected": "2026-11-25",
+     "in_trend_direction": true,
+     "reason": "D resistance 302 pips above · 3 touches · last body touch 2026-11-25"
+    },
+    {
+     "role": "secondary",
+     "tf": "D",
+     "lo": 195.705,
+     "hi": 195.894,
+     "touches": 3,
+     "position": "above",
+     "dist_pips": 724.9,
+     "score": 1.4,
+     "freshness": 0.039,
+     "last_respected": "2026-09-02",
+     "in_trend_direction": true,
+     "reason": "D resistance 725 pips above · 3 touches · last body touch 2026-09-02"
     }
    ]
   },
@@ -2216,6 +2426,36 @@
      "freshness": 0.0,
      "recent_touches": 0,
      "score": 0.0
+    }
+   ],
+   "top_aois": [
+    {
+     "role": "primary",
+     "tf": "W",
+     "lo": 1.93919,
+     "hi": 1.94065,
+     "touches": 3,
+     "position": "below",
+     "dist_pips": 310.1,
+     "score": 45.7,
+     "freshness": 0.665,
+     "last_respected": "2026-11-06",
+     "in_trend_direction": true,
+     "reason": "W support 310 pips below · 3 touches · last body touch 2026-11-06"
+    },
+    {
+     "role": "secondary",
+     "tf": "D",
+     "lo": 1.92992,
+     "hi": 1.93157,
+     "touches": 3,
+     "position": "below",
+     "dist_pips": 400.9,
+     "score": 11.4,
+     "freshness": 0.326,
+     "last_respected": "2026-11-05",
+     "in_trend_direction": true,
+     "reason": "D support 401 pips below · 3 touches · last body touch 2026-11-05"
     }
    ]
   },
@@ -2499,6 +2739,36 @@
      "recent_touches": 0,
      "score": 0.0
     }
+   ],
+   "top_aois": [
+    {
+     "role": "primary",
+     "tf": "D",
+     "lo": 208.743,
+     "hi": 208.838,
+     "touches": 3,
+     "position": "above",
+     "dist_pips": 6.1,
+     "score": 56.6,
+     "freshness": 0.968,
+     "last_respected": "2026-12-08",
+     "in_trend_direction": true,
+     "reason": "D resistance 6 pips above · 3 touches · last body touch 2026-12-08"
+    },
+    {
+     "role": "secondary",
+     "tf": "D",
+     "lo": 209.125,
+     "hi": 209.325,
+     "touches": 3,
+     "position": "above",
+     "dist_pips": 44.3,
+     "score": 58.4,
+     "freshness": 1.0,
+     "last_respected": "2026-12-09",
+     "in_trend_direction": true,
+     "reason": "D resistance 44 pips above · 3 touches · last body touch 2026-12-09"
+    }
    ]
   },
   {
@@ -2766,6 +3036,36 @@
      "recent_touches": 0,
      "score": 0.0
     }
+   ],
+   "top_aois": [
+    {
+     "role": "primary",
+     "tf": "D",
+     "lo": 0.92233,
+     "hi": 0.92548,
+     "touches": 12,
+     "position": "IN",
+     "dist_pips": 0.0,
+     "score": 79.6,
+     "freshness": 0.936,
+     "last_respected": "2026-12-07",
+     "in_trend_direction": true,
+     "reason": "D zone, price inside · 12 touches · last body touch 2026-12-07"
+    },
+    {
+     "role": "secondary",
+     "tf": "W",
+     "lo": 0.92416,
+     "hi": 0.92709,
+     "touches": 7,
+     "position": "above",
+     "dist_pips": 14.2,
+     "score": 93.8,
+     "freshness": 1.0,
+     "last_respected": "2026-12-11",
+     "in_trend_direction": true,
+     "reason": "W resistance 14 pips above · 7 touches · last body touch 2026-12-11"
+    }
    ]
   },
   {
@@ -3017,6 +3317,36 @@
      "freshness": 0.0,
      "recent_touches": 0,
      "score": 0.0
+    }
+   ],
+   "top_aois": [
+    {
+     "role": "primary",
+     "tf": "W",
+     "lo": 2.00887,
+     "hi": 2.01171,
+     "touches": 4,
+     "position": "below",
+     "dist_pips": 9.4,
+     "score": 70.5,
+     "freshness": 0.94,
+     "last_respected": "2026-12-04",
+     "in_trend_direction": true,
+     "reason": "W support 9 pips below · 4 touches · last body touch 2026-12-04"
+    },
+    {
+     "role": "secondary",
+     "tf": "D",
+     "lo": 2.00161,
+     "hi": 2.00463,
+     "touches": 7,
+     "position": "below",
+     "dist_pips": 80.2,
+     "score": 79.7,
+     "freshness": 1.0,
+     "last_respected": "2026-12-09",
+     "in_trend_direction": true,
+     "reason": "D support 80 pips below · 7 touches · last body touch 2026-12-09"
     }
    ]
   },
@@ -3350,6 +3680,36 @@
      "recent_touches": 0,
      "score": 0.0
     }
+   ],
+   "top_aois": [
+    {
+     "role": "primary",
+     "tf": "D",
+     "lo": 2.33892,
+     "hi": 2.34117,
+     "touches": 5,
+     "position": "below",
+     "dist_pips": 731.6,
+     "score": 10.4,
+     "freshness": 0.25,
+     "last_respected": "2026-10-28",
+     "in_trend_direction": true,
+     "reason": "D support 732 pips below · 5 touches · last body touch 2026-10-28"
+    },
+    {
+     "role": "secondary",
+     "tf": "D",
+     "lo": 2.32469,
+     "hi": 2.32759,
+     "touches": 4,
+     "position": "below",
+     "dist_pips": 867.4,
+     "score": 3.0,
+     "freshness": 0.079,
+     "last_respected": "2026-09-23",
+     "in_trend_direction": true,
+     "reason": "D support 867 pips below · 4 touches · last body touch 2026-09-23"
+    }
    ]
   },
   {
@@ -3606,6 +3966,36 @@
      "freshness": 0.0,
      "recent_touches": 0,
      "score": 0.0
+    }
+   ],
+   "top_aois": [
+    {
+     "role": "primary",
+     "tf": "D",
+     "lo": 1.3164,
+     "hi": 1.31918,
+     "touches": 5,
+     "position": "above",
+     "dist_pips": 180.2,
+     "score": 20.7,
+     "freshness": 0.5,
+     "last_respected": "2026-11-18",
+     "in_trend_direction": true,
+     "reason": "D resistance 180 pips above · 5 touches · last body touch 2026-11-18"
+    },
+    {
+     "role": "secondary",
+     "tf": "W",
+     "lo": 1.31859,
+     "hi": 1.32202,
+     "touches": 4,
+     "position": "above",
+     "dist_pips": 202.1,
+     "score": 59.2,
+     "freshness": 0.79,
+     "last_respected": "2026-11-20",
+     "in_trend_direction": true,
+     "reason": "W resistance 202 pips above · 4 touches · last body touch 2026-11-20"
     }
    ]
   },
@@ -3964,6 +4354,36 @@
      "recent_touches": 0,
      "score": 0.0
     }
+   ],
+   "top_aois": [
+    {
+     "role": "primary",
+     "tf": "D",
+     "lo": 0.9492,
+     "hi": 0.95232,
+     "touches": 3,
+     "position": "above",
+     "dist_pips": 130.6,
+     "score": 35.6,
+     "freshness": 0.61,
+     "last_respected": "2026-11-24",
+     "in_trend_direction": true,
+     "reason": "D resistance 131 pips above · 3 touches · last body touch 2026-11-24"
+    },
+    {
+     "role": "secondary",
+     "tf": "D",
+     "lo": 0.95713,
+     "hi": 0.9604,
+     "touches": 6,
+     "position": "above",
+     "dist_pips": 209.9,
+     "score": 38.5,
+     "freshness": 0.517,
+     "last_respected": "2026-11-19",
+     "in_trend_direction": true,
+     "reason": "D resistance 210 pips above · 6 touches · last body touch 2026-11-19"
+    }
    ]
   },
   {
@@ -4245,6 +4665,36 @@
      "freshness": 0.0,
      "recent_touches": 0,
      "score": 0.0
+    }
+   ],
+   "top_aois": [
+    {
+     "role": "primary",
+     "tf": "D",
+     "lo": 0.58821,
+     "hi": 0.59143,
+     "touches": 4,
+     "position": "below",
+     "dist_pips": 68.7,
+     "score": 49.0,
+     "freshness": 0.768,
+     "last_respected": "2026-12-01",
+     "in_trend_direction": true,
+     "reason": "D support 69 pips below · 4 touches · last body touch 2026-12-01"
+    },
+    {
+     "role": "secondary",
+     "tf": "W",
+     "lo": 0.58579,
+     "hi": 0.58821,
+     "touches": 4,
+     "position": "below",
+     "dist_pips": 100.9,
+     "score": 70.5,
+     "freshness": 0.94,
+     "last_respected": "2026-12-04",
+     "in_trend_direction": true,
+     "reason": "W support 101 pips below · 4 touches · last body touch 2026-12-04"
     }
    ]
   },
@@ -4542,6 +4992,36 @@
      "freshness": 0.0,
      "recent_touches": 0,
      "score": 0.0
+    }
+   ],
+   "top_aois": [
+    {
+     "role": "primary",
+     "tf": "D",
+     "lo": 1.84909,
+     "hi": 1.85025,
+     "touches": 4,
+     "position": "above",
+     "dist_pips": 8.8,
+     "score": 61.7,
+     "freshness": 0.968,
+     "last_respected": "2026-12-08",
+     "in_trend_direction": true,
+     "reason": "D resistance 9 pips above · 4 touches · last body touch 2026-12-08"
+    },
+    {
+     "role": "secondary",
+     "tf": "D",
+     "lo": 1.85347,
+     "hi": 1.85592,
+     "touches": 4,
+     "position": "above",
+     "dist_pips": 52.6,
+     "score": 63.8,
+     "freshness": 1.0,
+     "last_respected": "2026-12-09",
+     "in_trend_direction": true,
+     "reason": "D resistance 53 pips above · 4 touches · last body touch 2026-12-09"
     }
    ]
   },
@@ -4930,6 +5410,36 @@
      "recent_touches": 0,
      "score": 0.0
     }
+   ],
+   "top_aois": [
+    {
+     "role": "primary",
+     "tf": "D",
+     "lo": 112.679,
+     "hi": 112.978,
+     "touches": 4,
+     "position": "IN",
+     "dist_pips": 0.0,
+     "score": 63.8,
+     "freshness": 1.0,
+     "last_respected": "2026-12-09",
+     "in_trend_direction": true,
+     "reason": "D zone, price inside · 4 touches · last body touch 2026-12-09"
+    },
+    {
+     "role": "secondary",
+     "tf": "D",
+     "lo": 113.269,
+     "hi": 113.557,
+     "touches": 6,
+     "position": "above",
+     "dist_pips": 36.8,
+     "score": 24.2,
+     "freshness": 0.326,
+     "last_respected": "2026-11-05",
+     "in_trend_direction": true,
+     "reason": "D resistance 37 pips above · 6 touches · last body touch 2026-11-05"
+    }
    ]
   },
   {
@@ -5226,6 +5736,36 @@
      "freshness": 0.001,
      "recent_touches": 0,
      "score": 0.0
+    }
+   ],
+   "top_aois": [
+    {
+     "role": "primary",
+     "tf": "W",
+     "lo": 1.08674,
+     "hi": 1.08778,
+     "touches": 3,
+     "position": "above",
+     "dist_pips": 41.6,
+     "score": 68.8,
+     "freshness": 1.0,
+     "last_respected": "2026-12-11",
+     "in_trend_direction": true,
+     "reason": "W resistance 42 pips above · 3 touches · last body touch 2026-12-11"
+    },
+    {
+     "role": "secondary",
+     "tf": "W",
+     "lo": 1.09099,
+     "hi": 1.09438,
+     "touches": 4,
+     "position": "above",
+     "dist_pips": 84.1,
+     "score": 70.5,
+     "freshness": 0.94,
+     "last_respected": "2026-12-04",
+     "in_trend_direction": true,
+     "reason": "W resistance 84 pips above · 4 touches · last body touch 2026-12-04"
     }
    ]
   },
@@ -5539,6 +6079,36 @@
      "recent_touches": 0,
      "score": 0.0
     }
+   ],
+   "top_aois": [
+    {
+     "role": "primary",
+     "tf": "W",
+     "lo": 0.83161,
+     "hi": 0.83278,
+     "touches": 3,
+     "position": "below",
+     "dist_pips": 5.9,
+     "score": 27.4,
+     "freshness": 0.665,
+     "last_respected": "2026-11-06",
+     "in_trend_direction": true,
+     "reason": "W support 6 pips below · 3 touches · last body touch 2026-11-06"
+    },
+    {
+     "role": "secondary",
+     "tf": "D",
+     "lo": 0.83591,
+     "hi": 0.83893,
+     "touches": 6,
+     "position": "above",
+     "dist_pips": 25.4,
+     "score": 72.0,
+     "freshness": 0.968,
+     "last_respected": "2026-12-08",
+     "in_trend_direction": true,
+     "reason": "D resistance 25 pips above · 6 touches · last body touch 2026-12-08"
+    }
    ]
   },
   {
@@ -5760,6 +6330,36 @@
      "freshness": 0.0,
      "recent_touches": 0,
      "score": 0.0
+    }
+   ],
+   "top_aois": [
+    {
+     "role": "primary",
+     "tf": "D",
+     "lo": 175.606,
+     "hi": 175.685,
+     "touches": 3,
+     "position": "above",
+     "dist_pips": 165.5,
+     "score": 27.3,
+     "freshness": 0.468,
+     "last_respected": "2026-11-16",
+     "in_trend_direction": true,
+     "reason": "D resistance 166 pips above · 3 touches · last body touch 2026-11-16"
+    },
+    {
+     "role": "secondary",
+     "tf": "D",
+     "lo": 177.719,
+     "hi": 177.952,
+     "touches": 4,
+     "position": "above",
+     "dist_pips": 376.8,
+     "score": 20.1,
+     "freshness": 0.315,
+     "last_respected": "2026-11-04",
+     "in_trend_direction": true,
+     "reason": "D resistance 377 pips above · 4 touches · last body touch 2026-11-04"
     }
    ]
   },
@@ -6087,6 +6687,36 @@
      "freshness": 0.0,
      "recent_touches": 0,
      "score": 0.0
+    }
+   ],
+   "top_aois": [
+    {
+     "role": "primary",
+     "tf": "W",
+     "lo": 1.55632,
+     "hi": 1.55732,
+     "touches": 3,
+     "position": "above",
+     "dist_pips": 155.7,
+     "score": 64.6,
+     "freshness": 0.94,
+     "last_respected": "2026-12-04",
+     "in_trend_direction": true,
+     "reason": "W resistance 156 pips above · 3 touches · last body touch 2026-12-04"
+    },
+    {
+     "role": "secondary",
+     "tf": "D",
+     "lo": 1.56988,
+     "hi": 1.57295,
+     "touches": 4,
+     "position": "above",
+     "dist_pips": 291.3,
+     "score": 37.6,
+     "freshness": 0.59,
+     "last_respected": "2026-11-23",
+     "in_trend_direction": true,
+     "reason": "D resistance 291 pips above · 4 touches · last body touch 2026-11-23"
     }
    ]
   },
@@ -6480,6 +7110,36 @@
      "recent_touches": 0,
      "score": 0.0
     }
+   ],
+   "top_aois": [
+    {
+     "role": "primary",
+     "tf": "W",
+     "lo": 86.474,
+     "hi": 86.6,
+     "touches": 3,
+     "position": "above",
+     "dist_pips": 4.8,
+     "score": 68.8,
+     "freshness": 1.0,
+     "last_respected": "2026-12-11",
+     "in_trend_direction": true,
+     "reason": "W resistance 5 pips above · 3 touches · last body touch 2026-12-11"
+    },
+    {
+     "role": "secondary",
+     "tf": "W",
+     "lo": 86.809,
+     "hi": 87.135,
+     "touches": 5,
+     "position": "above",
+     "dist_pips": 38.3,
+     "score": 81.2,
+     "freshness": 1.0,
+     "last_respected": "2026-12-11",
+     "in_trend_direction": true,
+     "reason": "W resistance 38 pips above · 5 touches · last body touch 2026-12-11"
+    }
    ]
   },
   {
@@ -6807,6 +7467,36 @@
      "recent_touches": 0,
      "score": 0.0
     }
+   ],
+   "top_aois": [
+    {
+     "role": "primary",
+     "tf": "D",
+     "lo": 109.299,
+     "hi": 109.39,
+     "touches": 4,
+     "position": "above",
+     "dist_pips": 353.8,
+     "score": 15.7,
+     "freshness": 0.41,
+     "last_respected": "2026-11-12",
+     "in_trend_direction": true,
+     "reason": "D resistance 354 pips above · 4 touches · last body touch 2026-11-12"
+    },
+    {
+     "role": "secondary",
+     "tf": "D",
+     "lo": 109.716,
+     "hi": 110.01,
+     "touches": 6,
+     "position": "above",
+     "dist_pips": 395.5,
+     "score": 14.5,
+     "freshness": 0.326,
+     "last_respected": "2026-11-05",
+     "in_trend_direction": true,
+     "reason": "D resistance 396 pips above · 6 touches · last body touch 2026-11-05"
+    }
    ]
   },
   {
@@ -7103,6 +7793,36 @@
      "freshness": 0.0,
      "recent_touches": 0,
      "score": 0.0
+    }
+   ],
+   "top_aois": [
+    {
+     "role": "primary",
+     "tf": "D",
+     "lo": 1.22187,
+     "hi": 1.22508,
+     "touches": 5,
+     "position": "IN",
+     "dist_pips": 0.0,
+     "score": 64.6,
+     "freshness": 0.936,
+     "last_respected": "2026-12-07",
+     "in_trend_direction": true,
+     "reason": "D zone, price inside · 5 touches · last body touch 2026-12-07"
+    },
+    {
+     "role": "secondary",
+     "tf": "D",
+     "lo": 1.22737,
+     "hi": 1.2301,
+     "touches": 3,
+     "position": "above",
+     "dist_pips": 40.4,
+     "score": 49.6,
+     "freshness": 0.848,
+     "last_respected": "2026-12-04",
+     "in_trend_direction": true,
+     "reason": "D resistance 40 pips above · 3 touches · last body touch 2026-12-04"
     }
    ]
   },
@@ -7416,6 +8136,36 @@
      "recent_touches": 0,
      "score": 0.0
     }
+   ],
+   "top_aois": [
+    {
+     "role": "primary",
+     "tf": "W",
+     "lo": 0.78885,
+     "hi": 0.79165,
+     "touches": 4,
+     "position": "above",
+     "dist_pips": 241.4,
+     "score": 45.8,
+     "freshness": 0.61,
+     "last_respected": "2026-10-30",
+     "in_trend_direction": true,
+     "reason": "W resistance 241 pips above · 4 touches · last body touch 2026-10-30"
+    },
+    {
+     "role": "secondary",
+     "tf": "D",
+     "lo": 0.79472,
+     "hi": 0.79666,
+     "touches": 8,
+     "position": "above",
+     "dist_pips": 300.1,
+     "score": 32.6,
+     "freshness": 0.384,
+     "last_respected": "2026-11-10",
+     "in_trend_direction": true,
+     "reason": "D resistance 300 pips above · 8 touches · last body touch 2026-11-10"
+    }
    ]
   },
   {
@@ -7682,6 +8432,36 @@
      "freshness": 0.0,
      "recent_touches": 0,
      "score": 0.0
+    }
+   ],
+   "top_aois": [
+    {
+     "role": "primary",
+     "tf": "D",
+     "lo": 0.45483,
+     "hi": 0.45812,
+     "touches": 15,
+     "position": "IN",
+     "dist_pips": 0.0,
+     "score": 79.6,
+     "freshness": 0.936,
+     "last_respected": "2026-12-07",
+     "in_trend_direction": true,
+     "reason": "D zone, price inside · 15 touches · last body touch 2026-12-07"
+    },
+    {
+     "role": "secondary",
+     "tf": "D",
+     "lo": 0.45832000000000006,
+     "hi": 0.45882,
+     "touches": 3,
+     "position": "above",
+     "dist_pips": 4.4,
+     "score": 54.7,
+     "freshness": 0.936,
+     "last_respected": "2026-12-07",
+     "in_trend_direction": true,
+     "reason": "D resistance 4 pips above · 3 touches · last body touch 2026-12-07"
     }
    ]
   },
@@ -7979,6 +8759,36 @@
      "freshness": 0.0,
      "recent_touches": 0,
      "score": 0.0
+    }
+   ],
+   "top_aois": [
+    {
+     "role": "primary",
+     "tf": "W",
+     "lo": 0.5576,
+     "hi": 0.56088,
+     "touches": 5,
+     "position": "above",
+     "dist_pips": 198.4,
+     "score": 54.0,
+     "freshness": 0.665,
+     "last_respected": "2026-11-06",
+     "in_trend_direction": true,
+     "reason": "W resistance 198 pips above · 5 touches · last body touch 2026-11-06"
+    },
+    {
+     "role": "secondary",
+     "tf": "D",
+     "lo": 0.56216,
+     "hi": 0.56352,
+     "touches": 4,
+     "position": "above",
+     "dist_pips": 244.0,
+     "score": 24.5,
+     "freshness": 0.384,
+     "last_respected": "2026-11-10",
+     "in_trend_direction": true,
+     "reason": "D resistance 244 pips above · 4 touches · last body touch 2026-11-10"
     }
    ]
   },
@@ -8322,6 +9132,36 @@
      "recent_touches": 0,
      "score": 0.0
     }
+   ],
+   "top_aois": [
+    {
+     "role": "primary",
+     "tf": "W",
+     "lo": 0.8375,
+     "hi": 0.84016,
+     "touches": 3,
+     "position": "below",
+     "dist_pips": 119.6,
+     "score": 64.6,
+     "freshness": 0.94,
+     "last_respected": "2026-12-04",
+     "in_trend_direction": true,
+     "reason": "W support 120 pips below · 3 touches · last body touch 2026-12-04"
+    },
+    {
+     "role": "secondary",
+     "tf": "D",
+     "lo": 0.83324,
+     "hi": 0.83568,
+     "touches": 3,
+     "position": "below",
+     "dist_pips": 164.4,
+     "score": 39.3,
+     "freshness": 0.673,
+     "last_respected": "2026-11-27",
+     "in_trend_direction": true,
+     "reason": "D support 164 pips below · 3 touches · last body touch 2026-11-27"
+    }
    ]
   },
   {
@@ -8579,6 +9419,36 @@
      "recent_touches": 0,
      "score": 0.0
     }
+   ],
+   "top_aois": [
+    {
+     "role": "primary",
+     "tf": "D",
+     "lo": 3995.211,
+     "hi": 4024.565,
+     "touches": 5,
+     "position": "above",
+     "dist_pips": 20224.6,
+     "score": 27.4,
+     "freshness": 0.397,
+     "last_respected": "2026-11-11",
+     "in_trend_direction": true,
+     "reason": "D resistance 202 pts above · 5 touches · last body touch 2026-11-11"
+    },
+    {
+     "role": "secondary",
+     "tf": "D",
+     "lo": 4060.415,
+     "hi": 4068.698,
+     "touches": 3,
+     "position": "above",
+     "dist_pips": 26745.0,
+     "score": 22.4,
+     "freshness": 0.384,
+     "last_respected": "2026-11-10",
+     "in_trend_direction": true,
+     "reason": "D resistance 267 pts above · 3 touches · last body touch 2026-11-10"
+    }
    ]
   }
  ],
@@ -8730,5 +9600,6 @@
    "chart": "charts/rescan2_20261207__07_GBPUSD_SELL.png",
    "basis": "rescan2_20261207"
   }
- ]
+ ],
+ "top_aois_rule": "Display only: primary/secondary = AOIs on the pullback side of the bias (below price if bullish, above if bearish), then nearest to price, then zones inside the current leg, then higher freshness-weighted score; overlapping duplicates (>50%) skipped. Remaining AOIs are listed under 'More AOIs'."
 }

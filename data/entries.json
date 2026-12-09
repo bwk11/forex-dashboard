@@ -4140,5 +4140,6 @@
     "rate": 0.125
    }
   }
- }
+ },
+ "signal_history_label": "Signal History — detected, not traded"
 }

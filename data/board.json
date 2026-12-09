@@ -1,0 +1,164 @@
+{
+ "schema_version": 1,
+ "generated_utc": "2026-12-09 18:27:06",
+ "latest_scan": {
+  "scan": "scan4h_20261209_1813",
+  "close_utc": "2026-12-09 18:00",
+  "close_uk": "Wed 09 Dec 18:00",
+  "run_uk": "Wed 09 Dec 2026 18:14",
+  "in_session": true,
+  "n_markets": 29,
+  "forced": false
+ },
+ "next_scan": {
+  "close_uk": "Wed 09 Dec 22:00",
+  "close_utc": "2026-12-09 22:00"
+ },
+ "reset": {
+  "cutoff_uk": "Wed 09 Dec 18:00",
+  "cutoff_utc": "2026-12-09 18:00",
+  "file": "dashboard/reset_cutoff.txt"
+ },
+ "legend": "Ready: all rules · Near miss: 1 away · Missed: earlier valid",
+ "source": "tiered",
+ "sections": {
+  "ready": [
+   {
+    "pair": "NZDUSD",
+    "dp": 5,
+    "direction": "SHORT",
+    "side": "Sell",
+    "bar_close_utc": "2026-12-09 18:00",
+    "bar_close_uk": "Wed 09 Dec 18:00",
+    "scan": "scan4h_20261209_1813",
+    "in_session": true,
+    "aoi": {
+     "lo": 0.54318,
+     "hi": 0.54464,
+     "tf": "4H",
+     "touches": 4
+    },
+    "entry": 0.54289,
+    "sl": 0.5452,
+    "tp": 0.53605,
+    "rr": 2.72,
+    "trigger": "rejection candle",
+    "reason": "W bear/D bear/4H bear (3/3) · rejection candle",
+    "labels": {
+     "EMA": "against (price on wrong side of 4H EMA50)",
+     "news": "high-impact event within -2h/+1h"
+    },
+    "tiered_category": "VALID",
+    "n_failed": 0,
+    "chart": "charts/scan4h_20261209_1813__charts__NZDUSD_SHORT_4H.png"
+   }
+  ],
+  "near_miss": [
+   {
+    "pair": "USDCAD",
+    "dp": 5,
+    "direction": "LONG",
+    "side": "Buy",
+    "bar_close_utc": "2026-12-09 18:00",
+    "bar_close_uk": "Wed 09 Dec 18:00",
+    "scan": "scan4h_20261209_1813",
+    "in_session": true,
+    "aoi": {
+     "lo": 1.41896,
+     "hi": 1.4219,
+     "tf": "4H",
+     "touches": 19
+    },
+    "entry": 1.42988,
+    "sl": 1.41821,
+    "tp": 1.45367,
+    "rr": 2.0,
+    "trigger": "true engulfing",
+    "reason": "W bull/D bull/4H bull (3/3) · true engulfing",
+    "labels": {
+     "EMA": "with trend",
+     "news": "high-impact event within -2h/+1h"
+    },
+    "tiered_category": "NEAR_MISS",
+    "n_failed": 1,
+    "failed": [
+     {
+      "tag": "other",
+      "condition": "sl",
+      "value": 3.9,
+      "threshold": "SL distance <= 3.0 ATR"
+     }
+    ],
+    "missing": "Stop size (3.9 vs ≤ 3.0 ATR)"
+   }
+  ],
+  "missed": [],
+  "clean": {
+   "pairs": [
+    "USDCHF",
+    "EURGBP",
+    "GBPCHF",
+    "GBPCAD",
+    "CADJPY",
+    "AUDCHF"
+   ],
+   "n_scanned": 29,
+   "n_markets": 29,
+   "coverage": "29/29 scanned · 18:00 UK",
+   "rule": "both sides counter-trend or no AOI retested, and not listed above"
+  }
+ },
+ "pile2_ranking": [
+  {
+   "category": "other",
+   "resolved": 1,
+   "win_rate": 0.0,
+   "avg_r": 1.348,
+   "promotion_candidate": false
+  },
+  {
+   "category": "daily AOI",
+   "resolved": 5,
+   "win_rate": 0.6,
+   "avg_r": 0.899,
+   "promotion_candidate": false
+  },
+  {
+   "category": "session window",
+   "resolved": 19,
+   "win_rate": 0.3684,
+   "avg_r": 0.361,
+   "promotion_candidate": false
+  },
+  {
+   "category": "4H body close",
+   "resolved": 56,
+   "win_rate": 0.3929,
+   "avg_r": 0.286,
+   "promotion_candidate": false
+  },
+  {
+   "category": "1:2 RR",
+   "resolved": 17,
+   "win_rate": 0.5294,
+   "avg_r": 0.265,
+   "promotion_candidate": false
+  },
+  {
+   "category": "weekly bias",
+   "resolved": 0,
+   "win_rate": null,
+   "avg_r": null,
+   "promotion_candidate": false
+  }
+ ],
+ "promotion": {
+  "candidates": []
+ },
+ "empty_text": {
+  "ready": "Nothing ready",
+  "near_miss": "No near-misses",
+  "missed": "No missed setups"
+ },
+ "disclaimer": "Alert/research only - not financial advice"
+}

@@ -3,7 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="color-scheme" content="dark">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#F2F2F7">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
 <!-- layout:phone-clean-20261209 -->
 <link rel="icon" href="data:,">
 <title>FX Dashboard – Alex G method</title>
@@ -239,26 +242,143 @@ footer{border-top:1px solid var(--line);margin-top:32px;padding:18px 16px 26px;t
 .vcard.top{border-color:var(--ac-bd);background:var(--ac-bg)}
 .vtable{display:none}
 @media(min-width:760px){.vcards{display:none}.vtable{display:block}}
+/* ---------- 4H board (default view, 9 Dec 2026) ---------- */
+.bhead{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:12px 14px}
+.bhead .t{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:15px}
+.bhead .t b{font-weight:700}
+.bhead .legend{color:var(--mu);font-size:12.5px;margin-top:4px}
+.bsec{margin-top:18px}
+.bh{margin:0 0 8px;font-size:13px;letter-spacing:.8px;text-transform:uppercase;font-weight:750;color:var(--mu)}
+.bh.ready{color:var(--gr)}.bh.near{color:#f0b54a}.bh.missed{color:var(--mu)}
+.bh .n{color:var(--mu);font-weight:600}
+.brows{display:grid;gap:8px}
+.brow{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px;min-width:0}
+.brow.ready{border-left:3px solid var(--gr)}.brow.near{border-left:3px solid #f0b54a}.brow.missed{border-left:3px solid var(--line2)}
+.brow .top{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.brow .top b.pair{font-size:17px;font-weight:750}
+.brow .lv{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin-top:8px}
+.brow .lv div{background:var(--card2);border-radius:8px;padding:4px 6px;min-width:0}
+.brow .lv span{display:block;color:var(--mu);font-size:11px;text-transform:uppercase;letter-spacing:.4px}
+.brow .lv b{display:block;font-size:14px;font-weight:650;font-variant-numeric:tabular-nums;white-space:nowrap}
+.brow .aoi{margin-top:6px;font-size:13px;color:var(--mu)}
+.brow .aoi b{color:var(--tx);font-weight:600;font-variant-numeric:tabular-nums}
+.brow .why{margin-top:6px;font-size:13px;color:var(--mu)}
+.brow .what{margin-top:6px;font-size:13.5px;font-weight:650}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{padding:3px 9px;border-radius:999px;border:1px solid var(--line2);background:var(--card2);font-size:13px;font-weight:600;color:var(--mu)}
+.cov{color:var(--mu);font-size:13px;margin-bottom:6px}
+details.archive{margin-top:28px;border-style:dashed}
+details.archive>summary{color:var(--mu)}
+details.archive section{margin-top:18px}
+@media(max-width:420px){.brow .lv b{font-size:13px}}
+/* ---------- iOS look (9 Dec 2026 overhaul) ---------- */
+:root{
+  --bg:#F2F2F7;--card:#FFFFFF;--card2:#F2F2F7;--line:rgba(60,60,67,.12);--line2:rgba(60,60,67,.2);
+  --tx:#000000;--mu:#6C6C70;--mu2:#8E8E93;
+  --ac:#007AFF;--ac-bg:rgba(0,122,255,.10);--ac-bd:rgba(0,122,255,.30);
+  --gr:#1E9E57;--gr-bg:rgba(52,199,89,.13);--gr-bd:rgba(52,199,89,.35);
+  --rd:#D70015;--rd-bg:rgba(255,59,48,.10);--rd-bd:rgba(255,59,48,.30);
+  --am:#B26A00;--am-bg:rgba(255,159,10,.15);--am-bd:rgba(255,159,10,.40);
+  --r:14px;
+}
+html{background:var(--bg)}
+body{background:var(--bg);color:var(--tx);font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","SF Pro Display","Segoe UI",Roboto,Helvetica,Arial,sans-serif;padding-bottom:calc(64px + env(safe-area-inset-bottom))}
+header.lt{position:sticky;top:0;z-index:20;background:rgba(242,242,247,.86);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);padding-top:calc(env(safe-area-inset-top) + 10px);padding-bottom:8px}
+header.lt h1{margin:0;font-size:34px;line-height:1.12;font-weight:750;letter-spacing:.3px}
+header.lt .lsub{color:var(--mu);font-size:13px;margin-top:2px;min-height:17px}
+main.wrap,.wrap{max-width:720px}
+main{padding:0 0 16px}
+.view>section:first-child{margin-top:8px}
+section{margin-top:22px}
+.card,details.box,.wp,.le,.ocard,.vcard,.stat{background:var(--card);border:0;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+.txt,.bl,.wp .l3{color:var(--tx)}
+.empty{border:0;background:var(--card);color:var(--mu2);border-radius:var(--r);padding:18px 14px;font-size:15px}
+details>summary{color:var(--ac)}
+.pill{background:var(--card2);border-color:transparent;color:var(--mu)}
+.pill.long,.pill.bullish{color:var(--gr);background:var(--gr-bg);border-color:transparent}
+.pill.short,.pill.bearish{color:var(--rd);background:var(--rd-bg);border-color:transparent}
+.pill.ac{color:var(--ac);background:var(--ac-bg);border-color:transparent}
+.tf{background:var(--card2);border-color:transparent}
+button,select,input[type=search]{background:var(--card);border-color:var(--line2);color:var(--tx)}
+.seg{background:rgba(118,118,128,.12);border:0;border-radius:9px;padding:2px}
+.seg button{min-height:30px;border-radius:7px;font-size:13px;padding:4px 12px}
+.seg button.on{background:#fff;color:var(--tx);box-shadow:0 1px 3px rgba(0,0,0,.12)}
+.thumb{background:#fff;border-color:var(--line)}
+footer{display:none}
+
+/* bottom tab bar */
+.tabbar{position:fixed;left:0;right:0;bottom:0;z-index:30;display:flex;justify-content:space-around;background:rgba(249,249,249,.88);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-top:.5px solid rgba(60,60,67,.29);padding:6px 4px calc(6px + env(safe-area-inset-bottom))}
+.tabbar button{flex:1 1 0;display:flex;flex-direction:column;align-items:center;gap:2px;background:transparent;border:0;color:#8E8E93;font-size:10.5px;font-weight:500;min-height:44px;padding:2px 0;border-radius:10px}
+.tabbar button svg{width:25px;height:25px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.tabbar button.on{color:var(--ac)}
+
+/* board */
+#board-head.bhead{background:transparent;border:0;padding:0 4px;margin-top:2px}
+#board-head .t{font-size:15px;color:var(--mu)}
+#board-head .t b{color:var(--tx)}
+#board-head .legend{color:var(--mu2);font-size:12.5px}
+.bsec{margin-top:22px}
+.bh{font-size:13px;letter-spacing:.4px;text-transform:uppercase;font-weight:650;color:var(--mu);margin:0 4px 7px}
+.bh.ready{color:var(--gr)}.bh.near{color:var(--am)}.bh.missed{color:var(--mu)}.bh.clean{color:var(--mu2)}
+.brow{background:var(--card);border:0;border-radius:var(--r);box-shadow:0 1px 2px rgba(0,0,0,.04);padding:12px 14px}
+.brow.ready,.brow.near,.brow.missed{border-left:0}
+.brow .top b.pair{font-size:19px;letter-spacing:.2px}
+.brow .lv div{background:var(--card2)}
+.brow .lv span{color:var(--mu2)}
+.brow .aoi,.brow .why{color:var(--mu)}
+.brow .aoi b{color:var(--tx)}
+.brow.missed{color:var(--mu)}
+.pill.miss{color:var(--am);background:var(--am-bg);border-color:transparent}
+.pill.warn{color:var(--am);background:var(--am-bg);border-color:transparent}
+.chip{background:var(--card);border:0;color:var(--mu);box-shadow:0 1px 2px rgba(0,0,0,.04);font-weight:600;font-size:13.5px;padding:5px 11px}
+.cov{color:var(--mu2);font-size:13px;margin:0 4px 8px}
+#b-rank details.inline{border-top:0;margin-top:6px}
+#b-rank details.inline>summary{color:var(--mu);font-size:13px;font-weight:500}
+
+/* week */
+.wk{background:var(--card);border-radius:var(--r);padding:12px 14px;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+.wk .hd{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.wk .hd .pair{font-size:19px;font-weight:750}
+.wk .hd .px{margin-left:auto;font-variant-numeric:tabular-nums;font-weight:600}
+.wk .tfs{display:flex;gap:6px;margin-top:6px;flex-wrap:wrap}
+.wk .az{display:flex;gap:8px;align-items:baseline;padding:8px 0;border-top:.5px solid var(--line);margin-top:8px}
+.wk .az .rk{flex:0 0 auto;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.4px;color:var(--mu2);width:70px}
+.wk .az .zz{font-variant-numeric:tabular-nums;font-weight:650;font-size:15px}
+.wk .az .rs{display:block;color:var(--mu);font-size:12.5px;margin-top:1px}
+.wk details.more{margin-top:4px;border-top:.5px solid var(--line)}
+.wk details.more>summary{font-size:13px;font-weight:500;color:var(--ac)}
+
+/* history */
+.mt{background:var(--card);border-radius:var(--r);box-shadow:0 1px 2px rgba(0,0,0,.04)}
+.mt .r{display:flex;justify-content:space-between;gap:10px;padding:11px 14px;border-top:.5px solid var(--line)}
+.mt .r:first-child{border-top:0}
+#mytrades .empty{color:var(--mu);font-size:15px}
+.muted-hist .shead h2{color:var(--mu);font-weight:650}
+.muted-hist .le,.muted-hist .stat{background:rgba(255,255,255,.6);box-shadow:none}
+.muted-hist{color:var(--mu)}
+.muted-hist .pair{color:#3A3A3C}
+.hnote{display:inline-block;margin-left:6px;font-size:12px;font-weight:600;color:var(--mu2);background:rgba(118,118,128,.12);border-radius:999px;padding:1px 8px;vertical-align:middle}
+.hcount{font-size:15px;color:var(--mu2);font-weight:600;margin-left:6px}
+.muted-hist .stats .stat b{color:var(--mu)}
+#view-research details.box>summary{font-size:17px;font-weight:650;color:var(--tx);padding:12px 0}
+.muted-hist .shead h2{font-size:20px;white-space:nowrap}
 </style>
 </head>
 <body>
-<header class="top">
-  <div class="wrap">
-    <div class="hrow">
-      <div class="brand">FX Dashboard<small>Alex G method</small></div>
-      <div id="metaline">Loading…</div>
-    </div>
-    <nav class="tabs" aria-label="Sections">
-      <a href="#monitor">Monitor<span class="cnt" id="nav-valid"></span></a>
-      <a href="#near">Near-misses<span class="cnt" id="nav-near"></span></a>
-      <a href="#weekly">Weekly</a>
-      <a href="#log">Log</a>
-    </nav>
-  </div>
-</header>
+<header class="lt"><div class="wrap"><h1 id="ltitle">4H Board</h1><div id="lsub" class="lsub"></div></div></header>
 <main class="wrap">
   <div id="errors"></div>
 
+  <div class="view" id="view-board">
+  <section id="board">
+    <div id="board-head" class="bhead"></div>
+    <div class="bsec"><h3 class="bh ready">Ready to enter <span class="n" id="bn-ready"></span></h3><div id="b-ready" class="brows"></div></div>
+    <div class="bsec"><h3 class="bh near">Near miss <span class="n" id="bn-near"></span></h3><div id="b-near" class="brows"></div><div id="b-rank"></div></div>
+    <div class="bsec"><h3 class="bh missed">Missed <span class="n" id="bn-missed"></span></h3><div id="b-missed" class="brows"></div></div>
+    <div class="bsec"><h3 class="bh clean">Scanned clean <span class="n" id="bn-clean"></span></h3><div id="b-clean"></div></div>
+  </section>
+
+  <div id="legacy" class="hidden" aria-hidden="true">
   <section id="monitor">
     <div class="shead"><h2>Live 4H monitor</h2></div>
     <div id="mon-head" class="card"></div>
@@ -293,22 +413,31 @@ footer{border-top:1px solid var(--line);margin-top:32px;padding:18px 16px 26px;t
     </details>
   </section>
 
+  </div>
+  </div>
+
+  <div class="view" id="view-week" hidden>
   <section id="weekly">
-    <div class="shead"><h2>Weekly structure &amp; AOIs</h2>
-      <p class="sub" id="weekly-sub">Weekly &amp; daily structure, the week's bias and key AOIs ranked by freshness-weighted score.</p></div>
     <div class="toolbar">
-      <div class="seg"><button id="wk-pri" class="on">Watch-list</button><button id="wk-all">All markets</button></div>
-      <input type="search" id="wk-q" placeholder="Filter pair…" aria-label="Filter pair">
-      <select id="wk-bias" aria-label="Filter by bias"><option value="">Any bias</option><option value="bullish">Bullish</option><option value="bearish">Bearish</option><option value="mixed">Mixed</option></select>
+      <div class="seg"><button id="wk-pri" class="on">Watch-list</button><button id="wk-all">All</button></div>
+      <input type="search" id="wk-q" placeholder="Pair" aria-label="Filter pair">
+      <select id="wk-bias" class="hidden" aria-hidden="true"><option value=""></option></select>
     </div>
-    <details class="box" id="weekly-note-box" style="margin:0 0 12px"><summary>About this review &amp; how AOI scores work</summary><div class="txt" id="weekly-note"></div></details>
-    <div id="weekly-body" class="grid g2 g3"></div>
-    <details class="box" id="plans-box"><summary id="plans-sum">Week plan trades</summary><div id="plans-list" class="grid g2" style="margin-top:6px"></div></details>
+    <div id="weekly-note" class="hidden"></div>
+    <div id="weekly-body" class="grid"></div>
+    <details class="box" id="plans-box"><summary id="plans-sum">Week plan</summary><div id="plans-list" class="grid" style="margin-top:6px"></div></details>
   </section>
 
-  <section id="log">
-    <div class="shead"><h2>Entries log <span class="n" id="n-log"></span></h2>
-      <p class="sub">Every signal logged: valid, near-miss, out-of-session and the weekly plan trades.</p></div>
+  </div>
+
+  <div class="view" id="view-history" hidden>
+  <section id="mytrades">
+    <div class="shead"><h2>My Trades</h2></div>
+    <div id="mytrades-body"></div>
+  </section>
+
+  <section id="log" class="muted-hist">
+    <div class="shead"><h2>Signal History<span class="hcount" id="n-log"></span><span class="hnote">detected, not traded</span></h2></div>
     <div class="stats" id="log-stats"></div>
     <details class="box" style="margin:0 0 12px"><summary>Filter &amp; sort</summary>
       <div class="filters" style="margin-top:6px">
@@ -326,14 +455,14 @@ footer{border-top:1px solid var(--line);margin-top:32px;padding:18px 16px 26px;t
     <div id="log-empty" class="empty hidden">No entries match these filters.</div>
     <details class="box" id="log-note-box"><summary>How outcomes are recorded</summary><div class="txt" id="log-note"></div><div id="log-summary"></div></details>
 
-    <h3>Alex G called trades (backtest)</h3>
-    <div id="called"></div>
+    <details class="box"><summary>Alex G called trades</summary><div id="called"></div></details>
   </section>
 
+  </div>
+
+  <div class="view" id="view-research" hidden>
   <section id="outcomes" class="hidden">
-    <div class="shead"><h2>Signal outcomes <span class="n" id="n-outcomes"></span></h2>
-      <p class="sub" id="outcomes-sub"></p></div>
-    <div id="outcomes-body"></div>
+    <details class="box"><summary>Signal outcomes <span class="n" id="n-outcomes"></span></summary><div id="outcomes-sub" class="hidden"></div><div id="outcomes-body"></div></details>
   </section>
 
   <section id="backtest" class="hidden">
@@ -347,7 +476,14 @@ footer{border-top:1px solid var(--line);margin-top:32px;padding:18px 16px 26px;t
   <section id="about">
     <details class="box"><summary>Data sources &amp; build info</summary><div id="meta-sources"></div></details>
   </section>
+  </div>
 </main>
+<nav class="tabbar" aria-label="Tabs">
+  <button data-view="board" class="on"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V10M9 19V5M14 19v-7M19 19V8"/></svg><span>4H Board</span></button>
+  <button data-view="week"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg><span>Week</span></button>
+  <button data-view="history"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7v5l3 2"/><path d="M4.5 12a7.5 7.5 0 1 0 2.2-5.3"/><path d="M4 4v4h4"/></svg><span>History</span></button>
+  <button data-view="research"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20V12M12 20V4M19 20v-6"/></svg><span>Research</span></button>
+</nav>
 <footer>Alert/research only — not financial advice</footer>
 <div id="lb" role="dialog" aria-label="Chart"><img alt="chart"></div>
 <script>
@@ -387,6 +523,7 @@ function linkify(v){return /^https?:\/\//.test(v||"")?'<a href="'+esc(v)+'" targ
 /* ---------- meta ---------- */
 function renderMeta(){
   var m=D.meta,el=$("#metaline");
+  if(!el)return;
   if(!m){el.textContent="No meta.json";return}
   var noYear=function(t){return String(t||"–").replace(/\s\d{4}(?=\s|$)/,"")};
   el.innerHTML='Updated <b>'+esc(noYear(m.generated_uk||m.generated_utc))+'</b> UK<br>4H close <b>'+esc(noYear(m.last_4h_close_uk))+'</b> UK';
@@ -469,7 +606,7 @@ function renderMonitor(){
     (S.note?'<div class="txt">'+esc(S.note)+' ('+esc(S.bar_close_uk)+' UK)</div>':'')+
     '<details class="inline"><summary>Scan details &amp; rules</summary>'+kvHtml([["Scan run (UK)",L.run_uk],["Markets scanned",L.n_markets],["Data refresh",L.refresh],
       ["Stale markets",(L.stale_markets||[]).join(", ")],["Scan folder",L.scan],["Shown scan",S.scan&&S.scan!==L.scan?S.scan:null],["Minimum R:R",m.min_rr!=null?"1:"+m.min_rr:null],["Session rule",m.session_rule]])+'</details>';
-  $("#nav-valid").textContent=nv;$("#nav-near").textContent=nn;
+  if($("#nav-valid"))$("#nav-valid").textContent=nv;if($("#nav-near"))$("#nav-near").textContent=nn;
   $("#n-near").textContent="· "+nn;$("#n-oos").textContent="· "+no;$("#n-valid").textContent=nv?'· '+nv:"";
   $("#mon-valid").innerHTML=nv?m.valid.map(function(s){return setupCard(s,"valid")}).join(""):'<div class="empty" style="grid-column:1/-1">No valid setup at the '+esc(S.bar_close_uk||L.bar_close_uk)+' close.</div>';
   $("#mon-near").innerHTML=nn?m.near_misses.map(function(s){return setupCard(s,"near")}).join(""):'<div class="empty" style="grid-column:1/-1">No near-misses at this close.</div>';
@@ -532,43 +669,28 @@ function topAoi(p){
   var aois=p.aois||[];if(!aois.length)return null;
   return aois[0];
 }
+function wkZone(t,dp,role){
+  return '<div class="az"><span class="rk">'+esc(role)+'</span><div><span class="zz">'+esc(t.tf||"")+' '+fx(t.lo,dp)+'–'+fx(t.hi,dp)+'</span><span class="rs">'+esc(t.reason||"")+'</span></div></div>';
+}
 function renderWeekly(){
   var w=D.weekly,body=$("#weekly-body");
-  if(!w||!w.pairs||!w.pairs.length){body.innerHTML='<div class="empty">No weekly analysis data yet (weekly.json is empty).</div>';return}
-  $("#weekly-sub").innerHTML='Structure as of <b>'+esc(w.structure_asof_uk||"–")+'</b>. Tap a pair for all AOIs and its plan. AOIs sorted by freshness-weighted score.';
-  var fp=w.freshness_params||{};
-  $("#weekly-note").innerHTML=(w.week_note?'<div>'+esc(w.week_note)+'</div>':'')+kvHtml([["Source",w.source],["Structure as of (UTC)",w.structure_asof_utc],
-    ["Freshness half-life",fp.half_life_days?Object.keys(fp.half_life_days).map(function(k){return k+' '+fp.half_life_days[k]+'d'}).join(" · "):null],
-    ["Timeframe weight",fp.tf_weight?Object.keys(fp.tf_weight).map(function(k){return k+' '+fp.tf_weight[k]}).join(" · "):null],
-    ["Watch-list pairs",Array.isArray(w.priority_pairs)?w.priority_pairs.join(", "):(w.priority_pairs!=null?String(w.priority_pairs):null)]]);
+  if(!w||!w.pairs||!w.pairs.length){body.innerHTML='<div class="empty">No weekly analysis yet</div>';return}
   var q=wkState.q.trim().toUpperCase();
-  var list=w.pairs.filter(function(p){
-    if(wkState.pri&&!p.priority)return false; if(q&&p.pair.indexOf(q)<0)return false;
-    if(wkState.bias&&p.bias!==wkState.bias)return false; return true;});
-  if(!list.length){body.innerHTML='<div class="empty">No pairs match.</div>';}
+  var list=w.pairs.filter(function(p){if(wkState.pri&&!p.priority)return false;if(q&&p.pair.indexOf(q)<0)return false;return true});
+  if(!list.length){body.innerHTML='<div class="empty">No pairs match</div>';}
   else body.innerHTML=list.map(function(p){
-    var aois=p.aois||[],t=topAoi(p);
-    var h='<details class="wp" data-pair="'+esc(p.pair)+'"'+(wkOpen[p.pair]?" open":"")+'><summary>'+
-      '<div class="l1"><span class="pair">'+esc(p.pair)+'</span>'+(p.priority?'<span class="star" title="watch-list">★</span>':'')+
-      pill(p.bias==="mixed"?"Mixed bias":p.bias==="bullish"?"Bullish bias":p.bias==="bearish"?"Bearish bias":"Bias –",p.bias||"")+
-      '<span class="px mono">'+fx(p.price,p.dp)+'</span><span class="caret">'+aois.length+' AOI'+(aois.length===1?'':'s')+'</span></div>'+
-      '<div class="l2">'+tfPill("W",p.weekly)+tfPill("D",p.daily)+tfPill("4H",p.h4_now||p.h4_sunday)+(p.plan?pill("Plan: "+dirTxt(p.plan.direction),"ac"):"")+'</div>'+
-      '<div class="l3"><span class="k">Top AOI</span>'+(t?'<span class="tfb">'+esc(t.tf)+'</span><b class="mono">'+fx(t.lo,p.dp)+' – '+fx(t.hi,p.dp)+'</b>'+(px0(p,t)?'<span class="mu">price in zone</span>':(t.dist_pips!=null?'<span class="mu">'+Math.round(t.dist_pips)+' pips '+esc(t.position||"away")+'</span>':'')):'<span class="mu">none recorded</span>')+
-      '</div>'+
-      '</summary><div class="body">';
-    h+=kvHtml([["Bias basis",p.bias_basis],["4H on Sunday",p.h4_sunday],["4H now",p.h4_now],
-      ["Price as of (UTC)",p.price_asof_utc],["Sunday price",p.sunday_price!=null?fx(p.sunday_price,p.dp):null],
-      ["Weekly leg",p.leg_weekly?fx(p.leg_weekly[0],p.dp)+' → '+fx(p.leg_weekly[1],p.dp):null],
-      ["Daily leg",p.leg_daily?fx(p.leg_daily[0],p.dp)+' → '+fx(p.leg_daily[1],p.dp):null],
-      ["Pip size",p.pip],["Watch-list rank",p.priority_rank]]);
-    h+=planHtml(p.plan,p.dp);
-    h+='<h3>Key AOIs ('+aois.length+')</h3>';
-    h+=aois.length?'<div class="aois">'+aois.map(function(a){return aoiHtml(a,p.dp,p.price)}).join("")+'</div>':'<div class="mu">No AOIs recorded.</div>';
-    return h+'</div></details>';
+    var top=p.top_aois||[],all=p.aois||[];
+    var keys=top.map(function(t){return t.tf+t.lo+t.hi});
+    var rest=all.filter(function(a){return keys.indexOf(a.tf+a.lo+a.hi)<0});
+    var b=p.bias==="bullish"?"Bullish":p.bias==="bearish"?"Bearish":"Mixed";
+    var h='<div class="wk"><div class="hd"><span class="pair">'+esc(p.pair)+'</span>'+pill(b,p.bias||"")+(p.plan?pill("Plan "+dirTxt(p.plan.direction),"ac"):"")+'<span class="px">'+fx(p.price,p.dp)+'</span></div>'+
+      '<div class="tfs">'+tfPill("W",p.weekly)+tfPill("D",p.daily)+tfPill("4H",p.h4_now||p.h4_sunday)+'</div>';
+    h+=top.length?top.map(function(t,i){return wkZone(t,p.dp,i===0?"Primary":"Secondary")}).join(""):'<div class="az"><span class="rs">No AOI recorded</span></div>';
+    if(rest.length)h+='<details class="more"><summary>More AOIs ('+rest.length+')</summary><div class="aois">'+rest.map(function(a){return aoiHtml(a,p.dp,p.price)}).join("")+'</div></details>';
+    return h+'</div>';
   }).join("");
-  // plans list
   var plans=w.plans||[];
-  $("#plans-sum").textContent='Week plan trades ('+plans.length+')';
+  $("#plans-sum").textContent='Week plan ('+plans.length+')';
   $("#plans-box").classList.toggle("hidden",!plans.length);
   $("#plans-list").innerHTML=plans.map(function(pl){return '<div><div class="hd"><span class="pair" style="font-size:16px">'+esc(pl.pair)+'</span></div>'+planHtml(pl,pl.dp)+'</div>'}).join("");
 }
@@ -939,6 +1061,76 @@ function renderVariants(){
   $("#variants-body").innerHTML=h;
 }
 
+/* ---------- 4H board (data/board.json) ---------- */
+function bZone(a,dp){if(!a||a.lo==null)return "–";return fx(a.lo,dp)+"–"+fx(a.hi,dp)+(a.tf?' <span class="mu2">'+esc(a.tf)+'</span>':"")}
+function bShort(t){return String(t||"").replace(/^\w{3} \d\d \w{3} /,"")}
+function bNews(x){var l=(x.labels&&x.labels.news)||"";return /high-impact/i.test(l)?'<span class="pill warn">News</span>':""}
+function bRow(x,kind){
+  var dp=x.dp;
+  var h='<div class="brow '+kind+'"><div class="top"><b class="pair">'+esc(x.pair)+'</b>'+dirPill(x.direction);
+  if(kind==="near"&&x.missing)h+='<span class="pill miss">Missing: '+esc(x.missing)+'</span>';
+  h+=bNews(x);
+  h+='</div><div class="aoi">AOI <b>'+bZone(x.aoi,dp)+'</b></div>';
+  h+='<div class="lv"><div><span>Entry</span><b>'+fx(x.entry,dp)+'</b></div><div><span>SL</span><b>'+fx(x.sl,dp)+'</b></div><div><span>TP</span><b>'+fx(x.tp,dp)+'</b></div><div><span>R:R</span><b>'+rrTxt(x.rr)+'</b></div></div>';
+  if(x.lots&&(x.lots.gbp105!=null||x.lots.gbp200!=null))h+='<div class="aoi">Lots <b>'+esc(x.lots.gbp105!=null?x.lots.gbp105:"–")+'</b> (£105) · <b>'+esc(x.lots.gbp200!=null?x.lots.gbp200:"–")+'</b> (£200)</div>';
+  if(kind==="missed"&&x.what_happened)h+='<div class="what">'+esc(x.what_happened)+'</div>';
+  if(x.reason)h+='<div class="why">'+esc(x.reason)+'</div>';
+  if(x.chart)h+='<details class="inline"><summary>Chart</summary>'+chartHtml(x.chart,x.pair+" chart")+'</details>';
+  return h+'</div>';
+}
+function renderBoard(){
+  var b=D.board,hd=$("#board-head");
+  var empty=function(k,t){$("#b-"+k).innerHTML='<div class="empty">'+t+'</div>'};
+  if(!b||typeof b!=="object"){hd.innerHTML='<div class="legend">No scan yet</div>';empty("ready","Nothing ready");empty("near","No near-misses");empty("missed","No missed setups");$("#b-clean").innerHTML='<div class="empty">No scan yet</div>';return}
+  var L=b.latest_scan||{},N=b.next_scan||{};
+  hd.innerHTML='<div class="t"><span>Last <b>'+esc(bShort(L.close_uk)||"–")+'</b> UK</span><span style="margin-left:auto">Next <b>'+esc(bShort(N.close_uk)||"–")+'</b> UK</span></div>'+
+    (b.legend?'<div class="legend">'+esc(b.legend)+'</div>':'');
+  var sec=b.sections||{},R=sec.ready||[],NM=sec.near_miss||[],M=sec.missed||[],C=sec.clean||{};
+  $("#bn-ready").textContent=R.length?"· "+R.length:"";$("#bn-near").textContent=NM.length?"· "+NM.length:"";$("#bn-missed").textContent=M.length?"· "+M.length:"";
+  var et=b.empty_text||{};
+  $("#b-ready").innerHTML=R.length?R.map(function(x){return bRow(x,"ready")}).join(""):'<div class="empty">'+esc(et.ready||"Nothing ready")+'</div>';
+  $("#b-near").innerHTML=NM.length?NM.map(function(x){return bRow(x,"near")}).join(""):'<div class="empty">'+esc(et.near_miss||"No near-misses")+'</div>';
+  $("#b-missed").innerHTML=M.length?M.map(function(x){return bRow(x,"missed")}).join(""):'<div class="empty">'+esc(et.missed||"No missed setups")+'</div>';
+  var rk=b.pile2_ranking||[];
+  if(rk.length){
+    var promo=(b.promotion&&b.promotion.candidates)||[];
+    var top=rk.filter(function(r){return r.resolved>0}).slice(0,3);
+    var line=top.map(function(r){return esc(r.category)+' '+pctS(r.win_rate)+' ('+esc(r.resolved)+')'}).join(' · ')+(promo.length?' · Promotion: '+promo.map(esc).join(", "):'');
+    $("#b-rank").innerHTML='<details class="inline"><summary>Near-miss win rates: '+line+'</summary><div class="card" style="padding:4px 12px;margin-top:6px">'+rk.map(function(r){
+      return '<div class="rk"><div class="row">'+tagPill(r.category)+(r.promotion_candidate?'<span class="pill ac">Promotion candidate</span>':'')+'</div><div class="rknums"><span><i>Resolved</i> <b>'+esc(r.resolved)+'</b></span><span><i>Win rate</i> <b>'+pctS(r.win_rate)+'</b></span><span><i>Avg R</i> <b>'+rS(r.avg_r,true)+'</b></span></div></div>'}).join("")+'</div></details>';
+  } else $("#b-rank").innerHTML="";
+  var pairs=C.pairs||[];
+  $("#bn-clean").textContent=pairs.length?"· "+pairs.length:"";
+  $("#b-clean").innerHTML='<div class="cov">'+esc(C.coverage||"")+'</div>'+(pairs.length?'<div class="chips">'+pairs.map(function(p){return '<span class="chip">'+esc(p)+'</span>'}).join("")+'</div>':'<div class="empty">None</div>');
+}
+
+/* ---------- my trades (data/my_trades.json) + signal history label ---------- */
+function renderMyTrades(){
+  var m=D.my_trades,rows=(m&&Array.isArray(m.trades))?m.trades:[];
+  var el=$("#mytrades-body");if(!el)return;
+  if(!rows.length){el.innerHTML='<div class="empty">No trades logged yet</div>';return}
+  el.innerHTML='<div class="mt">'+rows.map(function(t){
+    return '<div class="r"><span><b>'+esc(t.pair||"")+'</b> '+dirPill(t.direction)+'</span><span class="mono">'+fx(t.entry,digitsOf(t.pair))+' → '+esc(t.outcome||"open")+'</span></div>'}).join("")+'</div>';
+}
+function digitsOf(pair){return pair==="XAUUSD"?2:(/JPY$/.test(pair||"")?3:5)}
+
+/* ---------- tabs ---------- */
+var TABS={board:"4H Board",week:"Week",history:"History",research:"Research"};
+function showView(v){
+  if(!TABS[v])v="board";
+  Object.keys(TABS).forEach(function(k){var el=$("#view-"+k);if(el)el.hidden=(k!==v)});
+  Array.prototype.forEach.call(document.querySelectorAll(".tabbar button"),function(b){b.classList.toggle("on",b.getAttribute("data-view")===v)});
+  $("#ltitle").textContent=TABS[v];
+  var sub="";
+  $("#lsub").textContent=sub;$('#lsub').hidden=!sub;
+  try{window.scrollTo(0,0)}catch(e){}
+}
+function wireTabs(){
+  Array.prototype.forEach.call(document.querySelectorAll(".tabbar button"),function(b){b.onclick=function(){var v=b.getAttribute("data-view");showView(v);if(history.replaceState)history.replaceState(null,"","#"+v)}});
+  var h=(location.hash||"").replace("#","");
+  showView(TABS[h]?h:"board");
+}
+
 /* ---------- zoom ---------- */
 document.addEventListener("click",function(ev){
   var t=ev.target;
@@ -959,10 +1151,10 @@ wire();
 Promise.all(["meta","weekly","monitor","entries"].map(function(n){
   return load(n+".json").then(function(j){D[n]=j}).catch(function(e){
     showErr('Could not load <b>data/'+n+'.json</b> ('+esc(e.message)+'). Serve this folder over HTTP and run <code>build_dashboard_data.py</code>.')});
-}).concat(["outcomes","backtest","watchlist","optimization"].map(function(n){   /* optional files: render nothing when missing */
+}).concat(["outcomes","backtest","watchlist","optimization","board","my_trades"].map(function(n){   /* optional files: render nothing when missing */
   return fetch("./data/"+n+".json?v="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.json():null}).then(function(j){D[n]=j}).catch(function(){D[n]=null});
 }))).then(function(){
-  renderMeta();renderMonitor();renderWeekly();initLog();renderLog();renderCalled();renderOutcomes();renderBacktest();renderWatchlist();renderVariants();
+  renderMeta();renderMonitor();renderWeekly();initLog();renderLog();renderCalled();renderOutcomes();renderBacktest();renderWatchlist();renderVariants();renderBoard();renderMyTrades();wireTabs();
 }).catch(function(e){showErr("Unexpected error: "+esc(e.message))});
 })();
 </script>

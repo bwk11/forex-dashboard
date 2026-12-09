@@ -119,3 +119,26 @@ Static research output (not rebuilt by `build_dashboard_data.py`; copied as-is b
 | years_beating_baseline_9y | calendar years (of 10) where the variant's total R beat A0's |
 
 `top_variants` = variants beating A0 on BOTH win rate and total R in the window, ranked by also beating it over 2017-2026, then 9y avg R (max 3). `window_trades` = closed/open trades in the window for A0 and the top variants: `pair, direction, entry_uk, aoi_tf, setup (BR|HS), trigger (ENGULF|PIN|ENGULF2), outcome (TP|SL|EXPIRED|OPEN), R, rr_plan, risk_pips`. No grades or chance-of-TP figures.
+
+
+## board.json (4H Board; built by `build_board.py`, called at the end of `build_dashboard_data.py` inside try/except) - added 9 Dec 2026
+Display only. Reads the latest `results/scan4h_*/summary.json` (its `tiered` block, the same strict classification the two-pile watchlist uses) and `data/watchlist.json` ranking. It never changes scanner, tiered, resolve or watchlist logic.
+
+`{schema_version, generated_utc, latest_scan{scan, close_utc, close_uk, run_uk, in_session, n_markets, forced}, next_scan{close_uk, close_utc}, legend, source (tiered|legacy), reset{cutoff_uk, cutoff_utc, file}, sections{ready[], near_miss[], missed[], clean{pairs[], n_scanned, n_markets, coverage, rule}}, pile2_ranking[], promotion{candidates[]}, empty_text{}, disclaimer}`
+
+* **Row** (ready / near_miss / missed): `pair, dp, direction (LONG|SHORT), side (Buy|Sell), bar_close_utc, bar_close_uk, scan, in_session, aoi{lo,hi,tf,touches}, entry, sl, tp, rr, trigger, reason (one line: trend + trigger), labels{EMA,news}, tiered_category, n_failed, chart?`. Near-miss rows add `failed[]` and `missing` (pill text "Missing: ..."). Missed rows add `what_happened` (e.g. "stopped out", "price ran to TP", "moved 40 pips in favour", from 1h bid data after the signal close) and `result_r`. `lots` is only present if the data supplies lots (currently not supplied).
+* **ready** = tiered `VALID` with no failed strict rule (pile 1). **near_miss** = tiered `NEAR_MISS`/`OUT_OF_SESSION` failing exactly one strict rule (pile 2; EMA/news are labels only). Scans without a tiered block fall back to legacy `valid` rows (`source: legacy`).
+* **missed** = strict VALID on an earlier close within 24 h / the last 6 closes before the latest close, not still valid on the latest close, and not before the reset cutoff.
+* **clean** = markets in `per_market.csv` whose buy and sell sides are both "counter-trend" or "no AOI retested", excluding pairs listed above.
+* **next_scan** = next weekday 4H close in 02/06/10/14/18/22 UK after the latest close.
+* `dashboard/reset_cutoff.txt` (optional, `YYYY-MM-DD HH:MM` UK): closes before it never feed the board. Delete the file to undo.
+* `dashboard/board_scan.txt` (optional): a scan folder name to build the board from instead of the latest (layout checks only).
+
+## Week tab display extras (weekly.json)
+`pairs[].top_aois[]`: up to two display-only picks `{role (primary|secondary), tf, lo, hi, touches, position, dist_pips, score, freshness, last_respected, in_trend_direction, reason}`. Rule in `top_aois_rule`: AOIs on the pullback side of the bias (below price if bullish, above if bearish; price-inside counts), nearest to price first, then inside the current leg, then higher freshness-weighted score; zones overlapping an earlier pick by more than 50% are skipped. The remaining AOIs are shown under "More AOIs (n)". The underlying AOI list is unchanged. Gold distances in the reason line are shown in points.
+
+## my_trades.json (History tab, "My Trades")
+`{schema_version, trades[]}`. Created empty (`"trades": []`) if missing; the builder never overwrites it. Each trade (added by hand later): `pair, direction (LONG|SHORT), opened_uk, entry, sl, tp, lots_105, lots_200, outcome (open|TP|SL|closed_early), exit, r, notes`.
+
+## Signal History label
+`entries.json.signal_history_label` = "Signal History — detected, not traded" (display label for the old entries log).
