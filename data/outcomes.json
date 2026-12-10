@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_utc": "2026-12-09 22:14:42",
+ "generated_utc": "2026-12-10 06:12:04",
  "method": {
   "window": "10 trading days after the 4H close (expired / still_open)",
   "entry": "market fill at the 4H close; LONG pays the ask (+spread), SHORT fills at the bid",
@@ -9,7 +9,7 @@
   "week_end": "hit_by_week_end = target reached before that week's Friday 21:00 UTC",
   "note": "Signals are hypothetical - Ben has not necessarily taken them. Not financial advice."
  },
- "data_through_utc": "2026-12-09 22:00",
+ "data_through_utc": "2026-12-10 06:00",
  "summary": {
   "all_signals": {
    "count": 18,
@@ -26,7 +26,7 @@
    ],
    "avg_r": -0.229,
    "total_r": -3.668,
-   "open_mark_r": -0.429
+   "open_mark_r": -0.487
   },
   "strict_era": {
    "count": 3,
@@ -43,7 +43,7 @@
    ],
    "avg_r": -1.0,
    "total_r": -1.0,
-   "open_mark_r": -0.429
+   "open_mark_r": -0.487
   },
   "legacy": {
    "count": 15,
@@ -80,9 +80,9 @@
    "open_mark_r": 0.0
   },
   "near_misses": {
-   "count": 3,
+   "count": 4,
    "resolved": 1,
-   "still_open": 1,
+   "still_open": 2,
    "invalid": 1,
    "hit_target": 1,
    "stopped_out": 0,
@@ -94,7 +94,7 @@
    ],
    "avg_r": 0.274,
    "total_r": 0.274,
-   "open_mark_r": -0.074
+   "open_mark_r": -0.019
   },
   "hit_by_week_end": 1
  },
@@ -115,6 +115,42 @@
    ],
    "avg_r": 0.274,
    "total_r": 0.274,
+   "open_mark_r": 0.0
+  },
+  {
+   "failed_tag": "4H body close",
+   "count": 1,
+   "resolved": 0,
+   "still_open": 1,
+   "invalid": 0,
+   "hit_target": 0,
+   "stopped_out": 0,
+   "expired": 0,
+   "win_rate": null,
+   "win_rate_ci95": [
+    null,
+    null
+   ],
+   "avg_r": null,
+   "total_r": 0.0,
+   "open_mark_r": 0.0
+  },
+  {
+   "failed_tag": "EMA",
+   "count": 1,
+   "resolved": 0,
+   "still_open": 1,
+   "invalid": 0,
+   "hit_target": 0,
+   "stopped_out": 0,
+   "expired": 0,
+   "win_rate": null,
+   "win_rate_ci95": [
+    null,
+    null
+   ],
+   "avg_r": null,
+   "total_r": 0.0,
    "open_mark_r": 0.0
   },
   {
@@ -151,7 +187,7 @@
    ],
    "avg_r": null,
    "total_r": 0.0,
-   "open_mark_r": -0.074
+   "open_mark_r": -0.019
   },
   {
    "failed_tag": "other",
@@ -169,10 +205,53 @@
    ],
    "avg_r": null,
    "total_r": 0.0,
-   "open_mark_r": -0.074
+   "open_mark_r": -0.019
   }
  ],
  "outcomes": [
+  {
+   "id": "NM_GBPUSD_S_202612100600",
+   "source": "near_miss",
+   "pair": "GBPUSD",
+   "dp": 5,
+   "direction": "SHORT",
+   "bar_close_utc": "2026-12-10 06:00",
+   "bar_close_uk": "Thu 10 Dec 06:00",
+   "session": "06",
+   "in_session": true,
+   "cohort": "strict_era",
+   "aoi_tf": "4H",
+   "freshness": 0.75,
+   "freshness_bucket": "fresh>=0.6",
+   "setup": "plain close",
+   "setup_type": "break_retest",
+   "aoi": {
+    "lo": 1.3057,
+    "hi": 1.30828
+   },
+   "entry": 1.30337,
+   "sl": 1.30896,
+   "tp": 1.27544,
+   "planned_rr": 4.84,
+   "status_flag": "NEAR_MISS",
+   "failed_tags": [
+    "4H body close",
+    "EMA"
+   ],
+   "outcome": "still_open",
+   "r": null,
+   "resolved_utc": null,
+   "bars_held": 0.0,
+   "hours_held": 0.0,
+   "hit_by_week_end": false,
+   "same_bar_tie": false,
+   "data_gap": false,
+   "fill_price": null,
+   "exit_price": null,
+   "mark_price": null,
+   "window_end_utc": "2026-12-24 06:00",
+   "counts_for_weights": false
+  },
   {
    "id": "NM_USDCAD_L_202612091800",
    "source": "near_miss",
@@ -203,16 +282,16 @@
     "news"
    ],
    "outcome": "still_open",
-   "r": -0.074,
+   "r": -0.019,
    "resolved_utc": null,
-   "bars_held": 4.0,
-   "hours_held": 4.0,
+   "bars_held": 12.0,
+   "hours_held": 12.0,
    "hit_by_week_end": false,
    "same_bar_tie": false,
    "data_gap": false,
    "fill_price": 1.43003,
    "exit_price": null,
-   "mark_price": 1.42915,
+   "mark_price": 1.4298,
    "window_end_utc": "2026-12-23 18:00",
    "counts_for_weights": false
   },
@@ -243,16 +322,16 @@
    "status_flag": "rejected_invalidated",
    "failed_tags": [],
    "outcome": "still_open",
-   "r": -0.255,
+   "r": 0.199,
    "resolved_utc": null,
-   "bars_held": 4.0,
-   "hours_held": 4.0,
+   "bars_held": 12.0,
+   "hours_held": 12.0,
    "hit_by_week_end": false,
    "same_bar_tie": false,
    "data_gap": false,
    "fill_price": 0.54289,
    "exit_price": null,
-   "mark_price": 0.54348,
+   "mark_price": 0.54243,
    "window_end_utc": "2026-12-23 18:00",
    "counts_for_weights": false
   },
@@ -283,16 +362,16 @@
    "status_flag": "flagged",
    "failed_tags": [],
    "outcome": "still_open",
-   "r": -0.174,
+   "r": -0.686,
    "resolved_utc": null,
-   "bars_held": 8.0,
-   "hours_held": 8.0,
+   "bars_held": 16.0,
+   "hours_held": 16.0,
    "hit_by_week_end": false,
    "same_bar_tie": false,
    "data_gap": false,
    "fill_price": 0.9302,
    "exit_price": null,
-   "mark_price": 0.92948,
+   "mark_price": 0.92736,
    "window_end_utc": "2026-12-23 14:00",
    "counts_for_weights": false
   },

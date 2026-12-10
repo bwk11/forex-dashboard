@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "generated_utc": "2026-12-09 22:14:56",
+ "generated_utc": "2026-12-10 06:12:53",
  "latest_scan": {
-  "scan": "scan4h_20261209_2214",
-  "close_utc": "2026-12-09 22:00",
-  "close_uk": "Wed 09 Dec 22:00",
-  "run_uk": "Wed 09 Dec 2026 22:14",
-  "in_session": false,
+  "scan": "scan4h_20261210_0611",
+  "close_utc": "2026-12-10 06:00",
+  "close_uk": "Thu 10 Dec 06:00",
+  "run_uk": "Thu 10 Dec 2026 06:11",
+  "in_session": true,
   "n_markets": 29,
   "forced": false
  },
  "next_scan": {
-  "close_uk": "Thu 10 Dec 02:00",
-  "close_utc": "2026-12-10 02:00"
+  "close_uk": "Thu 10 Dec 10:00",
+  "close_utc": "2026-12-10 10:00"
  },
  "reset": {
   "cutoff_uk": "Wed 09 Dec 18:00",
@@ -23,7 +23,45 @@
  "source": "tiered",
  "sections": {
   "ready": [],
-  "near_miss": [],
+  "near_miss": [
+   {
+    "pair": "GBPUSD",
+    "dp": 5,
+    "direction": "SHORT",
+    "side": "Sell",
+    "bar_close_utc": "2026-12-10 06:00",
+    "bar_close_uk": "Thu 10 Dec 06:00",
+    "scan": "scan4h_20261210_0611",
+    "in_session": true,
+    "aoi": {
+     "lo": 1.3057,
+     "hi": 1.30828,
+     "tf": "4H",
+     "touches": 4
+    },
+    "entry": 1.30337,
+    "sl": 1.30896,
+    "tp": 1.27544,
+    "rr": 4.84,
+    "trigger": "plain close",
+    "reason": "W bear/D bear/4H bear (3/3) · plain close",
+    "labels": {
+     "EMA": "against (price on wrong side of 4H EMA50)",
+     "news": "clear"
+    },
+    "tiered_category": "NEAR_MISS",
+    "n_failed": 1,
+    "failed": [
+     {
+      "tag": "4H body close",
+      "condition": "candle",
+      "value": "no engulfing (body 0.16 ATR vs prior body 0.36 ATR)",
+      "threshold": "TRUE with-trend engulfing: body covers prior body (open to close), closes beyond it, body >= 0.3 ATR"
+     }
+    ],
+    "missing": "4H body close"
+   }
+  ],
   "missed": [],
   "clean": {
    "pairs": [
@@ -37,7 +75,7 @@
    ],
    "n_scanned": 29,
    "n_markets": 29,
-   "coverage": "29/29 scanned · 22:00 UK",
+   "coverage": "29/29 scanned · 06:00 UK",
    "rule": "both sides counter-trend or no AOI retested, and not listed above"
   }
  },
@@ -73,17 +111,17 @@
    "promotion_candidate": false
   },
   {
-   "category": "4H body close",
-   "resolved": 62,
-   "win_rate": 0.4355,
-   "avg_r": 0.451,
-   "promotion_candidate": false
-  },
-  {
    "category": "1:2 RR",
    "resolved": 16,
    "win_rate": 0.5625,
    "avg_r": 0.344,
+   "promotion_candidate": false
+  },
+  {
+   "category": "4H body close",
+   "resolved": 67,
+   "win_rate": 0.403,
+   "avg_r": 0.343,
    "promotion_candidate": false
   },
   {

@@ -1,6 +1,89 @@
 {
  "entries": [
   {
+   "id": "20261210_0600_GBPUSD_SHORT",
+   "type": "near_miss",
+   "pair": "GBPUSD",
+   "dp": 5,
+   "direction": "SHORT",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-12-10 06:00",
+   "date_uk": "Thu 10 Dec 06:00",
+   "entry": 1.30337,
+   "sl": 1.30896,
+   "tp": 1.27544,
+   "rr": 4.84,
+   "aoi": {
+    "lo": 1.3057,
+    "hi": 1.30828
+   },
+   "status": "near-miss (upstream log)",
+   "outcome": "unknown",
+   "outcome_r": null,
+   "exit_utc": null,
+   "outcome_source": null,
+   "failed": [
+    {
+     "category": "body_close",
+     "tag": "4H body close",
+     "condition": "candle",
+     "value": "no engulfing (body 0.16 ATR vs prior body 0.36 ATR)",
+     "threshold": "TRUE with-trend engulfing: body covers prior body (open to close), closes beyond it, body >= 0.3 ATR",
+     "detail": null
+    },
+    {
+     "category": "ema",
+     "tag": "EMA",
+     "condition": "EMA (label only)",
+     "value": "against (price on wrong side of 4H EMA50)",
+     "threshold": "price on trade side of 4H EMA50",
+     "detail": null
+    }
+   ],
+   "note": null,
+   "reason": null,
+   "chart": null,
+   "plan": false,
+   "seen_count": 1
+  },
+  {
+   "id": "20261210_0600_EURCAD_SHORT",
+   "type": "near_miss",
+   "pair": "EURCAD",
+   "dp": 5,
+   "direction": "SHORT",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-12-10 06:00",
+   "date_uk": "Thu 10 Dec 06:00",
+   "entry": 1.55533,
+   "sl": 1.55934,
+   "tp": 1.54635,
+   "rr": 2.05,
+   "aoi": {
+    "lo": 1.55607,
+    "hi": 1.55859
+   },
+   "status": "waiting for trigger (near-miss)",
+   "outcome": "unknown",
+   "outcome_r": null,
+   "exit_utc": null,
+   "outcome_source": null,
+   "failed": [
+    {
+     "category": "body_close",
+     "condition": "engulfing/rejection 4H body close at the AOI edge",
+     "value": "doji / tiny candle (body 0.06 ATR, 17% of range)",
+     "threshold": "close below 1.55533",
+     "detail": "WAITING for trigger: a 4H candle CLOSING below 1.55533 as a true bearish engulfing (covering the prior body) or a clean bearish rejection pin from the AOI; last candle: doji / tiny candle (body 0.06 ATR, 17% of range). SL then beyond the trigger wick if it goes past 1.55934"
+    }
+   ],
+   "note": null,
+   "reason": "weekly bearish, daily bearish, 4H bullish (2/3 aligned, W+D ideal); 4H AOI 1.55607-1.55859 (5 touches) broken by a 4H body close on Mon 30 Nov 14:00 UK, 5 retest wick(s) back to the AOI edge, 0 chop crossings",
+   "chart": "charts/scan4h_20261210_0611__charts__EURCAD_SHORT_4H.png",
+   "plan": false,
+   "seen_count": 1
+  },
+  {
    "id": "20261209_2200_CHFJPY_SHORT",
    "type": "out_of_session",
    "pair": "CHFJPY",
@@ -18,10 +101,10 @@
     "hi": 188.832
    },
    "status": "waiting for trigger (near-miss)",
-   "outcome": "unknown",
-   "outcome_r": null,
-   "exit_utc": null,
-   "outcome_source": null,
+   "outcome": "SL",
+   "outcome_r": -1.0,
+   "exit_utc": "2026-12-10 03:00",
+   "outcome_source": "simulated",
    "failed": [
     {
      "category": "body_close",
@@ -61,10 +144,10 @@
     "hi": 0.94565
    },
    "status": "waiting for trigger (near-miss)",
-   "outcome": "unknown",
+   "outcome": "open",
    "outcome_r": null,
    "exit_utc": null,
-   "outcome_source": null,
+   "outcome_source": "simulated",
    "failed": [
     {
      "category": "body_close",
@@ -529,9 +612,9 @@
     "hi": 0.5978
    },
    "status": "waiting for trigger (near-miss)",
-   "outcome": "open",
-   "outcome_r": null,
-   "exit_utc": null,
+   "outcome": "SL",
+   "outcome_r": -1.0,
+   "exit_utc": "2026-12-09 22:00",
    "outcome_source": "simulated",
    "failed": [],
    "note": null,
@@ -780,9 +863,9 @@
     "hi": 188.832
    },
    "status": "waiting for trigger (near-miss)",
-   "outcome": "open",
-   "outcome_r": null,
-   "exit_utc": null,
+   "outcome": "SL",
+   "outcome_r": -1.0,
+   "exit_utc": "2026-12-10 03:00",
    "outcome_source": "simulated",
    "failed": [],
    "note": null,
@@ -3522,12 +3605,12 @@
  ],
  "summary": {
   "all": {
-   "count": 93,
-   "closed": 75,
+   "count": 95,
+   "closed": 78,
    "wins": 20,
-   "win_rate": 0.267,
-   "avg_r": -0.16,
-   "total_r": -11.76
+   "win_rate": 0.256,
+   "avg_r": -0.19,
+   "total_r": -14.76
   },
   "logged_only": {
    "count": 22,
@@ -3547,20 +3630,20 @@
     "total_r": -0.68
    },
    "near_miss": {
-    "count": 52,
-    "closed": 43,
+    "count": 54,
+    "closed": 45,
     "wins": 14,
-    "win_rate": 0.326,
-    "avg_r": -0.01,
-    "total_r": -0.64
+    "win_rate": 0.311,
+    "avg_r": -0.06,
+    "total_r": -2.64
    },
    "out_of_session": {
     "count": 27,
-    "closed": 23,
+    "closed": 24,
     "wins": 4,
-    "win_rate": 0.174,
-    "avg_r": -0.45,
-    "total_r": -10.44
+    "win_rate": 0.167,
+    "avg_r": -0.48,
+    "total_r": -11.44
    },
    "plan": {
     "count": 5,
