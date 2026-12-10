@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "generated_utc": "2026-12-10 14:13:21",
+ "generated_utc": "2026-12-10 18:08:22",
  "latest_scan": {
-  "scan": "scan4h_20261210_1412",
-  "close_utc": "2026-12-10 14:00",
-  "close_uk": "Thu 10 Dec 14:00",
-  "run_uk": "Thu 10 Dec 2026 14:12",
+  "scan": "scan4h_20261210_1806",
+  "close_utc": "2026-12-10 18:00",
+  "close_uk": "Thu 10 Dec 18:00",
+  "run_uk": "Thu 10 Dec 2026 18:07",
   "in_session": true,
   "n_markets": 29,
   "forced": false
  },
  "next_scan": {
-  "close_uk": "Thu 10 Dec 18:00",
-  "close_utc": "2026-12-10 18:00"
+  "close_uk": "Thu 10 Dec 22:00",
+  "close_utc": "2026-12-10 22:00"
  },
  "reset": {
   "cutoff_uk": "Wed 09 Dec 18:00",
@@ -29,9 +29,9 @@
     "dp": 3,
     "direction": "LONG",
     "side": "Buy",
-    "bar_close_utc": "2026-12-10 14:00",
-    "bar_close_uk": "Thu 10 Dec 14:00",
-    "scan": "scan4h_20261210_1412",
+    "bar_close_utc": "2026-12-10 18:00",
+    "bar_close_uk": "Thu 10 Dec 18:00",
+    "scan": "scan4h_20261210_1806",
     "in_session": true,
     "aoi": {
      "lo": 160.81,
@@ -39,15 +39,15 @@
      "tf": "4H",
      "touches": 7
     },
-    "entry": 161.281,
-    "sl": 160.657,
-    "tp": 162.958,
-    "rr": 2.63,
+    "entry": 161.537,
+    "sl": 160.654,
+    "tp": 163.383,
+    "rr": 2.06,
     "trigger": "plain close",
     "reason": "W bull/D bull/4H bull (3/3) · plain close",
     "labels": {
      "EMA": "with trend",
-     "news": "high-impact event within -2h/+1h"
+     "news": "clear"
     },
     "tiered_category": "NEAR_MISS",
     "n_failed": 1,
@@ -55,72 +55,35 @@
      {
       "tag": "4H body close",
       "condition": "candle",
-      "value": "no engulfing (body 0.70 ATR vs prior body 0.18 ATR)",
+      "value": "no engulfing (body 0.77 ATR vs prior body 0.68 ATR)",
       "threshold": "TRUE with-trend engulfing: body covers prior body (open to close), closes beyond it, body >= 0.3 ATR"
      }
     ],
     "missing": "4H body close"
    },
    {
-    "pair": "USDCAD",
-    "dp": 5,
-    "direction": "LONG",
-    "side": "Buy",
-    "bar_close_utc": "2026-12-10 14:00",
-    "bar_close_uk": "Thu 10 Dec 14:00",
-    "scan": "scan4h_20261210_1412",
-    "in_session": true,
-    "aoi": {
-     "lo": 1.4265,
-     "hi": 1.42974,
-     "tf": "4H",
-     "touches": 17
-    },
-    "entry": 1.43263,
-    "sl": 1.42567,
-    "tp": 1.44701,
-    "rr": 2.0,
-    "trigger": "rejection (not engulfing)",
-    "reason": "W bull/D bull/4H bull (3/3) · rejection (not engulfing)",
-    "labels": {
-     "EMA": "with trend",
-     "news": "high-impact event within -2h/+1h"
-    },
-    "tiered_category": "NEAR_MISS",
-    "n_failed": 1,
-    "failed": [
-     {
-      "tag": "4H body close",
-      "condition": "candle",
-      "value": "rejection/pin, not an engulfing (body 0.35 ATR vs prior body 0.50 ATR)",
-      "threshold": "TRUE with-trend engulfing: body covers prior body (open to close), closes beyond it, body >= 0.3 ATR"
-     }
-    ],
-    "missing": "4H body close"
-   },
-   {
-    "pair": "EURJPY",
+    "pair": "CHFJPY",
     "dp": 3,
     "direction": "SHORT",
     "side": "Sell",
-    "bar_close_utc": "2026-12-10 14:00",
-    "bar_close_uk": "Thu 10 Dec 14:00",
-    "scan": "scan4h_20261210_1412",
+    "bar_close_utc": "2026-12-10 18:00",
+    "bar_close_uk": "Thu 10 Dec 18:00",
+    "scan": "scan4h_20261210_1806",
     "in_session": true,
     "aoi": {
-     "lo": 175.176,
-     "hi": 175.538,
+     "lo": 187.673,
+     "hi": 188.149,
      "tf": "4H",
      "touches": 5
     },
-    "entry": 174.805,
-    "sl": 175.652,
-    "tp": 173.051,
+    "entry": 186.965,
+    "sl": 188.272,
+    "tp": 184.275,
     "rr": 2.0,
     "trigger": "plain close",
-    "reason": "W bear/D bear/4H bull (2/3) · plain close",
+    "reason": "W bear/D bear/4H bear (3/3) · plain close",
     "labels": {
-     "EMA": "against (price on wrong side of 4H EMA50)",
+     "EMA": "with trend",
      "news": "clear"
     },
     "tiered_category": "NEAR_MISS",
@@ -129,81 +92,7 @@
      {
       "tag": "4H body close",
       "condition": "candle",
-      "value": "no engulfing (body 0.52 ATR vs prior body 0.40 ATR)",
-      "threshold": "TRUE with-trend engulfing: body covers prior body (open to close), closes beyond it, body >= 0.3 ATR"
-     }
-    ],
-    "missing": "4H body close"
-   },
-   {
-    "pair": "NZDCAD",
-    "dp": 5,
-    "direction": "SHORT",
-    "side": "Sell",
-    "bar_close_utc": "2026-12-10 14:00",
-    "bar_close_uk": "Thu 10 Dec 14:00",
-    "scan": "scan4h_20261210_1412",
-    "in_session": true,
-    "aoi": {
-     "lo": 0.77589,
-     "hi": 0.77711,
-     "tf": "4H",
-     "touches": 5
-    },
-    "entry": 0.77357,
-    "sl": 0.77773,
-    "tp": 0.76296,
-    "rr": 2.35,
-    "trigger": "plain close",
-    "reason": "W bear/D bear/4H bull (2/3) · plain close",
-    "labels": {
-     "EMA": "against (price on wrong side of 4H EMA50)",
-     "news": "clear"
-    },
-    "tiered_category": "NEAR_MISS",
-    "n_failed": 1,
-    "failed": [
-     {
-      "tag": "4H body close",
-      "condition": "candle",
-      "value": "no engulfing (body 0.45 ATR vs prior body 0.21 ATR)",
-      "threshold": "TRUE with-trend engulfing: body covers prior body (open to close), closes beyond it, body >= 0.3 ATR"
-     }
-    ],
-    "missing": "4H body close"
-   },
-   {
-    "pair": "EURCAD",
-    "dp": 5,
-    "direction": "SHORT",
-    "side": "Sell",
-    "bar_close_utc": "2026-12-10 14:00",
-    "bar_close_uk": "Thu 10 Dec 14:00",
-    "scan": "scan4h_20261210_1412",
-    "in_session": true,
-    "aoi": {
-     "lo": 1.55632,
-     "hi": 1.55732,
-     "tf": "W",
-     "touches": 3
-    },
-    "entry": 1.55254,
-    "sl": 1.55844,
-    "tp": 1.53665,
-    "rr": 2.54,
-    "trigger": "plain close",
-    "reason": "W bear/D bear/4H bull (2/3) · plain close",
-    "labels": {
-     "EMA": "against (price on wrong side of 4H EMA50)",
-     "news": "clear"
-    },
-    "tiered_category": "NEAR_MISS",
-    "n_failed": 1,
-    "failed": [
-     {
-      "tag": "4H body close",
-      "condition": "candle",
-      "value": "no engulfing (body 0.86 ATR vs prior body 0.04 ATR)",
+      "value": "no engulfing (body 1.15 ATR vs prior body 0.18 ATR)",
       "threshold": "TRUE with-trend engulfing: body covers prior body (open to close), closes beyond it, body >= 0.3 ATR"
      }
     ],
@@ -222,7 +111,7 @@
    ],
    "n_scanned": 29,
    "n_markets": 29,
-   "coverage": "29/29 scanned · 14:00 UK",
+   "coverage": "29/29 scanned · 18:00 UK",
    "rule": "both sides counter-trend or no AOI retested, and not listed above"
   }
  },
@@ -246,6 +135,13 @@
    "direction": "LONG",
    "bar_close_utc": "2026-12-10 10:00",
    "reason": "Visual reject: choppy sideways compression with closes repeatedly inside 1.97515-1.97907 and repeated wick rejections at 1.982-1.984; no clean break-and-retest.",
+   "rule": "other"
+  },
+  {
+   "pair": "GBPAUD",
+   "direction": "LONG",
+   "bar_close_utc": "2026-12-10 18:00",
+   "reason": "Visual reject: engulfing closes ~48 pips above the 1.97366-1.97907 AOI top (not at the zone edge) after a choppy multi-day grind with no clean body-close break and retest; closes into the 1.984 range-top wicks with the 1.986-1.989 late-Nov bodies as resistance before TP.",
    "rule": "other"
   }
  ],
