@@ -118,9 +118,9 @@
     "hi": 1.64751
    },
    "status": "near-miss (upstream log)",
-   "outcome": "open",
-   "outcome_r": null,
-   "exit_utc": null,
+   "outcome": "TP",
+   "outcome_r": 0.31,
+   "exit_utc": "2026-12-11 00:00",
    "outcome_source": "simulated",
    "failed": [
     {
@@ -800,9 +800,9 @@
     "hi": 0.94565
    },
    "status": "waiting for trigger (near-miss)",
-   "outcome": "open",
-   "outcome_r": null,
-   "exit_utc": null,
+   "outcome": "TP",
+   "outcome_r": 2.51,
+   "exit_utc": "2026-12-10 23:00",
    "outcome_source": "simulated",
    "failed": [
     {
@@ -4264,11 +4264,11 @@
  "summary": {
   "all": {
    "count": 109,
-   "closed": 81,
-   "wins": 23,
-   "win_rate": 0.284,
-   "avg_r": -0.18,
-   "total_r": -14.29
+   "closed": 83,
+   "wins": 25,
+   "win_rate": 0.301,
+   "avg_r": -0.14,
+   "total_r": -11.47
   },
   "logged_only": {
    "count": 22,
@@ -4289,19 +4289,19 @@
    },
    "near_miss": {
     "count": 68,
-    "closed": 48,
-    "wins": 17,
-    "win_rate": 0.354,
-    "avg_r": -0.05,
-    "total_r": -2.17
+    "closed": 49,
+    "wins": 18,
+    "win_rate": 0.367,
+    "avg_r": -0.04,
+    "total_r": -1.86
    },
    "out_of_session": {
     "count": 27,
-    "closed": 24,
-    "wins": 4,
-    "win_rate": 0.167,
-    "avg_r": -0.48,
-    "total_r": -11.44
+    "closed": 25,
+    "wins": 5,
+    "win_rate": 0.2,
+    "avg_r": -0.36,
+    "total_r": -8.93
    },
    "plan": {
     "count": 5,
