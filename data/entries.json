@@ -1,6 +1,48 @@
 {
  "entries": [
   {
+   "id": "20261211_1800_USDJPY_LONG",
+   "type": "out_of_session",
+   "pair": "USDJPY",
+   "dp": 3,
+   "direction": "LONG",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-12-11 18:00",
+   "date_uk": "Fri 11 Dec 18:00",
+   "entry": 161.38,
+   "sl": 160.861,
+   "tp": 162.297,
+   "rr": 1.71,
+   "aoi": {
+    "lo": 161.19,
+    "hi": 161.286
+   },
+   "status": "triggered",
+   "outcome": "unknown",
+   "outcome_r": null,
+   "exit_utc": null,
+   "outcome_source": null,
+   "failed": [
+    {
+     "category": "rr",
+     "condition": "minimum risk:reward from the realistic entry",
+     "value": 1.71,
+     "threshold": 2.0
+    },
+    {
+     "category": "session",
+     "condition": "tradable 4H close (Mon-Thu 06/10/14/18 UK)",
+     "value": "no trades on Friday",
+     "threshold": "in session"
+    }
+   ],
+   "note": null,
+   "reason": "weekly bullish, daily bullish, 4H bullish (3/3 aligned, consecutive W+D); 4H inverse H&S neck retest: LS 160.660, head 160.214, RS 160.737; neck 4H AOI 161.190-161.286 (3 touches) broken Thu 10 Dec 18:00 UK, then retested. Trigger: true engulfing (body fully covers the previous candle body).",
+   "chart": "charts/scan4h_20261211_1814__charts__USDJPY_LONG_4H.png",
+   "plan": false,
+   "seen_count": 1
+  },
+  {
    "id": "20261210_1800_USDCAD_LONG",
    "type": "near_miss",
    "pair": "USDCAD",
@@ -4263,7 +4305,7 @@
  ],
  "summary": {
   "all": {
-   "count": 109,
+   "count": 110,
    "closed": 85,
    "wins": 26,
    "win_rate": 0.306,
@@ -4296,7 +4338,7 @@
     "total_r": -2.15
    },
    "out_of_session": {
-    "count": 27,
+    "count": 28,
     "closed": 25,
     "wins": 5,
     "win_rate": 0.2,
