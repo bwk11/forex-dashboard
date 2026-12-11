@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "generated_utc": "2026-12-11 06:13:35",
- "generated_uk": "Fri 11 Dec 2026 06:13",
- "last_4h_close_utc": "2026-12-11 06:00",
- "last_4h_close_uk": "Fri 11 Dec 06:00",
- "last_scan": "scan4h_20261211_0612",
+ "generated_utc": "2026-12-11 10:11:33",
+ "generated_uk": "Fri 11 Dec 2026 10:11",
+ "last_4h_close_utc": "2026-12-11 10:00",
+ "last_4h_close_uk": "Fri 11 Dec 10:00",
+ "last_scan": "scan4h_20261211_1009",
  "shown_scan": "scan4h_20261210_1806",
- "price_data_through_utc": "2026-12-11 06:00",
+ "price_data_through_utc": "2026-12-11 10:00",
  "weekly_structure_asof_uk": "Fri 04 Dec 22:00",
  "sources": {
   "scan4h": {
-   "path": "results/scan4h_20261211_0612",
+   "path": "results/scan4h_20261211_1009",
    "found": true,
-   "detail": "175 scan folders"
+   "detail": "176 scan folders"
   },
   "near_misses_csv": {
    "path": "forward/near_misses.csv",
