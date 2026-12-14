@@ -1,6 +1,43 @@
 {
  "entries": [
   {
+   "id": "20261214_0600_XAUUSD_SHORT",
+   "type": "near_miss",
+   "pair": "XAUUSD",
+   "dp": 2,
+   "direction": "SHORT",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-12-14 06:00",
+   "date_uk": "Mon 14 Dec 06:00",
+   "entry": 3708.49,
+   "sl": 3771.92692,
+   "tp": 3570.625,
+   "rr": 2.16,
+   "aoi": {
+    "lo": 3725.02,
+    "hi": 3760.865
+   },
+   "status": "waiting for trigger (near-miss)",
+   "outcome": "unknown",
+   "outcome_r": null,
+   "exit_utc": null,
+   "outcome_source": null,
+   "failed": [
+    {
+     "category": "body_close",
+     "condition": "engulfing/rejection 4H body close at the AOI edge",
+     "value": "doji / tiny candle (body 0.07 ATR, 14% of range)",
+     "threshold": "close below 3708.49",
+     "detail": "WAITING for trigger: a 4H candle CLOSING below 3708.49 as a true bearish engulfing (covering the prior body) or a clean bearish rejection pin from the AOI; last candle: doji / tiny candle (body 0.07 ATR, 14% of range). SL then beyond the trigger wick if it goes past 3771.93"
+    }
+   ],
+   "note": null,
+   "reason": "weekly bearish, daily bearish, 4H bearish (3/3 aligned, W+D ideal); 4H AOI 3725.02-3760.86 (7 touches) broken by a 4H body close on Thu 10 Dec 18:00 UK, 6 retest wick(s) back to the AOI edge, 1 chop crossings",
+   "chart": "charts/scan4h_20261214_0612__charts__XAUUSD_SHORT_4H.png",
+   "plan": false,
+   "seen_count": 1
+  },
+  {
    "id": "20261211_2200_XAUUSD_SHORT",
    "type": "out_of_session",
    "pair": "XAUUSD",
@@ -18,10 +55,10 @@
     "hi": 3760.865
    },
    "status": "waiting for trigger (near-miss)",
-   "outcome": "unknown",
+   "outcome": "open",
    "outcome_r": null,
    "exit_utc": null,
-   "outcome_source": null,
+   "outcome_source": "simulated",
    "failed": [
     {
      "category": "body_close",
@@ -206,10 +243,10 @@
     "hi": 0.92912
    },
    "status": "triggered",
-   "outcome": "unknown",
+   "outcome": "open",
    "outcome_r": null,
    "exit_utc": null,
-   "outcome_source": null,
+   "outcome_source": "simulated",
    "failed": [
     {
      "category": "rr",
@@ -4506,7 +4543,7 @@
  ],
  "summary": {
   "all": {
-   "count": 116,
+   "count": 117,
    "closed": 85,
    "wins": 26,
    "win_rate": 0.306,
@@ -4531,7 +4568,7 @@
     "total_r": -0.68
    },
    "near_miss": {
-    "count": 68,
+    "count": 69,
     "closed": 51,
     "wins": 19,
     "win_rate": 0.373,

@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "generated_utc": "2026-12-11 22:11:09",
+ "generated_utc": "2026-12-14 06:14:16",
  "latest_scan": {
-  "scan": "scan4h_20261211_2210",
-  "close_utc": "2026-12-11 22:00",
-  "close_uk": "Fri 11 Dec 22:00",
-  "run_uk": "Fri 11 Dec 2026 22:10",
-  "in_session": false,
+  "scan": "scan4h_20261214_0612",
+  "close_utc": "2026-12-14 06:00",
+  "close_uk": "Mon 14 Dec 06:00",
+  "run_uk": "Mon 14 Dec 2026 06:12",
+  "in_session": true,
   "n_markets": 29,
   "forced": false
  },
  "next_scan": {
-  "close_uk": "Mon 14 Dec 02:00",
-  "close_utc": "2026-12-14 02:00"
+  "close_uk": "Mon 14 Dec 10:00",
+  "close_utc": "2026-12-14 10:00"
  },
  "reset": {
   "cutoff_uk": "Wed 09 Dec 18:00",
@@ -27,18 +27,21 @@
   "missed": [],
   "clean": {
    "pairs": [
+    "EURUSD",
     "USDCHF",
+    "USDCAD",
     "AUDUSD",
     "EURGBP",
     "GBPCHF",
     "GBPCAD",
     "CADJPY",
+    "CHFJPY",
     "AUDCHF",
     "NZDCHF"
    ],
    "n_scanned": 29,
    "n_markets": 29,
-   "coverage": "29/29 scanned · 22:00 UK",
+   "coverage": "29/29 scanned · 06:00 UK",
    "rule": "both sides counter-trend or no AOI retested, and not listed above"
   }
  },
