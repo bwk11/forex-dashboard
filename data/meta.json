@@ -1,12 +1,12 @@
 {
  "schema_version": 1,
- "generated_utc": "2026-12-13 18:31:47",
- "generated_uk": "Sun 13 Dec 2026 18:31",
+ "generated_utc": "2026-12-14 02:04:56",
+ "generated_uk": "Mon 14 Dec 2026 02:04",
  "last_4h_close_utc": "2026-12-11 22:00",
  "last_4h_close_uk": "Fri 11 Dec 22:00",
  "last_scan": "scan4h_20261211_2210",
  "shown_scan": "scan4h_20261210_1806",
- "price_data_through_utc": "2026-12-11 22:00",
+ "price_data_through_utc": "2026-12-14 01:00",
  "weekly_structure_asof_uk": "Fri 11 Dec 22:00",
  "sources": {
   "scan4h": {

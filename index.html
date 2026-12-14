@@ -362,6 +362,24 @@ footer{display:none}
 .muted-hist .stats .stat b{color:var(--mu)}
 #view-research details.box>summary{font-size:17px;font-weight:650;color:var(--tx);padding:12px 0}
 .muted-hist .shead h2{font-size:20px;white-space:nowrap}
+
+/* ---------- This Week's Watchlist (14 Dec 2026) ---------- */
+.bh.wlh{color:var(--tx)}
+.wl-head{color:var(--mu2);font-size:12.5px;margin:0 4px 8px}
+.brow.wl{border-left:0}
+.brow.wl .top .st{margin-left:auto;font-size:12.5px;font-weight:600;color:var(--mu2);white-space:nowrap}
+.pill.vd{font-weight:700;letter-spacing:.2px}
+.pill.vd.strong{color:var(--ac);background:var(--ac-bg)}
+.pill.vd.watch{color:var(--am);background:var(--am-bg)}
+.pill.vd.skip{color:var(--mu2);background:var(--card2)}
+.pill.pick{color:var(--mu);background:var(--card2);font-weight:600}
+.brow.wl .stl{margin-top:6px;font-size:13.5px;font-weight:650}
+.brow.wl .stl.trigger{color:var(--ac)}.brow.wl .stl.at_aoi,.brow.wl .stl.engulf_no{color:var(--am)}.brow.wl .stl.waiting,.brow.wl .stl.skip{color:var(--mu)}.brow.wl .stl.invalidated{color:var(--mu2);text-decoration:line-through}
+.brow.wl.strong{box-shadow:0 0 0 1.5px var(--ac-bd),0 1px 2px rgba(0,0,0,.04)}
+.brow.wl.skip,.brow.wl.invalidated{opacity:.78}
+.brow.wl .chg{margin-top:6px;font-size:13px;color:var(--tx)}
+.brow.wl .chg i{font-style:normal;color:var(--mu2)}
+.brow.wl .yours{margin-top:6px;font-size:11.5px;color:var(--mu2);text-transform:uppercase;letter-spacing:.4px}
 </style>
 </head>
 <body>
@@ -374,6 +392,7 @@ footer{display:none}
     <div id="board-head" class="bhead"></div>
     <div class="bsec"><h3 class="bh ready">Ready to enter <span class="n" id="bn-ready"></span></h3><div id="b-ready" class="brows"></div></div>
     <div class="bsec"><h3 class="bh near">Near miss <span class="n" id="bn-near"></span></h3><div id="b-near" class="brows"></div><div id="b-rank"></div></div>
+    <div class="bsec" id="wl-sec"><h3 class="bh wlh">This Week's Watchlist <span class="n" id="bn-wl"></span></h3><div id="wl-head" class="wl-head"></div><div id="b-wl" class="brows"></div><details class="inline" id="wl-skip-d"><summary id="wl-skip-s">Skipped</summary><div id="b-wl-skip" class="brows" style="margin-top:8px"></div></details></div>
     <div class="bsec"><h3 class="bh missed">Missed <span class="n" id="bn-missed"></span></h3><div id="b-missed" class="brows"></div></div>
     <div class="bsec"><h3 class="bh clean">Scanned clean <span class="n" id="bn-clean"></span></h3><div id="b-clean"></div></div>
   </section>
@@ -1104,6 +1123,36 @@ function renderBoard(){
   $("#b-clean").innerHTML='<div class="cov">'+esc(C.coverage||"")+'</div>'+(pairs.length?'<div class="chips">'+pairs.map(function(p){return '<span class="chip">'+esc(p)+'</span>'}).join("")+'</div>':'<div class="empty">None</div>');
 }
 
+
+/* ---------- This Week's Watchlist (data/ben_watchlist.json) ---------- */
+function wlCard(x){
+  var st=x.status||{},dp=x.dp,k=(x.verdict||"").toLowerCase(),h='';
+  var vcls=st.state==="trigger"?"strong":k;
+  h+='<div class="brow wl '+k+' '+esc(st.state||"")+'"><div class="top"><b class="pair">'+esc(x.pair)+'</b>'+dirPill(x.dir)+'<span class="pill vd '+k+'">'+esc(x.verdict)+'</span>'+(x.src==="Bot pick"?'<span class="pill pick">Bot pick</span>':'')+'<span class="st">'+esc(st.label||"")+'</span></div>';
+  if(x.verdict!=="SKIP"&&st.state!=="skip")h+='<div class="stl '+esc(st.state||"")+'">'+esc(st.detail||"")+(st.price!=null?' <span class="mu2">· '+fx(st.price,dp)+'</span>':'')+'</div>';
+  h+='<div class="aoi">AOI <b>'+fx(x.aoi[0],dp)+'–'+fx(x.aoi[1],dp)+'</b> <span class="mu2">'+esc(x.aoi_tf||"")+'</span> <span class="mu2">· '+esc(x.tf||"")+'</span></div>';
+  h+='<div class="why">'+esc(x.trigger||"")+'</div>';
+  if(x.yours)h+='<div class="yours">Your levels</div>';
+  h+='<div class="lv"><div><span>Entry</span><b>'+fx(x.entry,dp)+'</b></div><div><span>SL</span><b>'+fx(x.sl,dp)+'</b></div><div><span>TP</span><b>'+fx(x.tp,dp)+'</b></div><div><span>R:R</span><b>'+(x.rr!=null?rrTxt(x.rr):'–')+'</b></div></div>';
+  if(x.lots105!=null)h+='<div class="aoi">Lots <b>'+esc(x.lots105)+'</b> (£105) · <b>'+esc(x.lots200)+'</b> (£200)</div>';
+  if(x.change)h+='<div class="chg"><i>'+(x.src==="Bot pick"?'Bot pick':'Change from your chart')+'</i> · '+esc(x.change)+'</div>';
+  if(x.alt)h+='<div class="why">'+esc(x.alt)+'</div>';
+  if(x.chart)h+='<details class="inline"><summary>Chart</summary>'+chartHtml(x.chart,x.pair+" chart")+'</details>';
+  return h+'</div>';
+}
+function renderBenWatch(){
+  var w=D.ben_watchlist,el=$("#b-wl");if(!el)return;
+  if(!w||!Array.isArray(w.items)){$("#wl-sec").classList.add("hidden");return}
+  var act=w.items.filter(function(x){return x.verdict!=="SKIP"}),sk=w.items.filter(function(x){return x.verdict==="SKIP"});
+  $("#bn-wl").textContent="· "+act.length;
+  $("#wl-head").textContent="Checked "+(w.last_checked_close_uk||"–")+" close · price "+(w.price_asof_uk||"–");
+  var order={STRONG:0,WATCH:1};
+  act.sort(function(a,b){return (order[a.verdict]-order[b.verdict])});
+  el.innerHTML=act.map(wlCard).join("");
+  $("#b-wl-skip").innerHTML=sk.map(wlCard).join("");
+  $("#wl-skip-s").textContent="Skipped · "+sk.length;
+  $("#wl-skip-d").classList.toggle("hidden",!sk.length);
+}
 /* ---------- my trades (data/my_trades.json) + signal history label ---------- */
 function renderMyTrades(){
   var m=D.my_trades,rows=(m&&Array.isArray(m.trades))?m.trades:[];
@@ -1151,10 +1200,10 @@ wire();
 Promise.all(["meta","weekly","monitor","entries"].map(function(n){
   return load(n+".json").then(function(j){D[n]=j}).catch(function(e){
     showErr('Could not load <b>data/'+n+'.json</b> ('+esc(e.message)+'). Serve this folder over HTTP and run <code>build_dashboard_data.py</code>.')});
-}).concat(["outcomes","backtest","watchlist","optimization","board","my_trades"].map(function(n){   /* optional files: render nothing when missing */
+}).concat(["outcomes","backtest","watchlist","optimization","board","my_trades","ben_watchlist"].map(function(n){   /* optional files: render nothing when missing */
   return fetch("./data/"+n+".json?v="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.json():null}).then(function(j){D[n]=j}).catch(function(){D[n]=null});
 }))).then(function(){
-  renderMeta();renderMonitor();renderWeekly();initLog();renderLog();renderCalled();renderOutcomes();renderBacktest();renderWatchlist();renderVariants();renderBoard();renderMyTrades();wireTabs();
+  renderMeta();renderMonitor();renderWeekly();initLog();renderLog();renderCalled();renderOutcomes();renderBacktest();renderWatchlist();renderVariants();renderBoard();renderBenWatch();renderMyTrades();wireTabs();
 }).catch(function(e){showErr("Unexpected error: "+esc(e.message))});
 })();
 </script>

@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_utc": "2026-12-13 18:31",
+ "generated_utc": "2026-12-14 02:04",
  "note": "Pile 1 = strict setups (real candidates) · Pile 2 = failed exactly one rule (tracked, not traded)",
  "scan": {
   "scan": "scan4h_20261211_2210",
@@ -359,7 +359,7 @@
   "items": 135,
   "resolved": 107,
   "open": 28,
-  "data_through_utc": "2026-12-11 22:00",
+  "data_through_utc": "2026-12-14 02:00",
   "history_file": "forward/pile2_history.csv (as-of replay)",
   "outcomes_file": "forward/pile2_outcomes.csv",
   "repeat_rule": "repeat sightings within 48 h on an overlapping zone are collapsed in the 'independent' stats"
@@ -378,7 +378,7 @@
    "tp": 162.958,
    "planned_rr": 2.36,
    "outcome": "still_open",
-   "r": -0.05,
+   "r": 0.047,
    "resolved_utc": null,
    "independent": true,
    "source": "live"
@@ -396,7 +396,7 @@
    "tp": 1.51429,
    "planned_rr": 3.68,
    "outcome": "still_open",
-   "r": -0.171,
+   "r": -0.209,
    "resolved_utc": null,
    "independent": true,
    "source": "live"
@@ -414,7 +414,7 @@
    "tp": 163.383,
    "planned_rr": 2.06,
    "outcome": "still_open",
-   "r": -0.213,
+   "r": -0.141,
    "resolved_utc": null,
    "independent": false,
    "source": "live"
@@ -432,7 +432,7 @@
    "tp": 1.53665,
    "planned_rr": 2.54,
    "outcome": "still_open",
-   "r": 0.285,
+   "r": 0.225,
    "resolved_utc": null,
    "independent": true,
    "source": "live"
@@ -450,7 +450,7 @@
    "tp": 173.051,
    "planned_rr": 2.0,
    "outcome": "still_open",
-   "r": 0.904,
+   "r": 0.998,
    "resolved_utc": null,
    "independent": true,
    "source": "live"
@@ -486,7 +486,7 @@
    "tp": 1.44701,
    "planned_rr": 2.0,
    "outcome": "still_open",
-   "r": 0.713,
+   "r": 0.857,
    "resolved_utc": null,
    "independent": false,
    "source": "live"
@@ -504,7 +504,7 @@
    "tp": 162.958,
    "planned_rr": 2.63,
    "outcome": "still_open",
-   "r": 0.104,
+   "r": 0.205,
    "resolved_utc": null,
    "independent": true,
    "source": "live"
@@ -522,7 +522,7 @@
    "tp": 0.92713,
    "planned_rr": 3.23,
    "outcome": "still_open",
-   "r": 1.03,
+   "r": 1.224,
    "resolved_utc": null,
    "independent": true,
    "source": "live"
@@ -558,7 +558,7 @@
    "tp": 1.44381,
    "planned_rr": 2.0,
    "outcome": "still_open",
-   "r": 1.023,
+   "r": 1.19,
    "resolved_utc": null,
    "independent": true,
    "source": "live"
@@ -576,7 +576,7 @@
    "tp": 0.87497,
    "planned_rr": 1.99,
    "outcome": "still_open",
-   "r": 0.477,
+   "r": 0.613,
    "resolved_utc": null,
    "independent": true,
    "source": "live"
@@ -612,7 +612,7 @@
    "tp": 1.45367,
    "planned_rr": 2.0,
    "outcome": "still_open",
-   "r": 0.662,
+   "r": 0.748,
    "resolved_utc": null,
    "independent": true,
    "source": "live"
@@ -648,7 +648,7 @@
    "tp": 1.995572303220651,
    "planned_rr": 2.0,
    "outcome": "still_open",
-   "r": 0.121,
+   "r": -0.036,
    "resolved_utc": null,
    "independent": false,
    "source": "replay"
@@ -666,7 +666,7 @@
    "tp": 162.297,
    "planned_rr": 2.34,
    "outcome": "still_open",
-   "r": 0.929,
+   "r": 1.025,
    "resolved_utc": null,
    "independent": false,
    "source": "replay"
@@ -684,7 +684,7 @@
    "tp": 1.99311,
    "planned_rr": 2.46,
    "outcome": "still_open",
-   "r": 0.437,
+   "r": 0.235,
    "resolved_utc": null,
    "independent": true,
    "source": "replay"
@@ -702,7 +702,7 @@
    "tp": 162.297,
    "planned_rr": 2.77,
    "outcome": "still_open",
-   "r": 1.182,
+   "r": 1.291,
    "resolved_utc": null,
    "independent": true,
    "source": "replay"
@@ -720,7 +720,7 @@
    "tp": 0.87497,
    "planned_rr": 3.13,
    "outcome": "still_open",
-   "r": 1.082,
+   "r": 1.267,
    "resolved_utc": null,
    "independent": false,
    "source": "replay"
@@ -738,7 +738,7 @@
    "tp": 162.729,
    "planned_rr": 2.52,
    "outcome": "still_open",
-   "r": 0.683,
+   "r": 0.769,
    "resolved_utc": null,
    "independent": true,
    "source": "replay"
@@ -756,7 +756,7 @@
    "tp": 1.9961662474276953,
    "planned_rr": 2.0,
    "outcome": "still_open",
-   "r": 0.889,
+   "r": 0.8,
    "resolved_utc": null,
    "independent": true,
    "source": "replay"
@@ -774,7 +774,7 @@
    "tp": 162.297,
    "planned_rr": 2.07,
    "outcome": "still_open",
-   "r": 0.774,
+   "r": 0.862,
    "resolved_utc": null,
    "independent": false,
    "source": "replay"
@@ -792,7 +792,7 @@
    "tp": 186.33805044439137,
    "planned_rr": 2.0,
    "outcome": "still_open",
-   "r": 1.585,
+   "r": 1.595,
    "resolved_utc": null,
    "independent": true,
    "source": "replay"
@@ -810,7 +810,7 @@
    "tp": 0.92713,
    "planned_rr": 2.72,
    "outcome": "still_open",
-   "r": 1.293,
+   "r": 1.417,
    "resolved_utc": null,
    "independent": true,
    "source": "replay"
@@ -828,7 +828,7 @@
    "tp": 1.51429,
    "planned_rr": 4.23,
    "outcome": "still_open",
-   "r": -0.083,
+   "r": -0.126,
    "resolved_utc": null,
    "independent": false,
    "source": "replay"
@@ -864,7 +864,7 @@
    "tp": 0.87497,
    "planned_rr": 4.21,
    "outcome": "still_open",
-   "r": 2.49,
+   "r": 2.645,
    "resolved_utc": null,
    "independent": true,
    "source": "replay"
@@ -884,7 +884,7 @@
    "tp": 162.958,
    "planned_rr": 2.36,
    "outcome": "still_open",
-   "r": -0.05,
+   "r": 0.047,
    "resolved_utc": null,
    "independent": true,
    "source": "live"
@@ -902,7 +902,7 @@
    "tp": 1.51429,
    "planned_rr": 3.68,
    "outcome": "still_open",
-   "r": -0.171,
+   "r": -0.209,
    "resolved_utc": null,
    "independent": true,
    "source": "live"
@@ -938,7 +938,7 @@
    "tp": 163.383,
    "planned_rr": 2.06,
    "outcome": "still_open",
-   "r": -0.213,
+   "r": -0.141,
    "resolved_utc": null,
    "independent": false,
    "source": "live"
@@ -956,7 +956,7 @@
    "tp": 1.53665,
    "planned_rr": 2.54,
    "outcome": "still_open",
-   "r": 0.285,
+   "r": 0.225,
    "resolved_utc": null,
    "independent": true,
    "source": "live"
@@ -974,7 +974,7 @@
    "tp": 173.051,
    "planned_rr": 2.0,
    "outcome": "still_open",
-   "r": 0.904,
+   "r": 0.998,
    "resolved_utc": null,
    "independent": true,
    "source": "live"
@@ -1010,7 +1010,7 @@
    "tp": 1.44701,
    "planned_rr": 2.0,
    "outcome": "still_open",
-   "r": 0.713,
+   "r": 0.857,
    "resolved_utc": null,
    "independent": false,
    "source": "live"
@@ -1028,7 +1028,7 @@
    "tp": 162.958,
    "planned_rr": 2.63,
    "outcome": "still_open",
-   "r": 0.104,
+   "r": 0.205,
    "resolved_utc": null,
    "independent": true,
    "source": "live"
@@ -1046,7 +1046,7 @@
    "tp": 0.92713,
    "planned_rr": 3.23,
    "outcome": "still_open",
-   "r": 1.03,
+   "r": 1.224,
    "resolved_utc": null,
    "independent": true,
    "source": "live"
@@ -1082,7 +1082,7 @@
    "tp": 1.44381,
    "planned_rr": 2.0,
    "outcome": "still_open",
-   "r": 1.023,
+   "r": 1.19,
    "resolved_utc": null,
    "independent": true,
    "source": "live"
@@ -1100,7 +1100,7 @@
    "tp": 0.87497,
    "planned_rr": 1.99,
    "outcome": "still_open",
-   "r": 0.477,
+   "r": 0.613,
    "resolved_utc": null,
    "independent": true,
    "source": "live"
@@ -1154,7 +1154,7 @@
    "tp": 1.45367,
    "planned_rr": 2.0,
    "outcome": "still_open",
-   "r": 0.662,
+   "r": 0.748,
    "resolved_utc": null,
    "independent": true,
    "source": "live"
@@ -1226,7 +1226,7 @@
    "tp": 1.995572303220651,
    "planned_rr": 2.0,
    "outcome": "still_open",
-   "r": 0.121,
+   "r": -0.036,
    "resolved_utc": null,
    "independent": false,
    "source": "replay"
@@ -1244,7 +1244,7 @@
    "tp": 162.297,
    "planned_rr": 2.34,
    "outcome": "still_open",
-   "r": 0.929,
+   "r": 1.025,
    "resolved_utc": null,
    "independent": false,
    "source": "replay"
@@ -1262,7 +1262,7 @@
    "tp": 1.99311,
    "planned_rr": 2.46,
    "outcome": "still_open",
-   "r": 0.437,
+   "r": 0.235,
    "resolved_utc": null,
    "independent": true,
    "source": "replay"
@@ -1280,7 +1280,7 @@
    "tp": 162.297,
    "planned_rr": 2.77,
    "outcome": "still_open",
-   "r": 1.182,
+   "r": 1.291,
    "resolved_utc": null,
    "independent": true,
    "source": "replay"
@@ -1316,7 +1316,7 @@
    "tp": 0.87497,
    "planned_rr": 3.13,
    "outcome": "still_open",
-   "r": 1.082,
+   "r": 1.267,
    "resolved_utc": null,
    "independent": false,
    "source": "replay"
@@ -1424,7 +1424,7 @@
    "tp": 162.729,
    "planned_rr": 2.52,
    "outcome": "still_open",
-   "r": 0.683,
+   "r": 0.769,
    "resolved_utc": null,
    "independent": true,
    "source": "replay"
@@ -1442,7 +1442,7 @@
    "tp": 1.9961662474276953,
    "planned_rr": 2.0,
    "outcome": "still_open",
-   "r": 0.889,
+   "r": 0.8,
    "resolved_utc": null,
    "independent": true,
    "source": "replay"
@@ -1478,7 +1478,7 @@
    "tp": 162.297,
    "planned_rr": 2.07,
    "outcome": "still_open",
-   "r": 0.774,
+   "r": 0.862,
    "resolved_utc": null,
    "independent": false,
    "source": "replay"
@@ -1568,7 +1568,7 @@
    "tp": 186.33805044439137,
    "planned_rr": 2.0,
    "outcome": "still_open",
-   "r": 1.585,
+   "r": 1.595,
    "resolved_utc": null,
    "independent": true,
    "source": "replay"
@@ -1676,7 +1676,7 @@
    "tp": 0.92713,
    "planned_rr": 2.72,
    "outcome": "still_open",
-   "r": 1.293,
+   "r": 1.417,
    "resolved_utc": null,
    "independent": true,
    "source": "replay"
@@ -1694,7 +1694,7 @@
    "tp": 1.51429,
    "planned_rr": 4.23,
    "outcome": "still_open",
-   "r": -0.083,
+   "r": -0.126,
    "resolved_utc": null,
    "independent": false,
    "source": "replay"
@@ -1766,7 +1766,7 @@
    "tp": 0.87497,
    "planned_rr": 4.21,
    "outcome": "still_open",
-   "r": 2.49,
+   "r": 2.645,
    "resolved_utc": null,
    "independent": true,
    "source": "replay"
