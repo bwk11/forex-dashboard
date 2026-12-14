@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "generated_utc": "2026-12-14 14:09:49",
+ "generated_utc": "2026-12-14 18:09:05",
  "latest_scan": {
-  "scan": "scan4h_20261214_1408",
-  "close_utc": "2026-12-14 14:00",
-  "close_uk": "Mon 14 Dec 14:00",
-  "run_uk": "Mon 14 Dec 2026 14:08",
+  "scan": "scan4h_20261214_1807",
+  "close_utc": "2026-12-14 18:00",
+  "close_uk": "Mon 14 Dec 18:00",
+  "run_uk": "Mon 14 Dec 2026 18:08",
   "in_session": true,
   "n_markets": 29,
   "forced": false
  },
  "next_scan": {
-  "close_uk": "Mon 14 Dec 18:00",
-  "close_utc": "2026-12-14 18:00"
+  "close_uk": "Mon 14 Dec 22:00",
+  "close_utc": "2026-12-14 22:00"
  },
  "reset": {
   "cutoff_uk": "Wed 09 Dec 18:00",
@@ -42,7 +42,7 @@
    ],
    "n_scanned": 29,
    "n_markets": 29,
-   "coverage": "29/29 scanned · 14:00 UK",
+   "coverage": "29/29 scanned · 18:00 UK",
    "rule": "both sides counter-trend or no AOI retested, and not listed above"
   }
  },
