@@ -18,10 +18,10 @@
     "hi": 2.397
    },
    "status": "waiting for trigger (near-miss)",
-   "outcome": "unknown",
+   "outcome": "not triggered",
    "outcome_r": null,
    "exit_utc": null,
-   "outcome_source": null,
+   "outcome_source": "simulated",
    "failed": [
     {
      "category": "body_close",
@@ -55,10 +55,10 @@
     "hi": 0.56182
    },
    "status": "invalidated",
-   "outcome": "unknown",
+   "outcome": "open",
    "outcome_r": null,
    "exit_utc": null,
-   "outcome_source": null,
+   "outcome_source": "simulated",
    "failed": [],
    "note": "INVALIDATED: Visual reject: two-week sideways chop inside the 0.55882-0.56182 D AOI with small overlapping candles; trigger is a small weak candle, not a clean break-and-retest, and tiered check shows opposing D/W support only 0.2R away (TP capped). Ben: skip choppy charts and small weak candles.",
    "reason": "weekly bullish, daily bearish, 4H bearish (2/3 aligned, consecutive D+4H); 4H H&S neck retest: LS 0.56518, head 0.56530, RS 0.56444; neck D AOI 0.55882-0.56182 (13 touches) broken Tue 15 Dec 02:00 UK, then retested. Trigger: true engulfing (body fully covers the previous candle body).",
