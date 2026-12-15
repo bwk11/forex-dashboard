@@ -1,6 +1,73 @@
 {
  "entries": [
   {
+   "id": "20261215_1800_GBPNZD_LONG",
+   "type": "near_miss",
+   "pair": "GBPNZD",
+   "dp": 5,
+   "direction": "LONG",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-12-15 18:00",
+   "date_uk": "Tue 15 Dec 18:00",
+   "entry": 2.39804,
+   "sl": 2.392,
+   "tp": 2.412,
+   "rr": 2.13,
+   "aoi": {
+    "lo": 2.39397,
+    "hi": 2.397
+   },
+   "status": "waiting for trigger (near-miss)",
+   "outcome": "unknown",
+   "outcome_r": null,
+   "exit_utc": null,
+   "outcome_source": null,
+   "failed": [
+    {
+     "category": "body_close",
+     "condition": "engulfing/rejection 4H body close at the AOI edge",
+     "value": "no qualifying trigger candle yet",
+     "threshold": "close above 2.39804",
+     "detail": "WAITING for trigger: a 4H candle CLOSING above 2.39804 as a true bullish engulfing (covering the prior body) or a clean bullish rejection pin from the AOI; last candle: closed back inside the zone. SL then beyond the trigger wick if it goes past 2.39200"
+    }
+   ],
+   "note": null,
+   "reason": "weekly bullish, daily bullish, 4H bearish (2/3 aligned, W+D ideal); 4H AOI 2.39397-2.39700 (10 touches) broken by a 4H body close on Wed 09 Dec 06:00 UK, 4 retest wick(s) back to the AOI edge, 0 chop crossings",
+   "chart": "charts/scan4h_20261215_1806__charts__GBPNZD_LONG_4H.png",
+   "plan": false,
+   "seen_count": 1
+  },
+  {
+   "id": "20261215_1800_AUDCHF_SHORT",
+   "type": "invalidated",
+   "pair": "AUDCHF",
+   "dp": 5,
+   "direction": "SHORT",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-12-15 18:00",
+   "date_uk": "Tue 15 Dec 18:00",
+   "entry": 0.55826,
+   "sl": 0.56232,
+   "tp": 0.54557,
+   "rr": 2.89,
+   "aoi": {
+    "lo": 0.55882,
+    "hi": 0.56182
+   },
+   "status": "invalidated",
+   "outcome": "unknown",
+   "outcome_r": null,
+   "exit_utc": null,
+   "outcome_source": null,
+   "failed": [],
+   "note": "INVALIDATED: Visual reject: two-week sideways chop inside the 0.55882-0.56182 D AOI with small overlapping candles; trigger is a small weak candle, not a clean break-and-retest, and tiered check shows opposing D/W support only 0.2R away (TP capped). Ben: skip choppy charts and small weak candles.",
+   "reason": "weekly bullish, daily bearish, 4H bearish (2/3 aligned, consecutive D+4H); 4H H&S neck retest: LS 0.56518, head 0.56530, RS 0.56444; neck D AOI 0.55882-0.56182 (13 touches) broken Tue 15 Dec 02:00 UK, then retested. Trigger: true engulfing (body fully covers the previous candle body).",
+   "chart": "charts/scan4h_20261215_1806__charts__AUDCHF_SHORT_4H.png",
+   "plan": false,
+   "seen_count": 2,
+   "invalidated": true
+  },
+  {
    "id": "20261215_1400_CHFJPY_SHORT",
    "type": "near_miss",
    "pair": "CHFJPY",
@@ -18,10 +85,10 @@
     "hi": 186.838
    },
    "status": "near-miss (upstream log)",
-   "outcome": "unknown",
+   "outcome": "open",
    "outcome_r": null,
    "exit_utc": null,
-   "outcome_source": null,
+   "outcome_source": "simulated",
    "failed": [
     {
      "category": "body_close",
@@ -157,7 +224,8 @@
    "reason": null,
    "chart": null,
    "plan": false,
-   "seen_count": 1
+   "seen_count": 2,
+   "last_seen_utc": "2026-12-15 18:00"
   },
   {
    "id": "20261215_0600_NZDCHF_LONG",
@@ -5208,7 +5276,7 @@
  ],
  "summary": {
   "all": {
-   "count": 132,
+   "count": 133,
    "closed": 90,
    "wins": 30,
    "win_rate": 0.333,
@@ -5233,7 +5301,7 @@
     "total_r": -0.68
    },
    "near_miss": {
-    "count": 84,
+    "count": 85,
     "closed": 56,
     "wins": 23,
     "win_rate": 0.411,
