@@ -1,6 +1,127 @@
 {
  "entries": [
   {
+   "id": "20261215_1000_USDJPY_LONG",
+   "type": "near_miss",
+   "pair": "USDJPY",
+   "dp": 3,
+   "direction": "LONG",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-12-15 10:00",
+   "date_uk": "Tue 15 Dec 10:00",
+   "entry": 161.869,
+   "sl": 161.439,
+   "tp": 162.958,
+   "rr": 2.45,
+   "aoi": {
+    "lo": 161.508,
+    "hi": 161.632
+   },
+   "status": "near-miss (upstream log)",
+   "outcome": "unknown",
+   "outcome_r": null,
+   "exit_utc": null,
+   "outcome_source": null,
+   "failed": [
+    {
+     "category": "body_close",
+     "tag": "4H body close",
+     "condition": "candle",
+     "value": "no engulfing (body 0.20 ATR vs prior body 0.12 ATR)",
+     "threshold": "TRUE with-trend engulfing: body covers prior body (open to close), closes beyond it, body >= 0.3 ATR",
+     "detail": null
+    }
+   ],
+   "note": null,
+   "reason": null,
+   "chart": null,
+   "plan": false,
+   "seen_count": 1
+  },
+  {
+   "id": "20261215_1000_GBPNZD_LONG",
+   "type": "near_miss",
+   "pair": "GBPNZD",
+   "dp": 5,
+   "direction": "LONG",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-12-15 10:00",
+   "date_uk": "Tue 15 Dec 10:00",
+   "entry": 2.40038,
+   "sl": 2.39265,
+   "tp": 2.41689,
+   "rr": 2.0,
+   "aoi": {
+    "lo": 2.39397,
+    "hi": 2.39889
+   },
+   "status": "waiting for trigger (near-miss)",
+   "outcome": "unknown",
+   "outcome_r": null,
+   "exit_utc": null,
+   "outcome_source": null,
+   "failed": [
+    {
+     "category": "body_close",
+     "condition": "engulfing/rejection 4H body close at the AOI edge",
+     "value": "doji / tiny candle (body 0.12 ATR, 11% of range)",
+     "threshold": "close above 2.40038",
+     "detail": "WAITING for trigger: a 4H candle CLOSING above 2.40038 as a true bullish engulfing (covering the prior body) or a clean bullish rejection pin from the AOI; last candle: doji / tiny candle (body 0.12 ATR, 11% of range). SL then beyond the trigger wick if it goes past 2.39265"
+    }
+   ],
+   "note": null,
+   "reason": "weekly bullish, daily bullish, 4H bearish (2/3 aligned, W+D ideal); 4H AOI 2.39397-2.39889 (12 touches) broken by a 4H body close on Wed 09 Dec 06:00 UK, 10 retest wick(s) back to the AOI edge, 0 chop crossings",
+   "chart": "charts/scan4h_20261215_1014__charts__GBPNZD_LONG_4H.png",
+   "plan": false,
+   "seen_count": 1
+  },
+  {
+   "id": "20261215_1000_AUDJPY_SHORT",
+   "type": "near_miss",
+   "pair": "AUDJPY",
+   "dp": 3,
+   "direction": "SHORT",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-12-15 10:00",
+   "date_uk": "Tue 15 Dec 10:00",
+   "entry": 104.334,
+   "sl": 104.738,
+   "tp": 103.466,
+   "rr": 2.0,
+   "aoi": {
+    "lo": 104.347,
+    "hi": 104.644
+   },
+   "status": "near-miss (upstream log)",
+   "outcome": "unknown",
+   "outcome_r": null,
+   "exit_utc": null,
+   "outcome_source": null,
+   "failed": [
+    {
+     "category": "daily_aoi",
+     "tag": "daily AOI",
+     "condition": "aoi",
+     "value": "D zone, in current leg True, last body reaction 49.5w ago, opposing D/W AOI 14.1R away",
+     "threshold": "inside current W/D leg, reaction <= 26w, not trading into an opposing AOI (< 1R)",
+     "detail": null
+    },
+    {
+     "category": "body_close",
+     "tag": "4H body close",
+     "condition": "candle",
+     "value": "no engulfing (body 0.42 ATR vs prior body 0.61 ATR)",
+     "threshold": "TRUE with-trend engulfing: body covers prior body (open to close), closes beyond it, body >= 0.3 ATR",
+     "detail": null
+    }
+   ],
+   "note": null,
+   "reason": null,
+   "chart": null,
+   "plan": false,
+   "seen_count": 1
+  },
+  {
    "id": "20261215_0600_NZDCHF_LONG",
    "type": "near_miss",
    "pair": "NZDCHF",
@@ -18,10 +139,10 @@
     "hi": 0.46251
    },
    "status": "near-miss (upstream log)",
-   "outcome": "unknown",
+   "outcome": "open",
    "outcome_r": null,
    "exit_utc": null,
-   "outcome_source": null,
+   "outcome_source": "simulated",
    "failed": [
     {
      "category": "daily_aoi",
@@ -64,10 +185,10 @@
     "hi": 1.11202
    },
    "status": "near-miss (upstream log)",
-   "outcome": "unknown",
+   "outcome": "open",
    "outcome_r": null,
    "exit_utc": null,
-   "outcome_source": null,
+   "outcome_source": "simulated",
    "failed": [
     {
      "category": "daily_aoi",
@@ -118,10 +239,10 @@
     "hi": 1.85327
    },
    "status": "near-miss (upstream log)",
-   "outcome": "unknown",
-   "outcome_r": null,
-   "exit_utc": null,
-   "outcome_source": null,
+   "outcome": "SL",
+   "outcome_r": -1.0,
+   "exit_utc": "2026-12-15 07:00",
+   "outcome_source": "simulated",
    "failed": [
     {
      "category": "body_close",
@@ -180,10 +301,10 @@
     "hi": 1.20786
    },
    "status": "waiting for trigger (near-miss)",
-   "outcome": "unknown",
+   "outcome": "open",
    "outcome_r": null,
    "exit_utc": null,
-   "outcome_source": null,
+   "outcome_source": "simulated",
    "failed": [
     {
      "category": "body_close",
@@ -197,7 +318,8 @@
    "reason": "weekly bearish, daily bearish, 4H bearish (3/3 aligned, W+D ideal); 4H AOI 1.20690-1.20786 (3 touches) broken by a 4H body close on Mon 14 Dec 18:00 UK, 2 retest wick(s) back to the AOI edge, 1 chop crossings",
    "chart": "charts/scan4h_20261215_0609__charts__AUDNZD_SHORT_4H.png",
    "plan": false,
-   "seen_count": 1
+   "seen_count": 2,
+   "last_seen_utc": "2026-12-15 10:00"
   },
   {
    "id": "20261214_1800_GBPUSD_SHORT",
@@ -5048,12 +5170,12 @@
  ],
  "summary": {
   "all": {
-   "count": 128,
-   "closed": 89,
+   "count": 131,
+   "closed": 90,
    "wins": 30,
-   "win_rate": 0.337,
-   "avg_r": -0.05,
-   "total_r": -4.71
+   "win_rate": 0.333,
+   "avg_r": -0.06,
+   "total_r": -5.71
   },
   "logged_only": {
    "count": 20,
@@ -5073,12 +5195,12 @@
     "total_r": -0.68
    },
    "near_miss": {
-    "count": 80,
-    "closed": 55,
+    "count": 83,
+    "closed": 56,
     "wins": 23,
-    "win_rate": 0.418,
-    "avg_r": 0.09,
-    "total_r": 4.9
+    "win_rate": 0.411,
+    "avg_r": 0.07,
+    "total_r": 3.9
    },
    "out_of_session": {
     "count": 30,

@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "generated_utc": "2026-12-15 06:10:40",
+ "generated_utc": "2026-12-15 10:16:21",
  "latest_scan": {
-  "scan": "scan4h_20261215_0609",
-  "close_utc": "2026-12-15 06:00",
-  "close_uk": "Tue 15 Dec 06:00",
-  "run_uk": "Tue 15 Dec 2026 06:09",
+  "scan": "scan4h_20261215_1014",
+  "close_utc": "2026-12-15 10:00",
+  "close_uk": "Tue 15 Dec 10:00",
+  "run_uk": "Tue 15 Dec 2026 10:15",
   "in_session": true,
   "n_markets": 29,
   "forced": false
  },
  "next_scan": {
-  "close_uk": "Tue 15 Dec 10:00",
-  "close_utc": "2026-12-15 10:00"
+  "close_uk": "Tue 15 Dec 14:00",
+  "close_utc": "2026-12-15 14:00"
  },
  "reset": {
   "cutoff_uk": "Wed 09 Dec 18:00",
@@ -23,7 +23,82 @@
  "source": "tiered",
  "sections": {
   "ready": [],
-  "near_miss": [],
+  "near_miss": [
+   {
+    "pair": "USDJPY",
+    "dp": 3,
+    "direction": "LONG",
+    "side": "Buy",
+    "bar_close_utc": "2026-12-15 10:00",
+    "bar_close_uk": "Tue 15 Dec 10:00",
+    "scan": "scan4h_20261215_1014",
+    "in_session": true,
+    "aoi": {
+     "lo": 161.508,
+     "hi": 161.632,
+     "tf": "4H",
+     "touches": 3
+    },
+    "entry": 161.869,
+    "sl": 161.439,
+    "tp": 162.958,
+    "rr": 2.45,
+    "trigger": "plain close",
+    "reason": "W bull/D bull/4H bull (3/3) · plain close",
+    "labels": {
+     "EMA": "with trend",
+     "news": "clear"
+    },
+    "tiered_category": "NEAR_MISS",
+    "n_failed": 1,
+    "failed": [
+     {
+      "tag": "4H body close",
+      "condition": "candle",
+      "value": "no engulfing (body 0.20 ATR vs prior body 0.12 ATR)",
+      "threshold": "TRUE with-trend engulfing: body covers prior body (open to close), closes beyond it, body >= 0.3 ATR"
+     }
+    ],
+    "missing": "4H body close"
+   },
+   {
+    "pair": "AUDNZD",
+    "dp": 5,
+    "direction": "SHORT",
+    "side": "Sell",
+    "bar_close_utc": "2026-12-15 10:00",
+    "bar_close_uk": "Tue 15 Dec 10:00",
+    "scan": "scan4h_20261215_1014",
+    "in_session": true,
+    "aoi": {
+     "lo": 1.2069,
+     "hi": 1.20786,
+     "tf": "4H",
+     "touches": 3
+    },
+    "entry": 1.20476,
+    "sl": 1.2085,
+    "tp": 1.19798,
+    "rr": 1.64,
+    "trigger": "true engulfing",
+    "reason": "W bear/D bear/4H bear (3/3) · true engulfing",
+    "labels": {
+     "EMA": "with trend",
+     "news": "clear"
+    },
+    "tiered_category": "NEAR_MISS",
+    "n_failed": 1,
+    "failed": [
+     {
+      "tag": "1:2 RR",
+      "condition": "rr",
+      "value": "1.64 (TP capped by opposing D/W AOI)",
+      "threshold": ">= 2.0 from the trigger close"
+     }
+    ],
+    "missing": "1:2 R:R (1.64 (TP capped by opposing D/W AOI))"
+   }
+  ],
   "missed": [],
   "clean": {
    "pairs": [
@@ -46,7 +121,7 @@
    ],
    "n_scanned": 29,
    "n_markets": 29,
-   "coverage": "29/29 scanned · 06:00 UK",
+   "coverage": "29/29 scanned · 10:00 UK",
    "rule": "both sides counter-trend or no AOI retested, and not listed above"
   }
  },
