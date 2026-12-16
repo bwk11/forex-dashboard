@@ -1,6 +1,42 @@
 {
  "entries": [
   {
+   "id": "20261216_2200_NZDJPY_SHORT",
+   "type": "out_of_session",
+   "pair": "NZDJPY",
+   "dp": 3,
+   "direction": "SHORT",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-12-16 22:00",
+   "date_uk": "Wed 16 Dec 22:00",
+   "entry": 86.176,
+   "sl": 86.6573,
+   "tp": 84.495,
+   "rr": 3.27,
+   "aoi": {
+    "lo": 86.326,
+    "hi": 86.594
+   },
+   "status": "waiting for trigger (near-miss)",
+   "outcome": "unknown",
+   "outcome_r": null,
+   "exit_utc": null,
+   "outcome_source": null,
+   "failed": [
+    {
+     "category": "session",
+     "condition": "tradable 4H close (Mon-Thu 06/10/14/18 UK)",
+     "value": "22:00 UK close is outside the tradable closes",
+     "threshold": "in session"
+    }
+   ],
+   "note": null,
+   "reason": "weekly bearish, daily bearish, 4H bearish (3/3 aligned, consecutive W+D); 4H H&S neck retest: LS 87.228, head 87.753, RS 86.877; neck D AOI 86.326-86.594 (3 touches) broken Wed 16 Dec 18:00 UK, then retested. Trigger: rejection pin (clean rejection wick into the zone (heads-up until engulfed)).",
+   "chart": "charts/scan4h_20261216_2209__charts__NZDJPY_SHORT_4H.png",
+   "plan": false,
+   "seen_count": 1
+  },
+  {
    "id": "20261216_1800_GBPJPY_SHORT",
    "type": "near_miss",
    "pair": "GBPJPY",
@@ -18,10 +54,10 @@
     "hi": 207.28
    },
    "status": "near-miss (upstream log)",
-   "outcome": "unknown",
+   "outcome": "open",
    "outcome_r": null,
    "exit_utc": null,
-   "outcome_source": null,
+   "outcome_source": "simulated",
    "failed": [
     {
      "category": "daily_aoi",
@@ -64,10 +100,10 @@
     "hi": 112.445
    },
    "status": "near-miss (upstream log)",
-   "outcome": "unknown",
+   "outcome": "open",
    "outcome_r": null,
    "exit_utc": null,
-   "outcome_source": null,
+   "outcome_source": "simulated",
    "failed": [
     {
      "category": "daily_aoi",
@@ -148,7 +184,7 @@
     "hi": 2.39834
    },
    "status": "waiting for trigger (near-miss)",
-   "outcome": "not triggered",
+   "outcome": "open",
    "outcome_r": null,
    "exit_utc": null,
    "outcome_source": "simulated",
@@ -223,9 +259,9 @@
     "hi": 0.838
    },
    "status": "near-miss (upstream log)",
-   "outcome": "open",
-   "outcome_r": null,
-   "exit_utc": null,
+   "outcome": "SL",
+   "outcome_r": -1.0,
+   "exit_utc": "2026-12-16 18:00",
    "outcome_source": "simulated",
    "failed": [
     {
@@ -2011,9 +2047,9 @@
     "hi": 175.538
    },
    "status": "near-miss (upstream log)",
-   "outcome": "open",
-   "outcome_r": null,
-   "exit_utc": null,
+   "outcome": "TP",
+   "outcome_r": 2.07,
+   "exit_utc": "2026-12-16 18:00",
    "outcome_source": "simulated",
    "failed": [
     {
@@ -5780,12 +5816,12 @@
  ],
  "summary": {
   "all": {
-   "count": 145,
-   "closed": 98,
-   "wins": 36,
-   "win_rate": 0.367,
-   "avg_r": 0.07,
-   "total_r": 7.12
+   "count": 146,
+   "closed": 100,
+   "wins": 37,
+   "win_rate": 0.37,
+   "avg_r": 0.08,
+   "total_r": 8.19
   },
   "logged_only": {
    "count": 20,
@@ -5806,14 +5842,14 @@
    },
    "near_miss": {
     "count": 97,
-    "closed": 63,
-    "wins": 28,
-    "win_rate": 0.444,
-    "avg_r": 0.23,
-    "total_r": 14.4
+    "closed": 65,
+    "wins": 29,
+    "win_rate": 0.446,
+    "avg_r": 0.24,
+    "total_r": 15.47
    },
    "out_of_session": {
-    "count": 30,
+    "count": 31,
     "closed": 25,
     "wins": 5,
     "win_rate": 0.2,

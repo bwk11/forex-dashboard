@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "generated_utc": "2026-12-16 18:13:08",
+ "generated_utc": "2026-12-16 22:10:18",
  "latest_scan": {
-  "scan": "scan4h_20261216_1811",
-  "close_utc": "2026-12-16 18:00",
-  "close_uk": "Wed 16 Dec 18:00",
-  "run_uk": "Wed 16 Dec 2026 18:11",
-  "in_session": true,
+  "scan": "scan4h_20261216_2209",
+  "close_utc": "2026-12-16 22:00",
+  "close_uk": "Wed 16 Dec 22:00",
+  "run_uk": "Wed 16 Dec 2026 22:09",
+  "in_session": false,
   "n_markets": 29,
   "forced": false
  },
  "next_scan": {
-  "close_uk": "Wed 16 Dec 22:00",
-  "close_utc": "2026-12-16 22:00"
+  "close_uk": "Thu 17 Dec 02:00",
+  "close_utc": "2026-12-17 02:00"
  },
  "reset": {
   "cutoff_uk": "Wed 09 Dec 18:00",
@@ -34,6 +34,7 @@
     "AUDUSD",
     "NZDUSD",
     "EURGBP",
+    "GBPJPY",
     "AUDJPY",
     "AUDCAD",
     "EURAUD",
@@ -46,7 +47,7 @@
    ],
    "n_scanned": 29,
    "n_markets": 29,
-   "coverage": "29/29 scanned · 18:00 UK",
+   "coverage": "29/29 scanned · 22:00 UK",
    "rule": "both sides counter-trend or no AOI retested, and not listed above"
   }
  },
@@ -153,9 +154,9 @@
   },
   {
    "category": "4H body close",
-   "resolved": 80,
-   "win_rate": 0.475,
-   "avg_r": 0.623,
+   "resolved": 81,
+   "win_rate": 0.4815,
+   "avg_r": 0.641,
    "promotion_candidate": true
   },
   {

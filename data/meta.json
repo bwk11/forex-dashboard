@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "generated_utc": "2026-12-16 18:13:07",
- "generated_uk": "Wed 16 Dec 2026 18:13",
- "last_4h_close_utc": "2026-12-16 18:00",
- "last_4h_close_uk": "Wed 16 Dec 18:00",
- "last_scan": "scan4h_20261216_1811",
+ "generated_utc": "2026-12-16 22:10:17",
+ "generated_uk": "Wed 16 Dec 2026 22:10",
+ "last_4h_close_utc": "2026-12-16 22:00",
+ "last_4h_close_uk": "Wed 16 Dec 22:00",
+ "last_scan": "scan4h_20261216_2209",
  "shown_scan": "scan4h_20261216_1811",
- "price_data_through_utc": "2026-12-16 18:00",
+ "price_data_through_utc": "2026-12-16 22:00",
  "weekly_structure_asof_uk": "Fri 11 Dec 22:00",
  "sources": {
   "scan4h": {
-   "path": "results/scan4h_20261216_1811",
+   "path": "results/scan4h_20261216_2209",
    "found": true,
-   "detail": "193 scan folders"
+   "detail": "194 scan folders"
   },
   "near_misses_csv": {
    "path": "forward/near_misses.csv",
@@ -42,7 +42,7 @@
   "scan4h_log": {
    "path": "forward/scan4h_log.csv",
    "found": true,
-   "detail": "147 rows"
+   "detail": "148 rows"
   },
   "alexg_called_trades": {
    "path": "forward/alexg_called_trades.csv",
@@ -60,9 +60,9 @@
   "pairs": 29,
   "valid": 0,
   "near_misses": 2,
-  "out_of_session_recent": 0,
-  "entries": 147,
-  "charts": 101
+  "out_of_session_recent": 1,
+  "entries": 148,
+  "charts": 102
  },
  "disclaimer": "Alert/research only - not financial advice"
 }
