@@ -1,6 +1,98 @@
 {
  "entries": [
   {
+   "id": "20261216_1800_GBPJPY_SHORT",
+   "type": "near_miss",
+   "pair": "GBPJPY",
+   "dp": 3,
+   "direction": "SHORT",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-12-16 18:00",
+   "date_uk": "Wed 16 Dec 18:00",
+   "entry": 206.608,
+   "sl": 207.401,
+   "tp": 204.947,
+   "rr": 2.0,
+   "aoi": {
+    "lo": 207.19,
+    "hi": 207.28
+   },
+   "status": "near-miss (upstream log)",
+   "outcome": "unknown",
+   "outcome_r": null,
+   "exit_utc": null,
+   "outcome_source": null,
+   "failed": [
+    {
+     "category": "daily_aoi",
+     "tag": "daily AOI",
+     "condition": "aoi",
+     "value": "D zone, in current leg False, last body reaction 3.3w ago, opposing D/W AOI 8.7R away",
+     "threshold": "inside current W/D leg, reaction <= 26w, not trading into an opposing AOI (< 1R)",
+     "detail": null
+    },
+    {
+     "category": "body_close",
+     "tag": "4H body close",
+     "condition": "candle",
+     "value": "no engulfing (body 0.48 ATR vs prior body 0.64 ATR)",
+     "threshold": "TRUE with-trend engulfing: body covers prior body (open to close), closes beyond it, body >= 0.3 ATR",
+     "detail": null
+    }
+   ],
+   "note": null,
+   "reason": null,
+   "chart": null,
+   "plan": false,
+   "seen_count": 1
+  },
+  {
+   "id": "20261216_1800_CADJPY_SHORT",
+   "type": "near_miss",
+   "pair": "CADJPY",
+   "dp": 3,
+   "direction": "SHORT",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-12-16 18:00",
+   "date_uk": "Wed 16 Dec 18:00",
+   "entry": 111.976,
+   "sl": 112.507,
+   "tp": 111.724,
+   "rr": 0.41,
+   "aoi": {
+    "lo": 112.116,
+    "hi": 112.445
+   },
+   "status": "near-miss (upstream log)",
+   "outcome": "unknown",
+   "outcome_r": null,
+   "exit_utc": null,
+   "outcome_source": null,
+   "failed": [
+    {
+     "category": "daily_aoi",
+     "tag": "daily AOI",
+     "condition": "aoi",
+     "value": "D zone, in current leg True, last body reaction 4.8w ago, opposing D/W AOI 0.4R away",
+     "threshold": "inside current W/D leg, reaction <= 26w, not trading into an opposing AOI (< 1R)",
+     "detail": null
+    },
+    {
+     "category": "rr",
+     "tag": "1:2 RR",
+     "condition": "rr",
+     "value": "0.41 (TP capped by opposing D/W AOI)",
+     "threshold": ">= 2.0 from the trigger close",
+     "detail": null
+    }
+   ],
+   "note": null,
+   "reason": null,
+   "chart": null,
+   "plan": false,
+   "seen_count": 1
+  },
+  {
    "id": "20261216_1000_USDJPY_LONG",
    "type": "near_miss",
    "pair": "USDJPY",
@@ -610,9 +702,9 @@
     "hi": 104.644
    },
    "status": "near-miss (upstream log)",
-   "outcome": "open",
-   "outcome_r": null,
-   "exit_utc": null,
+   "outcome": "TP",
+   "outcome_r": 2.15,
+   "exit_utc": "2026-12-16 16:00",
    "outcome_source": "simulated",
    "failed": [
     {
@@ -2414,7 +2506,7 @@
     "hi": 1.4219
    },
    "status": "near-miss (upstream log)",
-   "outcome": "open",
+   "outcome": "expired",
    "outcome_r": null,
    "exit_utc": null,
    "outcome_source": "simulated",
@@ -5688,12 +5780,12 @@
  ],
  "summary": {
   "all": {
-   "count": 143,
-   "closed": 97,
-   "wins": 35,
-   "win_rate": 0.361,
-   "avg_r": 0.05,
-   "total_r": 4.97
+   "count": 145,
+   "closed": 98,
+   "wins": 36,
+   "win_rate": 0.367,
+   "avg_r": 0.07,
+   "total_r": 7.12
   },
   "logged_only": {
    "count": 20,
@@ -5713,12 +5805,12 @@
     "total_r": -0.68
    },
    "near_miss": {
-    "count": 95,
-    "closed": 62,
-    "wins": 27,
-    "win_rate": 0.435,
-    "avg_r": 0.2,
-    "total_r": 12.25
+    "count": 97,
+    "closed": 63,
+    "wins": 28,
+    "win_rate": 0.444,
+    "avg_r": 0.23,
+    "total_r": 14.4
    },
    "out_of_session": {
     "count": 30,
