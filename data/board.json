@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "generated_utc": "2026-12-16 06:10:34",
+ "generated_utc": "2026-12-16 10:10:10",
  "latest_scan": {
-  "scan": "scan4h_20261216_0609",
-  "close_utc": "2026-12-16 06:00",
-  "close_uk": "Wed 16 Dec 06:00",
-  "run_uk": "Wed 16 Dec 2026 06:09",
+  "scan": "scan4h_20261216_1008",
+  "close_utc": "2026-12-16 10:00",
+  "close_uk": "Wed 16 Dec 10:00",
+  "run_uk": "Wed 16 Dec 2026 10:09",
   "in_session": true,
   "n_markets": 29,
   "forced": false
  },
  "next_scan": {
-  "close_uk": "Wed 16 Dec 10:00",
-  "close_utc": "2026-12-16 10:00"
+  "close_uk": "Wed 16 Dec 14:00",
+  "close_utc": "2026-12-16 14:00"
  },
  "reset": {
   "cutoff_uk": "Wed 09 Dec 18:00",
@@ -25,24 +25,24 @@
   "ready": [],
   "near_miss": [
    {
-    "pair": "NZDUSD",
+    "pair": "EURUSD",
     "dp": 5,
     "direction": "SHORT",
     "side": "Sell",
-    "bar_close_utc": "2026-12-16 06:00",
-    "bar_close_uk": "Wed 16 Dec 06:00",
-    "scan": "scan4h_20261216_0609",
+    "bar_close_utc": "2026-12-16 10:00",
+    "bar_close_uk": "Wed 16 Dec 10:00",
+    "scan": "scan4h_20261216_1008",
     "in_session": true,
     "aoi": {
-     "lo": 0.53534,
-     "hi": 0.53664,
+     "lo": 1.07619,
+     "hi": 1.07765,
      "tf": "4H",
-     "touches": 4
+     "touches": 3
     },
-    "entry": 0.53447,
-    "sl": 0.53726,
-    "tp": 0.52844,
-    "rr": 2.0,
+    "entry": 1.07215,
+    "sl": 1.07848,
+    "tp": 1.05073,
+    "rr": 3.32,
     "trigger": "plain close",
     "reason": "W bear/D bear/4H bear (3/3) · plain close",
     "labels": {
@@ -55,68 +55,31 @@
      {
       "tag": "4H body close",
       "condition": "candle",
-      "value": "no engulfing (body 0.80 ATR vs prior body 0.39 ATR)",
+      "value": "no engulfing (body 0.74 ATR vs prior body 0.74 ATR)",
       "threshold": "TRUE with-trend engulfing: body covers prior body (open to close), closes beyond it, body >= 0.3 ATR"
      }
     ],
     "missing": "4H body close"
    },
    {
-    "pair": "CHFJPY",
+    "pair": "USDJPY",
     "dp": 3,
-    "direction": "SHORT",
-    "side": "Sell",
-    "bar_close_utc": "2026-12-16 06:00",
-    "bar_close_uk": "Wed 16 Dec 06:00",
-    "scan": "scan4h_20261216_0609",
-    "in_session": true,
-    "aoi": {
-     "lo": 186.414,
-     "hi": 186.838,
-     "tf": "4H",
-     "touches": 4
-    },
-    "entry": 186.136,
-    "sl": 186.949,
-    "tp": 184.435,
-    "rr": 2.0,
-    "trigger": "plain close",
-    "reason": "W bear/D bear/4H bear (3/3) · plain close",
-    "labels": {
-     "EMA": "with trend",
-     "news": "clear"
-    },
-    "tiered_category": "NEAR_MISS",
-    "n_failed": 1,
-    "failed": [
-     {
-      "tag": "4H body close",
-      "condition": "candle",
-      "value": "no engulfing (body 0.34 ATR vs prior body 0.31 ATR)",
-      "threshold": "TRUE with-trend engulfing: body covers prior body (open to close), closes beyond it, body >= 0.3 ATR"
-     }
-    ],
-    "missing": "4H body close"
-   },
-   {
-    "pair": "CADCHF",
-    "dp": 5,
     "direction": "LONG",
     "side": "Buy",
-    "bar_close_utc": "2026-12-16 06:00",
-    "bar_close_uk": "Wed 16 Dec 06:00",
-    "scan": "scan4h_20261216_0609",
+    "bar_close_utc": "2026-12-16 10:00",
+    "bar_close_uk": "Wed 16 Dec 10:00",
+    "scan": "scan4h_20261216_1008",
     "in_session": true,
     "aoi": {
-     "lo": 0.59932,
-     "hi": 0.60088,
+     "lo": 161.594,
+     "hi": 161.795,
      "tf": "4H",
-     "touches": 7
+     "touches": 5
     },
-    "entry": 0.60232,
-    "sl": 0.59891,
-    "tp": 0.61972,
-    "rr": 4.68,
+    "entry": 162.059,
+    "sl": 161.525,
+    "tp": 163.383,
+    "rr": 2.42,
     "trigger": "plain close",
     "reason": "W bull/D bull/4H bull (3/3) · plain close",
     "labels": {
@@ -129,7 +92,44 @@
      {
       "tag": "4H body close",
       "condition": "candle",
-      "value": "no engulfing (body 0.35 ATR vs prior body 0.43 ATR)",
+      "value": "no engulfing (body 0.26 ATR vs prior body 0.96 ATR)",
+      "threshold": "TRUE with-trend engulfing: body covers prior body (open to close), closes beyond it, body >= 0.3 ATR"
+     }
+    ],
+    "missing": "4H body close"
+   },
+   {
+    "pair": "NZDUSD",
+    "dp": 5,
+    "direction": "SHORT",
+    "side": "Sell",
+    "bar_close_utc": "2026-12-16 10:00",
+    "bar_close_uk": "Wed 16 Dec 10:00",
+    "scan": "scan4h_20261216_1008",
+    "in_session": true,
+    "aoi": {
+     "lo": 0.53534,
+     "hi": 0.53664,
+     "tf": "4H",
+     "touches": 4
+    },
+    "entry": 0.53392,
+    "sl": 0.53726,
+    "tp": 0.52679,
+    "rr": 2.0,
+    "trigger": "plain close",
+    "reason": "W bear/D bear/4H bear (3/3) · plain close",
+    "labels": {
+     "EMA": "with trend",
+     "news": "clear"
+    },
+    "tiered_category": "NEAR_MISS",
+    "n_failed": 1,
+    "failed": [
+     {
+      "tag": "4H body close",
+      "condition": "candle",
+      "value": "no engulfing (body 0.35 ATR vs prior body 0.80 ATR)",
       "threshold": "TRUE with-trend engulfing: body covers prior body (open to close), closes beyond it, body >= 0.3 ATR"
      }
     ],
@@ -139,7 +139,6 @@
   "missed": [],
   "clean": {
    "pairs": [
-    "EURUSD",
     "GBPUSD",
     "USDCHF",
     "AUDUSD",
@@ -154,7 +153,7 @@
    ],
    "n_scanned": 29,
    "n_markets": 29,
-   "coverage": "29/29 scanned · 06:00 UK",
+   "coverage": "29/29 scanned · 10:00 UK",
    "rule": "both sides counter-trend or no AOI retested, and not listed above"
   }
  },
@@ -207,6 +206,13 @@
    "bar_close_utc": "2026-12-16 06:00",
    "reason": "Visual reject: week-long sideways chop 161.6-162.1 with closes repeatedly inside the 161.632-161.908 AOI (legacy check: break only 0.8 ATR, no clean impulse); trigger engulfs only a tiny doji, stays below the 14:00 bearish body and buys straight into the 162.1 range-top wicks. Ben: skip choppy charts and small weak candles.",
    "rule": "other"
+  },
+  {
+   "pair": "GBPJPY",
+   "direction": "SHORT",
+   "bar_close_utc": "2026-12-16 10:00",
+   "reason": "Visual reject: no prior 4H body-close break of the 207.133-207.392 AOI (scanner legacy line: no body-close break >=0.3 ATR in 24 candles); trigger O207.559 C207.147 closed ON the zone's lower edge after selling straight into it from the 207.6-208.0 range, with a 27-pip lower rejection wick to 206.879 - selling into support, not a break-and-retest. Engulfs only a tiny doji. RR exactly 2.0 with a 104-pip SL.",
+   "rule": "4H body close"
   }
  ],
  "pile2_ranking": [
@@ -233,9 +239,9 @@
   },
   {
    "category": "4H body close",
-   "resolved": 77,
-   "win_rate": 0.4545,
-   "avg_r": 0.529,
+   "resolved": 79,
+   "win_rate": 0.4684,
+   "avg_r": 0.568,
    "promotion_candidate": true
   },
   {
