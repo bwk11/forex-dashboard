@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "generated_utc": "2026-12-15 22:06:20",
+ "generated_utc": "2026-12-16 06:10:34",
  "latest_scan": {
-  "scan": "scan4h_20261215_2205",
-  "close_utc": "2026-12-15 22:00",
-  "close_uk": "Tue 15 Dec 22:00",
-  "run_uk": "Tue 15 Dec 2026 22:05",
-  "in_session": false,
+  "scan": "scan4h_20261216_0609",
+  "close_utc": "2026-12-16 06:00",
+  "close_uk": "Wed 16 Dec 06:00",
+  "run_uk": "Wed 16 Dec 2026 06:09",
+  "in_session": true,
   "n_markets": 29,
   "forced": false
  },
  "next_scan": {
-  "close_uk": "Wed 16 Dec 02:00",
-  "close_utc": "2026-12-16 02:00"
+  "close_uk": "Wed 16 Dec 10:00",
+  "close_utc": "2026-12-16 10:00"
  },
  "reset": {
   "cutoff_uk": "Wed 09 Dec 18:00",
@@ -23,27 +23,138 @@
  "source": "tiered",
  "sections": {
   "ready": [],
-  "near_miss": [],
+  "near_miss": [
+   {
+    "pair": "NZDUSD",
+    "dp": 5,
+    "direction": "SHORT",
+    "side": "Sell",
+    "bar_close_utc": "2026-12-16 06:00",
+    "bar_close_uk": "Wed 16 Dec 06:00",
+    "scan": "scan4h_20261216_0609",
+    "in_session": true,
+    "aoi": {
+     "lo": 0.53534,
+     "hi": 0.53664,
+     "tf": "4H",
+     "touches": 4
+    },
+    "entry": 0.53447,
+    "sl": 0.53726,
+    "tp": 0.52844,
+    "rr": 2.0,
+    "trigger": "plain close",
+    "reason": "W bear/D bear/4H bear (3/3) · plain close",
+    "labels": {
+     "EMA": "with trend",
+     "news": "clear"
+    },
+    "tiered_category": "NEAR_MISS",
+    "n_failed": 1,
+    "failed": [
+     {
+      "tag": "4H body close",
+      "condition": "candle",
+      "value": "no engulfing (body 0.80 ATR vs prior body 0.39 ATR)",
+      "threshold": "TRUE with-trend engulfing: body covers prior body (open to close), closes beyond it, body >= 0.3 ATR"
+     }
+    ],
+    "missing": "4H body close"
+   },
+   {
+    "pair": "CHFJPY",
+    "dp": 3,
+    "direction": "SHORT",
+    "side": "Sell",
+    "bar_close_utc": "2026-12-16 06:00",
+    "bar_close_uk": "Wed 16 Dec 06:00",
+    "scan": "scan4h_20261216_0609",
+    "in_session": true,
+    "aoi": {
+     "lo": 186.414,
+     "hi": 186.838,
+     "tf": "4H",
+     "touches": 4
+    },
+    "entry": 186.136,
+    "sl": 186.949,
+    "tp": 184.435,
+    "rr": 2.0,
+    "trigger": "plain close",
+    "reason": "W bear/D bear/4H bear (3/3) · plain close",
+    "labels": {
+     "EMA": "with trend",
+     "news": "clear"
+    },
+    "tiered_category": "NEAR_MISS",
+    "n_failed": 1,
+    "failed": [
+     {
+      "tag": "4H body close",
+      "condition": "candle",
+      "value": "no engulfing (body 0.34 ATR vs prior body 0.31 ATR)",
+      "threshold": "TRUE with-trend engulfing: body covers prior body (open to close), closes beyond it, body >= 0.3 ATR"
+     }
+    ],
+    "missing": "4H body close"
+   },
+   {
+    "pair": "CADCHF",
+    "dp": 5,
+    "direction": "LONG",
+    "side": "Buy",
+    "bar_close_utc": "2026-12-16 06:00",
+    "bar_close_uk": "Wed 16 Dec 06:00",
+    "scan": "scan4h_20261216_0609",
+    "in_session": true,
+    "aoi": {
+     "lo": 0.59932,
+     "hi": 0.60088,
+     "tf": "4H",
+     "touches": 7
+    },
+    "entry": 0.60232,
+    "sl": 0.59891,
+    "tp": 0.61972,
+    "rr": 4.68,
+    "trigger": "plain close",
+    "reason": "W bull/D bull/4H bull (3/3) · plain close",
+    "labels": {
+     "EMA": "with trend",
+     "news": "clear"
+    },
+    "tiered_category": "NEAR_MISS",
+    "n_failed": 1,
+    "failed": [
+     {
+      "tag": "4H body close",
+      "condition": "candle",
+      "value": "no engulfing (body 0.35 ATR vs prior body 0.43 ATR)",
+      "threshold": "TRUE with-trend engulfing: body covers prior body (open to close), closes beyond it, body >= 0.3 ATR"
+     }
+    ],
+    "missing": "4H body close"
+   }
+  ],
   "missed": [],
   "clean": {
    "pairs": [
     "EURUSD",
     "GBPUSD",
     "USDCHF",
-    "USDCAD",
     "AUDUSD",
     "EURGBP",
     "AUDJPY",
     "AUDCAD",
+    "EURAUD",
     "GBPCAD",
     "CADJPY",
     "AUDCHF",
-    "NZDCHF",
-    "CADCHF"
+    "NZDCHF"
    ],
    "n_scanned": 29,
    "n_markets": 29,
-   "coverage": "29/29 scanned · 22:00 UK",
+   "coverage": "29/29 scanned · 06:00 UK",
    "rule": "both sides counter-trend or no AOI retested, and not listed above"
   }
  },
@@ -88,6 +199,13 @@
    "direction": "SHORT",
    "bar_close_utc": "2026-12-15 18:00",
    "reason": "Visual reject: two-week sideways chop inside the 0.55882-0.56182 D AOI with small overlapping candles; trigger is a small weak candle, not a clean break-and-retest, and tiered check shows opposing D/W support only 0.2R away (TP capped). Ben: skip choppy charts and small weak candles.",
+   "rule": "other"
+  },
+  {
+   "pair": "USDJPY",
+   "direction": "LONG",
+   "bar_close_utc": "2026-12-16 06:00",
+   "reason": "Visual reject: week-long sideways chop 161.6-162.1 with closes repeatedly inside the 161.632-161.908 AOI (legacy check: break only 0.8 ATR, no clean impulse); trigger engulfs only a tiny doji, stays below the 14:00 bearish body and buys straight into the 162.1 range-top wicks. Ben: skip choppy charts and small weak candles.",
    "rule": "other"
   }
  ],
