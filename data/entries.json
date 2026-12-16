@@ -18,10 +18,10 @@
     "hi": 161.795
    },
    "status": "near-miss (upstream log)",
-   "outcome": "unknown",
+   "outcome": "open",
    "outcome_r": null,
    "exit_utc": null,
-   "outcome_source": null,
+   "outcome_source": "simulated",
    "failed": [
     {
      "category": "body_close",
@@ -56,10 +56,10 @@
     "hi": 2.39834
    },
    "status": "waiting for trigger (near-miss)",
-   "outcome": "unknown",
+   "outcome": "not triggered",
    "outcome_r": null,
    "exit_utc": null,
-   "outcome_source": null,
+   "outcome_source": "simulated",
    "failed": [
     {
      "category": "body_close",
@@ -93,10 +93,10 @@
     "hi": 1.07765
    },
    "status": "near-miss (upstream log)",
-   "outcome": "unknown",
+   "outcome": "open",
    "outcome_r": null,
    "exit_utc": null,
-   "outcome_source": null,
+   "outcome_source": "simulated",
    "failed": [
     {
      "category": "body_close",
@@ -131,10 +131,10 @@
     "hi": 0.838
    },
    "status": "near-miss (upstream log)",
-   "outcome": "unknown",
+   "outcome": "open",
    "outcome_r": null,
    "exit_utc": null,
-   "outcome_source": null,
+   "outcome_source": "simulated",
    "failed": [
     {
      "category": "daily_aoi",
@@ -195,8 +195,8 @@
    "reason": null,
    "chart": null,
    "plan": false,
-   "seen_count": 2,
-   "last_seen_utc": "2026-12-16 10:00"
+   "seen_count": 3,
+   "last_seen_utc": "2026-12-16 14:00"
   },
   {
    "id": "20261216_0600_EURNZD_LONG",
@@ -430,9 +430,9 @@
     "hi": 2.397
    },
    "status": "waiting for trigger (near-miss)",
-   "outcome": "open",
-   "outcome_r": null,
-   "exit_utc": null,
+   "outcome": "SL",
+   "outcome_r": -1.0,
+   "exit_utc": "2026-12-16 10:00",
    "outcome_source": "simulated",
    "failed": [
     {
@@ -857,9 +857,9 @@
     "hi": 1.29245
    },
    "status": "near-miss (upstream log)",
-   "outcome": "open",
-   "outcome_r": null,
-   "exit_utc": null,
+   "outcome": "TP",
+   "outcome_r": 1.04,
+   "exit_utc": "2026-12-16 11:00",
    "outcome_source": "simulated",
    "failed": [
     {
@@ -1359,7 +1359,7 @@
     "hi": 173.65
    },
    "status": "planned",
-   "outcome": "not triggered",
+   "outcome": "open",
    "outcome_r": null,
    "exit_utc": null,
    "outcome_source": "simulated",
@@ -2243,9 +2243,9 @@
     "hi": 1.30828
    },
    "status": "near-miss (upstream log)",
-   "outcome": "open",
-   "outcome_r": null,
-   "exit_utc": null,
+   "outcome": "TP",
+   "outcome_r": 5.0,
+   "exit_utc": "2026-12-16 11:00",
    "outcome_source": "simulated",
    "failed": [
     {
@@ -2289,9 +2289,9 @@
     "hi": 1.55859
    },
    "status": "waiting for trigger (near-miss)",
-   "outcome": "open",
-   "outcome_r": null,
-   "exit_utc": null,
+   "outcome": "TP",
+   "outcome_r": 2.24,
+   "exit_utc": "2026-12-16 12:00",
    "outcome_source": "simulated",
    "failed": [
     {
@@ -5689,11 +5689,11 @@
  "summary": {
   "all": {
    "count": 143,
-   "closed": 93,
-   "wins": 32,
-   "win_rate": 0.344,
-   "avg_r": -0.02,
-   "total_r": -2.31
+   "closed": 97,
+   "wins": 35,
+   "win_rate": 0.361,
+   "avg_r": 0.05,
+   "total_r": 4.97
   },
   "logged_only": {
    "count": 20,
@@ -5714,11 +5714,11 @@
    },
    "near_miss": {
     "count": 95,
-    "closed": 58,
-    "wins": 24,
-    "win_rate": 0.414,
-    "avg_r": 0.09,
-    "total_r": 4.97
+    "closed": 62,
+    "wins": 27,
+    "win_rate": 0.435,
+    "avg_r": 0.2,
+    "total_r": 12.25
    },
    "out_of_session": {
     "count": 30,

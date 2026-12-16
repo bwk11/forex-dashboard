@@ -1,8 +1,8 @@
 {
  "schema_version": 1,
  "week_of": "Mon 14 Dec 2026",
- "last_checked_close_uk": "Wed 16 Dec 10:00",
- "price_asof_uk": "Wed 16 Dec 10:00",
+ "last_checked_close_uk": "Wed 16 Dec 14:00",
+ "price_asof_uk": "Wed 16 Dec 14:00",
  "counts": {
   "waiting": 8,
   "at_aoi": 2,
@@ -42,10 +42,10 @@
    },
    "chart": "ben_charts/01_USDJPY_LONG.png",
    "status": {
-    "price": 162.059,
-    "dist_pips": 76.9,
-    "last_close_uk": "Wed 16 Dec 10:00",
-    "price_asof_uk": "Wed 16 Dec 10:00",
+    "price": 162.062,
+    "dist_pips": 77.2,
+    "last_close_uk": "Wed 16 Dec 14:00",
+    "price_asof_uk": "Wed 16 Dec 14:00",
     "state": "waiting",
     "label": "Waiting",
     "detail": "77 pips to the AOI"
@@ -86,13 +86,13 @@
    "chart": "ben_charts/12_AUDJPY_REDO.png",
    "alt": "Backup: 4H close below 104.68, retest, entry 104.62, SL 105.10, TP 102.65",
    "status": {
-    "price": 103.837,
-    "dist_pips": 84.3,
-    "last_close_uk": "Wed 16 Dec 10:00",
-    "price_asof_uk": "Wed 16 Dec 10:00",
+    "price": 103.738,
+    "dist_pips": 94.2,
+    "last_close_uk": "Wed 16 Dec 14:00",
+    "price_asof_uk": "Wed 16 Dec 14:00",
     "state": "waiting",
     "label": "Waiting",
-    "detail": "84 pips to the AOI"
+    "detail": "94 pips to the AOI"
    }
   },
   {
@@ -129,13 +129,13 @@
    },
    "chart": "ben_charts/13_EURJPY_SHORT.png",
    "status": {
-    "price": 173.755,
-    "dist_pips": 10.5,
-    "last_close_uk": "Wed 16 Dec 10:00",
-    "price_asof_uk": "Wed 16 Dec 10:00",
+    "price": 173.502,
+    "dist_pips": 0.0,
+    "last_close_uk": "Wed 16 Dec 14:00",
+    "price_asof_uk": "Wed 16 Dec 14:00",
     "state": "at_aoi",
-    "label": "Touched AOI",
-    "detail": "Last 4H touched the zone, waiting for the engulfing"
+    "label": "At AOI",
+    "detail": "Price in the zone, waiting for the engulfing"
    }
   },
   {
@@ -168,13 +168,13 @@
    },
    "chart": "ben_charts/14_USDCAD_LONG.png",
    "status": {
-    "price": 1.44559,
-    "dist_pips": 94.9,
-    "last_close_uk": "Wed 16 Dec 10:00",
-    "price_asof_uk": "Wed 16 Dec 10:00",
+    "price": 1.44484,
+    "dist_pips": 87.4,
+    "last_close_uk": "Wed 16 Dec 14:00",
+    "price_asof_uk": "Wed 16 Dec 14:00",
     "state": "waiting",
     "label": "Waiting",
-    "detail": "95 pips to the AOI"
+    "detail": "87 pips to the AOI"
    }
   },
   {
@@ -206,13 +206,13 @@
    },
    "chart": "ben_charts/02_GBPAUD_LONG.png",
    "status": {
-    "price": 1.9949,
-    "dist_pips": 151.0,
-    "last_close_uk": "Wed 16 Dec 10:00",
-    "price_asof_uk": "Wed 16 Dec 10:00",
+    "price": 1.99374,
+    "dist_pips": 139.4,
+    "last_close_uk": "Wed 16 Dec 14:00",
+    "price_asof_uk": "Wed 16 Dec 14:00",
     "state": "waiting",
     "label": "Waiting",
-    "detail": "151 pips to the AOI"
+    "detail": "139 pips to the AOI"
    }
   },
   {
@@ -244,13 +244,13 @@
    },
    "chart": "ben_charts/03_EURUSD_SHORT.png",
    "status": {
-    "price": 1.07215,
-    "dist_pips": 84.5,
-    "last_close_uk": "Wed 16 Dec 10:00",
-    "price_asof_uk": "Wed 16 Dec 10:00",
+    "price": 1.07057,
+    "dist_pips": 100.3,
+    "last_close_uk": "Wed 16 Dec 14:00",
+    "price_asof_uk": "Wed 16 Dec 14:00",
     "state": "waiting",
     "label": "Waiting",
-    "detail": "85 pips to the AOI"
+    "detail": "100 pips to the AOI"
    }
   },
   {
@@ -282,13 +282,13 @@
    },
    "chart": "ben_charts/04_CHFJPY_SHORT.png",
    "status": {
-    "price": 186.07,
-    "dist_pips": 160.0,
-    "last_close_uk": "Wed 16 Dec 10:00",
-    "price_asof_uk": "Wed 16 Dec 10:00",
+    "price": 185.881,
+    "dist_pips": 178.9,
+    "last_close_uk": "Wed 16 Dec 14:00",
+    "price_asof_uk": "Wed 16 Dec 14:00",
     "state": "waiting",
     "label": "Waiting",
-    "detail": "160 pips to the AOI"
+    "detail": "179 pips to the AOI"
    }
   },
   {
@@ -320,10 +320,10 @@
    },
    "chart": "ben_charts/05_GBPCHF_LONG.png",
    "status": {
-    "price": 1.11316,
+    "price": 1.11267,
     "dist_pips": 0.0,
-    "last_close_uk": "Wed 16 Dec 10:00",
-    "price_asof_uk": "Wed 16 Dec 10:00",
+    "last_close_uk": "Wed 16 Dec 14:00",
+    "price_asof_uk": "Wed 16 Dec 14:00",
     "state": "at_aoi",
     "label": "At AOI",
     "detail": "Price in the zone, waiting for the engulfing"
@@ -358,13 +358,13 @@
    },
    "chart": "ben_charts/15_EURCAD_SHORT.png",
    "status": {
-    "price": 1.54982,
-    "dist_pips": 40.8,
-    "last_close_uk": "Wed 16 Dec 10:00",
-    "price_asof_uk": "Wed 16 Dec 10:00",
+    "price": 1.54674,
+    "dist_pips": 71.6,
+    "last_close_uk": "Wed 16 Dec 14:00",
+    "price_asof_uk": "Wed 16 Dec 14:00",
     "state": "waiting",
     "label": "Waiting",
-    "detail": "41 pips to the AOI"
+    "detail": "72 pips to the AOI"
    }
   },
   {
@@ -396,13 +396,13 @@
    },
    "chart": "ben_charts/06_GBPCAD_SHORT.png",
    "status": {
-    "price": 1.84769,
-    "dist_pips": 103.1,
-    "last_close_uk": "Wed 16 Dec 10:00",
-    "price_asof_uk": "Wed 16 Dec 10:00",
+    "price": 1.84394,
+    "dist_pips": 140.6,
+    "last_close_uk": "Wed 16 Dec 14:00",
+    "price_asof_uk": "Wed 16 Dec 14:00",
     "state": "waiting",
     "label": "Waiting",
-    "detail": "103 pips to the AOI"
+    "detail": "141 pips to the AOI"
    }
   },
   {
@@ -427,10 +427,10 @@
    "change": "Your SL is inside the swing lows; a real SL gives 1:1.4",
    "chart": "ben_charts/07_EURAUD_LONG.png",
    "status": {
-    "price": 1.67326,
-    "dist_pips": 200.6,
-    "last_close_uk": "Wed 16 Dec 10:00",
-    "price_asof_uk": "Wed 16 Dec 10:00",
+    "price": 1.67238,
+    "dist_pips": 191.8,
+    "last_close_uk": "Wed 16 Dec 14:00",
+    "price_asof_uk": "Wed 16 Dec 14:00",
     "state": "skip",
     "label": "Skip",
     "detail": ""
@@ -458,10 +458,10 @@
    "change": "Entering before any break and retest",
    "chart": "ben_charts/08_CADJPY_LONG.png",
    "status": {
-    "price": 112.104,
-    "dist_pips": 0.0,
-    "last_close_uk": "Wed 16 Dec 10:00",
-    "price_asof_uk": "Wed 16 Dec 10:00",
+    "price": 112.163,
+    "dist_pips": 1.3,
+    "last_close_uk": "Wed 16 Dec 14:00",
+    "price_asof_uk": "Wed 16 Dec 14:00",
     "state": "skip",
     "label": "Skip",
     "detail": ""
@@ -489,10 +489,10 @@
    "change": "SL inside the 0.5662 high; a real SL gives 1:0.9",
    "chart": "ben_charts/09_AUDCHF_SHORT.png",
    "status": {
-    "price": 0.55797,
-    "dist_pips": 50.3,
-    "last_close_uk": "Wed 16 Dec 10:00",
-    "price_asof_uk": "Wed 16 Dec 10:00",
+    "price": 0.55802,
+    "dist_pips": 49.8,
+    "last_close_uk": "Wed 16 Dec 14:00",
+    "price_asof_uk": "Wed 16 Dec 14:00",
     "state": "skip",
     "label": "Skip",
     "detail": ""
@@ -520,10 +520,10 @@
    "change": "SL above the swing lows; a real SL gives 1:0.8",
    "chart": "ben_charts/10_NZDCHF_LONG.png",
    "status": {
-    "price": 0.46496,
-    "dist_pips": 11.6,
-    "last_close_uk": "Wed 16 Dec 10:00",
-    "price_asof_uk": "Wed 16 Dec 10:00",
+    "price": 0.46505,
+    "dist_pips": 12.5,
+    "last_close_uk": "Wed 16 Dec 14:00",
+    "price_asof_uk": "Wed 16 Dec 14:00",
     "state": "skip",
     "label": "Skip",
     "detail": ""
@@ -532,5 +532,5 @@
  ],
  "rule": "Strict: any 2 of W/D/4H agree, body AOI, 4H break then retest then a true with-trend engulfing at a Mon-Thu 06/10/14/18 UK close, 1:2 or better. Market entries only.",
  "disclaimer": "Watch ideas, not positions. Screening aid, not financial advice.",
- "generated_utc": "2026-12-16 10:10"
+ "generated_utc": "2026-12-16 14:08"
 }
