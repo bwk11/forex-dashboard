@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "generated_utc": "2026-12-17 18:06:48",
+ "generated_utc": "2026-12-17 22:11:15",
  "latest_scan": {
-  "scan": "scan4h_20261217_1805",
-  "close_utc": "2026-12-17 18:00",
-  "close_uk": "Thu 17 Dec 18:00",
-  "run_uk": "Thu 17 Dec 2026 18:06",
-  "in_session": true,
+  "scan": "scan4h_20261217_2209",
+  "close_utc": "2026-12-17 22:00",
+  "close_uk": "Thu 17 Dec 22:00",
+  "run_uk": "Thu 17 Dec 2026 22:09",
+  "in_session": false,
   "n_markets": 29,
   "forced": false
  },
  "next_scan": {
-  "close_uk": "Thu 17 Dec 22:00",
-  "close_utc": "2026-12-17 22:00"
+  "close_uk": "Fri 18 Dec 02:00",
+  "close_utc": "2026-12-18 02:00"
  },
  "reset": {
   "cutoff_uk": "Wed 09 Dec 18:00",
@@ -23,45 +23,7 @@
  "source": "tiered",
  "sections": {
   "ready": [],
-  "near_miss": [
-   {
-    "pair": "USDJPY",
-    "dp": 3,
-    "direction": "LONG",
-    "side": "Buy",
-    "bar_close_utc": "2026-12-17 18:00",
-    "bar_close_uk": "Thu 17 Dec 18:00",
-    "scan": "scan4h_20261217_1805",
-    "in_session": true,
-    "aoi": {
-     "lo": 160.81,
-     "hi": 161.073,
-     "tf": "4H",
-     "touches": 7
-    },
-    "entry": 161.529,
-    "sl": 160.731,
-    "tp": 163.383,
-    "rr": 2.28,
-    "trigger": "plain close",
-    "reason": "W bull/D bull/4H bear (2/3) · plain close",
-    "labels": {
-     "EMA": "with trend",
-     "news": "clear"
-    },
-    "tiered_category": "NEAR_MISS",
-    "n_failed": 1,
-    "failed": [
-     {
-      "tag": "4H body close",
-      "condition": "candle",
-      "value": "no engulfing (body 0.91 ATR vs prior body 2.28 ATR)",
-      "threshold": "TRUE with-trend engulfing: body covers prior body (open to close), closes beyond it, body >= 0.3 ATR"
-     }
-    ],
-    "missing": "4H body close"
-   }
-  ],
+  "near_miss": [],
   "missed": [],
   "clean": {
    "pairs": [
@@ -72,7 +34,6 @@
     "AUDUSD",
     "NZDUSD",
     "EURGBP",
-    "EURJPY",
     "AUDJPY",
     "NZDJPY",
     "AUDCAD",
@@ -83,7 +44,7 @@
    ],
    "n_scanned": 29,
    "n_markets": 29,
-   "coverage": "29/29 scanned · 18:00 UK",
+   "coverage": "29/29 scanned · 22:00 UK",
    "rule": "both sides counter-trend or no AOI retested, and not listed above"
   }
  },
