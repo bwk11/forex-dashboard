@@ -1,6 +1,90 @@
 {
  "entries": [
   {
+   "id": "20261217_0600_GBPAUD_LONG",
+   "type": "near_miss",
+   "pair": "GBPAUD",
+   "dp": 5,
+   "direction": "LONG",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-12-17 06:00",
+   "date_uk": "Thu 17 Dec 06:00",
+   "entry": 1.9939,
+   "sl": 1.98752,
+   "tp": 2.00772,
+   "rr": 2.0,
+   "aoi": {
+    "lo": 1.98877,
+    "hi": 1.99278
+   },
+   "status": "near-miss (upstream log)",
+   "outcome": "unknown",
+   "outcome_r": null,
+   "exit_utc": null,
+   "outcome_source": null,
+   "failed": [
+    {
+     "category": "body_close",
+     "tag": "4H body close",
+     "condition": "candle",
+     "value": "no engulfing (body 0.47 ATR vs prior body 0.99 ATR)",
+     "threshold": "TRUE with-trend engulfing: body covers prior body (open to close), closes beyond it, body >= 0.3 ATR",
+     "detail": null
+    }
+   ],
+   "note": null,
+   "reason": null,
+   "chart": null,
+   "plan": false,
+   "seen_count": 1
+  },
+  {
+   "id": "20261217_0600_AUDNZD_SHORT",
+   "type": "near_miss",
+   "pair": "AUDNZD",
+   "dp": 5,
+   "direction": "SHORT",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-12-17 06:00",
+   "date_uk": "Thu 17 Dec 06:00",
+   "entry": 1.20383,
+   "sl": 1.2076,
+   "tp": 1.19798,
+   "rr": 1.39,
+   "aoi": {
+    "lo": 1.2047,
+    "hi": 1.2069
+   },
+   "status": "near-miss (upstream log)",
+   "outcome": "unknown",
+   "outcome_r": null,
+   "exit_utc": null,
+   "outcome_source": null,
+   "failed": [
+    {
+     "category": "body_close",
+     "tag": "4H body close",
+     "condition": "candle",
+     "value": "no engulfing (body 0.60 ATR vs prior body 1.77 ATR)",
+     "threshold": "TRUE with-trend engulfing: body covers prior body (open to close), closes beyond it, body >= 0.3 ATR",
+     "detail": null
+    },
+    {
+     "category": "rr",
+     "tag": "1:2 RR",
+     "condition": "rr",
+     "value": "1.39 (TP capped by opposing D/W AOI)",
+     "threshold": ">= 2.0 from the trigger close",
+     "detail": null
+    }
+   ],
+   "note": null,
+   "reason": null,
+   "chart": null,
+   "plan": false,
+   "seen_count": 1
+  },
+  {
    "id": "20261216_2200_NZDJPY_SHORT",
    "type": "out_of_session",
    "pair": "NZDJPY",
@@ -18,10 +102,10 @@
     "hi": 86.594
    },
    "status": "waiting for trigger (near-miss)",
-   "outcome": "unknown",
+   "outcome": "open",
    "outcome_r": null,
    "exit_utc": null,
-   "outcome_source": null,
+   "outcome_source": "simulated",
    "failed": [
     {
      "category": "session",
@@ -5816,7 +5900,7 @@
  ],
  "summary": {
   "all": {
-   "count": 146,
+   "count": 148,
    "closed": 100,
    "wins": 37,
    "win_rate": 0.37,
@@ -5841,7 +5925,7 @@
     "total_r": -0.68
    },
    "near_miss": {
-    "count": 97,
+    "count": 99,
     "closed": 65,
     "wins": 29,
     "win_rate": 0.446,
