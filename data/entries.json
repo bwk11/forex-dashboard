@@ -1,6 +1,135 @@
 {
  "entries": [
   {
+   "id": "20261217_1000_GBPJPY_SHORT",
+   "type": "near_miss",
+   "pair": "GBPJPY",
+   "dp": 3,
+   "direction": "SHORT",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-12-17 10:00",
+   "date_uk": "Thu 17 Dec 10:00",
+   "entry": 206.965,
+   "sl": 207.50401,
+   "tp": 205.81198,
+   "rr": 2.0,
+   "aoi": {
+    "lo": 207.133,
+    "hi": 207.392
+   },
+   "status": "waiting for trigger (near-miss)",
+   "outcome": "unknown",
+   "outcome_r": null,
+   "exit_utc": null,
+   "outcome_source": null,
+   "failed": [
+    {
+     "category": "body_close",
+     "condition": "engulfing/rejection 4H body close at the AOI edge",
+     "value": "doji / tiny candle (body 0.12 ATR, 13% of range)",
+     "threshold": "close below 206.965",
+     "detail": "WAITING for trigger: a 4H candle CLOSING below 206.965 as a true bearish engulfing (covering the prior body) or a clean bearish rejection pin from the AOI; last candle: doji / tiny candle (body 0.12 ATR, 13% of range). SL then beyond the trigger wick if it goes past 207.504"
+    }
+   ],
+   "note": null,
+   "reason": "weekly bearish, daily bearish, 4H bearish (3/3 aligned, W+D ideal); 4H AOI 207.133-207.392 (3 touches) broken by a 4H body close on Wed 16 Dec 14:00 UK, 1 retest wick(s) back to the AOI edge, 1 chop crossings",
+   "chart": "charts/scan4h_20261217_1007__charts__GBPJPY_SHORT_4H.png",
+   "plan": false,
+   "seen_count": 1
+  },
+  {
+   "id": "20261217_1000_EURNZD_LONG",
+   "type": "near_miss",
+   "pair": "EURNZD",
+   "dp": 5,
+   "direction": "LONG",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-12-17 10:00",
+   "date_uk": "Thu 17 Dec 10:00",
+   "entry": 2.01168,
+   "sl": 1.99911,
+   "tp": 2.01915,
+   "rr": 0.55,
+   "aoi": {
+    "lo": 2.00027,
+    "hi": 2.00489
+   },
+   "status": "near-miss (upstream log)",
+   "outcome": "unknown",
+   "outcome_r": null,
+   "exit_utc": null,
+   "outcome_source": null,
+   "failed": [
+    {
+     "category": "daily_aoi",
+     "tag": "daily AOI",
+     "condition": "aoi",
+     "value": "4H zone, in current leg True, last body reaction 1.9w ago, opposing D/W AOI 0.6R away",
+     "threshold": "inside current W/D leg, reaction <= 26w, not trading into an opposing AOI (< 1R)",
+     "detail": null
+    },
+    {
+     "category": "rr",
+     "tag": "1:2 RR",
+     "condition": "rr",
+     "value": "0.55 (TP capped by opposing D/W AOI)",
+     "threshold": ">= 2.0 from the trigger close",
+     "detail": null
+    }
+   ],
+   "note": null,
+   "reason": null,
+   "chart": null,
+   "plan": false,
+   "seen_count": 1
+  },
+  {
+   "id": "20261217_1000_EURGBP_LONG",
+   "type": "near_miss",
+   "pair": "EURGBP",
+   "dp": 5,
+   "direction": "LONG",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-12-17 10:00",
+   "date_uk": "Thu 17 Dec 10:00",
+   "entry": 0.83712,
+   "sl": 0.83443,
+   "tp": 0.84089,
+   "rr": 1.24,
+   "aoi": {
+    "lo": 0.83474,
+    "hi": 0.83597
+   },
+   "status": "near-miss (upstream log)",
+   "outcome": "unknown",
+   "outcome_r": null,
+   "exit_utc": null,
+   "outcome_source": null,
+   "failed": [
+    {
+     "category": "rr",
+     "tag": "1:2 RR",
+     "condition": "rr",
+     "value": "1.24 (TP capped by opposing D/W AOI)",
+     "threshold": ">= 2.0 from the trigger close",
+     "detail": null
+    },
+    {
+     "category": "news",
+     "tag": "news",
+     "condition": "news (label only)",
+     "value": "high-impact event within -2h/+1h",
+     "threshold": "no red-folder event -2h/+1h",
+     "detail": null
+    }
+   ],
+   "note": null,
+   "reason": null,
+   "chart": null,
+   "plan": false,
+   "seen_count": 1
+  },
+  {
    "id": "20261217_0600_GBPAUD_LONG",
    "type": "near_miss",
    "pair": "GBPAUD",
@@ -18,10 +147,10 @@
     "hi": 1.99278
    },
    "status": "near-miss (upstream log)",
-   "outcome": "unknown",
+   "outcome": "open",
    "outcome_r": null,
    "exit_utc": null,
-   "outcome_source": null,
+   "outcome_source": "simulated",
    "failed": [
     {
      "category": "body_close",
@@ -56,10 +185,10 @@
     "hi": 1.2069
    },
    "status": "near-miss (upstream log)",
-   "outcome": "unknown",
+   "outcome": "open",
    "outcome_r": null,
    "exit_utc": null,
-   "outcome_source": null,
+   "outcome_source": "simulated",
    "failed": [
     {
      "category": "body_close",
@@ -2224,7 +2353,7 @@
     "hi": 0.85347
    },
    "status": "near-miss (upstream log)",
-   "outcome": "open",
+   "outcome": "expired",
    "outcome_r": null,
    "exit_utc": null,
    "outcome_source": "simulated",
@@ -2362,7 +2491,7 @@
     "hi": 0.77711
    },
    "status": "near-miss (upstream log)",
-   "outcome": "open",
+   "outcome": "expired",
    "outcome_r": null,
    "exit_utc": null,
    "outcome_source": "simulated",
@@ -5900,7 +6029,7 @@
  ],
  "summary": {
   "all": {
-   "count": 148,
+   "count": 151,
    "closed": 100,
    "wins": 37,
    "win_rate": 0.37,
@@ -5925,7 +6054,7 @@
     "total_r": -0.68
    },
    "near_miss": {
-    "count": 99,
+    "count": 102,
     "closed": 65,
     "wins": 29,
     "win_rate": 0.446,
