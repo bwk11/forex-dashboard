@@ -18,10 +18,10 @@
     "hi": 0.77455
    },
    "status": "waiting for trigger (near-miss)",
-   "outcome": "unknown",
+   "outcome": "open",
    "outcome_r": null,
    "exit_utc": null,
-   "outcome_source": null,
+   "outcome_source": "simulated",
    "failed": [
     {
      "category": "body_close",
@@ -41,7 +41,8 @@
    "reason": "weekly bearish, daily bearish, 4H bearish (3/3 aligned, W+D ideal); 4H AOI 0.77322-0.77455 (6 touches) broken by a 4H body close on Thu 10 Dec 18:00 UK, 12 retest wick(s) back to the AOI edge, 0 chop crossings",
    "chart": "charts/scan4h_20261218_1406__charts__NZDCAD_SHORT_4H.png",
    "plan": false,
-   "seen_count": 1
+   "seen_count": 2,
+   "last_seen_utc": "2026-12-18 18:00"
   },
   {
    "id": "20261218_1000_NZDUSD_SHORT",
@@ -84,8 +85,8 @@
    "reason": "weekly bearish, daily bearish, 4H bearish (3/3 aligned, W+D ideal); 4H AOI 0.53534-0.53664 (4 touches) broken by a 4H body close on Mon 14 Dec 18:00 UK, 10 retest wick(s) back to the AOI edge, 3 chop crossings",
    "chart": "charts/scan4h_20261218_1008__charts__NZDUSD_SHORT_4H.png",
    "plan": false,
-   "seen_count": 2,
-   "last_seen_utc": "2026-12-18 14:00"
+   "seen_count": 3,
+   "last_seen_utc": "2026-12-18 18:00"
   },
   {
    "id": "20261218_1000_GBPAUD_LONG",
@@ -654,9 +655,9 @@
     "hi": 86.594
    },
    "status": "waiting for trigger (near-miss)",
-   "outcome": "open",
-   "outcome_r": null,
-   "exit_utc": null,
+   "outcome": "SL",
+   "outcome_r": -1.0,
+   "exit_utc": "2026-12-18 16:00",
    "outcome_source": "simulated",
    "failed": [
     {
@@ -1233,9 +1234,9 @@
     "hi": 0.56182
    },
    "status": "invalidated",
-   "outcome": "open",
-   "outcome_r": null,
-   "exit_utc": null,
+   "outcome": "SL",
+   "outcome_r": -1.0,
+   "exit_utc": "2026-12-18 16:00",
    "outcome_source": "simulated",
    "failed": [],
    "note": "INVALIDATED: Visual reject: two-week sideways chop inside the 0.55882-0.56182 D AOI with small overlapping candles; trigger is a small weak candle, not a clean break-and-retest, and tiered check shows opposing D/W support only 0.2R away (TP capped). Ben: skip choppy charts and small weak candles.",
@@ -1807,9 +1808,9 @@
     "hi": 1.97907
    },
    "status": "near-miss (upstream log)",
-   "outcome": "open",
-   "outcome_r": null,
-   "exit_utc": null,
+   "outcome": "SL",
+   "outcome_r": -1.0,
+   "exit_utc": "2026-12-18 17:00",
    "outcome_source": "simulated",
    "failed": [
     {
@@ -6455,11 +6456,11 @@
  "summary": {
   "all": {
    "count": 161,
-   "closed": 118,
+   "closed": 120,
    "wins": 42,
-   "win_rate": 0.356,
-   "avg_r": 0.01,
-   "total_r": 1.48
+   "win_rate": 0.35,
+   "avg_r": -0.0,
+   "total_r": -0.52
   },
   "logged_only": {
    "count": 20,
@@ -6480,19 +6481,19 @@
    },
    "near_miss": {
     "count": 107,
-    "closed": 82,
+    "closed": 83,
     "wins": 34,
-    "win_rate": 0.415,
-    "avg_r": 0.12,
-    "total_r": 9.76
+    "win_rate": 0.41,
+    "avg_r": 0.11,
+    "total_r": 8.76
    },
    "out_of_session": {
     "count": 36,
-    "closed": 26,
+    "closed": 27,
     "wins": 5,
-    "win_rate": 0.192,
-    "avg_r": -0.38,
-    "total_r": -9.93
+    "win_rate": 0.185,
+    "avg_r": -0.4,
+    "total_r": -10.93
    },
    "plan": {
     "count": 9,
