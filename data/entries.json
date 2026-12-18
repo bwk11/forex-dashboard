@@ -204,8 +204,8 @@
    "reason": null,
    "chart": null,
    "plan": false,
-   "seen_count": 2,
-   "last_seen_utc": "2026-12-17 22:00"
+   "seen_count": 3,
+   "last_seen_utc": "2026-12-18 06:00"
   },
   {
    "id": "20261217_1000_GBPJPY_SHORT",
@@ -454,7 +454,8 @@
    "reason": "weekly bearish, daily bearish, 4H bearish (3/3 aligned, consecutive W+D); 4H H&S neck retest: LS 87.228, head 87.753, RS 86.877; neck D AOI 86.326-86.594 (3 touches) broken Wed 16 Dec 18:00 UK, then retested. Trigger: rejection pin (clean rejection wick into the zone (heads-up until engulfed)).",
    "chart": "charts/scan4h_20261216_2209__charts__NZDJPY_SHORT_4H.png",
    "plan": false,
-   "seen_count": 1
+   "seen_count": 2,
+   "last_seen_utc": "2026-12-18 06:00"
   },
   {
    "id": "20261216_1800_GBPJPY_SHORT",
@@ -604,9 +605,9 @@
     "hi": 2.39834
    },
    "status": "waiting for trigger (near-miss)",
-   "outcome": "open",
-   "outcome_r": null,
-   "exit_utc": null,
+   "outcome": "SL",
+   "outcome_r": -1.0,
+   "exit_utc": "2026-12-17 22:00",
    "outcome_source": "simulated",
    "failed": [
     {
@@ -743,8 +744,8 @@
    "reason": null,
    "chart": null,
    "plan": false,
-   "seen_count": 3,
-   "last_seen_utc": "2026-12-16 14:00"
+   "seen_count": 4,
+   "last_seen_utc": "2026-12-18 06:00"
   },
   {
    "id": "20261216_0600_EURNZD_LONG",
@@ -1206,9 +1207,9 @@
     "hi": 0.46251
    },
    "status": "near-miss (upstream log)",
-   "outcome": "open",
-   "outcome_r": null,
-   "exit_utc": null,
+   "outcome": "SL",
+   "outcome_r": -1.0,
+   "exit_utc": "2026-12-17 22:00",
    "outcome_source": "simulated",
    "failed": [
     {
@@ -2095,9 +2096,9 @@
     "hi": 161.286
    },
    "status": "triggered",
-   "outcome": "open",
-   "outcome_r": null,
-   "exit_utc": null,
+   "outcome": "SL",
+   "outcome_r": -1.0,
+   "exit_utc": "2026-12-18 05:00",
    "outcome_source": "simulated",
    "failed": [
     {
@@ -6238,11 +6239,11 @@
  "summary": {
   "all": {
    "count": 156,
-   "closed": 111,
+   "closed": 114,
    "wins": 42,
-   "win_rate": 0.378,
-   "avg_r": 0.08,
-   "total_r": 8.48
+   "win_rate": 0.368,
+   "avg_r": 0.05,
+   "total_r": 5.48
   },
   "logged_only": {
    "count": 20,
@@ -6263,19 +6264,19 @@
    },
    "near_miss": {
     "count": 107,
-    "closed": 76,
+    "closed": 78,
     "wins": 34,
-    "win_rate": 0.447,
-    "avg_r": 0.21,
-    "total_r": 15.76
+    "win_rate": 0.436,
+    "avg_r": 0.18,
+    "total_r": 13.76
    },
    "out_of_session": {
     "count": 31,
-    "closed": 25,
+    "closed": 26,
     "wins": 5,
-    "win_rate": 0.2,
-    "avg_r": -0.36,
-    "total_r": -8.93
+    "win_rate": 0.192,
+    "avg_r": -0.38,
+    "total_r": -9.93
    },
    "plan": {
     "count": 9,
