@@ -1,6 +1,42 @@
 {
  "entries": [
   {
+   "id": "20261218_2200_AUDCHF_SHORT",
+   "type": "out_of_session",
+   "pair": "AUDCHF",
+   "dp": 5,
+   "direction": "SHORT",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-12-18 22:00",
+   "date_uk": "Fri 18 Dec 22:00",
+   "entry": 0.56081,
+   "sl": 0.56346,
+   "tp": 0.55463,
+   "rr": 2.04,
+   "aoi": {
+    "lo": 0.55882,
+    "hi": 0.56182
+   },
+   "status": "triggered",
+   "outcome": "unknown",
+   "outcome_r": null,
+   "exit_utc": null,
+   "outcome_source": null,
+   "failed": [
+    {
+     "category": "session",
+     "condition": "tradable 4H close (Mon-Thu 06/10/14/18 UK)",
+     "value": "no trades on Friday",
+     "threshold": "in session"
+    }
+   ],
+   "note": null,
+   "reason": "weekly bullish, daily bearish, 4H bearish (2/3 aligned, consecutive D+4H); 4H H&S neck retest: LS 0.56518, head 0.56530, RS 0.56444; neck D AOI 0.55882-0.56182 (13 touches) broken Tue 15 Dec 02:00 UK, then retested. Trigger: bearish engulfing (99.9%) (body covers 99.9% of the previous candle body).",
+   "chart": "charts/scan4h_20261218_2213__charts__AUDCHF_SHORT_4H.png",
+   "plan": false,
+   "seen_count": 1
+  },
+  {
    "id": "20261218_1400_NZDCAD_SHORT",
    "type": "out_of_session",
    "pair": "NZDCAD",
@@ -1967,7 +2003,7 @@
     "hi": 3760.865
    },
    "status": "waiting for trigger (near-miss)",
-   "outcome": "open",
+   "outcome": "expired",
    "outcome_r": null,
    "exit_utc": null,
    "outcome_source": "simulated",
@@ -2126,7 +2162,7 @@
     "hi": 173.65
    },
    "status": "planned",
-   "outcome": "open",
+   "outcome": "expired",
    "outcome_r": null,
    "exit_utc": null,
    "outcome_source": "simulated",
@@ -2155,7 +2191,7 @@
     "hi": 0.92912
    },
    "status": "triggered",
-   "outcome": "open",
+   "outcome": "expired",
    "outcome_r": null,
    "exit_utc": null,
    "outcome_source": "simulated",
@@ -2255,7 +2291,7 @@
     "hi": 104.93
    },
    "status": "planned",
-   "outcome": "open",
+   "outcome": "expired",
    "outcome_r": null,
    "exit_utc": null,
    "outcome_source": "simulated",
@@ -2284,7 +2320,7 @@
     "hi": 0.9366
    },
    "status": "planned",
-   "outcome": "open",
+   "outcome": "expired",
    "outcome_r": null,
    "exit_utc": null,
    "outcome_source": "simulated",
@@ -6455,7 +6491,7 @@
  ],
  "summary": {
   "all": {
-   "count": 161,
+   "count": 162,
    "closed": 120,
    "wins": 42,
    "win_rate": 0.35,
@@ -6488,7 +6524,7 @@
     "total_r": 8.76
    },
    "out_of_session": {
-    "count": 36,
+    "count": 37,
     "closed": 27,
     "wins": 5,
     "win_rate": 0.185,
