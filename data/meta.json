@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "generated_utc": "2026-12-18 22:14:41",
- "generated_uk": "Fri 18 Dec 2026 22:14",
+ "generated_utc": "2026-12-20 18:25:39",
+ "generated_uk": "Sun 20 Dec 2026 18:25",
  "last_4h_close_utc": "2026-12-18 22:00",
  "last_4h_close_uk": "Fri 18 Dec 22:00",
  "last_scan": "scan4h_20261218_2213",
  "shown_scan": "scan4h_20261217_1805",
  "price_data_through_utc": "2026-12-18 22:00",
- "weekly_structure_asof_uk": "Fri 11 Dec 22:00",
+ "weekly_structure_asof_uk": "Fri 18 Dec 22:00",
  "sources": {
   "scan4h": {
    "path": "results/scan4h_20261218_2213",
@@ -20,14 +20,14 @@
    "detail": "63 rows"
   },
   "sunday_data": {
-   "path": "results/sunday_20261213/data.json",
+   "path": "results/sunday_20261220/data.json",
    "found": true,
    "detail": "weekly/daily structure + AOI zones"
   },
   "weekly_plans": {
-   "path": "results/rescan_sunday_20261213/plans.json",
+   "path": "results/rescan_sunday_20261220/plans.json",
    "found": true,
-   "detail": "9 plan trades"
+   "detail": "10 plan trades"
   },
   "overrides": {
    "path": "dashboard/overrides.json",
@@ -61,8 +61,8 @@
   "valid": 0,
   "near_misses": 1,
   "out_of_session_recent": 17,
-  "entries": 164,
-  "charts": 119
+  "entries": 165,
+  "charts": 120
  },
  "disclaimer": "Alert/research only - not financial advice"
 }

@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_utc": "2026-12-18 22:14:01",
+ "generated_utc": "2026-12-20 18:25:39",
  "method": {
   "window": "10 trading days after the 4H close (expired / still_open)",
   "entry": "market fill at the 4H close; LONG pays the ask (+spread), SHORT fills at the bid",
@@ -741,7 +741,7 @@
     "hi": 1.99278
    },
    "entry": 1.99677,
-   "sl": 1.987518991228908,
+   "sl": 1.9875189912289082,
    "tp": 2.0163220175421834,
    "planned_rr": 2.0,
    "status_flag": "rejected_invalidated",
@@ -782,7 +782,7 @@
    },
    "entry": 2.39549,
    "sl": 2.38404463033614,
-   "tp": 2.419430739327721,
+   "tp": 2.4194307393277206,
    "planned_rr": 2.0,
    "status_flag": "rejected_invalidated",
    "failed_tags": [],
@@ -1074,7 +1074,7 @@
    },
    "entry": 207.147,
    "sl": 208.19114408148377,
-   "tp": 204.9837118370324,
+   "tp": 204.98371183703242,
    "planned_rr": 2.0,
    "status_flag": "rejected_invalidated",
    "failed_tags": [],
