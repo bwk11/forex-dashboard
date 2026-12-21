@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "generated_utc": "2026-12-18 22:14:42",
+ "generated_utc": "2026-12-21 06:15:08",
  "latest_scan": {
-  "scan": "scan4h_20261218_2213",
-  "close_utc": "2026-12-18 22:00",
-  "close_uk": "Fri 18 Dec 22:00",
-  "run_uk": "Fri 18 Dec 2026 22:13",
-  "in_session": false,
+  "scan": "scan4h_20261221_0613",
+  "close_utc": "2026-12-21 06:00",
+  "close_uk": "Mon 21 Dec 06:00",
+  "run_uk": "Mon 21 Dec 2026 06:13",
+  "in_session": true,
   "n_markets": 29,
   "forced": false
  },
  "next_scan": {
-  "close_uk": "Mon 21 Dec 02:00",
-  "close_utc": "2026-12-21 02:00"
+  "close_uk": "Mon 21 Dec 10:00",
+  "close_utc": "2026-12-21 10:00"
  },
  "reset": {
   "cutoff_uk": "Wed 09 Dec 18:00",
@@ -25,41 +25,41 @@
   "ready": [],
   "near_miss": [
    {
-    "pair": "NZDUSD",
+    "pair": "EURNZD",
     "dp": 5,
-    "direction": "SHORT",
-    "side": "Sell",
-    "bar_close_utc": "2026-12-18 22:00",
-    "bar_close_uk": "Fri 18 Dec 22:00",
-    "scan": "scan4h_20261218_2213",
-    "in_session": false,
+    "direction": "LONG",
+    "side": "Buy",
+    "bar_close_utc": "2026-12-21 06:00",
+    "bar_close_uk": "Mon 21 Dec 06:00",
+    "scan": "scan4h_20261221_0613",
+    "in_session": true,
     "aoi": {
-     "lo": 0.53534,
-     "hi": 0.53664,
-     "tf": "4H",
-     "touches": 4
+     "lo": 1.98935,
+     "hi": 1.99144,
+     "tf": "D",
+     "touches": 5
     },
-    "entry": 0.5352,
-    "sl": 0.53706,
-    "tp": 0.5305,
-    "rr": 2.27,
+    "entry": 1.99372,
+    "sl": 1.98823,
+    "tp": 2.00028,
+    "rr": 1.06,
     "trigger": "2-body engulfing",
-    "reason": "W bear/D bear/4H bear (3/3) · 2-body engulfing",
+    "reason": "W bull/D bull/4H bear (2/3) · 2-body engulfing",
     "labels": {
-     "EMA": "with trend",
+     "EMA": "against (price on wrong side of 4H EMA50)",
      "news": "clear"
     },
-    "tiered_category": "OUT_OF_SESSION",
+    "tiered_category": "NEAR_MISS",
     "n_failed": 1,
     "failed": [
      {
-      "tag": "session window",
-      "condition": "session",
-      "value": "Fri 18 Dec 2026 22:00",
-      "threshold": "Mon-Thu 06/10/14/18 UK"
+      "tag": "1:2 RR",
+      "condition": "rr",
+      "value": "1.06 (TP capped by opposing D/W AOI)",
+      "threshold": ">= 2.0 from the trigger close"
      }
     ],
-    "missing": "Session"
+    "missing": "1:2 R:R (1.06 (TP capped by opposing D/W AOI))"
    }
   ],
   "missed": [],
@@ -67,20 +67,21 @@
    "pairs": [
     "EURUSD",
     "GBPUSD",
-    "USDCHF",
     "AUDUSD",
     "EURGBP",
     "EURJPY",
     "GBPJPY",
     "AUDJPY",
     "AUDCAD",
+    "EURCAD",
     "GBPCAD",
     "CADJPY",
+    "AUDCHF",
     "NZDCHF"
    ],
    "n_scanned": 29,
    "n_markets": 29,
-   "coverage": "29/29 scanned · 22:00 UK",
+   "coverage": "29/29 scanned · 06:00 UK",
    "rule": "both sides counter-trend or no AOI retested, and not listed above"
   }
  },
@@ -161,6 +162,13 @@
    "bar_close_utc": "2026-12-16 18:00",
    "reason": "Visual reject: 4H in a clear downtrend of lower highs from 2.412 (4H bearish, EMA against); trigger low 2.39166 never reached the 2.38533-2.39033 AOI; buying a single green candle against the 4H leg in choppy price, not a break-and-retest. Ben: skip choppy charts.",
    "rule": "other"
+  },
+  {
+   "pair": "GBPNZD",
+   "direction": "LONG",
+   "bar_close_utc": "2026-12-21 06:00",
+   "reason": "Visual reject: small weak trigger (body 0.33 ATR) after a small bearish candle (0.28 ATR) at the bottom of a 4H down-leg of lower highs from 2.405; price drifted down into the 2.37892-2.38317 support from above with no prior 4H body-close break and retest (tiered soft: pullback to AOI, no flip; legacy check: price was not on the other side of the whole zone). 4H bearish, EMA against. Ben: skip small weak candles; entry needs break, retest, then true engulfing.",
+   "rule": "4H body close"
   }
  ],
  "pile2_ranking": [
@@ -179,18 +187,18 @@
    "promotion_candidate": false
   },
   {
-   "category": "session window",
-   "resolved": 16,
-   "win_rate": 0.5,
-   "avg_r": 0.649,
-   "promotion_candidate": false
-  },
-  {
    "category": "4H body close",
    "resolved": 87,
    "win_rate": 0.4598,
    "avg_r": 0.587,
    "promotion_candidate": true
+  },
+  {
+   "category": "session window",
+   "resolved": 18,
+   "win_rate": 0.4444,
+   "avg_r": 0.583,
+   "promotion_candidate": false
   },
   {
    "category": "1:2 RR",

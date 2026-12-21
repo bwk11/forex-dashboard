@@ -49,8 +49,8 @@
    "h4_now": "bearish",
    "bias": "bullish",
    "bias_basis": "weekly + daily in sync",
-   "price": 161.736,
-   "price_asof_utc": "2026-12-18 22:00",
+   "price": 161.815,
+   "price_asof_utc": "2026-12-21 06:00",
    "sunday_price": 161.736,
    "pip": 0.01,
    "leg_weekly": [
@@ -93,10 +93,10 @@
      "position": "below",
      "dist_pips": 184.0,
      "last_respected": "2026-12-01",
-     "age_days": 17.0,
-     "freshness": 0.571,
+     "age_days": 20.0,
+     "freshness": 0.517,
      "recent_touches": 7,
-     "score": 48.5
+     "score": 43.9
     },
     {
      "tf": "D",
@@ -108,10 +108,10 @@
      "position": "below",
      "dist_pips": 134.6,
      "last_respected": "2026-12-08",
-     "age_days": 10.0,
-     "freshness": 0.719,
+     "age_days": 13.0,
+     "freshness": 0.651,
      "recent_touches": 3,
-     "score": 45.8
+     "score": 41.5
     },
     {
      "tf": "W",
@@ -123,10 +123,10 @@
      "position": "below",
      "dist_pips": 344.5,
      "last_respected": "2026-11-06",
-     "age_days": 42.0,
-     "freshness": 0.595,
+     "age_days": 45.0,
+     "freshness": 0.573,
      "recent_touches": 5,
-     "score": 40.9
+     "score": 39.4
     },
     {
      "tf": "W",
@@ -138,10 +138,10 @@
      "position": "below",
      "dist_pips": 397.2,
      "last_respected": "2026-11-06",
-     "age_days": 42.0,
-     "freshness": 0.595,
+     "age_days": 45.0,
+     "freshness": 0.573,
      "recent_touches": 9,
-     "score": 40.9
+     "score": 39.4
     },
     {
      "tf": "D",
@@ -153,10 +153,10 @@
      "position": "below",
      "dist_pips": 295.0,
      "last_respected": "2026-11-23",
-     "age_days": 25.0,
-     "freshness": 0.438,
-     "recent_touches": 7,
-     "score": 37.2
+     "age_days": 28.0,
+     "freshness": 0.397,
+     "recent_touches": 6,
+     "score": 33.7
     },
     {
      "tf": "D",
@@ -168,10 +168,10 @@
      "position": "below",
      "dist_pips": 262.8,
      "last_respected": "2026-11-24",
-     "age_days": 24.0,
-     "freshness": 0.453,
+     "age_days": 27.0,
+     "freshness": 0.41,
      "recent_touches": 4,
-     "score": 26.5
+     "score": 24.0
     },
     {
      "tf": "D",
@@ -183,10 +183,10 @@
      "position": "below",
      "dist_pips": 379.8,
      "last_respected": "2026-11-10",
-     "age_days": 38.0,
-     "freshness": 0.285,
-     "recent_touches": 12,
-     "score": 14.5
+     "age_days": 41.0,
+     "freshness": 0.258,
+     "recent_touches": 11,
+     "score": 13.2
     },
     {
      "tf": "D",
@@ -198,10 +198,10 @@
      "position": "below",
      "dist_pips": 335.2,
      "last_respected": "2026-11-10",
-     "age_days": 38.0,
-     "freshness": 0.285,
-     "recent_touches": 9,
-     "score": 10.0
+     "age_days": 41.0,
+     "freshness": 0.258,
+     "recent_touches": 6,
+     "score": 9.0
     },
     {
      "tf": "D",
@@ -213,10 +213,10 @@
      "position": "below",
      "dist_pips": 429.7,
      "last_respected": "2026-11-02",
-     "age_days": 46.0,
-     "freshness": 0.219,
+     "age_days": 49.0,
+     "freshness": 0.198,
      "recent_touches": 3,
-     "score": 7.7
+     "score": 6.9
     },
     {
      "tf": "D",
@@ -228,10 +228,10 @@
      "position": "below",
      "dist_pips": 515.6,
      "last_respected": "2026-09-18",
-     "age_days": 91.0,
-     "freshness": 0.05,
+     "age_days": 94.0,
+     "freshness": 0.045,
      "recent_touches": 0,
-     "score": 2.1
+     "score": 1.9
     },
     {
      "tf": "W",
@@ -243,7 +243,7 @@
      "position": "below",
      "dist_pips": 2089.3,
      "last_respected": "2024-09-20",
-     "age_days": 819.0,
+     "age_days": 822.0,
      "freshness": 0.0,
      "recent_touches": 0,
      "score": 0.0
@@ -258,7 +258,7 @@
      "position": "below",
      "dist_pips": 2297.4,
      "last_respected": "2023-07-21",
-     "age_days": 1246.0,
+     "age_days": 1249.0,
      "freshness": 0.0,
      "recent_touches": 0,
      "score": 0.0
@@ -273,8 +273,8 @@
      "touches": 4,
      "position": "below",
      "dist_pips": 134.6,
-     "score": 45.8,
-     "freshness": 0.719,
+     "score": 41.5,
+     "freshness": 0.651,
      "last_respected": "2026-12-08",
      "in_trend_direction": true,
      "reason": "D support 135 pips below · 4 touches · last body touch 2026-12-08"
@@ -287,8 +287,8 @@
      "touches": 9,
      "position": "below",
      "dist_pips": 184.0,
-     "score": 48.5,
-     "freshness": 0.571,
+     "score": 43.9,
+     "freshness": 0.517,
      "last_respected": "2026-12-01",
      "in_trend_direction": true,
      "reason": "D support 184 pips below · 9 touches · last body touch 2026-12-01"
@@ -306,8 +306,8 @@
    "h4_now": "bearish",
    "bias": "bearish",
    "bias_basis": "weekly + daily in sync (4H also)",
-   "price": 0.64569,
-   "price_asof_utc": "2026-12-18 22:00",
+   "price": 0.64726,
+   "price_asof_utc": "2026-12-21 06:00",
    "sunday_price": 0.64569,
    "pip": 0.0001,
    "leg_weekly": [
@@ -349,10 +349,10 @@
      "in_leg": true,
      "position": "IN",
      "dist_pips": 0.0,
-     "last_respected": "2026-12-18",
+     "last_respected": "2026-12-25",
      "age_days": 0.0,
      "freshness": 1.0,
-     "recent_touches": 1,
+     "recent_touches": 2,
      "score": 81.2
     },
     {
@@ -365,10 +365,10 @@
      "position": "above",
      "dist_pips": 109.6,
      "last_respected": "2026-12-11",
-     "age_days": 7.0,
-     "freshness": 0.917,
+     "age_days": 10.0,
+     "freshness": 0.884,
      "recent_touches": 1,
-     "score": 80.2
+     "score": 77.4
     },
     {
      "tf": "W",
@@ -380,10 +380,10 @@
      "position": "above",
      "dist_pips": 35.6,
      "last_respected": "2026-12-18",
-     "age_days": 0.0,
-     "freshness": 1.0,
+     "age_days": 3.0,
+     "freshness": 0.964,
      "recent_touches": 1,
-     "score": 75.0
+     "score": 72.3
     },
     {
      "tf": "W",
@@ -395,10 +395,10 @@
      "position": "above",
      "dist_pips": 202.5,
      "last_respected": "2026-11-20",
-     "age_days": 28.0,
-     "freshness": 0.707,
+     "age_days": 31.0,
+     "freshness": 0.681,
      "recent_touches": 1,
-     "score": 57.4
+     "score": 55.3
     },
     {
      "tf": "W",
@@ -410,25 +410,10 @@
      "position": "above",
      "dist_pips": 325.4,
      "last_respected": "2026-11-13",
-     "age_days": 35.0,
-     "freshness": 0.648,
+     "age_days": 38.0,
+     "freshness": 0.625,
      "recent_touches": 1,
-     "score": 52.6
-    },
-    {
-     "tf": "D",
-     "lo": 0.66011,
-     "hi": 0.6618,
-     "touches": 3,
-     "width_pips": 16.9,
-     "in_leg": true,
-     "position": "above",
-     "dist_pips": 144.2,
-     "last_respected": "2026-12-10",
-     "age_days": 8.0,
-     "freshness": 0.768,
-     "recent_touches": 6,
-     "score": 44.9
+     "score": 50.8
     },
     {
      "tf": "W",
@@ -440,10 +425,25 @@
      "position": "above",
      "dist_pips": 408.2,
      "last_respected": "2026-11-13",
-     "age_days": 35.0,
-     "freshness": 0.648,
+     "age_days": 38.0,
+     "freshness": 0.625,
      "recent_touches": 3,
-     "score": 44.5
+     "score": 43.0
+    },
+    {
+     "tf": "D",
+     "lo": 0.66011,
+     "hi": 0.6618,
+     "touches": 3,
+     "width_pips": 16.9,
+     "in_leg": true,
+     "position": "above",
+     "dist_pips": 144.2,
+     "last_respected": "2026-12-10",
+     "age_days": 11.0,
+     "freshness": 0.696,
+     "recent_touches": 6,
+     "score": 40.7
     },
     {
      "tf": "W",
@@ -455,10 +455,10 @@
      "position": "above",
      "dist_pips": 445.3,
      "last_respected": "2026-11-06",
-     "age_days": 42.0,
-     "freshness": 0.595,
+     "age_days": 45.0,
+     "freshness": 0.573,
      "recent_touches": 5,
-     "score": 40.9
+     "score": 39.4
     },
     {
      "tf": "D",
@@ -470,10 +470,10 @@
      "position": "above",
      "dist_pips": 192.6,
      "last_respected": "2026-11-30",
-     "age_days": 18.0,
-     "freshness": 0.552,
+     "age_days": 21.0,
+     "freshness": 0.5,
      "recent_touches": 3,
-     "score": 35.2
+     "score": 31.9
     },
     {
      "tf": "D",
@@ -485,10 +485,10 @@
      "position": "above",
      "dist_pips": 394.2,
      "last_respected": "2026-11-11",
-     "age_days": 37.0,
-     "freshness": 0.295,
+     "age_days": 40.0,
+     "freshness": 0.267,
      "recent_touches": 4,
-     "score": 18.8
+     "score": 17.0
     },
     {
      "tf": "W",
@@ -500,10 +500,10 @@
      "position": "above",
      "dist_pips": 649.5,
      "last_respected": "2026-08-21",
-     "age_days": 119.0,
-     "freshness": 0.229,
+     "age_days": 122.0,
+     "freshness": 0.221,
      "recent_touches": 1,
-     "score": 15.7
+     "score": 15.2
     },
     {
      "tf": "D",
@@ -515,10 +515,10 @@
      "position": "above",
      "dist_pips": 522.5,
      "last_respected": "2026-11-05",
-     "age_days": 43.0,
-     "freshness": 0.242,
-     "recent_touches": 6,
-     "score": 12.3
+     "age_days": 46.0,
+     "freshness": 0.219,
+     "recent_touches": 4,
+     "score": 11.2
     },
     {
      "tf": "D",
@@ -530,10 +530,10 @@
      "position": "above",
      "dist_pips": 468.7,
      "last_respected": "2026-11-06",
-     "age_days": 42.0,
-     "freshness": 0.25,
+     "age_days": 45.0,
+     "freshness": 0.226,
      "recent_touches": 2,
-     "score": 12.0
+     "score": 10.8
     },
     {
      "tf": "D",
@@ -545,10 +545,10 @@
      "position": "above",
      "dist_pips": 573.8,
      "last_respected": "2026-10-30",
-     "age_days": 49.0,
-     "freshness": 0.198,
+     "age_days": 52.0,
+     "freshness": 0.18,
      "recent_touches": 5,
-     "score": 9.5
+     "score": 8.6
     },
     {
      "tf": "D",
@@ -560,10 +560,10 @@
      "position": "above",
      "dist_pips": 647.0,
      "last_respected": "2026-09-23",
-     "age_days": 86.0,
-     "freshness": 0.059,
+     "age_days": 89.0,
+     "freshness": 0.053,
      "recent_touches": 0,
-     "score": 3.0
+     "score": 2.7
     },
     {
      "tf": "D",
@@ -575,10 +575,10 @@
      "position": "above",
      "dist_pips": 711.8,
      "last_respected": "2026-09-11",
-     "age_days": 98.0,
-     "freshness": 0.039,
+     "age_days": 101.0,
+     "freshness": 0.036,
      "recent_touches": 0,
-     "score": 1.9
+     "score": 1.7
     },
     {
      "tf": "W",
@@ -590,7 +590,7 @@
      "position": "below",
      "dist_pips": 32.9,
      "last_respected": "2025-06-27",
-     "age_days": 539.0,
+     "age_days": 542.0,
      "freshness": 0.001,
      "recent_touches": 0,
      "score": 0.0
@@ -607,9 +607,9 @@
      "dist_pips": 0.0,
      "score": 81.2,
      "freshness": 1.0,
-     "last_respected": "2026-12-18",
+     "last_respected": "2026-12-25",
      "in_trend_direction": true,
-     "reason": "W zone, price inside · 5 touches · last body touch 2026-12-18"
+     "reason": "W zone, price inside · 5 touches · last body touch 2026-12-25"
     },
     {
      "role": "secondary",
@@ -619,8 +619,8 @@
      "touches": 4,
      "position": "above",
      "dist_pips": 35.6,
-     "score": 75.0,
-     "freshness": 1.0,
+     "score": 72.3,
+     "freshness": 0.964,
      "last_respected": "2026-12-18",
      "in_trend_direction": true,
      "reason": "W resistance 36 pips above · 4 touches · last body touch 2026-12-18"
@@ -638,8 +638,8 @@
    "h4_now": "bullish",
    "bias": "bullish",
    "bias_basis": "weekly + daily in sync (4H also)",
-   "price": 1.44286,
-   "price_asof_utc": "2026-12-18 22:00",
+   "price": 1.44043,
+   "price_asof_utc": "2026-12-21 06:00",
    "sunday_price": 1.44286,
    "pip": 0.0001,
    "leg_weekly": [
@@ -682,10 +682,10 @@
      "position": "below",
      "dist_pips": 195.5,
      "last_respected": "2026-12-07",
-     "age_days": 11.0,
-     "freshness": 0.696,
+     "age_days": 14.0,
+     "freshness": 0.63,
      "recent_touches": 8,
-     "score": 51.8
+     "score": 46.9
     },
     {
      "tf": "D",
@@ -697,10 +697,10 @@
      "position": "below",
      "dist_pips": 148.5,
      "last_respected": "2026-12-09",
-     "age_days": 9.0,
-     "freshness": 0.743,
+     "age_days": 12.0,
+     "freshness": 0.673,
      "recent_touches": 10,
-     "score": 43.4
+     "score": 39.3
     },
     {
      "tf": "W",
@@ -712,10 +712,10 @@
      "position": "below",
      "dist_pips": 463.3,
      "last_respected": "2026-11-06",
-     "age_days": 42.0,
-     "freshness": 0.595,
+     "age_days": 45.0,
+     "freshness": 0.573,
      "recent_touches": 4,
-     "score": 24.5
+     "score": 23.6
     },
     {
      "tf": "W",
@@ -727,10 +727,10 @@
      "position": "below",
      "dist_pips": 551.3,
      "last_respected": "2026-09-18",
-     "age_days": 91.0,
-     "freshness": 0.324,
+     "age_days": 94.0,
+     "freshness": 0.312,
      "recent_touches": 5,
-     "score": 13.4
+     "score": 12.9
     },
     {
      "tf": "W",
@@ -742,10 +742,10 @@
      "position": "below",
      "dist_pips": 652.8,
      "last_respected": "2026-08-21",
-     "age_days": 119.0,
-     "freshness": 0.229,
+     "age_days": 122.0,
+     "freshness": 0.221,
      "recent_touches": 1,
-     "score": 11.2
+     "score": 10.8
     },
     {
      "tf": "D",
@@ -757,10 +757,10 @@
      "position": "below",
      "dist_pips": 419.2,
      "last_respected": "2026-11-05",
-     "age_days": 43.0,
-     "freshness": 0.242,
+     "age_days": 46.0,
+     "freshness": 0.219,
      "recent_touches": 9,
-     "score": 10.0
+     "score": 9.1
     },
     {
      "tf": "W",
@@ -772,10 +772,10 @@
      "position": "below",
      "dist_pips": 816.6,
      "last_respected": "2026-05-08",
-     "age_days": 224.0,
-     "freshness": 0.062,
+     "age_days": 227.0,
+     "freshness": 0.06,
      "recent_touches": 0,
-     "score": 3.5
+     "score": 3.4
     },
     {
      "tf": "W",
@@ -787,10 +787,10 @@
      "position": "below",
      "dist_pips": 769.4,
      "last_respected": "2026-05-08",
-     "age_days": 224.0,
-     "freshness": 0.062,
+     "age_days": 227.0,
+     "freshness": 0.06,
      "recent_touches": 0,
-     "score": 2.6
+     "score": 2.5
     },
     {
      "tf": "D",
@@ -802,10 +802,10 @@
      "position": "below",
      "dist_pips": 486.3,
      "last_respected": "2026-09-16",
-     "age_days": 93.0,
-     "freshness": 0.046,
+     "age_days": 96.0,
+     "freshness": 0.042,
      "recent_touches": 0,
-     "score": 2.1
+     "score": 1.9
     },
     {
      "tf": "D",
@@ -817,10 +817,10 @@
      "position": "below",
      "dist_pips": 628.6,
      "last_respected": "2026-09-09",
-     "age_days": 100.0,
-     "freshness": 0.037,
+     "age_days": 103.0,
+     "freshness": 0.033,
      "recent_touches": 0,
-     "score": 1.4
+     "score": 1.3
     },
     {
      "tf": "D",
@@ -832,10 +832,10 @@
      "position": "below",
      "dist_pips": 676.0,
      "last_respected": "2026-08-21",
-     "age_days": 119.0,
-     "freshness": 0.02,
+     "age_days": 122.0,
+     "freshness": 0.018,
      "recent_touches": 0,
-     "score": 0.7
+     "score": 0.6
     },
     {
      "tf": "D",
@@ -847,7 +847,7 @@
      "position": "below",
      "dist_pips": 719.6,
      "last_respected": "2026-05-14",
-     "age_days": 218.0,
+     "age_days": 221.0,
      "freshness": 0.001,
      "recent_touches": 0,
      "score": 0.0
@@ -862,7 +862,7 @@
      "position": "below",
      "dist_pips": 761.0,
      "last_respected": "2026-05-08",
-     "age_days": 224.0,
+     "age_days": 227.0,
      "freshness": 0.001,
      "recent_touches": 0,
      "score": 0.0
@@ -877,8 +877,8 @@
      "position": "below",
      "dist_pips": 850.7,
      "last_respected": "2026-05-04",
-     "age_days": 228.0,
-     "freshness": 0.001,
+     "age_days": 231.0,
+     "freshness": 0.0,
      "recent_touches": 0,
      "score": 0.0
     },
@@ -892,7 +892,7 @@
      "position": "below",
      "dist_pips": 944.9,
      "last_respected": "2024-09-06",
-     "age_days": 833.0,
+     "age_days": 836.0,
      "freshness": 0.0,
      "recent_touches": 0,
      "score": 0.0
@@ -907,7 +907,7 @@
      "position": "below",
      "dist_pips": 1661.6,
      "last_respected": "2022-08-19",
-     "age_days": 1582.0,
+     "age_days": 1585.0,
      "freshness": 0.0,
      "recent_touches": 0,
      "score": 0.0
@@ -922,8 +922,8 @@
      "touches": 3,
      "position": "below",
      "dist_pips": 148.5,
-     "score": 43.4,
-     "freshness": 0.743,
+     "score": 39.3,
+     "freshness": 0.673,
      "last_respected": "2026-12-09",
      "in_trend_direction": true,
      "reason": "D support 148 pips below · 3 touches · last body touch 2026-12-09"
@@ -936,8 +936,8 @@
      "touches": 6,
      "position": "below",
      "dist_pips": 195.5,
-     "score": 51.8,
-     "freshness": 0.696,
+     "score": 46.9,
+     "freshness": 0.63,
      "last_respected": "2026-12-07",
      "in_trend_direction": true,
      "reason": "D support 196 pips below · 6 touches · last body touch 2026-12-07"
@@ -955,8 +955,8 @@
    "h4_now": "bearish",
    "bias": "bullish",
    "bias_basis": "weekly + daily in sync",
-   "price": 1.65106,
-   "price_asof_utc": "2026-12-18 22:00",
+   "price": 1.65067,
+   "price_asof_utc": "2026-12-21 06:00",
    "sunday_price": 1.65106,
    "pip": 0.0001,
    "leg_weekly": [
@@ -970,21 +970,6 @@
    "plan": null,
    "aois": [
     {
-     "tf": "D",
-     "lo": 1.65563,
-     "hi": 1.6577,
-     "touches": 5,
-     "width_pips": 20.7,
-     "in_leg": true,
-     "position": "above",
-     "dist_pips": 45.7,
-     "last_respected": "2026-12-18",
-     "age_days": 0.0,
-     "freshness": 1.0,
-     "recent_touches": 4,
-     "score": 69.1
-    },
-    {
      "tf": "W",
      "lo": 1.64826,
      "hi": 1.65099,
@@ -993,11 +978,11 @@
      "in_leg": true,
      "position": "below",
      "dist_pips": 0.7,
-     "last_respected": "2026-12-11",
-     "age_days": 7.0,
-     "freshness": 0.917,
-     "recent_touches": 5,
-     "score": 68.8
+     "last_respected": "2026-12-25",
+     "age_days": 0.0,
+     "freshness": 1.0,
+     "recent_touches": 6,
+     "score": 75.0
     },
     {
      "tf": "W",
@@ -1009,10 +994,25 @@
      "position": "below",
      "dist_pips": 59.7,
      "last_respected": "2026-12-11",
-     "age_days": 7.0,
-     "freshness": 0.917,
-     "recent_touches": 7,
-     "score": 68.8
+     "age_days": 10.0,
+     "freshness": 0.884,
+     "recent_touches": 6,
+     "score": 66.3
+    },
+    {
+     "tf": "D",
+     "lo": 1.65563,
+     "hi": 1.6577,
+     "touches": 5,
+     "width_pips": 20.7,
+     "in_leg": true,
+     "position": "above",
+     "dist_pips": 45.7,
+     "last_respected": "2026-12-18",
+     "age_days": 3.0,
+     "freshness": 0.906,
+     "recent_touches": 4,
+     "score": 62.6
     },
     {
      "tf": "D",
@@ -1023,26 +1023,11 @@
      "in_leg": true,
      "position": "IN",
      "dist_pips": 0.0,
-     "last_respected": "2026-12-18",
+     "last_respected": "2026-12-21",
      "age_days": 0.0,
      "freshness": 1.0,
-     "recent_touches": 9,
+     "recent_touches": 10,
      "score": 58.4
-    },
-    {
-     "tf": "D",
-     "lo": 1.66997,
-     "hi": 1.67223,
-     "touches": 3,
-     "width_pips": 22.6,
-     "in_leg": true,
-     "position": "above",
-     "dist_pips": 189.1,
-     "last_respected": "2026-12-16",
-     "age_days": 2.0,
-     "freshness": 0.936,
-     "recent_touches": 2,
-     "score": 54.7
     },
     {
      "tf": "W",
@@ -1054,10 +1039,25 @@
      "position": "below",
      "dist_pips": 290.5,
      "last_respected": "2026-11-13",
-     "age_days": 35.0,
-     "freshness": 0.648,
+     "age_days": 38.0,
+     "freshness": 0.625,
      "recent_touches": 5,
-     "score": 52.6
+     "score": 50.8
+    },
+    {
+     "tf": "D",
+     "lo": 1.66997,
+     "hi": 1.67223,
+     "touches": 3,
+     "width_pips": 22.6,
+     "in_leg": true,
+     "position": "above",
+     "dist_pips": 189.1,
+     "last_respected": "2026-12-16",
+     "age_days": 5.0,
+     "freshness": 0.848,
+     "recent_touches": 2,
+     "score": 49.6
     },
     {
      "tf": "W",
@@ -1069,10 +1069,10 @@
      "position": "below",
      "dist_pips": 181.5,
      "last_respected": "2026-11-20",
-     "age_days": 28.0,
-     "freshness": 0.707,
+     "age_days": 31.0,
+     "freshness": 0.681,
      "recent_touches": 4,
-     "score": 48.6
+     "score": 46.8
     },
     {
      "tf": "D",
@@ -1084,10 +1084,10 @@
      "position": "below",
      "dist_pips": 35.5,
      "last_respected": "2026-12-07",
-     "age_days": 11.0,
-     "freshness": 0.696,
+     "age_days": 14.0,
+     "freshness": 0.63,
      "recent_touches": 8,
-     "score": 48.1
+     "score": 43.5
     },
     {
      "tf": "D",
@@ -1099,10 +1099,10 @@
      "position": "below",
      "dist_pips": 78.9,
      "last_respected": "2026-12-07",
-     "age_days": 11.0,
-     "freshness": 0.696,
+     "age_days": 14.0,
+     "freshness": 0.63,
      "recent_touches": 5,
-     "score": 48.1
+     "score": 43.5
     },
     {
      "tf": "D",
@@ -1114,10 +1114,10 @@
      "position": "below",
      "dist_pips": 156.7,
      "last_respected": "2026-12-04",
-     "age_days": 14.0,
-     "freshness": 0.63,
+     "age_days": 17.0,
+     "freshness": 0.571,
      "recent_touches": 6,
-     "score": 40.2
+     "score": 36.4
     },
     {
      "tf": "D",
@@ -1129,10 +1129,10 @@
      "position": "below",
      "dist_pips": 197.6,
      "last_respected": "2026-12-03",
-     "age_days": 15.0,
-     "freshness": 0.61,
+     "age_days": 18.0,
+     "freshness": 0.552,
      "recent_touches": 2,
-     "score": 29.2
+     "score": 26.4
     },
     {
      "tf": "D",
@@ -1144,10 +1144,10 @@
      "position": "below",
      "dist_pips": 290.4,
      "last_respected": "2026-11-12",
-     "age_days": 36.0,
-     "freshness": 0.305,
+     "age_days": 39.0,
+     "freshness": 0.276,
      "recent_touches": 5,
-     "score": 14.6
+     "score": 13.2
     },
     {
      "tf": "D",
@@ -1159,10 +1159,10 @@
      "position": "below",
      "dist_pips": 235.3,
      "last_respected": "2026-11-16",
-     "age_days": 32.0,
-     "freshness": 0.348,
+     "age_days": 35.0,
+     "freshness": 0.315,
      "recent_touches": 4,
-     "score": 14.4
+     "score": 13.1
     },
     {
      "tf": "W",
@@ -1174,10 +1174,10 @@
      "position": "above",
      "dist_pips": 85.4,
      "last_respected": "2026-04-17",
-     "age_days": 245.0,
-     "freshness": 0.048,
+     "age_days": 248.0,
+     "freshness": 0.046,
      "recent_touches": 0,
-     "score": 2.0
+     "score": 1.9
     },
     {
      "tf": "W",
@@ -1189,10 +1189,10 @@
      "position": "above",
      "dist_pips": 228.3,
      "last_respected": "2026-04-03",
-     "age_days": 259.0,
-     "freshness": 0.041,
+     "age_days": 262.0,
+     "freshness": 0.039,
      "recent_touches": 0,
-     "score": 1.7
+     "score": 1.6
     }
    ],
    "top_aois": [
@@ -1206,9 +1206,9 @@
      "dist_pips": 0.0,
      "score": 58.4,
      "freshness": 1.0,
-     "last_respected": "2026-12-18",
+     "last_respected": "2026-12-21",
      "in_trend_direction": true,
-     "reason": "D zone, price inside · 3 touches · last body touch 2026-12-18"
+     "reason": "D zone, price inside · 3 touches · last body touch 2026-12-21"
     },
     {
      "role": "secondary",
@@ -1218,8 +1218,8 @@
      "touches": 5,
      "position": "below",
      "dist_pips": 35.5,
-     "score": 48.1,
-     "freshness": 0.696,
+     "score": 43.5,
+     "freshness": 0.63,
      "last_respected": "2026-12-07",
      "in_trend_direction": true,
      "reason": "D support 36 pips below · 5 touches · last body touch 2026-12-07"
@@ -1237,8 +1237,8 @@
    "h4_now": "bearish",
    "bias": "bullish",
    "bias_basis": "weekly + daily in sync",
-   "price": 1.10946,
-   "price_asof_utc": "2026-12-18 22:00",
+   "price": 1.10818,
+   "price_asof_utc": "2026-12-21 06:00",
    "sunday_price": 1.10946,
    "pip": 0.0001,
    "leg_weekly": [
@@ -1261,10 +1261,10 @@
      "position": "IN",
      "dist_pips": 0.0,
      "last_respected": "2026-12-18",
-     "age_days": 0.0,
-     "freshness": 1.0,
+     "age_days": 3.0,
+     "freshness": 0.964,
      "recent_touches": 2,
-     "score": 100.0
+     "score": 96.4
     },
     {
      "tf": "W",
@@ -1275,11 +1275,11 @@
      "in_leg": true,
      "position": "below",
      "dist_pips": 12.7,
-     "last_respected": "2026-12-11",
-     "age_days": 7.0,
-     "freshness": 0.917,
-     "recent_touches": 4,
-     "score": 63.0
+     "last_respected": "2026-12-25",
+     "age_days": 0.0,
+     "freshness": 1.0,
+     "recent_touches": 5,
+     "score": 68.8
     },
     {
      "tf": "W",
@@ -1291,10 +1291,10 @@
      "position": "below",
      "dist_pips": 70.6,
      "last_respected": "2026-12-04",
-     "age_days": 14.0,
-     "freshness": 0.841,
+     "age_days": 17.0,
+     "freshness": 0.81,
      "recent_touches": 9,
-     "score": 57.8
+     "score": 55.7
     },
     {
      "tf": "D",
@@ -1306,25 +1306,10 @@
      "position": "below",
      "dist_pips": 46.9,
      "last_respected": "2026-12-03",
-     "age_days": 15.0,
-     "freshness": 0.61,
-     "recent_touches": 9,
-     "score": 48.6
-    },
-    {
-     "tf": "D",
-     "lo": 1.09559,
-     "hi": 1.09865,
-     "touches": 6,
-     "width_pips": 30.6,
-     "in_leg": true,
-     "position": "below",
-     "dist_pips": 108.1,
-     "last_respected": "2026-12-01",
-     "age_days": 17.0,
-     "freshness": 0.571,
-     "recent_touches": 12,
-     "score": 42.5
+     "age_days": 18.0,
+     "freshness": 0.552,
+     "recent_touches": 8,
+     "score": 44.0
     },
     {
      "tf": "W",
@@ -1336,10 +1321,25 @@
      "position": "below",
      "dist_pips": 147.0,
      "last_respected": "2026-12-04",
-     "age_days": 14.0,
-     "freshness": 0.841,
+     "age_days": 17.0,
+     "freshness": 0.81,
      "recent_touches": 8,
-     "score": 41.0
+     "score": 39.5
+    },
+    {
+     "tf": "D",
+     "lo": 1.09559,
+     "hi": 1.09865,
+     "touches": 6,
+     "width_pips": 30.6,
+     "in_leg": true,
+     "position": "below",
+     "dist_pips": 108.1,
+     "last_respected": "2026-12-01",
+     "age_days": 20.0,
+     "freshness": 0.517,
+     "recent_touches": 11,
+     "score": 38.5
     },
     {
      "tf": "D",
@@ -1351,10 +1351,10 @@
      "position": "below",
      "dist_pips": 173.4,
      "last_respected": "2026-11-26",
-     "age_days": 22.0,
-     "freshness": 0.484,
+     "age_days": 25.0,
+     "freshness": 0.438,
      "recent_touches": 2,
-     "score": 36.0
+     "score": 32.6
     },
     {
      "tf": "W",
@@ -1366,10 +1366,10 @@
      "position": "below",
      "dist_pips": 423.7,
      "last_respected": "2026-06-26",
-     "age_days": 175.0,
-     "freshness": 0.115,
-     "recent_touches": 2,
-     "score": 4.7
+     "age_days": 178.0,
+     "freshness": 0.11,
+     "recent_touches": 1,
+     "score": 4.5
     },
     {
      "tf": "W",
@@ -1381,10 +1381,10 @@
      "position": "below",
      "dist_pips": 478.6,
      "last_respected": "2026-06-12",
-     "age_days": 189.0,
-     "freshness": 0.096,
+     "age_days": 192.0,
+     "freshness": 0.093,
      "recent_touches": 0,
-     "score": 4.0
+     "score": 3.8
     },
     {
      "tf": "D",
@@ -1396,8 +1396,8 @@
      "position": "below",
      "dist_pips": 232.9,
      "last_respected": "2026-08-20",
-     "age_days": 120.0,
-     "freshness": 0.019,
+     "age_days": 123.0,
+     "freshness": 0.017,
      "recent_touches": 0,
      "score": 0.7
     },
@@ -1411,7 +1411,7 @@
      "position": "below",
      "dist_pips": 381.3,
      "last_respected": "2026-07-06",
-     "age_days": 165.0,
+     "age_days": 168.0,
      "freshness": 0.004,
      "recent_touches": 0,
      "score": 0.2
@@ -1426,7 +1426,7 @@
      "position": "below",
      "dist_pips": 343.6,
      "last_respected": "2026-07-06",
-     "age_days": 165.0,
+     "age_days": 168.0,
      "freshness": 0.004,
      "recent_touches": 0,
      "score": 0.1
@@ -1441,8 +1441,8 @@
      "position": "below",
      "dist_pips": 446.8,
      "last_respected": "2026-06-22",
-     "age_days": 179.0,
-     "freshness": 0.003,
+     "age_days": 182.0,
+     "freshness": 0.002,
      "recent_touches": 0,
      "score": 0.1
     },
@@ -1456,7 +1456,7 @@
      "position": "below",
      "dist_pips": 494.3,
      "last_respected": "2026-06-08",
-     "age_days": 193.0,
+     "age_days": 196.0,
      "freshness": 0.002,
      "recent_touches": 0,
      "score": 0.1
@@ -1471,7 +1471,7 @@
      "position": "above",
      "dist_pips": 54.5,
      "last_respected": "2025-04-04",
-     "age_days": 623.0,
+     "age_days": 626.0,
      "freshness": 0.0,
      "recent_touches": 0,
      "score": 0.0
@@ -1486,7 +1486,7 @@
      "position": "above",
      "dist_pips": 139.5,
      "last_respected": "2025-04-04",
-     "age_days": 623.0,
+     "age_days": 626.0,
      "freshness": 0.0,
      "recent_touches": 0,
      "score": 0.0
@@ -1501,7 +1501,7 @@
      "position": "above",
      "dist_pips": 185.0,
      "last_respected": "2025-04-04",
-     "age_days": 623.0,
+     "age_days": 626.0,
      "freshness": 0.0,
      "recent_touches": 0,
      "score": 0.0
@@ -1516,7 +1516,7 @@
      "position": "above",
      "dist_pips": 212.6,
      "last_respected": "2025-04-04",
-     "age_days": 623.0,
+     "age_days": 626.0,
      "freshness": 0.0,
      "recent_touches": 0,
      "score": 0.0
@@ -1531,7 +1531,7 @@
      "position": "above",
      "dist_pips": 302.4,
      "last_respected": "2025-03-28",
-     "age_days": 630.0,
+     "age_days": 633.0,
      "freshness": 0.0,
      "recent_touches": 0,
      "score": 0.0
@@ -1546,7 +1546,7 @@
      "position": "below",
      "dist_pips": 565.1,
      "last_respected": "2026-06-01",
-     "age_days": 200.0,
+     "age_days": 203.0,
      "freshness": 0.001,
      "recent_touches": 0,
      "score": 0.0
@@ -1561,7 +1561,7 @@
      "position": "below",
      "dist_pips": 602.3,
      "last_respected": "2026-06-01",
-     "age_days": 200.0,
+     "age_days": 203.0,
      "freshness": 0.001,
      "recent_touches": 0,
      "score": 0.0
@@ -1576,7 +1576,7 @@
      "position": "below",
      "dist_pips": 641.0,
      "last_respected": "2026-03-16",
-     "age_days": 277.0,
+     "age_days": 280.0,
      "freshness": 0.0,
      "recent_touches": 0,
      "score": 0.0
@@ -1591,7 +1591,7 @@
      "position": "above",
      "dist_pips": 1178.0,
      "last_respected": "2022-05-13",
-     "age_days": 1680.0,
+     "age_days": 1683.0,
      "freshness": 0.0,
      "recent_touches": 0,
      "score": 0.0
@@ -1606,8 +1606,8 @@
      "touches": 8,
      "position": "IN",
      "dist_pips": 0.0,
-     "score": 100.0,
-     "freshness": 1.0,
+     "score": 96.4,
+     "freshness": 0.964,
      "last_respected": "2026-12-18",
      "in_trend_direction": true,
      "reason": "W zone, price inside · 8 touches · last body touch 2026-12-18"
@@ -1620,11 +1620,11 @@
      "touches": 3,
      "position": "below",
      "dist_pips": 12.7,
-     "score": 63.0,
-     "freshness": 0.917,
-     "last_respected": "2026-12-11",
+     "score": 68.8,
+     "freshness": 1.0,
+     "last_respected": "2026-12-25",
      "in_trend_direction": true,
-     "reason": "W support 13 pips below · 3 touches · last body touch 2026-12-11"
+     "reason": "W support 13 pips below · 3 touches · last body touch 2026-12-25"
     }
    ]
   },
@@ -1639,8 +1639,8 @@
    "h4_now": "bearish",
    "bias": "bearish",
    "bias_basis": "daily + 4H in sync (weekly against)",
-   "price": 0.56081,
-   "price_asof_utc": "2026-12-18 22:00",
+   "price": 0.56133,
+   "price_asof_utc": "2026-12-21 06:00",
    "sunday_price": 0.56081,
    "pip": 0.0001,
    "leg_weekly": [
@@ -1662,7 +1662,7 @@
      "in_leg": true,
      "position": "above",
      "dist_pips": 3.2,
-     "last_respected": "2026-12-18",
+     "last_respected": "2026-12-25",
      "age_days": 0.0,
      "freshness": 1.0,
      "recent_touches": 11,
@@ -1677,10 +1677,10 @@
      "in_leg": true,
      "position": "IN",
      "dist_pips": 0.0,
-     "last_respected": "2026-12-18",
+     "last_respected": "2026-12-21",
      "age_days": 0.0,
      "freshness": 1.0,
-     "recent_touches": 12,
+     "recent_touches": 13,
      "score": 85.0
     },
     {
@@ -1693,10 +1693,10 @@
      "position": "below",
      "dist_pips": 25.0,
      "last_respected": "2026-12-18",
-     "age_days": 0.0,
-     "freshness": 1.0,
+     "age_days": 3.0,
+     "freshness": 0.906,
      "recent_touches": 10,
-     "score": 79.7
+     "score": 72.2
     },
     {
      "tf": "W",
@@ -1708,10 +1708,10 @@
      "position": "below",
      "dist_pips": 37.1,
      "last_respected": "2026-12-04",
-     "age_days": 14.0,
-     "freshness": 0.841,
+     "age_days": 17.0,
+     "freshness": 0.81,
      "recent_touches": 5,
-     "score": 68.3
+     "score": 65.8
     },
     {
      "tf": "W",
@@ -1723,10 +1723,10 @@
      "position": "above",
      "dist_pips": 93.4,
      "last_respected": "2026-11-06",
-     "age_days": 42.0,
-     "freshness": 0.595,
+     "age_days": 45.0,
+     "freshness": 0.573,
      "recent_touches": 7,
-     "score": 52.1
+     "score": 50.1
     },
     {
      "tf": "D",
@@ -1738,10 +1738,10 @@
      "position": "above",
      "dist_pips": 38.0,
      "last_respected": "2026-12-03",
-     "age_days": 15.0,
-     "freshness": 0.61,
+     "age_days": 18.0,
+     "freshness": 0.552,
      "recent_touches": 11,
-     "score": 48.6
+     "score": 44.0
     },
     {
      "tf": "D",
@@ -1753,10 +1753,10 @@
      "position": "above",
      "dist_pips": 16.4,
      "last_respected": "2026-12-11",
-     "age_days": 7.0,
-     "freshness": 0.794,
+     "age_days": 10.0,
+     "freshness": 0.719,
      "recent_touches": 8,
-     "score": 46.4
+     "score": 42.0
     },
     {
      "tf": "W",
@@ -1768,10 +1768,10 @@
      "position": "above",
      "dist_pips": 190.7,
      "last_respected": "2026-10-23",
-     "age_days": 56.0,
-     "freshness": 0.5,
+     "age_days": 59.0,
+     "freshness": 0.482,
      "recent_touches": 4,
-     "score": 40.6
+     "score": 39.2
     },
     {
      "tf": "D",
@@ -1783,10 +1783,10 @@
      "position": "below",
      "dist_pips": 87.4,
      "last_respected": "2026-11-26",
-     "age_days": 22.0,
-     "freshness": 0.484,
+     "age_days": 25.0,
+     "freshness": 0.438,
      "recent_touches": 2,
-     "score": 24.7
+     "score": 22.3
     },
     {
      "tf": "D",
@@ -1798,10 +1798,10 @@
      "position": "above",
      "dist_pips": 78.7,
      "last_respected": "2026-11-12",
-     "age_days": 36.0,
-     "freshness": 0.305,
-     "recent_touches": 6,
-     "score": 11.7
+     "age_days": 39.0,
+     "freshness": 0.276,
+     "recent_touches": 5,
+     "score": 10.6
     },
     {
      "tf": "D",
@@ -1813,10 +1813,10 @@
      "position": "above",
      "dist_pips": 135.3,
      "last_respected": "2026-11-02",
-     "age_days": 46.0,
-     "freshness": 0.219,
-     "recent_touches": 4,
-     "score": 9.1
+     "age_days": 49.0,
+     "freshness": 0.198,
+     "recent_touches": 3,
+     "score": 8.2
     },
     {
      "tf": "D",
@@ -1828,10 +1828,10 @@
      "position": "above",
      "dist_pips": 189.2,
      "last_respected": "2026-10-29",
-     "age_days": 50.0,
-     "freshness": 0.192,
+     "age_days": 53.0,
+     "freshness": 0.174,
      "recent_touches": 4,
-     "score": 8.6
+     "score": 7.8
     },
     {
      "tf": "D",
@@ -1843,10 +1843,10 @@
      "position": "above",
      "dist_pips": 228.3,
      "last_respected": "2026-10-29",
-     "age_days": 50.0,
-     "freshness": 0.192,
+     "age_days": 53.0,
+     "freshness": 0.174,
      "recent_touches": 2,
-     "score": 7.3
+     "score": 6.7
     },
     {
      "tf": "W",
@@ -1858,7 +1858,7 @@
      "position": "below",
      "dist_pips": 338.1,
      "last_respected": "2025-12-26",
-     "age_days": 357.0,
+     "age_days": 360.0,
      "freshness": 0.012,
      "recent_touches": 0,
      "score": 0.8
@@ -1873,7 +1873,7 @@
      "position": "below",
      "dist_pips": 418.6,
      "last_respected": "2025-11-21",
-     "age_days": 392.0,
+     "age_days": 395.0,
      "freshness": 0.008,
      "recent_touches": 0,
      "score": 0.6
@@ -1888,7 +1888,7 @@
      "position": "below",
      "dist_pips": 152.4,
      "last_respected": "2026-03-31",
-     "age_days": 262.0,
+     "age_days": 265.0,
      "freshness": 0.0,
      "recent_touches": 0,
      "score": 0.0
@@ -1903,7 +1903,7 @@
      "position": "below",
      "dist_pips": 193.8,
      "last_respected": "2026-03-02",
-     "age_days": 291.0,
+     "age_days": 294.0,
      "freshness": 0.0,
      "recent_touches": 0,
      "score": 0.0
@@ -1918,7 +1918,7 @@
      "position": "below",
      "dist_pips": 246.3,
      "last_respected": "2026-02-02",
-     "age_days": 319.0,
+     "age_days": 322.0,
      "freshness": 0.0,
      "recent_touches": 0,
      "score": 0.0
@@ -1933,7 +1933,7 @@
      "position": "above",
      "dist_pips": 259.0,
      "last_respected": "2024-07-26",
-     "age_days": 875.0,
+     "age_days": 878.0,
      "freshness": 0.0,
      "recent_touches": 0,
      "score": 0.0
@@ -1948,7 +1948,7 @@
      "position": "below",
      "dist_pips": 307.9,
      "last_respected": "2026-01-21",
-     "age_days": 331.0,
+     "age_days": 334.0,
      "freshness": 0.0,
      "recent_touches": 0,
      "score": 0.0
@@ -1963,7 +1963,7 @@
      "position": "above",
      "dist_pips": 451.4,
      "last_respected": "2024-07-12",
-     "age_days": 889.0,
+     "age_days": 892.0,
      "freshness": 0.0,
      "recent_touches": 0,
      "score": 0.0
@@ -1980,9 +1980,9 @@
      "dist_pips": 0.0,
      "score": 85.0,
      "freshness": 1.0,
-     "last_respected": "2026-12-18",
+     "last_respected": "2026-12-21",
      "in_trend_direction": true,
-     "reason": "D zone, price inside · 13 touches · last body touch 2026-12-18"
+     "reason": "D zone, price inside · 13 touches · last body touch 2026-12-21"
     },
     {
      "role": "secondary",
@@ -1994,9 +1994,9 @@
      "dist_pips": 3.2,
      "score": 87.5,
      "freshness": 1.0,
-     "last_respected": "2026-12-18",
+     "last_respected": "2026-12-25",
      "in_trend_direction": true,
-     "reason": "W resistance 3 pips above · 6 touches · last body touch 2026-12-18"
+     "reason": "W resistance 3 pips above · 6 touches · last body touch 2026-12-25"
     }
    ]
   },
@@ -2008,11 +2008,11 @@
    "weekly": "bearish",
    "daily": "bearish",
    "h4_sunday": "bearish",
-   "h4_now": "bearish",
+   "h4_now": "bullish",
    "bias": "bearish",
    "bias_basis": "weekly + daily in sync (4H also)",
-   "price": 186.096,
-   "price_asof_utc": "2026-12-18 22:00",
+   "price": 186.573,
+   "price_asof_utc": "2026-12-21 06:00",
    "sunday_price": 186.096,
    "pip": 0.01,
    "leg_weekly": [
@@ -2035,10 +2035,10 @@
      "position": "above",
      "dist_pips": 538.4,
      "last_respected": "2026-11-25",
-     "age_days": 23.0,
-     "freshness": 0.468,
-     "recent_touches": 8,
-     "score": 27.3
+     "age_days": 26.0,
+     "freshness": 0.424,
+     "recent_touches": 5,
+     "score": 24.8
     },
     {
      "tf": "W",
@@ -2050,10 +2050,10 @@
      "position": "above",
      "dist_pips": 1213.3,
      "last_respected": "2026-08-28",
-     "age_days": 112.0,
-     "freshness": 0.25,
+     "age_days": 115.0,
+     "freshness": 0.241,
      "recent_touches": 3,
-     "score": 10.3
+     "score": 9.9
     },
     {
      "tf": "D",
@@ -2065,10 +2065,10 @@
      "position": "above",
      "dist_pips": 1213.3,
      "last_respected": "2026-08-26",
-     "age_days": 114.0,
-     "freshness": 0.023,
+     "age_days": 117.0,
+     "freshness": 0.021,
      "recent_touches": 0,
-     "score": 1.1
+     "score": 1.0
     },
     {
      "tf": "D",
@@ -2080,10 +2080,10 @@
      "position": "above",
      "dist_pips": 1316.1,
      "last_respected": "2026-07-30",
-     "age_days": 141.0,
-     "freshness": 0.01,
+     "age_days": 144.0,
+     "freshness": 0.009,
      "recent_touches": 0,
-     "score": 0.4
+     "score": 0.3
     },
     {
      "tf": "D",
@@ -2095,10 +2095,10 @@
      "position": "above",
      "dist_pips": 1397.4,
      "last_respected": "2026-07-30",
-     "age_days": 141.0,
-     "freshness": 0.01,
+     "age_days": 144.0,
+     "freshness": 0.009,
      "recent_touches": 0,
-     "score": 0.4
+     "score": 0.3
     },
     {
      "tf": "D",
@@ -2110,8 +2110,8 @@
      "position": "above",
      "dist_pips": 1449.0,
      "last_respected": "2026-07-29",
-     "age_days": 142.0,
-     "freshness": 0.009,
+     "age_days": 145.0,
+     "freshness": 0.008,
      "recent_touches": 0,
      "score": 0.3
     },
@@ -2125,7 +2125,7 @@
      "position": "above",
      "dist_pips": 1496.2,
      "last_respected": "2026-07-17",
-     "age_days": 154.0,
+     "age_days": 157.0,
      "freshness": 0.006,
      "recent_touches": 0,
      "score": 0.2
@@ -2140,7 +2140,7 @@
      "position": "below",
      "dist_pips": 1658.4,
      "last_respected": "2025-03-28",
-     "age_days": 630.0,
+     "age_days": 633.0,
      "freshness": 0.0,
      "recent_touches": 0,
      "score": 0.0
@@ -2155,7 +2155,7 @@
      "position": "above",
      "dist_pips": 1709.3,
      "last_respected": "2026-06-01",
-     "age_days": 200.0,
+     "age_days": 203.0,
      "freshness": 0.001,
      "recent_touches": 0,
      "score": 0.0
@@ -2170,8 +2170,8 @@
      "touches": 3,
      "position": "above",
      "dist_pips": 538.4,
-     "score": 27.3,
-     "freshness": 0.468,
+     "score": 24.8,
+     "freshness": 0.424,
      "last_respected": "2026-11-25",
      "in_trend_direction": true,
      "reason": "D resistance 538 pips above · 3 touches · last body touch 2026-11-25"
@@ -2184,8 +2184,8 @@
      "touches": 3,
      "position": "above",
      "dist_pips": 1213.3,
-     "score": 10.3,
-     "freshness": 0.25,
+     "score": 9.9,
+     "freshness": 0.241,
      "last_respected": "2026-08-28",
      "in_trend_direction": true,
      "reason": "W resistance 1213 pips above · 3 touches · last body touch 2026-08-28"
@@ -2203,8 +2203,8 @@
    "h4_now": "bearish",
    "bias": "bullish",
    "bias_basis": "weekly + daily in sync",
-   "price": 1.97699,
-   "price_asof_utc": "2026-12-18 22:00",
+   "price": 1.97397,
+   "price_asof_utc": "2026-12-21 06:00",
    "sunday_price": 1.97699,
    "pip": 0.0001,
    "leg_weekly": [
@@ -2247,10 +2247,10 @@
      "position": "below",
      "dist_pips": 472.9,
      "last_respected": "2026-11-06",
-     "age_days": 42.0,
-     "freshness": 0.595,
+     "age_days": 45.0,
+     "freshness": 0.573,
      "recent_touches": 2,
-     "score": 48.3
+     "score": 46.6
     },
     {
      "tf": "W",
@@ -2262,10 +2262,10 @@
      "position": "below",
      "dist_pips": 363.4,
      "last_respected": "2026-11-06",
-     "age_days": 42.0,
-     "freshness": 0.595,
+     "age_days": 45.0,
+     "freshness": 0.573,
      "recent_touches": 1,
-     "score": 40.9
+     "score": 39.4
     },
     {
      "tf": "W",
@@ -2277,10 +2277,10 @@
      "position": "below",
      "dist_pips": 826.6,
      "last_respected": "2026-10-02",
-     "age_days": 77.0,
-     "freshness": 0.386,
-     "recent_touches": 4,
-     "score": 29.0
+     "age_days": 80.0,
+     "freshness": 0.371,
+     "recent_touches": 3,
+     "score": 27.8
     },
     {
      "tf": "D",
@@ -2292,10 +2292,10 @@
      "position": "below",
      "dist_pips": 855.5,
      "last_respected": "2026-10-29",
-     "age_days": 50.0,
-     "freshness": 0.192,
+     "age_days": 53.0,
+     "freshness": 0.174,
      "recent_touches": 2,
-     "score": 9.2
+     "score": 8.3
     },
     {
      "tf": "D",
@@ -2307,10 +2307,10 @@
      "position": "below",
      "dist_pips": 662.8,
      "last_respected": "2026-11-02",
-     "age_days": 46.0,
-     "freshness": 0.219,
-     "recent_touches": 3,
-     "score": 9.1
+     "age_days": 49.0,
+     "freshness": 0.198,
+     "recent_touches": 1,
+     "score": 8.2
     },
     {
      "tf": "D",
@@ -2322,10 +2322,10 @@
      "position": "below",
      "dist_pips": 611.2,
      "last_respected": "2026-11-03",
-     "age_days": 45.0,
-     "freshness": 0.226,
+     "age_days": 48.0,
+     "freshness": 0.205,
      "recent_touches": 2,
-     "score": 8.6
+     "score": 7.8
     },
     {
      "tf": "D",
@@ -2337,25 +2337,10 @@
      "position": "below",
      "dist_pips": 454.2,
      "last_respected": "2026-11-05",
-     "age_days": 43.0,
-     "freshness": 0.242,
+     "age_days": 46.0,
+     "freshness": 0.219,
      "recent_touches": 1,
-     "score": 8.5
-    },
-    {
-     "tf": "D",
-     "lo": 1.8925,
-     "hi": 1.8954,
-     "touches": 5,
-     "width_pips": 29.0,
-     "in_leg": false,
-     "position": "below",
-     "dist_pips": 815.9,
-     "last_respected": "2026-10-29",
-     "age_days": 50.0,
-     "freshness": 0.192,
-     "recent_touches": 3,
-     "score": 8.0
+     "score": 7.7
     },
     {
      "tf": "D",
@@ -2367,10 +2352,25 @@
      "position": "below",
      "dist_pips": 567.0,
      "last_respected": "2026-11-03",
-     "age_days": 45.0,
-     "freshness": 0.226,
+     "age_days": 48.0,
+     "freshness": 0.205,
      "recent_touches": 1,
-     "score": 7.9
+     "score": 7.2
+    },
+    {
+     "tf": "D",
+     "lo": 1.8925,
+     "hi": 1.8954,
+     "touches": 5,
+     "width_pips": 29.0,
+     "in_leg": false,
+     "position": "below",
+     "dist_pips": 815.9,
+     "last_respected": "2026-10-29",
+     "age_days": 53.0,
+     "freshness": 0.174,
+     "recent_touches": 3,
+     "score": 7.2
     },
     {
      "tf": "D",
@@ -2382,10 +2382,10 @@
      "position": "below",
      "dist_pips": 700.0,
      "last_respected": "2026-11-02",
-     "age_days": 46.0,
-     "freshness": 0.219,
-     "recent_touches": 6,
-     "score": 7.7
+     "age_days": 49.0,
+     "freshness": 0.198,
+     "recent_touches": 3,
+     "score": 6.9
     },
     {
      "tf": "W",
@@ -2397,10 +2397,10 @@
      "position": "below",
      "dist_pips": 1140.3,
      "last_respected": "2026-05-22",
-     "age_days": 210.0,
-     "freshness": 0.074,
+     "age_days": 213.0,
+     "freshness": 0.072,
      "recent_touches": 0,
-     "score": 3.3
+     "score": 3.2
     },
     {
      "tf": "D",
@@ -2412,10 +2412,10 @@
      "position": "below",
      "dist_pips": 1017.3,
      "last_respected": "2026-09-23",
-     "age_days": 86.0,
-     "freshness": 0.059,
+     "age_days": 89.0,
+     "freshness": 0.053,
      "recent_touches": 0,
-     "score": 2.3
+     "score": 2.0
     },
     {
      "tf": "D",
@@ -2427,10 +2427,10 @@
      "position": "below",
      "dist_pips": 956.3,
      "last_respected": "2026-09-24",
-     "age_days": 85.0,
-     "freshness": 0.06,
+     "age_days": 88.0,
+     "freshness": 0.055,
      "recent_touches": 0,
-     "score": 2.1
+     "score": 1.9
     },
     {
      "tf": "W",
@@ -2442,7 +2442,7 @@
      "position": "below",
      "dist_pips": 2306.9,
      "last_respected": "2023-02-17",
-     "age_days": 1400.0,
+     "age_days": 1403.0,
      "freshness": 0.0,
      "recent_touches": 0,
      "score": 0.0
@@ -2457,8 +2457,8 @@
      "touches": 3,
      "position": "below",
      "dist_pips": 363.4,
-     "score": 40.9,
-     "freshness": 0.595,
+     "score": 39.4,
+     "freshness": 0.573,
      "last_respected": "2026-11-06",
      "in_trend_direction": true,
      "reason": "W support 363 pips below · 3 touches · last body touch 2026-11-06"
@@ -2471,8 +2471,8 @@
      "touches": 3,
      "position": "below",
      "dist_pips": 454.2,
-     "score": 8.5,
-     "freshness": 0.242,
+     "score": 7.7,
+     "freshness": 0.219,
      "last_respected": "2026-11-05",
      "in_trend_direction": true,
      "reason": "D support 454 pips below · 3 touches · last body touch 2026-11-05"
@@ -2490,8 +2490,8 @@
    "h4_now": "bullish",
    "bias": "bearish",
    "bias_basis": "weekly + daily in sync",
-   "price": 206.603,
-   "price_asof_utc": "2026-12-18 22:00",
+   "price": 206.774,
+   "price_asof_utc": "2026-12-21 06:00",
    "sunday_price": 206.603,
    "pip": 0.01,
    "leg_weekly": [
@@ -2534,10 +2534,10 @@
      "position": "above",
      "dist_pips": 140.3,
      "last_respected": "2026-12-14",
-     "age_days": 4.0,
-     "freshness": 0.876,
+     "age_days": 7.0,
+     "freshness": 0.794,
      "recent_touches": 6,
-     "score": 55.8
+     "score": 50.6
     },
     {
      "tf": "D",
@@ -2549,10 +2549,10 @@
      "position": "above",
      "dist_pips": 311.2,
      "last_respected": "2026-12-10",
-     "age_days": 8.0,
-     "freshness": 0.768,
+     "age_days": 11.0,
+     "freshness": 0.696,
      "recent_touches": 5,
-     "score": 53.0
+     "score": 48.1
     },
     {
      "tf": "D",
@@ -2564,10 +2564,10 @@
      "position": "above",
      "dist_pips": 358.3,
      "last_respected": "2026-12-09",
-     "age_days": 9.0,
-     "freshness": 0.743,
-     "recent_touches": 8,
-     "score": 51.3
+     "age_days": 12.0,
+     "freshness": 0.673,
+     "recent_touches": 7,
+     "score": 46.5
     },
     {
      "tf": "D",
@@ -2579,10 +2579,10 @@
      "position": "above",
      "dist_pips": 252.2,
      "last_respected": "2026-12-10",
-     "age_days": 8.0,
-     "freshness": 0.768,
+     "age_days": 11.0,
+     "freshness": 0.696,
      "recent_touches": 7,
-     "score": 44.9
+     "score": 40.7
     },
     {
      "tf": "D",
@@ -2594,10 +2594,10 @@
      "position": "above",
      "dist_pips": 449.0,
      "last_respected": "2026-11-13",
-     "age_days": 35.0,
-     "freshness": 0.315,
-     "recent_touches": 5,
-     "score": 13.1
+     "age_days": 38.0,
+     "freshness": 0.285,
+     "recent_touches": 4,
+     "score": 11.8
     },
     {
      "tf": "D",
@@ -2609,10 +2609,10 @@
      "position": "above",
      "dist_pips": 509.5,
      "last_respected": "2026-11-12",
-     "age_days": 36.0,
-     "freshness": 0.305,
-     "recent_touches": 8,
-     "score": 12.6
+     "age_days": 39.0,
+     "freshness": 0.276,
+     "recent_touches": 7,
+     "score": 11.4
     },
     {
      "tf": "D",
@@ -2624,10 +2624,10 @@
      "position": "above",
      "dist_pips": 649.4,
      "last_respected": "2026-11-05",
-     "age_days": 43.0,
-     "freshness": 0.242,
+     "age_days": 46.0,
+     "freshness": 0.219,
      "recent_touches": 2,
-     "score": 9.3
+     "score": 8.4
     },
     {
      "tf": "D",
@@ -2639,10 +2639,10 @@
      "position": "above",
      "dist_pips": 722.1,
      "last_respected": "2026-09-03",
-     "age_days": 106.0,
-     "freshness": 0.03,
+     "age_days": 109.0,
+     "freshness": 0.027,
      "recent_touches": 0,
-     "score": 1.3
+     "score": 1.2
     },
     {
      "tf": "D",
@@ -2654,10 +2654,10 @@
      "position": "above",
      "dist_pips": 830.7,
      "last_respected": "2026-09-02",
-     "age_days": 107.0,
-     "freshness": 0.029,
+     "age_days": 110.0,
+     "freshness": 0.026,
      "recent_touches": 0,
-     "score": 1.2
+     "score": 1.1
     },
     {
      "tf": "D",
@@ -2669,10 +2669,10 @@
      "position": "above",
      "dist_pips": 867.4,
      "last_respected": "2026-09-02",
-     "age_days": 107.0,
-     "freshness": 0.029,
+     "age_days": 110.0,
+     "freshness": 0.026,
      "recent_touches": 0,
-     "score": 1.0
+     "score": 0.9
     },
     {
      "tf": "D",
@@ -2684,10 +2684,10 @@
      "position": "above",
      "dist_pips": 954.1,
      "last_respected": "2026-09-02",
-     "age_days": 107.0,
-     "freshness": 0.029,
+     "age_days": 110.0,
+     "freshness": 0.026,
      "recent_touches": 0,
-     "score": 1.0
+     "score": 0.9
     },
     {
      "tf": "W",
@@ -2699,7 +2699,7 @@
      "position": "below",
      "dist_pips": 711.3,
      "last_respected": "2025-10-03",
-     "age_days": 441.0,
+     "age_days": 444.0,
      "freshness": 0.004,
      "recent_touches": 0,
      "score": 0.2
@@ -2714,7 +2714,7 @@
      "position": "below",
      "dist_pips": 815.5,
      "last_respected": "2025-09-05",
-     "age_days": 469.0,
+     "age_days": 472.0,
      "freshness": 0.003,
      "recent_touches": 0,
      "score": 0.1
@@ -2729,7 +2729,7 @@
      "position": "below",
      "dist_pips": 1596.3,
      "last_respected": "2025-04-25",
-     "age_days": 602.0,
+     "age_days": 605.0,
      "freshness": 0.001,
      "recent_touches": 0,
      "score": 0.0
@@ -2744,7 +2744,7 @@
      "position": "below",
      "dist_pips": 1934.6,
      "last_respected": "2025-04-11",
-     "age_days": 616.0,
+     "age_days": 619.0,
      "freshness": 0.0,
      "recent_touches": 0,
      "score": 0.0
@@ -2759,8 +2759,8 @@
      "touches": 4,
      "position": "above",
      "dist_pips": 140.3,
-     "score": 55.8,
-     "freshness": 0.876,
+     "score": 50.6,
+     "freshness": 0.794,
      "last_respected": "2026-12-14",
      "in_trend_direction": true,
      "reason": "D resistance 140 pips above · 4 touches · last body touch 2026-12-14"
@@ -2773,8 +2773,8 @@
      "touches": 3,
      "position": "above",
      "dist_pips": 252.2,
-     "score": 44.9,
-     "freshness": 0.768,
+     "score": 40.7,
+     "freshness": 0.696,
      "last_respected": "2026-12-10",
      "in_trend_direction": true,
      "reason": "D resistance 252 pips above · 3 touches · last body touch 2026-12-10"
@@ -2792,8 +2792,8 @@
    "h4_now": "bearish",
    "bias": "bullish",
    "bias_basis": "weekly + daily in sync",
-   "price": 0.92674,
-   "price_asof_utc": "2026-12-18 22:00",
+   "price": 0.9267,
+   "price_asof_utc": "2026-12-21 06:00",
    "sunday_price": 0.92674,
    "pip": 0.0001,
    "leg_weekly": [
@@ -2815,7 +2815,7 @@
      "in_leg": true,
      "position": "IN",
      "dist_pips": 0.0,
-     "last_respected": "2026-12-18",
+     "last_respected": "2026-12-25",
      "age_days": 0.0,
      "freshness": 1.0,
      "recent_touches": 7,
@@ -2831,10 +2831,10 @@
      "position": "above",
      "dist_pips": 34.3,
      "last_respected": "2026-12-17",
-     "age_days": 1.0,
-     "freshness": 0.968,
+     "age_days": 4.0,
+     "freshness": 0.876,
      "recent_touches": 6,
-     "score": 82.3
+     "score": 74.5
     },
     {
      "tf": "D",
@@ -2845,10 +2845,10 @@
      "in_leg": true,
      "position": "IN",
      "dist_pips": 0.0,
-     "last_respected": "2026-12-18",
+     "last_respected": "2026-12-21",
      "age_days": 0.0,
      "freshness": 1.0,
-     "recent_touches": 4,
+     "recent_touches": 5,
      "score": 74.4
     },
     {
@@ -2861,10 +2861,10 @@
      "position": "below",
      "dist_pips": 12.6,
      "last_respected": "2026-12-07",
-     "age_days": 11.0,
-     "freshness": 0.696,
-     "recent_touches": 17,
-     "score": 59.2
+     "age_days": 14.0,
+     "freshness": 0.63,
+     "recent_touches": 16,
+     "score": 53.5
     },
     {
      "tf": "D",
@@ -2876,10 +2876,10 @@
      "position": "below",
      "dist_pips": 59.3,
      "last_respected": "2026-12-03",
-     "age_days": 15.0,
-     "freshness": 0.61,
+     "age_days": 18.0,
+     "freshness": 0.552,
      "recent_touches": 13,
-     "score": 51.9
+     "score": 46.9
     },
     {
      "tf": "D",
@@ -2891,10 +2891,10 @@
      "position": "below",
      "dist_pips": 111.6,
      "last_respected": "2026-12-01",
-     "age_days": 17.0,
-     "freshness": 0.571,
+     "age_days": 20.0,
+     "freshness": 0.517,
      "recent_touches": 9,
-     "score": 48.5
+     "score": 43.9
     },
     {
      "tf": "W",
@@ -2906,10 +2906,10 @@
      "position": "above",
      "dist_pips": 41.7,
      "last_respected": "2026-10-09",
-     "age_days": 70.0,
-     "freshness": 0.42,
+     "age_days": 73.0,
+     "freshness": 0.405,
      "recent_touches": 5,
-     "score": 20.5
+     "score": 19.7
     },
     {
      "tf": "W",
@@ -2921,10 +2921,10 @@
      "position": "above",
      "dist_pips": 134.5,
      "last_respected": "2026-10-02",
-     "age_days": 77.0,
-     "freshness": 0.386,
+     "age_days": 80.0,
+     "freshness": 0.371,
      "recent_touches": 4,
-     "score": 20.3
+     "score": 19.5
     },
     {
      "tf": "D",
@@ -2936,10 +2936,10 @@
      "position": "below",
      "dist_pips": 149.2,
      "last_respected": "2026-11-26",
-     "age_days": 22.0,
-     "freshness": 0.484,
+     "age_days": 25.0,
+     "freshness": 0.438,
      "recent_touches": 1,
-     "score": 20.1
+     "score": 18.1
     },
     {
      "tf": "W",
@@ -2951,10 +2951,10 @@
      "position": "above",
      "dist_pips": 88.2,
      "last_respected": "2026-10-02",
-     "age_days": 77.0,
-     "freshness": 0.386,
+     "age_days": 80.0,
+     "freshness": 0.371,
      "recent_touches": 5,
-     "score": 17.4
+     "score": 16.7
     },
     {
      "tf": "D",
@@ -2966,10 +2966,10 @@
      "position": "above",
      "dist_pips": 89.5,
      "last_respected": "2026-10-07",
-     "age_days": 72.0,
-     "freshness": 0.093,
+     "age_days": 75.0,
+     "freshness": 0.084,
      "recent_touches": 0,
-     "score": 4.2
+     "score": 3.7
     },
     {
      "tf": "D",
@@ -2981,10 +2981,10 @@
      "position": "above",
      "dist_pips": 167.7,
      "last_respected": "2026-10-01",
-     "age_days": 78.0,
-     "freshness": 0.076,
+     "age_days": 81.0,
+     "freshness": 0.069,
      "recent_touches": 0,
-     "score": 2.9
+     "score": 2.6
     },
     {
      "tf": "W",
@@ -2996,7 +2996,7 @@
      "position": "above",
      "dist_pips": 221.9,
      "last_respected": "2025-04-04",
-     "age_days": 623.0,
+     "age_days": 626.0,
      "freshness": 0.0,
      "recent_touches": 0,
      "score": 0.0
@@ -3011,7 +3011,7 @@
      "position": "above",
      "dist_pips": 388.8,
      "last_respected": "2024-07-26",
-     "age_days": 875.0,
+     "age_days": 878.0,
      "freshness": 0.0,
      "recent_touches": 0,
      "score": 0.0
@@ -3026,7 +3026,7 @@
      "position": "above",
      "dist_pips": 486.0,
      "last_respected": "2024-07-12",
-     "age_days": 889.0,
+     "age_days": 892.0,
      "freshness": 0.0,
      "recent_touches": 0,
      "score": 0.0
@@ -3041,7 +3041,7 @@
      "position": "above",
      "dist_pips": 640.7,
      "last_respected": "2024-05-24",
-     "age_days": 938.0,
+     "age_days": 941.0,
      "freshness": 0.0,
      "recent_touches": 0,
      "score": 0.0
@@ -3058,9 +3058,9 @@
      "dist_pips": 0.0,
      "score": 93.8,
      "freshness": 1.0,
-     "last_respected": "2026-12-18",
+     "last_respected": "2026-12-25",
      "in_trend_direction": true,
-     "reason": "W zone, price inside · 7 touches · last body touch 2026-12-18"
+     "reason": "W zone, price inside · 7 touches · last body touch 2026-12-25"
     },
     {
      "role": "secondary",
@@ -3072,9 +3072,9 @@
      "dist_pips": 0.0,
      "score": 74.4,
      "freshness": 1.0,
-     "last_respected": "2026-12-18",
+     "last_respected": "2026-12-21",
      "in_trend_direction": true,
-     "reason": "D zone, price inside · 6 touches · last body touch 2026-12-18"
+     "reason": "D zone, price inside · 6 touches · last body touch 2026-12-21"
     }
    ]
   },
@@ -3089,8 +3089,8 @@
    "h4_now": "bearish",
    "bias": "bullish",
    "bias_basis": "weekly + daily in sync",
-   "price": 1.99216,
-   "price_asof_utc": "2026-12-18 22:00",
+   "price": 1.99372,
+   "price_asof_utc": "2026-12-21 06:00",
    "sunday_price": 1.99216,
    "pip": 0.0001,
    "leg_weekly": [
@@ -3105,6 +3105,21 @@
    "aois": [
     {
      "tf": "D",
+     "lo": 1.99241,
+     "hi": 1.99546,
+     "touches": 6,
+     "width_pips": 30.5,
+     "in_leg": true,
+     "position": "above",
+     "dist_pips": 2.5,
+     "last_respected": "2026-12-21",
+     "age_days": 0.0,
+     "freshness": 1.0,
+     "recent_touches": 11,
+     "score": 74.4
+    },
+    {
+     "tf": "D",
      "lo": 2.00028,
      "hi": 2.00263,
      "touches": 7,
@@ -3113,25 +3128,10 @@
      "position": "above",
      "dist_pips": 81.2,
      "last_respected": "2026-12-18",
-     "age_days": 0.0,
-     "freshness": 1.0,
+     "age_days": 3.0,
+     "freshness": 0.906,
      "recent_touches": 14,
-     "score": 79.7
-    },
-    {
-     "tf": "D",
-     "lo": 1.99241,
-     "hi": 1.99546,
-     "touches": 6,
-     "width_pips": 30.5,
-     "in_leg": true,
-     "position": "above",
-     "dist_pips": 2.5,
-     "last_respected": "2026-12-18",
-     "age_days": 0.0,
-     "freshness": 1.0,
-     "recent_touches": 10,
-     "score": 74.4
+     "score": 72.2
     },
     {
      "tf": "W",
@@ -3143,10 +3143,10 @@
      "position": "above",
      "dist_pips": 184.3,
      "last_respected": "2026-12-04",
-     "age_days": 14.0,
-     "freshness": 0.841,
+     "age_days": 17.0,
+     "freshness": 0.81,
      "recent_touches": 4,
-     "score": 63.1
+     "score": 60.8
     },
     {
      "tf": "D",
@@ -3158,10 +3158,10 @@
      "position": "above",
      "dist_pips": 166.1,
      "last_respected": "2026-12-14",
-     "age_days": 4.0,
-     "freshness": 0.876,
+     "age_days": 7.0,
+     "freshness": 0.794,
      "recent_touches": 6,
-     "score": 60.5
+     "score": 54.8
     },
     {
      "tf": "D",
@@ -3173,10 +3173,10 @@
      "position": "above",
      "dist_pips": 124.2,
      "last_respected": "2026-12-18",
-     "age_days": 0.0,
-     "freshness": 1.0,
+     "age_days": 3.0,
+     "freshness": 0.906,
      "recent_touches": 14,
-     "score": 58.4
+     "score": 52.9
     },
     {
      "tf": "W",
@@ -3188,10 +3188,10 @@
      "position": "below",
      "dist_pips": 248.9,
      "last_respected": "2026-10-23",
-     "age_days": 56.0,
-     "freshness": 0.5,
+     "age_days": 59.0,
+     "freshness": 0.482,
      "recent_touches": 5,
-     "score": 34.4
+     "score": 33.1
     },
     {
      "tf": "D",
@@ -3203,10 +3203,10 @@
      "position": "below",
      "dist_pips": 7.2,
      "last_respected": "2026-11-12",
-     "age_days": 36.0,
-     "freshness": 0.305,
+     "age_days": 39.0,
+     "freshness": 0.276,
      "recent_touches": 3,
-     "score": 12.6
+     "score": 11.4
     },
     {
      "tf": "D",
@@ -3218,10 +3218,10 @@
      "position": "below",
      "dist_pips": 136.8,
      "last_respected": "2026-10-28",
-     "age_days": 51.0,
-     "freshness": 0.186,
-     "recent_touches": 4,
-     "score": 9.5
+     "age_days": 54.0,
+     "freshness": 0.168,
+     "recent_touches": 1,
+     "score": 8.6
     },
     {
      "tf": "D",
@@ -3233,10 +3233,10 @@
      "position": "below",
      "dist_pips": 103.5,
      "last_respected": "2026-11-02",
-     "age_days": 46.0,
-     "freshness": 0.219,
+     "age_days": 49.0,
+     "freshness": 0.198,
      "recent_touches": 4,
-     "score": 9.1
+     "score": 8.2
     },
     {
      "tf": "D",
@@ -3248,10 +3248,10 @@
      "position": "below",
      "dist_pips": 299.1,
      "last_respected": "2026-10-28",
-     "age_days": 51.0,
-     "freshness": 0.186,
+     "age_days": 54.0,
+     "freshness": 0.168,
      "recent_touches": 2,
-     "score": 8.3
+     "score": 7.5
     },
     {
      "tf": "D",
@@ -3263,10 +3263,10 @@
      "position": "below",
      "dist_pips": 341.1,
      "last_respected": "2026-10-28",
-     "age_days": 51.0,
-     "freshness": 0.186,
+     "age_days": 54.0,
+     "freshness": 0.168,
      "recent_touches": 2,
-     "score": 8.3
+     "score": 7.5
     },
     {
      "tf": "D",
@@ -3278,10 +3278,10 @@
      "position": "below",
      "dist_pips": 192.8,
      "last_respected": "2026-10-28",
-     "age_days": 51.0,
-     "freshness": 0.186,
-     "recent_touches": 4,
-     "score": 7.7
+     "age_days": 54.0,
+     "freshness": 0.168,
+     "recent_touches": 3,
+     "score": 7.0
     },
     {
      "tf": "D",
@@ -3293,10 +3293,10 @@
      "position": "below",
      "dist_pips": 395.3,
      "last_respected": "2026-08-24",
-     "age_days": 116.0,
-     "freshness": 0.022,
+     "age_days": 119.0,
+     "freshness": 0.02,
      "recent_touches": 0,
-     "score": 0.8
+     "score": 0.7
     },
     {
      "tf": "D",
@@ -3308,8 +3308,8 @@
      "position": "above",
      "dist_pips": 269.9,
      "last_respected": "2026-06-30",
-     "age_days": 171.0,
-     "freshness": 0.004,
+     "age_days": 174.0,
+     "freshness": 0.003,
      "recent_touches": 0,
      "score": 0.1
     },
@@ -3323,7 +3323,7 @@
      "position": "below",
      "dist_pips": 2309.1,
      "last_respected": "2024-10-04",
-     "age_days": 805.0,
+     "age_days": 808.0,
      "freshness": 0.0,
      "recent_touches": 0,
      "score": 0.0
@@ -3338,7 +3338,7 @@
      "position": "below",
      "dist_pips": 2398.7,
      "last_respected": "2024-06-28",
-     "age_days": 903.0,
+     "age_days": 906.0,
      "freshness": 0.0,
      "recent_touches": 0,
      "score": 0.0
@@ -3353,8 +3353,8 @@
      "touches": 5,
      "position": "below",
      "dist_pips": 7.2,
-     "score": 12.6,
-     "freshness": 0.305,
+     "score": 11.4,
+     "freshness": 0.276,
      "last_respected": "2026-11-12",
      "in_trend_direction": true,
      "reason": "D support 7 pips below · 5 touches · last body touch 2026-11-12"
@@ -3367,8 +3367,8 @@
      "touches": 5,
      "position": "below",
      "dist_pips": 103.5,
-     "score": 9.1,
-     "freshness": 0.219,
+     "score": 8.2,
+     "freshness": 0.198,
      "last_respected": "2026-11-02",
      "in_trend_direction": true,
      "reason": "D support 104 pips below · 5 touches · last body touch 2026-11-02"
@@ -3386,8 +3386,8 @@
    "h4_now": "bearish",
    "bias": "bullish",
    "bias_basis": "weekly + daily in sync",
-   "price": 2.38625,
-   "price_asof_utc": "2026-12-18 22:00",
+   "price": 2.38417,
+   "price_asof_utc": "2026-12-21 06:00",
    "sunday_price": 2.38625,
    "pip": 0.0001,
    "leg_weekly": [
@@ -3410,10 +3410,10 @@
      "position": "below",
      "dist_pips": 820.3,
      "last_respected": "2026-09-11",
-     "age_days": 98.0,
-     "freshness": 0.297,
+     "age_days": 101.0,
+     "freshness": 0.286,
      "recent_touches": 4,
-     "score": 20.4
+     "score": 19.7
     },
     {
      "tf": "D",
@@ -3425,10 +3425,10 @@
      "position": "below",
      "dist_pips": 450.8,
      "last_respected": "2026-10-28",
-     "age_days": 51.0,
-     "freshness": 0.186,
+     "age_days": 54.0,
+     "freshness": 0.168,
      "recent_touches": 1,
-     "score": 7.7
+     "score": 7.0
     },
     {
      "tf": "W",
@@ -3440,10 +3440,10 @@
      "position": "below",
      "dist_pips": 1220.6,
      "last_respected": "2026-06-05",
-     "age_days": 196.0,
-     "freshness": 0.088,
+     "age_days": 199.0,
+     "freshness": 0.085,
      "recent_touches": 0,
-     "score": 3.6
+     "score": 3.5
     },
     {
      "tf": "W",
@@ -3455,10 +3455,10 @@
      "position": "below",
      "dist_pips": 1382.0,
      "last_respected": "2026-06-05",
-     "age_days": 196.0,
-     "freshness": 0.088,
+     "age_days": 199.0,
+     "freshness": 0.085,
      "recent_touches": 0,
-     "score": 3.6
+     "score": 3.5
     },
     {
      "tf": "D",
@@ -3470,10 +3470,10 @@
      "position": "below",
      "dist_pips": 586.6,
      "last_respected": "2026-09-23",
-     "age_days": 86.0,
-     "freshness": 0.059,
+     "age_days": 89.0,
+     "freshness": 0.053,
      "recent_touches": 0,
-     "score": 2.3
+     "score": 2.0
     },
     {
      "tf": "D",
@@ -3485,10 +3485,10 @@
      "position": "below",
      "dist_pips": 797.1,
      "last_respected": "2026-09-08",
-     "age_days": 101.0,
-     "freshness": 0.036,
+     "age_days": 104.0,
+     "freshness": 0.032,
      "recent_touches": 0,
-     "score": 1.8
+     "score": 1.6
     },
     {
      "tf": "D",
@@ -3500,10 +3500,10 @@
      "position": "below",
      "dist_pips": 850.8,
      "last_respected": "2026-09-08",
-     "age_days": 101.0,
-     "freshness": 0.036,
+     "age_days": 104.0,
+     "freshness": 0.032,
      "recent_touches": 0,
-     "score": 1.5
+     "score": 1.3
     },
     {
      "tf": "D",
@@ -3515,10 +3515,10 @@
      "position": "below",
      "dist_pips": 735.0,
      "last_respected": "2026-09-09",
-     "age_days": 100.0,
-     "freshness": 0.037,
+     "age_days": 103.0,
+     "freshness": 0.033,
      "recent_touches": 0,
-     "score": 1.3
+     "score": 1.2
     },
     {
      "tf": "D",
@@ -3530,10 +3530,10 @@
      "position": "below",
      "dist_pips": 948.0,
      "last_respected": "2026-09-02",
-     "age_days": 107.0,
-     "freshness": 0.029,
+     "age_days": 110.0,
+     "freshness": 0.026,
      "recent_touches": 0,
-     "score": 1.3
+     "score": 1.2
     },
     {
      "tf": "D",
@@ -3545,10 +3545,10 @@
      "position": "below",
      "dist_pips": 899.9,
      "last_respected": "2026-09-07",
-     "age_days": 102.0,
-     "freshness": 0.035,
+     "age_days": 105.0,
+     "freshness": 0.031,
      "recent_touches": 0,
-     "score": 1.2
+     "score": 1.1
     },
     {
      "tf": "D",
@@ -3560,10 +3560,10 @@
      "position": "below",
      "dist_pips": 1036.8,
      "last_respected": "2026-08-28",
-     "age_days": 112.0,
-     "freshness": 0.025,
+     "age_days": 115.0,
+     "freshness": 0.022,
      "recent_touches": 0,
-     "score": 1.0
+     "score": 0.8
     },
     {
      "tf": "D",
@@ -3575,7 +3575,7 @@
      "position": "below",
      "dist_pips": 1140.0,
      "last_respected": "2026-06-03",
-     "age_days": 198.0,
+     "age_days": 201.0,
      "freshness": 0.001,
      "recent_touches": 0,
      "score": 0.0
@@ -3590,7 +3590,7 @@
      "position": "below",
      "dist_pips": 1190.0,
      "last_respected": "2026-06-03",
-     "age_days": 198.0,
+     "age_days": 201.0,
      "freshness": 0.001,
      "recent_touches": 0,
      "score": 0.0
@@ -3605,7 +3605,7 @@
      "position": "below",
      "dist_pips": 1243.4,
      "last_respected": "2026-06-01",
-     "age_days": 200.0,
+     "age_days": 203.0,
      "freshness": 0.001,
      "recent_touches": 0,
      "score": 0.0
@@ -3620,7 +3620,7 @@
      "position": "below",
      "dist_pips": 1352.0,
      "last_respected": "2026-06-01",
-     "age_days": 200.0,
+     "age_days": 203.0,
      "freshness": 0.001,
      "recent_touches": 0,
      "score": 0.0
@@ -3635,7 +3635,7 @@
      "position": "below",
      "dist_pips": 2996.5,
      "last_respected": "2024-07-12",
-     "age_days": 889.0,
+     "age_days": 892.0,
      "freshness": 0.0,
      "recent_touches": 0,
      "score": 0.0
@@ -3650,7 +3650,7 @@
      "position": "below",
      "dist_pips": 4676.3,
      "last_respected": "2023-02-17",
-     "age_days": 1400.0,
+     "age_days": 1403.0,
      "freshness": 0.0,
      "recent_touches": 0,
      "score": 0.0
@@ -3665,7 +3665,7 @@
      "position": "below",
      "dist_pips": 4814.1,
      "last_respected": "2023-02-03",
-     "age_days": 1414.0,
+     "age_days": 1417.0,
      "freshness": 0.0,
      "recent_touches": 0,
      "score": 0.0
@@ -3680,8 +3680,8 @@
      "touches": 5,
      "position": "below",
      "dist_pips": 450.8,
-     "score": 7.7,
-     "freshness": 0.186,
+     "score": 7.0,
+     "freshness": 0.168,
      "last_respected": "2026-10-28",
      "in_trend_direction": true,
      "reason": "D support 451 pips below · 5 touches · last body touch 2026-10-28"
@@ -3694,8 +3694,8 @@
      "touches": 4,
      "position": "below",
      "dist_pips": 586.6,
-     "score": 2.3,
-     "freshness": 0.059,
+     "score": 2.0,
+     "freshness": 0.053,
      "last_respected": "2026-09-23",
      "in_trend_direction": true,
      "reason": "D support 587 pips below · 4 touches · last body touch 2026-09-23"
@@ -3713,8 +3713,8 @@
    "h4_now": "bearish",
    "bias": "bearish",
    "bias_basis": "weekly + daily in sync (4H also)",
-   "price": 1.27702,
-   "price_asof_utc": "2026-12-18 22:00",
+   "price": 1.27783,
+   "price_asof_utc": "2026-12-21 06:00",
    "sunday_price": 1.27702,
    "pip": 0.0001,
    "leg_weekly": [
@@ -3737,25 +3737,10 @@
      "position": "above",
      "dist_pips": 415.7,
      "last_respected": "2026-11-20",
-     "age_days": 28.0,
-     "freshness": 0.707,
+     "age_days": 31.0,
+     "freshness": 0.681,
      "recent_touches": 4,
-     "score": 53.0
-    },
-    {
-     "tf": "W",
-     "lo": 1.33591,
-     "hi": 1.33901,
-     "touches": 4,
-     "width_pips": 31.0,
-     "in_leg": true,
-     "position": "above",
-     "dist_pips": 588.9,
-     "last_respected": "2026-11-06",
-     "age_days": 42.0,
-     "freshness": 0.595,
-     "recent_touches": 9,
-     "score": 44.6
+     "score": 51.1
     },
     {
      "tf": "W",
@@ -3767,10 +3752,25 @@
      "position": "above",
      "dist_pips": 536.3,
      "last_respected": "2026-11-13",
-     "age_days": 35.0,
-     "freshness": 0.648,
-     "recent_touches": 7,
-     "score": 44.5
+     "age_days": 38.0,
+     "freshness": 0.625,
+     "recent_touches": 6,
+     "score": 43.0
+    },
+    {
+     "tf": "W",
+     "lo": 1.33591,
+     "hi": 1.33901,
+     "touches": 4,
+     "width_pips": 31.0,
+     "in_leg": true,
+     "position": "above",
+     "dist_pips": 588.9,
+     "last_respected": "2026-11-06",
+     "age_days": 45.0,
+     "freshness": 0.573,
+     "recent_touches": 8,
+     "score": 43.0
     },
     {
      "tf": "W",
@@ -3782,10 +3782,10 @@
      "position": "above",
      "dist_pips": 764.2,
      "last_respected": "2026-08-28",
-     "age_days": 112.0,
-     "freshness": 0.25,
+     "age_days": 115.0,
+     "freshness": 0.241,
      "recent_touches": 2,
-     "score": 17.2
+     "score": 16.6
     },
     {
      "tf": "D",
@@ -3797,10 +3797,10 @@
      "position": "above",
      "dist_pips": 393.8,
      "last_respected": "2026-11-18",
-     "age_days": 30.0,
-     "freshness": 0.371,
+     "age_days": 33.0,
+     "freshness": 0.336,
      "recent_touches": 3,
-     "score": 15.4
+     "score": 13.9
     },
     {
      "tf": "D",
@@ -3812,10 +3812,10 @@
      "position": "above",
      "dist_pips": 637.4,
      "last_respected": "2026-11-10",
-     "age_days": 38.0,
-     "freshness": 0.285,
+     "age_days": 41.0,
+     "freshness": 0.258,
      "recent_touches": 5,
-     "score": 14.5
+     "score": 13.2
     },
     {
      "tf": "D",
@@ -3827,10 +3827,10 @@
      "position": "above",
      "dist_pips": 588.1,
      "last_respected": "2026-11-10",
-     "age_days": 38.0,
-     "freshness": 0.285,
-     "recent_touches": 11,
-     "score": 12.7
+     "age_days": 41.0,
+     "freshness": 0.258,
+     "recent_touches": 9,
+     "score": 11.5
     },
     {
      "tf": "D",
@@ -3842,10 +3842,10 @@
      "position": "above",
      "dist_pips": 689.4,
      "last_respected": "2026-11-05",
-     "age_days": 43.0,
-     "freshness": 0.242,
+     "age_days": 46.0,
+     "freshness": 0.219,
      "recent_touches": 2,
-     "score": 12.3
+     "score": 11.2
     },
     {
      "tf": "D",
@@ -3857,10 +3857,10 @@
      "position": "above",
      "dist_pips": 531.2,
      "last_respected": "2026-11-11",
-     "age_days": 37.0,
-     "freshness": 0.295,
-     "recent_touches": 6,
-     "score": 12.2
+     "age_days": 40.0,
+     "freshness": 0.267,
+     "recent_touches": 4,
+     "score": 11.1
     },
     {
      "tf": "D",
@@ -3872,10 +3872,10 @@
      "position": "above",
      "dist_pips": 485.1,
      "last_respected": "2026-11-12",
-     "age_days": 36.0,
-     "freshness": 0.305,
+     "age_days": 39.0,
+     "freshness": 0.276,
      "recent_touches": 2,
-     "score": 11.7
+     "score": 10.6
     },
     {
      "tf": "D",
@@ -3887,10 +3887,10 @@
      "position": "above",
      "dist_pips": 745.3,
      "last_respected": "2026-09-14",
-     "age_days": 95.0,
-     "freshness": 0.043,
+     "age_days": 98.0,
+     "freshness": 0.039,
      "recent_touches": 0,
-     "score": 2.1
+     "score": 1.9
     },
     {
      "tf": "D",
@@ -3902,10 +3902,10 @@
      "position": "above",
      "dist_pips": 854.3,
      "last_respected": "2026-08-26",
-     "age_days": 114.0,
-     "freshness": 0.023,
+     "age_days": 117.0,
+     "freshness": 0.021,
      "recent_touches": 0,
-     "score": 0.8
+     "score": 0.7
     },
     {
      "tf": "W",
@@ -3917,7 +3917,7 @@
      "position": "below",
      "dist_pips": 15.8,
      "last_respected": "2025-03-07",
-     "age_days": 651.0,
+     "age_days": 654.0,
      "freshness": 0.0,
      "recent_touches": 0,
      "score": 0.0
@@ -3932,7 +3932,7 @@
      "position": "below",
      "dist_pips": 135.9,
      "last_respected": "2025-03-07",
-     "age_days": 651.0,
+     "age_days": 654.0,
      "freshness": 0.0,
      "recent_touches": 0,
      "score": 0.0
@@ -3947,8 +3947,8 @@
      "touches": 5,
      "position": "above",
      "dist_pips": 393.8,
-     "score": 15.4,
-     "freshness": 0.371,
+     "score": 13.9,
+     "freshness": 0.336,
      "last_respected": "2026-11-18",
      "in_trend_direction": true,
      "reason": "D resistance 394 pips above · 5 touches · last body touch 2026-11-18"
@@ -3961,8 +3961,8 @@
      "touches": 4,
      "position": "above",
      "dist_pips": 415.7,
-     "score": 53.0,
-     "freshness": 0.707,
+     "score": 51.1,
+     "freshness": 0.681,
      "last_respected": "2026-11-20",
      "in_trend_direction": true,
      "reason": "W resistance 416 pips above · 4 touches · last body touch 2026-11-20"
@@ -3980,8 +3980,8 @@
    "h4_now": "bearish",
    "bias": "bearish",
    "bias_basis": "weekly + daily in sync (4H also)",
-   "price": 0.9319,
-   "price_asof_utc": "2026-12-18 22:00",
+   "price": 0.93232,
+   "price_asof_utc": "2026-12-21 06:00",
    "sunday_price": 0.9319,
    "pip": 0.0001,
    "leg_weekly": [
@@ -4024,10 +4024,10 @@
      "position": "above",
      "dist_pips": 101.5,
      "last_respected": "2026-12-10",
-     "age_days": 8.0,
-     "freshness": 0.768,
+     "age_days": 11.0,
+     "freshness": 0.696,
      "recent_touches": 7,
-     "score": 44.9
+     "score": 40.7
     },
     {
      "tf": "W",
@@ -4039,10 +4039,10 @@
      "position": "above",
      "dist_pips": 428.1,
      "last_respected": "2026-11-06",
-     "age_days": 42.0,
-     "freshness": 0.595,
+     "age_days": 45.0,
+     "freshness": 0.573,
      "recent_touches": 3,
-     "score": 40.9
+     "score": 39.4
     },
     {
      "tf": "W",
@@ -4054,10 +4054,10 @@
      "position": "above",
      "dist_pips": 491.6,
      "last_respected": "2026-10-30",
-     "age_days": 49.0,
-     "freshness": 0.545,
+     "age_days": 52.0,
+     "freshness": 0.525,
      "recent_touches": 7,
-     "score": 37.5
+     "score": 36.1
     },
     {
      "tf": "W",
@@ -4069,10 +4069,10 @@
      "position": "above",
      "dist_pips": 586.7,
      "last_respected": "2026-10-16",
-     "age_days": 63.0,
-     "freshness": 0.459,
-     "recent_touches": 5,
-     "score": 31.6
+     "age_days": 66.0,
+     "freshness": 0.442,
+     "recent_touches": 4,
+     "score": 30.4
     },
     {
      "tf": "D",
@@ -4084,10 +4084,10 @@
      "position": "above",
      "dist_pips": 252.3,
      "last_respected": "2026-11-19",
-     "age_days": 29.0,
-     "freshness": 0.384,
+     "age_days": 32.0,
+     "freshness": 0.348,
      "recent_touches": 1,
-     "score": 17.1
+     "score": 15.5
     },
     {
      "tf": "D",
@@ -4099,10 +4099,10 @@
      "position": "above",
      "dist_pips": 173.0,
      "last_respected": "2026-11-24",
-     "age_days": 24.0,
-     "freshness": 0.453,
+     "age_days": 27.0,
+     "freshness": 0.41,
      "recent_touches": 3,
-     "score": 15.9
+     "score": 14.4
     },
     {
      "tf": "D",
@@ -4114,10 +4114,10 @@
      "position": "above",
      "dist_pips": 412.8,
      "last_respected": "2026-11-12",
-     "age_days": 36.0,
-     "freshness": 0.305,
+     "age_days": 39.0,
+     "freshness": 0.276,
      "recent_touches": 7,
-     "score": 15.6
+     "score": 14.1
     },
     {
      "tf": "D",
@@ -4129,10 +4129,10 @@
      "position": "above",
      "dist_pips": 338.4,
      "last_respected": "2026-11-13",
-     "age_days": 35.0,
-     "freshness": 0.315,
+     "age_days": 38.0,
+     "freshness": 0.285,
      "recent_touches": 2,
-     "score": 13.1
+     "score": 11.8
     },
     {
      "tf": "D",
@@ -4144,10 +4144,10 @@
      "position": "above",
      "dist_pips": 500.1,
      "last_respected": "2026-10-30",
-     "age_days": 49.0,
-     "freshness": 0.198,
-     "recent_touches": 9,
-     "score": 10.1
+     "age_days": 52.0,
+     "freshness": 0.18,
+     "recent_touches": 6,
+     "score": 9.2
     },
     {
      "tf": "D",
@@ -4159,10 +4159,10 @@
      "position": "above",
      "dist_pips": 547.7,
      "last_respected": "2026-10-29",
-     "age_days": 50.0,
-     "freshness": 0.192,
-     "recent_touches": 6,
-     "score": 9.8
+     "age_days": 53.0,
+     "freshness": 0.174,
+     "recent_touches": 5,
+     "score": 8.9
     },
     {
      "tf": "D",
@@ -4174,10 +4174,10 @@
      "position": "above",
      "dist_pips": 470.3,
      "last_respected": "2026-11-02",
-     "age_days": 46.0,
-     "freshness": 0.219,
+     "age_days": 49.0,
+     "freshness": 0.198,
      "recent_touches": 1,
-     "score": 8.4
+     "score": 7.6
     },
     {
      "tf": "D",
@@ -4189,10 +4189,10 @@
      "position": "above",
      "dist_pips": 599.5,
      "last_respected": "2026-10-14",
-     "age_days": 65.0,
-     "freshness": 0.117,
+     "age_days": 68.0,
+     "freshness": 0.106,
      "recent_touches": 0,
-     "score": 5.6
+     "score": 5.1
     },
     {
      "tf": "W",
@@ -4204,7 +4204,7 @@
      "position": "below",
      "dist_pips": 47.7,
      "last_respected": "2026-01-09",
-     "age_days": 343.0,
+     "age_days": 346.0,
      "freshness": 0.014,
      "recent_touches": 0,
      "score": 0.6
@@ -4219,7 +4219,7 @@
      "position": "below",
      "dist_pips": 111.9,
      "last_respected": "2026-01-09",
-     "age_days": 343.0,
+     "age_days": 346.0,
      "freshness": 0.014,
      "recent_touches": 0,
      "score": 0.6
@@ -4234,7 +4234,7 @@
      "position": "below",
      "dist_pips": 147.8,
      "last_respected": "2026-01-09",
-     "age_days": 343.0,
+     "age_days": 346.0,
      "freshness": 0.014,
      "recent_touches": 0,
      "score": 0.6
@@ -4249,7 +4249,7 @@
      "position": "below",
      "dist_pips": 202.1,
      "last_respected": "2025-12-26",
-     "age_days": 357.0,
+     "age_days": 360.0,
      "freshness": 0.012,
      "recent_touches": 0,
      "score": 0.5
@@ -4264,10 +4264,10 @@
      "position": "below",
      "dist_pips": 224.2,
      "last_respected": "2025-11-28",
-     "age_days": 385.0,
-     "freshness": 0.009,
+     "age_days": 388.0,
+     "freshness": 0.008,
      "recent_touches": 0,
-     "score": 0.5
+     "score": 0.4
     },
     {
      "tf": "W",
@@ -4279,7 +4279,7 @@
      "position": "below",
      "dist_pips": 284.3,
      "last_respected": "2025-09-05",
-     "age_days": 469.0,
+     "age_days": 472.0,
      "freshness": 0.003,
      "recent_touches": 0,
      "score": 0.2
@@ -4294,7 +4294,7 @@
      "position": "below",
      "dist_pips": 322.8,
      "last_respected": "2025-09-05",
-     "age_days": 469.0,
+     "age_days": 472.0,
      "freshness": 0.003,
      "recent_touches": 0,
      "score": 0.1
@@ -4309,7 +4309,7 @@
      "position": "below",
      "dist_pips": 372.3,
      "last_respected": "2025-08-08",
-     "age_days": 497.0,
+     "age_days": 500.0,
      "freshness": 0.002,
      "recent_touches": 0,
      "score": 0.1
@@ -4324,7 +4324,7 @@
      "position": "below",
      "dist_pips": 152.2,
      "last_respected": "2026-01-02",
-     "age_days": 350.0,
+     "age_days": 353.0,
      "freshness": 0.0,
      "recent_touches": 0,
      "score": 0.0
@@ -4339,7 +4339,7 @@
      "position": "below",
      "dist_pips": 512.9,
      "last_respected": "2025-06-20",
-     "age_days": 546.0,
+     "age_days": 549.0,
      "freshness": 0.001,
      "recent_touches": 0,
      "score": 0.0
@@ -4354,7 +4354,7 @@
      "position": "below",
      "dist_pips": 527.3,
      "last_respected": "2025-06-20",
-     "age_days": 546.0,
+     "age_days": 549.0,
      "freshness": 0.001,
      "recent_touches": 0,
      "score": 0.0
@@ -4369,8 +4369,8 @@
      "touches": 3,
      "position": "above",
      "dist_pips": 101.5,
-     "score": 44.9,
-     "freshness": 0.768,
+     "score": 40.7,
+     "freshness": 0.696,
      "last_respected": "2026-12-10",
      "in_trend_direction": true,
      "reason": "D resistance 102 pips above · 3 touches · last body touch 2026-12-10"
@@ -4383,8 +4383,8 @@
      "touches": 3,
      "position": "above",
      "dist_pips": 173.0,
-     "score": 15.9,
-     "freshness": 0.453,
+     "score": 14.4,
+     "freshness": 0.41,
      "last_respected": "2026-11-24",
      "in_trend_direction": true,
      "reason": "D resistance 173 pips above · 3 touches · last body touch 2026-11-24"
@@ -4402,8 +4402,8 @@
    "h4_now": "bullish",
    "bias": "bullish",
    "bias_basis": "weekly + daily in sync (4H also)",
-   "price": 0.60213,
-   "price_asof_utc": "2026-12-18 22:00",
+   "price": 0.602,
+   "price_asof_utc": "2026-12-21 06:00",
    "sunday_price": 0.60213,
    "pip": 0.0001,
    "leg_weekly": [
@@ -4426,10 +4426,10 @@
      "position": "below",
      "dist_pips": 139.2,
      "last_respected": "2026-12-04",
-     "age_days": 14.0,
-     "freshness": 0.841,
+     "age_days": 17.0,
+     "freshness": 0.81,
      "recent_touches": 11,
-     "score": 63.1
+     "score": 60.8
     },
     {
      "tf": "W",
@@ -4441,10 +4441,10 @@
      "position": "below",
      "dist_pips": 199.4,
      "last_respected": "2026-11-13",
-     "age_days": 35.0,
-     "freshness": 0.648,
+     "age_days": 38.0,
+     "freshness": 0.625,
      "recent_touches": 11,
-     "score": 56.7
+     "score": 54.7
     },
     {
      "tf": "D",
@@ -4456,10 +4456,10 @@
      "position": "below",
      "dist_pips": 146.1,
      "last_respected": "2026-11-30",
-     "age_days": 18.0,
-     "freshness": 0.552,
-     "recent_touches": 22,
-     "score": 46.9
+     "age_days": 21.0,
+     "freshness": 0.5,
+     "recent_touches": 19,
+     "score": 42.5
     },
     {
      "tf": "D",
@@ -4471,10 +4471,10 @@
      "position": "below",
      "dist_pips": 107.0,
      "last_respected": "2026-12-01",
-     "age_days": 17.0,
-     "freshness": 0.571,
+     "age_days": 20.0,
+     "freshness": 0.517,
      "recent_touches": 12,
-     "score": 36.4
+     "score": 33.0
     },
     {
      "tf": "D",
@@ -4486,10 +4486,10 @@
      "position": "below",
      "dist_pips": 214.9,
      "last_respected": "2026-11-10",
-     "age_days": 38.0,
-     "freshness": 0.285,
+     "age_days": 41.0,
+     "freshness": 0.258,
      "recent_touches": 3,
-     "score": 14.5
+     "score": 13.2
     },
     {
      "tf": "W",
@@ -4501,10 +4501,10 @@
      "position": "below",
      "dist_pips": 253.0,
      "last_respected": "2026-08-07",
-     "age_days": 133.0,
-     "freshness": 0.193,
+     "age_days": 136.0,
+     "freshness": 0.186,
      "recent_touches": 4,
-     "score": 10.1
+     "score": 9.8
     },
     {
      "tf": "W",
@@ -4516,25 +4516,10 @@
      "position": "below",
      "dist_pips": 373.4,
      "last_respected": "2026-07-03",
-     "age_days": 168.0,
-     "freshness": 0.125,
+     "age_days": 171.0,
+     "freshness": 0.12,
      "recent_touches": 1,
-     "score": 6.6
-    },
-    {
-     "tf": "D",
-     "lo": 0.57476,
-     "hi": 0.57683,
-     "touches": 4,
-     "width_pips": 20.7,
-     "in_leg": false,
-     "position": "below",
-     "dist_pips": 253.0,
-     "last_respected": "2026-08-06",
-     "age_days": 134.0,
-     "freshness": 0.012,
-     "recent_touches": 0,
-     "score": 0.5
+     "score": 6.3
     },
     {
      "tf": "D",
@@ -4546,25 +4531,25 @@
      "position": "below",
      "dist_pips": 278.4,
      "last_respected": "2026-07-30",
-     "age_days": 141.0,
-     "freshness": 0.01,
+     "age_days": 144.0,
+     "freshness": 0.009,
      "recent_touches": 0,
      "score": 0.5
     },
     {
      "tf": "D",
-     "lo": 0.56446,
-     "hi": 0.56777,
-     "touches": 10,
-     "width_pips": 33.1,
+     "lo": 0.57476,
+     "hi": 0.57683,
+     "touches": 4,
+     "width_pips": 20.7,
      "in_leg": false,
      "position": "below",
-     "dist_pips": 343.6,
-     "last_respected": "2026-07-08",
-     "age_days": 163.0,
-     "freshness": 0.005,
+     "dist_pips": 253.0,
+     "last_respected": "2026-08-06",
+     "age_days": 137.0,
+     "freshness": 0.011,
      "recent_touches": 0,
-     "score": 0.3
+     "score": 0.4
     },
     {
      "tf": "D",
@@ -4576,8 +4561,23 @@
      "position": "below",
      "dist_pips": 317.3,
      "last_respected": "2026-07-13",
-     "age_days": 158.0,
+     "age_days": 161.0,
      "freshness": 0.005,
+     "recent_touches": 0,
+     "score": 0.2
+    },
+    {
+     "tf": "D",
+     "lo": 0.56446,
+     "hi": 0.56777,
+     "touches": 10,
+     "width_pips": 33.1,
+     "in_leg": false,
+     "position": "below",
+     "dist_pips": 343.6,
+     "last_respected": "2026-07-08",
+     "age_days": 166.0,
+     "freshness": 0.004,
      "recent_touches": 0,
      "score": 0.2
     },
@@ -4591,7 +4591,7 @@
      "position": "above",
      "dist_pips": 175.9,
      "last_respected": "2025-03-07",
-     "age_days": 651.0,
+     "age_days": 654.0,
      "freshness": 0.0,
      "recent_touches": 0,
      "score": 0.0
@@ -4606,7 +4606,7 @@
      "position": "above",
      "dist_pips": 310.6,
      "last_respected": "2025-02-14",
-     "age_days": 672.0,
+     "age_days": 675.0,
      "freshness": 0.0,
      "recent_touches": 0,
      "score": 0.0
@@ -4621,7 +4621,7 @@
      "position": "below",
      "dist_pips": 390.4,
      "last_respected": "2026-03-02",
-     "age_days": 291.0,
+     "age_days": 294.0,
      "freshness": 0.0,
      "recent_touches": 0,
      "score": 0.0
@@ -4636,7 +4636,7 @@
      "position": "above",
      "dist_pips": 449.8,
      "last_respected": "2024-07-19",
-     "age_days": 882.0,
+     "age_days": 885.0,
      "freshness": 0.0,
      "recent_touches": 0,
      "score": 0.0
@@ -4651,7 +4651,7 @@
      "position": "above",
      "dist_pips": 544.4,
      "last_respected": "2024-06-28",
-     "age_days": 903.0,
+     "age_days": 906.0,
      "freshness": 0.0,
      "recent_touches": 0,
      "score": 0.0
@@ -4666,7 +4666,7 @@
      "position": "above",
      "dist_pips": 751.3,
      "last_respected": "2023-06-30",
-     "age_days": 1267.0,
+     "age_days": 1270.0,
      "freshness": 0.0,
      "recent_touches": 0,
      "score": 0.0
@@ -4681,8 +4681,8 @@
      "touches": 4,
      "position": "below",
      "dist_pips": 107.0,
-     "score": 36.4,
-     "freshness": 0.571,
+     "score": 33.0,
+     "freshness": 0.517,
      "last_respected": "2026-12-01",
      "in_trend_direction": true,
      "reason": "D support 107 pips below · 4 touches · last body touch 2026-12-01"
@@ -4695,8 +4695,8 @@
      "touches": 4,
      "position": "below",
      "dist_pips": 139.2,
-     "score": 63.1,
-     "freshness": 0.841,
+     "score": 60.8,
+     "freshness": 0.81,
      "last_respected": "2026-12-04",
      "in_trend_direction": true,
      "reason": "W support 139 pips below · 4 touches · last body touch 2026-12-04"
@@ -4714,8 +4714,8 @@
    "h4_now": "bearish",
    "bias": "bearish",
    "bias_basis": "daily + 4H in sync (weekly against)",
-   "price": 1.8426,
-   "price_asof_utc": "2026-12-18 22:00",
+   "price": 1.84051,
+   "price_asof_utc": "2026-12-21 06:00",
    "sunday_price": 1.8426,
    "pip": 0.0001,
    "leg_weekly": [
@@ -4729,6 +4729,21 @@
    "plan": null,
    "aois": [
     {
+     "tf": "W",
+     "lo": 1.83877,
+     "hi": 1.84113,
+     "touches": 3,
+     "width_pips": 23.6,
+     "in_leg": true,
+     "position": "below",
+     "dist_pips": 14.7,
+     "last_respected": "2026-12-25",
+     "age_days": 0.0,
+     "freshness": 1.0,
+     "recent_touches": 1,
+     "score": 68.8
+    },
+    {
      "tf": "D",
      "lo": 1.84091,
      "hi": 1.84277,
@@ -4738,10 +4753,10 @@
      "position": "IN",
      "dist_pips": 0.0,
      "last_respected": "2026-12-18",
-     "age_days": 0.0,
-     "freshness": 1.0,
+     "age_days": 3.0,
+     "freshness": 0.906,
      "recent_touches": 1,
-     "score": 74.4
+     "score": 67.4
     },
     {
      "tf": "D",
@@ -4753,10 +4768,10 @@
      "position": "above",
      "dist_pips": 18.6,
      "last_respected": "2026-12-17",
-     "age_days": 1.0,
-     "freshness": 0.968,
+     "age_days": 4.0,
+     "freshness": 0.876,
      "recent_touches": 2,
-     "score": 66.9
+     "score": 60.5
     },
     {
      "tf": "D",
@@ -4768,25 +4783,10 @@
      "position": "above",
      "dist_pips": 208.3,
      "last_respected": "2026-12-10",
-     "age_days": 8.0,
-     "freshness": 0.768,
+     "age_days": 11.0,
+     "freshness": 0.696,
      "recent_touches": 8,
-     "score": 65.3
-    },
-    {
-     "tf": "D",
-     "lo": 1.84909,
-     "hi": 1.85025,
-     "touches": 4,
-     "width_pips": 11.6,
-     "in_leg": true,
-     "position": "above",
-     "dist_pips": 64.9,
-     "last_respected": "2026-12-16",
-     "age_days": 2.0,
-     "freshness": 0.936,
-     "recent_touches": 4,
-     "score": 59.7
+     "score": 59.2
     },
     {
      "tf": "W",
@@ -4798,10 +4798,10 @@
      "position": "above",
      "dist_pips": 257.4,
      "last_respected": "2026-11-27",
-     "age_days": 21.0,
-     "freshness": 0.771,
-     "recent_touches": 9,
-     "score": 57.8
+     "age_days": 24.0,
+     "freshness": 0.743,
+     "recent_touches": 8,
+     "score": 55.7
     },
     {
      "tf": "W",
@@ -4813,10 +4813,25 @@
      "position": "above",
      "dist_pips": 319.7,
      "last_respected": "2026-11-27",
-     "age_days": 21.0,
-     "freshness": 0.771,
+     "age_days": 24.0,
+     "freshness": 0.743,
      "recent_touches": 10,
-     "score": 57.8
+     "score": 55.7
+    },
+    {
+     "tf": "D",
+     "lo": 1.84909,
+     "hi": 1.85025,
+     "touches": 4,
+     "width_pips": 11.6,
+     "in_leg": true,
+     "position": "above",
+     "dist_pips": 64.9,
+     "last_respected": "2026-12-16",
+     "age_days": 5.0,
+     "freshness": 0.848,
+     "recent_touches": 4,
+     "score": 54.1
     },
     {
      "tf": "D",
@@ -4828,10 +4843,10 @@
      "position": "above",
      "dist_pips": 108.7,
      "last_respected": "2026-12-14",
-     "age_days": 4.0,
-     "freshness": 0.876,
+     "age_days": 7.0,
+     "freshness": 0.794,
      "recent_touches": 4,
-     "score": 55.8
+     "score": 50.6
     },
     {
      "tf": "D",
@@ -4843,10 +4858,10 @@
      "position": "above",
      "dist_pips": 161.0,
      "last_respected": "2026-12-10",
-     "age_days": 8.0,
-     "freshness": 0.768,
+     "age_days": 11.0,
+     "freshness": 0.696,
      "recent_touches": 3,
-     "score": 44.9
+     "score": 40.7
     },
     {
      "tf": "D",
@@ -4858,10 +4873,10 @@
      "position": "above",
      "dist_pips": 325.0,
      "last_respected": "2026-11-23",
-     "age_days": 25.0,
-     "freshness": 0.438,
-     "recent_touches": 9,
-     "score": 22.3
+     "age_days": 28.0,
+     "freshness": 0.397,
+     "recent_touches": 7,
+     "score": 20.2
     },
     {
      "tf": "D",
@@ -4873,10 +4888,10 @@
      "position": "above",
      "dist_pips": 246.4,
      "last_respected": "2026-11-25",
-     "age_days": 23.0,
-     "freshness": 0.468,
+     "age_days": 26.0,
+     "freshness": 0.424,
      "recent_touches": 6,
-     "score": 17.9
+     "score": 16.2
     },
     {
      "tf": "D",
@@ -4888,10 +4903,10 @@
      "position": "above",
      "dist_pips": 368.8,
      "last_respected": "2026-11-19",
-     "age_days": 29.0,
-     "freshness": 0.384,
-     "recent_touches": 6,
-     "score": 17.1
+     "age_days": 32.0,
+     "freshness": 0.348,
+     "recent_touches": 4,
+     "score": 15.5
     },
     {
      "tf": "D",
@@ -4903,10 +4918,10 @@
      "position": "above",
      "dist_pips": 283.1,
      "last_respected": "2026-11-24",
-     "age_days": 24.0,
-     "freshness": 0.453,
+     "age_days": 27.0,
+     "freshness": 0.41,
      "recent_touches": 5,
-     "score": 15.9
+     "score": 14.4
     },
     {
      "tf": "D",
@@ -4918,25 +4933,10 @@
      "position": "above",
      "dist_pips": 435.4,
      "last_respected": "2026-11-17",
-     "age_days": 31.0,
-     "freshness": 0.359,
+     "age_days": 34.0,
+     "freshness": 0.326,
      "recent_touches": 3,
-     "score": 13.7
-    },
-    {
-     "tf": "W",
-     "lo": 1.83877,
-     "hi": 1.84113,
-     "touches": 3,
-     "width_pips": 23.6,
-     "in_leg": true,
-     "position": "below",
-     "dist_pips": 14.7,
-     "last_respected": "2026-05-22",
-     "age_days": 210.0,
-     "freshness": 0.074,
-     "recent_touches": 0,
-     "score": 5.1
+     "score": 12.5
     },
     {
      "tf": "W",
@@ -4948,10 +4948,10 @@
      "position": "below",
      "dist_pips": 129.5,
      "last_respected": "2026-05-22",
-     "age_days": 210.0,
-     "freshness": 0.074,
+     "age_days": 213.0,
+     "freshness": 0.072,
      "recent_touches": 0,
-     "score": 3.1
+     "score": 3.0
     },
     {
      "tf": "W",
@@ -4963,10 +4963,10 @@
      "position": "below",
      "dist_pips": 292.6,
      "last_respected": "2026-03-13",
-     "age_days": 280.0,
-     "freshness": 0.031,
+     "age_days": 283.0,
+     "freshness": 0.03,
      "recent_touches": 0,
-     "score": 1.4
+     "score": 1.3
     },
     {
      "tf": "W",
@@ -4978,7 +4978,7 @@
      "position": "below",
      "dist_pips": 909.8,
      "last_respected": "2024-11-22",
-     "age_days": 756.0,
+     "age_days": 759.0,
      "freshness": 0.0,
      "recent_touches": 0,
      "score": 0.0
@@ -4993,7 +4993,7 @@
      "position": "below",
      "dist_pips": 1428.7,
      "last_respected": "2024-04-26",
-     "age_days": 966.0,
+     "age_days": 969.0,
      "freshness": 0.0,
      "recent_touches": 0,
      "score": 0.0
@@ -5008,8 +5008,8 @@
      "touches": 6,
      "position": "IN",
      "dist_pips": 0.0,
-     "score": 74.4,
-     "freshness": 1.0,
+     "score": 67.4,
+     "freshness": 0.906,
      "last_respected": "2026-12-18",
      "in_trend_direction": true,
      "reason": "D zone, price inside · 6 touches · last body touch 2026-12-18"
@@ -5022,8 +5022,8 @@
      "touches": 5,
      "position": "above",
      "dist_pips": 18.6,
-     "score": 66.9,
-     "freshness": 0.968,
+     "score": 60.5,
+     "freshness": 0.876,
      "last_respected": "2026-12-17",
      "in_trend_direction": true,
      "reason": "D resistance 19 pips above · 5 touches · last body touch 2026-12-17"
@@ -5041,8 +5041,8 @@
    "h4_now": "bullish",
    "bias": "mixed",
    "bias_basis": "weekly, daily and 4H disagree",
-   "price": 112.061,
-   "price_asof_utc": "2026-12-18 22:00",
+   "price": 112.335,
+   "price_asof_utc": "2026-12-21 06:00",
    "sunday_price": 112.061,
    "pip": 0.01,
    "leg_weekly": [
@@ -5064,11 +5064,26 @@
      "in_leg": true,
      "position": "below",
      "dist_pips": 3.0,
-     "last_respected": "2026-12-18",
+     "last_respected": "2026-12-21",
      "age_days": 0.0,
      "freshness": 1.0,
      "recent_touches": 17,
      "score": 69.1
+    },
+    {
+     "tf": "D",
+     "lo": 112.116,
+     "hi": 112.343,
+     "touches": 3,
+     "width_pips": 22.7,
+     "in_leg": true,
+     "position": "above",
+     "dist_pips": 5.5,
+     "last_respected": "2026-12-21",
+     "age_days": 0.0,
+     "freshness": 1.0,
+     "recent_touches": 11,
+     "score": 58.4
     },
     {
      "tf": "W",
@@ -5080,25 +5095,10 @@
      "position": "below",
      "dist_pips": 144.8,
      "last_respected": "2026-11-27",
-     "age_days": 21.0,
-     "freshness": 0.771,
+     "age_days": 24.0,
+     "freshness": 0.743,
      "recent_touches": 4,
-     "score": 57.8
-    },
-    {
-     "tf": "D",
-     "lo": 112.116,
-     "hi": 112.343,
-     "touches": 3,
-     "width_pips": 22.7,
-     "in_leg": true,
-     "position": "above",
-     "dist_pips": 5.5,
-     "last_respected": "2026-12-16",
-     "age_days": 2.0,
-     "freshness": 0.936,
-     "recent_touches": 12,
-     "score": 54.7
+     "score": 55.7
     },
     {
      "tf": "W",
@@ -5110,10 +5110,10 @@
      "position": "below",
      "dist_pips": 33.7,
      "last_respected": "2026-11-27",
-     "age_days": 21.0,
-     "freshness": 0.771,
+     "age_days": 24.0,
+     "freshness": 0.743,
      "recent_touches": 7,
-     "score": 53.0
+     "score": 51.1
     },
     {
      "tf": "D",
@@ -5125,10 +5125,10 @@
      "position": "above",
      "dist_pips": 61.8,
      "last_respected": "2026-12-09",
-     "age_days": 9.0,
-     "freshness": 0.743,
+     "age_days": 12.0,
+     "freshness": 0.673,
      "recent_touches": 12,
-     "score": 47.4
+     "score": 42.9
     },
     {
      "tf": "D",
@@ -5140,10 +5140,10 @@
      "position": "below",
      "dist_pips": 130.0,
      "last_respected": "2026-11-24",
-     "age_days": 24.0,
-     "freshness": 0.453,
+     "age_days": 27.0,
+     "freshness": 0.41,
      "recent_touches": 3,
-     "score": 17.3
+     "score": 15.7
     },
     {
      "tf": "D",
@@ -5155,10 +5155,10 @@
      "position": "below",
      "dist_pips": 70.8,
      "last_respected": "2026-11-24",
-     "age_days": 24.0,
-     "freshness": 0.453,
+     "age_days": 27.0,
+     "freshness": 0.41,
      "recent_touches": 4,
-     "score": 15.9
+     "score": 14.4
     },
     {
      "tf": "W",
@@ -5170,10 +5170,10 @@
      "position": "above",
      "dist_pips": 222.9,
      "last_respected": "2026-09-04",
-     "age_days": 105.0,
-     "freshness": 0.273,
-     "recent_touches": 5,
-     "score": 11.3
+     "age_days": 108.0,
+     "freshness": 0.263,
+     "recent_touches": 4,
+     "score": 10.8
     },
     {
      "tf": "W",
@@ -5185,10 +5185,10 @@
      "position": "above",
      "dist_pips": 312.9,
      "last_respected": "2026-08-21",
-     "age_days": 119.0,
-     "freshness": 0.229,
+     "age_days": 122.0,
+     "freshness": 0.221,
      "recent_touches": 3,
-     "score": 10.3
+     "score": 9.9
     },
     {
      "tf": "D",
@@ -5200,10 +5200,10 @@
      "position": "above",
      "dist_pips": 122.8,
      "last_respected": "2026-11-05",
-     "age_days": 43.0,
-     "freshness": 0.242,
+     "age_days": 46.0,
+     "freshness": 0.219,
      "recent_touches": 2,
-     "score": 10.0
+     "score": 9.1
     },
     {
      "tf": "D",
@@ -5215,10 +5215,10 @@
      "position": "above",
      "dist_pips": 218.7,
      "last_respected": "2026-09-03",
-     "age_days": 106.0,
-     "freshness": 0.03,
+     "age_days": 109.0,
+     "freshness": 0.027,
      "recent_touches": 0,
-     "score": 1.5
+     "score": 1.4
     },
     {
      "tf": "D",
@@ -5230,10 +5230,10 @@
      "position": "above",
      "dist_pips": 262.9,
      "last_respected": "2026-09-02",
-     "age_days": 107.0,
-     "freshness": 0.029,
+     "age_days": 110.0,
+     "freshness": 0.026,
      "recent_touches": 0,
-     "score": 1.4
+     "score": 1.2
     },
     {
      "tf": "D",
@@ -5245,10 +5245,10 @@
      "position": "above",
      "dist_pips": 312.9,
      "last_respected": "2026-09-02",
-     "age_days": 107.0,
-     "freshness": 0.029,
+     "age_days": 110.0,
+     "freshness": 0.026,
      "recent_touches": 0,
-     "score": 1.4
+     "score": 1.2
     },
     {
      "tf": "D",
@@ -5260,40 +5260,10 @@
      "position": "above",
      "dist_pips": 174.8,
      "last_respected": "2026-09-03",
-     "age_days": 106.0,
-     "freshness": 0.03,
+     "age_days": 109.0,
+     "freshness": 0.027,
      "recent_touches": 0,
-     "score": 1.1
-    },
-    {
-     "tf": "D",
-     "lo": 115.703,
-     "hi": 115.91,
-     "touches": 3,
-     "width_pips": 20.7,
-     "in_leg": false,
-     "position": "above",
-     "dist_pips": 364.2,
-     "last_respected": "2026-07-30",
-     "age_days": 141.0,
-     "freshness": 0.01,
-     "recent_touches": 0,
-     "score": 0.4
-    },
-    {
-     "tf": "D",
-     "lo": 116.296,
-     "hi": 116.601,
-     "touches": 5,
-     "width_pips": 30.5,
-     "in_leg": false,
-     "position": "above",
-     "dist_pips": 423.5,
-     "last_respected": "2026-07-29",
-     "age_days": 142.0,
-     "freshness": 0.009,
-     "recent_touches": 0,
-     "score": 0.4
+     "score": 1.0
     },
     {
      "tf": "W",
@@ -5305,7 +5275,7 @@
      "position": "below",
      "dist_pips": 185.1,
      "last_respected": "2025-11-21",
-     "age_days": 392.0,
+     "age_days": 395.0,
      "freshness": 0.008,
      "recent_touches": 0,
      "score": 0.3
@@ -5320,8 +5290,38 @@
      "position": "below",
      "dist_pips": 235.9,
      "last_respected": "2025-11-14",
-     "age_days": 399.0,
+     "age_days": 402.0,
      "freshness": 0.007,
+     "recent_touches": 0,
+     "score": 0.3
+    },
+    {
+     "tf": "D",
+     "lo": 115.703,
+     "hi": 115.91,
+     "touches": 3,
+     "width_pips": 20.7,
+     "in_leg": false,
+     "position": "above",
+     "dist_pips": 364.2,
+     "last_respected": "2026-07-30",
+     "age_days": 144.0,
+     "freshness": 0.009,
+     "recent_touches": 0,
+     "score": 0.3
+    },
+    {
+     "tf": "D",
+     "lo": 116.296,
+     "hi": 116.601,
+     "touches": 5,
+     "width_pips": 30.5,
+     "in_leg": false,
+     "position": "above",
+     "dist_pips": 423.5,
+     "last_respected": "2026-07-29",
+     "age_days": 145.0,
+     "freshness": 0.008,
      "recent_touches": 0,
      "score": 0.3
     },
@@ -5335,8 +5335,8 @@
      "position": "below",
      "dist_pips": 310.8,
      "last_respected": "2025-10-24",
-     "age_days": 420.0,
-     "freshness": 0.006,
+     "age_days": 423.0,
+     "freshness": 0.005,
      "recent_touches": 0,
      "score": 0.2
     },
@@ -5350,8 +5350,8 @@
      "position": "below",
      "dist_pips": 367.2,
      "last_respected": "2025-10-24",
-     "age_days": 420.0,
-     "freshness": 0.006,
+     "age_days": 423.0,
+     "freshness": 0.005,
      "recent_touches": 0,
      "score": 0.2
     },
@@ -5365,7 +5365,7 @@
      "position": "below",
      "dist_pips": 591.0,
      "last_respected": "2025-10-03",
-     "age_days": 441.0,
+     "age_days": 444.0,
      "freshness": 0.004,
      "recent_touches": 0,
      "score": 0.2
@@ -5380,7 +5380,7 @@
      "position": "below",
      "dist_pips": 669.2,
      "last_respected": "2025-07-04",
-     "age_days": 532.0,
+     "age_days": 535.0,
      "freshness": 0.001,
      "recent_touches": 0,
      "score": 0.0
@@ -5395,7 +5395,7 @@
      "position": "below",
      "dist_pips": 725.3,
      "last_respected": "2025-06-06",
-     "age_days": 560.0,
+     "age_days": 563.0,
      "freshness": 0.001,
      "recent_touches": 0,
      "score": 0.0
@@ -5410,7 +5410,7 @@
      "position": "below",
      "dist_pips": 843.9,
      "last_respected": "2025-05-30",
-     "age_days": 567.0,
+     "age_days": 570.0,
      "freshness": 0.001,
      "recent_touches": 0,
      "score": 0.0
@@ -5427,9 +5427,9 @@
      "dist_pips": 3.0,
      "score": 69.1,
      "freshness": 1.0,
-     "last_respected": "2026-12-18",
+     "last_respected": "2026-12-21",
      "in_trend_direction": true,
-     "reason": "D support 3 pips below · 5 touches · last body touch 2026-12-18"
+     "reason": "D support 3 pips below · 5 touches · last body touch 2026-12-21"
     },
     {
      "role": "secondary",
@@ -5439,11 +5439,11 @@
      "touches": 3,
      "position": "above",
      "dist_pips": 5.5,
-     "score": 54.7,
-     "freshness": 0.936,
-     "last_respected": "2026-12-16",
+     "score": 58.4,
+     "freshness": 1.0,
+     "last_respected": "2026-12-21",
      "in_trend_direction": true,
-     "reason": "D resistance 6 pips above · 3 touches · last body touch 2026-12-16"
+     "reason": "D resistance 6 pips above · 3 touches · last body touch 2026-12-21"
     }
    ]
   },
@@ -5458,8 +5458,8 @@
    "h4_now": "bearish",
    "bias": "bearish",
    "bias_basis": "weekly + daily in sync (4H also)",
-   "price": 1.06655,
-   "price_asof_utc": "2026-12-18 22:00",
+   "price": 1.06854,
+   "price_asof_utc": "2026-12-21 06:00",
    "sunday_price": 1.06655,
    "pip": 0.0001,
    "leg_weekly": [
@@ -5502,10 +5502,10 @@
      "position": "above",
      "dist_pips": 244.4,
      "last_respected": "2026-12-04",
-     "age_days": 14.0,
-     "freshness": 0.841,
+     "age_days": 17.0,
+     "freshness": 0.81,
      "recent_touches": 2,
-     "score": 63.1
+     "score": 60.8
     },
     {
      "tf": "W",
@@ -5517,10 +5517,10 @@
      "position": "above",
      "dist_pips": 201.9,
      "last_respected": "2026-12-04",
-     "age_days": 14.0,
-     "freshness": 0.841,
+     "age_days": 17.0,
+     "freshness": 0.81,
      "recent_touches": 1,
-     "score": 57.8
+     "score": 55.7
     },
     {
      "tf": "W",
@@ -5532,10 +5532,10 @@
      "position": "above",
      "dist_pips": 358.5,
      "last_respected": "2026-11-20",
-     "age_days": 28.0,
-     "freshness": 0.707,
+     "age_days": 31.0,
+     "freshness": 0.681,
      "recent_touches": 2,
-     "score": 48.6
+     "score": 46.8
     },
     {
      "tf": "W",
@@ -5547,10 +5547,10 @@
      "position": "above",
      "dist_pips": 476.7,
      "last_respected": "2026-11-06",
-     "age_days": 42.0,
-     "freshness": 0.595,
+     "age_days": 45.0,
+     "freshness": 0.573,
      "recent_touches": 2,
-     "score": 40.9
+     "score": 39.4
     },
     {
      "tf": "W",
@@ -5562,10 +5562,10 @@
      "position": "above",
      "dist_pips": 701.1,
      "last_respected": "2026-10-02",
-     "age_days": 77.0,
-     "freshness": 0.386,
+     "age_days": 80.0,
+     "freshness": 0.371,
      "recent_touches": 6,
-     "score": 26.5
+     "score": 25.5
     },
     {
      "tf": "D",
@@ -5577,10 +5577,10 @@
      "position": "above",
      "dist_pips": 459.0,
      "last_respected": "2026-11-11",
-     "age_days": 37.0,
-     "freshness": 0.295,
+     "age_days": 40.0,
+     "freshness": 0.267,
      "recent_touches": 6,
-     "score": 10.3
+     "score": 9.4
     },
     {
      "tf": "D",
@@ -5592,10 +5592,10 @@
      "position": "above",
      "dist_pips": 560.1,
      "last_respected": "2026-11-05",
-     "age_days": 43.0,
-     "freshness": 0.242,
-     "recent_touches": 4,
-     "score": 8.5
+     "age_days": 46.0,
+     "freshness": 0.219,
+     "recent_touches": 2,
+     "score": 7.7
     },
     {
      "tf": "W",
@@ -5607,10 +5607,10 @@
      "position": "above",
      "dist_pips": 1089.7,
      "last_respected": "2026-05-08",
-     "age_days": 224.0,
-     "freshness": 0.062,
+     "age_days": 227.0,
+     "freshness": 0.06,
      "recent_touches": 0,
-     "score": 3.0
+     "score": 2.9
     },
     {
      "tf": "D",
@@ -5622,10 +5622,10 @@
      "position": "above",
      "dist_pips": 689.6,
      "last_respected": "2026-09-29",
-     "age_days": 80.0,
-     "freshness": 0.071,
+     "age_days": 83.0,
+     "freshness": 0.065,
      "recent_touches": 0,
-     "score": 2.7
+     "score": 2.5
     },
     {
      "tf": "D",
@@ -5637,10 +5637,10 @@
      "position": "above",
      "dist_pips": 775.6,
      "last_respected": "2026-09-23",
-     "age_days": 86.0,
-     "freshness": 0.059,
+     "age_days": 89.0,
+     "freshness": 0.053,
      "recent_touches": 0,
-     "score": 2.4
+     "score": 2.2
     },
     {
      "tf": "D",
@@ -5652,10 +5652,10 @@
      "position": "above",
      "dist_pips": 746.3,
      "last_respected": "2026-09-23",
-     "age_days": 86.0,
-     "freshness": 0.059,
+     "age_days": 89.0,
+     "freshness": 0.053,
      "recent_touches": 0,
-     "score": 2.1
+     "score": 1.9
     },
     {
      "tf": "D",
@@ -5667,10 +5667,10 @@
      "position": "above",
      "dist_pips": 840.8,
      "last_respected": "2026-09-16",
-     "age_days": 93.0,
-     "freshness": 0.046,
+     "age_days": 96.0,
+     "freshness": 0.042,
      "recent_touches": 0,
-     "score": 1.9
+     "score": 1.7
     },
     {
      "tf": "D",
@@ -5682,10 +5682,10 @@
      "position": "above",
      "dist_pips": 942.3,
      "last_respected": "2026-09-11",
-     "age_days": 98.0,
-     "freshness": 0.039,
+     "age_days": 101.0,
+     "freshness": 0.036,
      "recent_touches": 0,
-     "score": 1.9
+     "score": 1.7
     },
     {
      "tf": "D",
@@ -5697,10 +5697,10 @@
      "position": "above",
      "dist_pips": 910.3,
      "last_respected": "2026-09-14",
-     "age_days": 95.0,
-     "freshness": 0.043,
+     "age_days": 98.0,
+     "freshness": 0.039,
      "recent_touches": 0,
-     "score": 1.8
+     "score": 1.6
     },
     {
      "tf": "D",
@@ -5712,10 +5712,10 @@
      "position": "above",
      "dist_pips": 989.1,
      "last_respected": "2026-08-26",
-     "age_days": 114.0,
-     "freshness": 0.023,
+     "age_days": 117.0,
+     "freshness": 0.021,
      "recent_touches": 0,
-     "score": 0.9
+     "score": 0.8
     },
     {
      "tf": "W",
@@ -5727,7 +5727,7 @@
      "position": "below",
      "dist_pips": 158.2,
      "last_respected": "2025-03-07",
-     "age_days": 651.0,
+     "age_days": 654.0,
      "freshness": 0.0,
      "recent_touches": 0,
      "score": 0.0
@@ -5742,7 +5742,7 @@
      "position": "below",
      "dist_pips": 406.5,
      "last_respected": "2025-02-07",
-     "age_days": 679.0,
+     "age_days": 682.0,
      "freshness": 0.0,
      "recent_touches": 0,
      "score": 0.0
@@ -5757,7 +5757,7 @@
      "position": "above",
      "dist_pips": 1106.1,
      "last_respected": "2026-05-12",
-     "age_days": 220.0,
+     "age_days": 223.0,
      "freshness": 0.001,
      "recent_touches": 0,
      "score": 0.0
@@ -5772,8 +5772,8 @@
      "touches": 3,
      "position": "above",
      "dist_pips": 201.9,
-     "score": 57.8,
-     "freshness": 0.841,
+     "score": 55.7,
+     "freshness": 0.81,
      "last_respected": "2026-12-04",
      "in_trend_direction": true,
      "reason": "W resistance 202 pips above · 3 touches · last body touch 2026-12-04"
@@ -5786,8 +5786,8 @@
      "touches": 4,
      "position": "above",
      "dist_pips": 244.4,
-     "score": 63.1,
-     "freshness": 0.841,
+     "score": 60.8,
+     "freshness": 0.81,
      "last_respected": "2026-12-04",
      "in_trend_direction": true,
      "reason": "W resistance 244 pips above · 4 touches · last body touch 2026-12-04"
@@ -5805,8 +5805,8 @@
    "h4_now": "bearish",
    "bias": "mixed",
    "bias_basis": "weekly, daily and 4H disagree",
-   "price": 0.83522,
-   "price_asof_utc": "2026-12-18 22:00",
+   "price": 0.83617,
+   "price_asof_utc": "2026-12-21 06:00",
    "sunday_price": 0.83522,
    "pip": 0.0001,
    "leg_weekly": [
@@ -5820,21 +5820,6 @@
    "plan": null,
    "aois": [
     {
-     "tf": "D",
-     "lo": 0.83591,
-     "hi": 0.83893,
-     "touches": 7,
-     "width_pips": 30.2,
-     "in_leg": true,
-     "position": "above",
-     "dist_pips": 6.9,
-     "last_respected": "2026-12-18",
-     "age_days": 0.0,
-     "freshness": 1.0,
-     "recent_touches": 23,
-     "score": 79.7
-    },
-    {
      "tf": "W",
      "lo": 0.83601,
      "hi": 0.83896,
@@ -5843,11 +5828,26 @@
      "in_leg": true,
      "position": "above",
      "dist_pips": 7.9,
-     "last_respected": "2026-11-27",
-     "age_days": 21.0,
-     "freshness": 0.771,
-     "recent_touches": 4,
-     "score": 67.5
+     "last_respected": "2026-12-25",
+     "age_days": 0.0,
+     "freshness": 1.0,
+     "recent_touches": 5,
+     "score": 87.5
+    },
+    {
+     "tf": "D",
+     "lo": 0.83591,
+     "hi": 0.83893,
+     "touches": 7,
+     "width_pips": 30.2,
+     "in_leg": true,
+     "position": "above",
+     "dist_pips": 6.9,
+     "last_respected": "2026-12-21",
+     "age_days": 0.0,
+     "freshness": 1.0,
+     "recent_touches": 23,
+     "score": 79.7
     },
     {
      "tf": "W",
@@ -5859,10 +5859,10 @@
      "position": "below",
      "dist_pips": 18.5,
      "last_respected": "2026-12-04",
-     "age_days": 14.0,
-     "freshness": 0.841,
+     "age_days": 17.0,
+     "freshness": 0.81,
      "recent_touches": 3,
-     "score": 63.1
+     "score": 60.8
     },
     {
      "tf": "D",
@@ -5874,10 +5874,10 @@
      "position": "below",
      "dist_pips": 19.5,
      "last_respected": "2026-12-11",
-     "age_days": 7.0,
-     "freshness": 0.794,
+     "age_days": 10.0,
+     "freshness": 0.719,
      "recent_touches": 7,
-     "score": 50.6
+     "score": 45.8
     },
     {
      "tf": "W",
@@ -5889,10 +5889,10 @@
      "position": "above",
      "dist_pips": 177.4,
      "last_respected": "2026-10-02",
-     "age_days": 77.0,
-     "freshness": 0.386,
+     "age_days": 80.0,
+     "freshness": 0.371,
      "recent_touches": 9,
-     "score": 38.6
+     "score": 37.1
     },
     {
      "tf": "W",
@@ -5904,10 +5904,10 @@
      "position": "above",
      "dist_pips": 56.7,
      "last_respected": "2026-10-16",
-     "age_days": 63.0,
-     "freshness": 0.459,
+     "age_days": 66.0,
+     "freshness": 0.442,
      "recent_touches": 1,
-     "score": 34.4
+     "score": 33.2
     },
     {
      "tf": "W",
@@ -5919,10 +5919,10 @@
      "position": "above",
      "dist_pips": 214.4,
      "last_respected": "2026-10-02",
-     "age_days": 77.0,
-     "freshness": 0.386,
+     "age_days": 80.0,
+     "freshness": 0.371,
      "recent_touches": 7,
-     "score": 33.8
+     "score": 32.5
     },
     {
      "tf": "W",
@@ -5934,10 +5934,10 @@
      "position": "above",
      "dist_pips": 107.4,
      "last_respected": "2026-10-09",
-     "age_days": 70.0,
-     "freshness": 0.42,
+     "age_days": 73.0,
+     "freshness": 0.405,
      "recent_touches": 2,
-     "score": 31.5
+     "score": 30.4
     },
     {
      "tf": "W",
@@ -5949,10 +5949,10 @@
      "position": "above",
      "dist_pips": 148.3,
      "last_respected": "2026-10-09",
-     "age_days": 70.0,
-     "freshness": 0.42,
+     "age_days": 73.0,
+     "freshness": 0.405,
      "recent_touches": 5,
-     "score": 28.9
+     "score": 27.8
     },
     {
      "tf": "W",
@@ -5964,10 +5964,10 @@
      "position": "above",
      "dist_pips": 261.0,
      "last_respected": "2026-07-03",
-     "age_days": 168.0,
-     "freshness": 0.125,
-     "recent_touches": 3,
-     "score": 7.0
+     "age_days": 171.0,
+     "freshness": 0.12,
+     "recent_touches": 2,
+     "score": 6.8
     },
     {
      "tf": "W",
@@ -5979,10 +5979,10 @@
      "position": "above",
      "dist_pips": 299.5,
      "last_respected": "2026-06-26",
-     "age_days": 175.0,
-     "freshness": 0.115,
-     "recent_touches": 2,
-     "score": 6.5
+     "age_days": 178.0,
+     "freshness": 0.11,
+     "recent_touches": 1,
+     "score": 6.2
     },
     {
      "tf": "D",
@@ -5994,10 +5994,10 @@
      "position": "above",
      "dist_pips": 91.8,
      "last_respected": "2026-10-16",
-     "age_days": 63.0,
-     "freshness": 0.125,
+     "age_days": 66.0,
+     "freshness": 0.113,
      "recent_touches": 0,
-     "score": 4.4
+     "score": 4.0
     },
     {
      "tf": "D",
@@ -6009,10 +6009,10 @@
      "position": "above",
      "dist_pips": 221.6,
      "last_respected": "2026-09-29",
-     "age_days": 80.0,
-     "freshness": 0.071,
+     "age_days": 83.0,
+     "freshness": 0.065,
      "recent_touches": 0,
-     "score": 3.6
+     "score": 3.3
     },
     {
      "tf": "D",
@@ -6024,10 +6024,10 @@
      "position": "above",
      "dist_pips": 174.2,
      "last_respected": "2026-10-01",
-     "age_days": 78.0,
-     "freshness": 0.076,
+     "age_days": 81.0,
+     "freshness": 0.069,
      "recent_touches": 0,
-     "score": 3.4
+     "score": 3.1
     },
     {
      "tf": "W",
@@ -6039,8 +6039,8 @@
      "position": "above",
      "dist_pips": 377.6,
      "last_respected": "2026-04-10",
-     "age_days": 252.0,
-     "freshness": 0.044,
+     "age_days": 255.0,
+     "freshness": 0.043,
      "recent_touches": 0,
      "score": 2.6
     },
@@ -6054,7 +6054,7 @@
      "position": "above",
      "dist_pips": 263.2,
      "last_respected": "2026-06-26",
-     "age_days": 175.0,
+     "age_days": 178.0,
      "freshness": 0.003,
      "recent_touches": 0,
      "score": 0.2
@@ -6069,10 +6069,10 @@
      "position": "above",
      "dist_pips": 301.7,
      "last_respected": "2026-06-22",
-     "age_days": 179.0,
-     "freshness": 0.003,
+     "age_days": 182.0,
+     "freshness": 0.002,
      "recent_touches": 0,
-     "score": 0.2
+     "score": 0.1
     },
     {
      "tf": "D",
@@ -6084,7 +6084,7 @@
      "position": "above",
      "dist_pips": 349.9,
      "last_respected": "2026-05-18",
-     "age_days": 214.0,
+     "age_days": 217.0,
      "freshness": 0.001,
      "recent_touches": 0,
      "score": 0.1
@@ -6099,7 +6099,7 @@
      "position": "below",
      "dist_pips": 76.5,
      "last_respected": "2025-03-07",
-     "age_days": 651.0,
+     "age_days": 654.0,
      "freshness": 0.0,
      "recent_touches": 0,
      "score": 0.0
@@ -6116,9 +6116,9 @@
      "dist_pips": 6.9,
      "score": 79.7,
      "freshness": 1.0,
-     "last_respected": "2026-12-18",
+     "last_respected": "2026-12-21",
      "in_trend_direction": true,
-     "reason": "D resistance 7 pips above · 7 touches · last body touch 2026-12-18"
+     "reason": "D resistance 7 pips above · 7 touches · last body touch 2026-12-21"
     },
     {
      "role": "secondary",
@@ -6128,8 +6128,8 @@
      "touches": 4,
      "position": "below",
      "dist_pips": 18.5,
-     "score": 63.1,
-     "freshness": 0.841,
+     "score": 60.8,
+     "freshness": 0.81,
      "last_respected": "2026-12-04",
      "in_trend_direction": true,
      "reason": "W support 18 pips below · 4 touches · last body touch 2026-12-04"
@@ -6147,8 +6147,8 @@
    "h4_now": "bearish",
    "bias": "bearish",
    "bias_basis": "weekly + daily in sync (4H also)",
-   "price": 172.595,
-   "price_asof_utc": "2026-12-18 22:00",
+   "price": 172.909,
+   "price_asof_utc": "2026-12-21 06:00",
    "sunday_price": 172.595,
    "pip": 0.01,
    "leg_weekly": [
@@ -6191,10 +6191,10 @@
      "position": "above",
      "dist_pips": 276.4,
      "last_respected": "2026-12-09",
-     "age_days": 9.0,
-     "freshness": 0.743,
+     "age_days": 12.0,
+     "freshness": 0.673,
      "recent_touches": 5,
-     "score": 47.4
+     "score": 42.9
     },
     {
      "tf": "D",
@@ -6206,10 +6206,10 @@
      "position": "above",
      "dist_pips": 512.4,
      "last_respected": "2026-11-04",
-     "age_days": 44.0,
-     "freshness": 0.234,
-     "recent_touches": 2,
-     "score": 9.0
+     "age_days": 47.0,
+     "freshness": 0.212,
+     "recent_touches": 1,
+     "score": 8.1
     },
     {
      "tf": "D",
@@ -6221,10 +6221,10 @@
      "position": "above",
      "dist_pips": 1148.4,
      "last_respected": "2026-09-02",
-     "age_days": 107.0,
-     "freshness": 0.029,
+     "age_days": 110.0,
+     "freshness": 0.026,
      "recent_touches": 0,
-     "score": 1.5
+     "score": 1.3
     },
     {
      "tf": "D",
@@ -6236,10 +6236,10 @@
      "position": "above",
      "dist_pips": 1009.5,
      "last_respected": "2026-09-03",
-     "age_days": 106.0,
-     "freshness": 0.03,
+     "age_days": 109.0,
+     "freshness": 0.027,
      "recent_touches": 0,
-     "score": 1.3
+     "score": 1.2
     },
     {
      "tf": "D",
@@ -6251,10 +6251,10 @@
      "position": "above",
      "dist_pips": 1077.6,
      "last_respected": "2026-09-03",
-     "age_days": 106.0,
-     "freshness": 0.03,
+     "age_days": 109.0,
+     "freshness": 0.027,
      "recent_touches": 0,
-     "score": 1.3
+     "score": 1.2
     },
     {
      "tf": "D",
@@ -6266,10 +6266,10 @@
      "position": "above",
      "dist_pips": 1291.9,
      "last_respected": "2026-09-02",
-     "age_days": 107.0,
-     "freshness": 0.029,
+     "age_days": 110.0,
+     "freshness": 0.026,
      "recent_touches": 0,
-     "score": 1.3
+     "score": 1.2
     },
     {
      "tf": "D",
@@ -6281,10 +6281,10 @@
      "position": "above",
      "dist_pips": 1198.6,
      "last_respected": "2026-09-02",
-     "age_days": 107.0,
-     "freshness": 0.029,
+     "age_days": 110.0,
+     "freshness": 0.026,
      "recent_touches": 0,
-     "score": 1.1
+     "score": 1.0
     },
     {
      "tf": "D",
@@ -6296,10 +6296,10 @@
      "position": "above",
      "dist_pips": 1243.1,
      "last_respected": "2026-09-02",
-     "age_days": 107.0,
-     "freshness": 0.029,
+     "age_days": 110.0,
+     "freshness": 0.026,
      "recent_touches": 0,
-     "score": 1.1
+     "score": 1.0
     },
     {
      "tf": "D",
@@ -6311,8 +6311,8 @@
      "position": "above",
      "dist_pips": 1357.3,
      "last_respected": "2026-07-30",
-     "age_days": 141.0,
-     "freshness": 0.01,
+     "age_days": 144.0,
+     "freshness": 0.009,
      "recent_touches": 0,
      "score": 0.4
     },
@@ -6326,7 +6326,7 @@
      "position": "below",
      "dist_pips": 879.1,
      "last_respected": "2025-06-06",
-     "age_days": 560.0,
+     "age_days": 563.0,
      "freshness": 0.001,
      "recent_touches": 0,
      "score": 0.0
@@ -6341,7 +6341,7 @@
      "position": "below",
      "dist_pips": 1425.4,
      "last_respected": "2025-04-11",
-     "age_days": 616.0,
+     "age_days": 619.0,
      "freshness": 0.0,
      "recent_touches": 0,
      "score": 0.0
@@ -6356,7 +6356,7 @@
      "position": "below",
      "dist_pips": 1485.0,
      "last_respected": "2025-03-07",
-     "age_days": 651.0,
+     "age_days": 654.0,
      "freshness": 0.0,
      "recent_touches": 0,
      "score": 0.0
@@ -6371,8 +6371,8 @@
      "touches": 4,
      "position": "above",
      "dist_pips": 276.4,
-     "score": 47.4,
-     "freshness": 0.743,
+     "score": 42.9,
+     "freshness": 0.673,
      "last_respected": "2026-12-09",
      "in_trend_direction": true,
      "reason": "D resistance 276 pips above · 4 touches · last body touch 2026-12-09"
@@ -6385,8 +6385,8 @@
      "touches": 4,
      "position": "above",
      "dist_pips": 512.4,
-     "score": 9.0,
-     "freshness": 0.234,
+     "score": 8.1,
+     "freshness": 0.212,
      "last_respected": "2026-11-04",
      "in_trend_direction": true,
      "reason": "D resistance 512 pips above · 4 touches · last body touch 2026-11-04"
@@ -6404,8 +6404,8 @@
    "h4_now": "bearish",
    "bias": "bearish",
    "bias_basis": "weekly + daily in sync (4H also)",
-   "price": 1.53884,
-   "price_asof_utc": "2026-12-18 22:00",
+   "price": 1.53909,
+   "price_asof_utc": "2026-12-21 06:00",
    "sunday_price": 1.53884,
    "pip": 0.0001,
    "leg_weekly": [
@@ -6428,10 +6428,10 @@
      "position": "above",
      "dist_pips": 174.8,
      "last_respected": "2026-12-04",
-     "age_days": 14.0,
-     "freshness": 0.841,
+     "age_days": 17.0,
+     "freshness": 0.81,
      "recent_touches": 2,
-     "score": 57.8
+     "score": 55.7
     },
     {
      "tf": "W",
@@ -6443,10 +6443,10 @@
      "position": "above",
      "dist_pips": 641.1,
      "last_respected": "2026-10-09",
-     "age_days": 70.0,
-     "freshness": 0.42,
+     "age_days": 73.0,
+     "freshness": 0.405,
      "recent_touches": 6,
-     "score": 31.5
+     "score": 30.4
     },
     {
      "tf": "W",
@@ -6458,10 +6458,10 @@
      "position": "above",
      "dist_pips": 714.0,
      "last_respected": "2026-09-25",
-     "age_days": 84.0,
-     "freshness": 0.354,
+     "age_days": 87.0,
+     "freshness": 0.341,
      "recent_touches": 6,
-     "score": 24.3
+     "score": 23.4
     },
     {
      "tf": "D",
@@ -6473,10 +6473,10 @@
      "position": "above",
      "dist_pips": 310.4,
      "last_respected": "2026-11-23",
-     "age_days": 25.0,
-     "freshness": 0.438,
+     "age_days": 28.0,
+     "freshness": 0.397,
      "recent_touches": 12,
-     "score": 16.8
+     "score": 15.2
     },
     {
      "tf": "W",
@@ -6488,10 +6488,10 @@
      "position": "above",
      "dist_pips": 753.1,
      "last_respected": "2026-08-07",
-     "age_days": 133.0,
-     "freshness": 0.193,
+     "age_days": 136.0,
+     "freshness": 0.186,
      "recent_touches": 5,
-     "score": 13.3
+     "score": 12.8
     },
     {
      "tf": "W",
@@ -6503,10 +6503,10 @@
      "position": "above",
      "dist_pips": 833.6,
      "last_respected": "2026-07-10",
-     "age_days": 161.0,
-     "freshness": 0.136,
+     "age_days": 164.0,
+     "freshness": 0.131,
      "recent_touches": 3,
-     "score": 9.4
+     "score": 9.0
     },
     {
      "tf": "D",
@@ -6518,10 +6518,10 @@
      "position": "above",
      "dist_pips": 622.7,
      "last_respected": "2026-10-05",
-     "age_days": 74.0,
-     "freshness": 0.087,
+     "age_days": 77.0,
+     "freshness": 0.079,
      "recent_touches": 0,
-     "score": 4.4
+     "score": 4.0
     },
     {
      "tf": "D",
@@ -6533,10 +6533,10 @@
      "position": "above",
      "dist_pips": 545.2,
      "last_respected": "2026-10-12",
-     "age_days": 67.0,
-     "freshness": 0.11,
+     "age_days": 70.0,
+     "freshness": 0.099,
      "recent_touches": 0,
-     "score": 3.9
+     "score": 3.5
     },
     {
      "tf": "D",
@@ -6548,10 +6548,10 @@
      "position": "above",
      "dist_pips": 679.7,
      "last_respected": "2026-10-01",
-     "age_days": 78.0,
-     "freshness": 0.076,
+     "age_days": 81.0,
+     "freshness": 0.069,
      "recent_touches": 0,
-     "score": 3.9
+     "score": 3.5
     },
     {
      "tf": "D",
@@ -6563,10 +6563,10 @@
      "position": "above",
      "dist_pips": 588.9,
      "last_respected": "2026-10-07",
-     "age_days": 72.0,
-     "freshness": 0.093,
+     "age_days": 75.0,
+     "freshness": 0.084,
      "recent_touches": 0,
-     "score": 3.3
+     "score": 2.9
     },
     {
      "tf": "D",
@@ -6578,10 +6578,10 @@
      "position": "above",
      "dist_pips": 723.5,
      "last_respected": "2026-10-01",
-     "age_days": 78.0,
-     "freshness": 0.076,
+     "age_days": 81.0,
+     "freshness": 0.069,
      "recent_touches": 0,
-     "score": 2.7
+     "score": 2.4
     },
     {
      "tf": "D",
@@ -6593,8 +6593,8 @@
      "position": "above",
      "dist_pips": 746.4,
      "last_respected": "2026-08-27",
-     "age_days": 113.0,
-     "freshness": 0.024,
+     "age_days": 116.0,
+     "freshness": 0.022,
      "recent_touches": 0,
      "score": 1.1
     },
@@ -6608,7 +6608,7 @@
      "position": "above",
      "dist_pips": 821.9,
      "last_respected": "2026-07-07",
-     "age_days": 164.0,
+     "age_days": 167.0,
      "freshness": 0.004,
      "recent_touches": 0,
      "score": 0.2
@@ -6623,7 +6623,7 @@
      "position": "below",
      "dist_pips": 245.5,
      "last_respected": "2025-03-07",
-     "age_days": 651.0,
+     "age_days": 654.0,
      "freshness": 0.0,
      "recent_touches": 0,
      "score": 0.0
@@ -6638,7 +6638,7 @@
      "position": "below",
      "dist_pips": 492.2,
      "last_respected": "2025-02-28",
-     "age_days": 658.0,
+     "age_days": 661.0,
      "freshness": 0.0,
      "recent_touches": 0,
      "score": 0.0
@@ -6653,7 +6653,7 @@
      "position": "below",
      "dist_pips": 631.6,
      "last_respected": "2025-02-07",
-     "age_days": 679.0,
+     "age_days": 682.0,
      "freshness": 0.0,
      "recent_touches": 0,
      "score": 0.0
@@ -6668,7 +6668,7 @@
      "position": "below",
      "dist_pips": 762.6,
      "last_respected": "2024-11-29",
-     "age_days": 749.0,
+     "age_days": 752.0,
      "freshness": 0.0,
      "recent_touches": 0,
      "score": 0.0
@@ -6683,7 +6683,7 @@
      "position": "below",
      "dist_pips": 811.9,
      "last_respected": "2024-11-22",
-     "age_days": 756.0,
+     "age_days": 759.0,
      "freshness": 0.0,
      "recent_touches": 0,
      "score": 0.0
@@ -6698,7 +6698,7 @@
      "position": "below",
      "dist_pips": 1058.7,
      "last_respected": "2023-10-06",
-     "age_days": 1169.0,
+     "age_days": 1172.0,
      "freshness": 0.0,
      "recent_touches": 0,
      "score": 0.0
@@ -6713,8 +6713,8 @@
      "touches": 3,
      "position": "above",
      "dist_pips": 174.8,
-     "score": 57.8,
-     "freshness": 0.841,
+     "score": 55.7,
+     "freshness": 0.81,
      "last_respected": "2026-12-04",
      "in_trend_direction": true,
      "reason": "W resistance 175 pips above · 3 touches · last body touch 2026-12-04"
@@ -6727,8 +6727,8 @@
      "touches": 4,
      "position": "above",
      "dist_pips": 310.4,
-     "score": 16.8,
-     "freshness": 0.438,
+     "score": 15.2,
+     "freshness": 0.397,
      "last_respected": "2026-11-23",
      "in_trend_direction": true,
      "reason": "D resistance 310 pips above · 4 touches · last body touch 2026-11-23"
@@ -6746,8 +6746,8 @@
    "h4_now": "bearish",
    "bias": "bearish",
    "bias_basis": "weekly + daily in sync (4H also)",
-   "price": 86.587,
-   "price_asof_utc": "2026-12-18 22:00",
+   "price": 86.719,
+   "price_asof_utc": "2026-12-21 06:00",
    "sunday_price": 86.587,
    "pip": 0.01,
    "leg_weekly": [
@@ -6770,10 +6770,10 @@
      "position": "above",
      "dist_pips": 22.2,
      "last_respected": "2026-12-18",
-     "age_days": 0.0,
-     "freshness": 1.0,
+     "age_days": 3.0,
+     "freshness": 0.964,
      "recent_touches": 5,
-     "score": 81.2
+     "score": 78.3
     },
     {
      "tf": "W",
@@ -6784,10 +6784,10 @@
      "in_leg": true,
      "position": "IN",
      "dist_pips": 0.0,
-     "last_respected": "2026-12-18",
+     "last_respected": "2026-12-25",
      "age_days": 0.0,
      "freshness": 1.0,
-     "recent_touches": 3,
+     "recent_touches": 4,
      "score": 68.8
     },
     {
@@ -6799,10 +6799,10 @@
      "in_leg": true,
      "position": "IN",
      "dist_pips": 0.0,
-     "last_respected": "2026-12-18",
+     "last_respected": "2026-12-21",
      "age_days": 0.0,
      "freshness": 1.0,
-     "recent_touches": 12,
+     "recent_touches": 13,
      "score": 58.4
     },
     {
@@ -6815,10 +6815,10 @@
      "position": "above",
      "dist_pips": 165.0,
      "last_respected": "2026-11-06",
-     "age_days": 42.0,
-     "freshness": 0.595,
+     "age_days": 45.0,
+     "freshness": 0.573,
      "recent_touches": 2,
-     "score": 40.9
+     "score": 39.4
     },
     {
      "tf": "W",
@@ -6830,10 +6830,10 @@
      "position": "above",
      "dist_pips": 211.8,
      "last_respected": "2026-10-30",
-     "age_days": 49.0,
-     "freshness": 0.545,
+     "age_days": 52.0,
+     "freshness": 0.525,
      "recent_touches": 4,
-     "score": 37.5
+     "score": 36.1
     },
     {
      "tf": "W",
@@ -6845,10 +6845,10 @@
      "position": "above",
      "dist_pips": 446.3,
      "last_respected": "2026-09-11",
-     "age_days": 98.0,
-     "freshness": 0.297,
+     "age_days": 101.0,
+     "freshness": 0.286,
      "recent_touches": 3,
-     "score": 24.1
+     "score": 23.2
     },
     {
      "tf": "W",
@@ -6860,10 +6860,10 @@
      "position": "above",
      "dist_pips": 379.9,
      "last_respected": "2026-09-11",
-     "age_days": 98.0,
-     "freshness": 0.297,
+     "age_days": 101.0,
+     "freshness": 0.286,
      "recent_touches": 1,
-     "score": 20.4
+     "score": 19.7
     },
     {
      "tf": "W",
@@ -6875,10 +6875,10 @@
      "position": "above",
      "dist_pips": 813.6,
      "last_respected": "2026-08-28",
-     "age_days": 112.0,
-     "freshness": 0.25,
+     "age_days": 115.0,
+     "freshness": 0.241,
      "recent_touches": 5,
-     "score": 17.2
+     "score": 16.6
     },
     {
      "tf": "D",
@@ -6890,10 +6890,10 @@
      "position": "above",
      "dist_pips": 226.7,
      "last_respected": "2026-11-11",
-     "age_days": 37.0,
-     "freshness": 0.295,
+     "age_days": 40.0,
+     "freshness": 0.267,
      "recent_touches": 7,
-     "score": 12.2
+     "score": 11.1
     },
     {
      "tf": "D",
@@ -6905,10 +6905,10 @@
      "position": "above",
      "dist_pips": 171.0,
      "last_respected": "2026-11-13",
-     "age_days": 35.0,
-     "freshness": 0.315,
+     "age_days": 38.0,
+     "freshness": 0.285,
      "recent_touches": 4,
-     "score": 12.0
+     "score": 10.9
     },
     {
      "tf": "D",
@@ -6920,10 +6920,10 @@
      "position": "above",
      "dist_pips": 348.2,
      "last_respected": "2026-10-22",
-     "age_days": 57.0,
-     "freshness": 0.152,
-     "recent_touches": 2,
-     "score": 5.8
+     "age_days": 60.0,
+     "freshness": 0.138,
+     "recent_touches": 1,
+     "score": 5.3
     },
     {
      "tf": "D",
@@ -6935,23 +6935,8 @@
      "position": "above",
      "dist_pips": 608.1,
      "last_respected": "2026-09-03",
-     "age_days": 106.0,
-     "freshness": 0.03,
-     "recent_touches": 0,
-     "score": 1.4
-    },
-    {
-     "tf": "D",
-     "lo": 90.562,
-     "hi": 90.657,
-     "touches": 3,
-     "width_pips": 9.5,
-     "in_leg": false,
-     "position": "above",
-     "dist_pips": 397.5,
-     "last_respected": "2026-09-08",
-     "age_days": 101.0,
-     "freshness": 0.036,
+     "age_days": 109.0,
+     "freshness": 0.027,
      "recent_touches": 0,
      "score": 1.3
     },
@@ -6965,10 +6950,10 @@
      "position": "above",
      "dist_pips": 452.7,
      "last_respected": "2026-09-07",
-     "age_days": 102.0,
-     "freshness": 0.035,
+     "age_days": 105.0,
+     "freshness": 0.031,
      "recent_touches": 0,
-     "score": 1.3
+     "score": 1.2
     },
     {
      "tf": "D",
@@ -6980,10 +6965,10 @@
      "position": "above",
      "dist_pips": 513.5,
      "last_respected": "2026-09-04",
-     "age_days": 105.0,
-     "freshness": 0.031,
+     "age_days": 108.0,
+     "freshness": 0.028,
      "recent_touches": 0,
-     "score": 1.3
+     "score": 1.2
     },
     {
      "tf": "D",
@@ -6995,10 +6980,10 @@
      "position": "above",
      "dist_pips": 560.6,
      "last_respected": "2026-09-03",
-     "age_days": 106.0,
-     "freshness": 0.03,
+     "age_days": 109.0,
+     "freshness": 0.027,
      "recent_touches": 0,
-     "score": 1.3
+     "score": 1.2
     },
     {
      "tf": "D",
@@ -7010,10 +6995,25 @@
      "position": "above",
      "dist_pips": 706.3,
      "last_respected": "2026-09-02",
-     "age_days": 107.0,
-     "freshness": 0.029,
+     "age_days": 110.0,
+     "freshness": 0.026,
      "recent_touches": 0,
-     "score": 1.3
+     "score": 1.2
+    },
+    {
+     "tf": "D",
+     "lo": 90.562,
+     "hi": 90.657,
+     "touches": 3,
+     "width_pips": 9.5,
+     "in_leg": false,
+     "position": "above",
+     "dist_pips": 397.5,
+     "last_respected": "2026-09-08",
+     "age_days": 104.0,
+     "freshness": 0.032,
+     "recent_touches": 0,
+     "score": 1.1
     },
     {
      "tf": "D",
@@ -7025,10 +7025,10 @@
      "position": "above",
      "dist_pips": 666.7,
      "last_respected": "2026-09-02",
-     "age_days": 107.0,
-     "freshness": 0.029,
+     "age_days": 110.0,
+     "freshness": 0.026,
      "recent_touches": 0,
-     "score": 1.2
+     "score": 1.1
     },
     {
      "tf": "D",
@@ -7040,10 +7040,10 @@
      "position": "above",
      "dist_pips": 805.2,
      "last_respected": "2026-08-28",
-     "age_days": 112.0,
-     "freshness": 0.025,
+     "age_days": 115.0,
+     "freshness": 0.022,
      "recent_touches": 0,
-     "score": 1.0
+     "score": 0.8
     },
     {
      "tf": "W",
@@ -7055,10 +7055,10 @@
      "position": "below",
      "dist_pips": 51.8,
      "last_respected": "2025-10-24",
-     "age_days": 420.0,
-     "freshness": 0.006,
+     "age_days": 423.0,
+     "freshness": 0.005,
      "recent_touches": 0,
-     "score": 0.3
+     "score": 0.2
     },
     {
      "tf": "W",
@@ -7070,7 +7070,7 @@
      "position": "below",
      "dist_pips": 108.9,
      "last_respected": "2025-05-30",
-     "age_days": 567.0,
+     "age_days": 570.0,
      "freshness": 0.001,
      "recent_touches": 0,
      "score": 0.0
@@ -7085,7 +7085,7 @@
      "position": "below",
      "dist_pips": 209.2,
      "last_respected": "2025-04-25",
-     "age_days": 602.0,
+     "age_days": 605.0,
      "freshness": 0.001,
      "recent_touches": 0,
      "score": 0.0
@@ -7100,7 +7100,7 @@
      "position": "below",
      "dist_pips": 296.1,
      "last_respected": "2025-04-11",
-     "age_days": 616.0,
+     "age_days": 619.0,
      "freshness": 0.0,
      "recent_touches": 0,
      "score": 0.0
@@ -7115,7 +7115,7 @@
      "position": "below",
      "dist_pips": 550.1,
      "last_respected": "2025-04-11",
-     "age_days": 616.0,
+     "age_days": 619.0,
      "freshness": 0.0,
      "recent_touches": 0,
      "score": 0.0
@@ -7132,9 +7132,9 @@
      "dist_pips": 0.0,
      "score": 68.8,
      "freshness": 1.0,
-     "last_respected": "2026-12-18",
+     "last_respected": "2026-12-25",
      "in_trend_direction": true,
-     "reason": "W zone, price inside · 3 touches · last body touch 2026-12-18"
+     "reason": "W zone, price inside · 3 touches · last body touch 2026-12-25"
     },
     {
      "role": "secondary",
@@ -7144,8 +7144,8 @@
      "touches": 5,
      "position": "above",
      "dist_pips": 22.2,
-     "score": 81.2,
-     "freshness": 1.0,
+     "score": 78.3,
+     "freshness": 0.964,
      "last_respected": "2026-12-18",
      "in_trend_direction": true,
      "reason": "W resistance 22 pips above · 5 touches · last body touch 2026-12-18"
@@ -7163,8 +7163,8 @@
    "h4_now": "bearish",
    "bias": "bearish",
    "bias_basis": "weekly + daily in sync (4H also)",
-   "price": 104.496,
-   "price_asof_utc": "2026-12-18 22:00",
+   "price": 104.743,
+   "price_asof_utc": "2026-12-21 06:00",
    "sunday_price": 104.496,
    "pip": 0.01,
    "leg_weekly": [
@@ -7206,10 +7206,10 @@
      "in_leg": true,
      "position": "IN",
      "dist_pips": 0.0,
-     "last_respected": "2026-12-18",
+     "last_respected": "2026-12-21",
      "age_days": 0.0,
      "freshness": 1.0,
-     "recent_touches": 3,
+     "recent_touches": 4,
      "score": 58.4
     },
     {
@@ -7222,10 +7222,10 @@
      "position": "above",
      "dist_pips": 43.2,
      "last_respected": "2026-12-14",
-     "age_days": 4.0,
-     "freshness": 0.876,
+     "age_days": 7.0,
+     "freshness": 0.794,
      "recent_touches": 5,
-     "score": 51.2
+     "score": 46.4
     },
     {
      "tf": "D",
@@ -7237,10 +7237,10 @@
      "position": "above",
      "dist_pips": 82.5,
      "last_respected": "2026-12-10",
-     "age_days": 8.0,
-     "freshness": 0.768,
+     "age_days": 11.0,
+     "freshness": 0.696,
      "recent_touches": 8,
-     "score": 44.9
+     "score": 40.7
     },
     {
      "tf": "D",
@@ -7252,10 +7252,10 @@
      "position": "above",
      "dist_pips": 179.1,
      "last_respected": "2026-12-10",
-     "age_days": 8.0,
-     "freshness": 0.768,
+     "age_days": 11.0,
+     "freshness": 0.696,
      "recent_touches": 7,
-     "score": 44.9
+     "score": 40.7
     },
     {
      "tf": "W",
@@ -7267,10 +7267,10 @@
      "position": "above",
      "dist_pips": 986.1,
      "last_respected": "2026-09-04",
-     "age_days": 105.0,
-     "freshness": 0.273,
+     "age_days": 108.0,
+     "freshness": 0.263,
      "recent_touches": 4,
-     "score": 18.8
+     "score": 18.1
     },
     {
      "tf": "D",
@@ -7282,10 +7282,10 @@
      "position": "above",
      "dist_pips": 480.3,
      "last_respected": "2026-11-12",
-     "age_days": 36.0,
-     "freshness": 0.305,
+     "age_days": 39.0,
+     "freshness": 0.276,
      "recent_touches": 5,
-     "score": 11.7
+     "score": 10.6
     },
     {
      "tf": "D",
@@ -7297,10 +7297,10 @@
      "position": "above",
      "dist_pips": 522.0,
      "last_respected": "2026-11-05",
-     "age_days": 43.0,
-     "freshness": 0.242,
-     "recent_touches": 3,
-     "score": 10.8
+     "age_days": 46.0,
+     "freshness": 0.219,
+     "recent_touches": 2,
+     "score": 9.8
     },
     {
      "tf": "D",
@@ -7312,10 +7312,10 @@
      "position": "above",
      "dist_pips": 672.7,
      "last_respected": "2026-10-29",
-     "age_days": 50.0,
-     "freshness": 0.192,
+     "age_days": 53.0,
+     "freshness": 0.174,
      "recent_touches": 2,
-     "score": 8.6
+     "score": 7.8
     },
     {
      "tf": "D",
@@ -7327,10 +7327,10 @@
      "position": "above",
      "dist_pips": 583.0,
      "last_respected": "2026-11-05",
-     "age_days": 43.0,
-     "freshness": 0.242,
-     "recent_touches": 9,
-     "score": 8.5
+     "age_days": 46.0,
+     "freshness": 0.219,
+     "recent_touches": 8,
+     "score": 7.7
     },
     {
      "tf": "D",
@@ -7342,10 +7342,10 @@
      "position": "above",
      "dist_pips": 814.5,
      "last_respected": "2026-09-03",
-     "age_days": 106.0,
-     "freshness": 0.03,
+     "age_days": 109.0,
+     "freshness": 0.027,
      "recent_touches": 0,
-     "score": 1.3
+     "score": 1.2
     },
     {
      "tf": "D",
@@ -7357,10 +7357,10 @@
      "position": "above",
      "dist_pips": 944.1,
      "last_respected": "2026-09-02",
-     "age_days": 107.0,
-     "freshness": 0.029,
+     "age_days": 110.0,
+     "freshness": 0.026,
      "recent_touches": 0,
-     "score": 1.2
+     "score": 1.1
     },
     {
      "tf": "D",
@@ -7372,10 +7372,10 @@
      "position": "above",
      "dist_pips": 779.6,
      "last_respected": "2026-09-04",
-     "age_days": 105.0,
-     "freshness": 0.031,
+     "age_days": 108.0,
+     "freshness": 0.028,
      "recent_touches": 0,
-     "score": 1.1
+     "score": 1.0
     },
     {
      "tf": "D",
@@ -7387,10 +7387,10 @@
      "position": "above",
      "dist_pips": 850.7,
      "last_respected": "2026-09-03",
-     "age_days": 106.0,
-     "freshness": 0.03,
+     "age_days": 109.0,
+     "freshness": 0.027,
      "recent_touches": 0,
-     "score": 1.1
+     "score": 1.0
     },
     {
      "tf": "D",
@@ -7402,10 +7402,10 @@
      "position": "above",
      "dist_pips": 910.2,
      "last_respected": "2026-09-03",
-     "age_days": 106.0,
-     "freshness": 0.03,
+     "age_days": 109.0,
+     "freshness": 0.027,
      "recent_touches": 0,
-     "score": 1.1
+     "score": 1.0
     },
     {
      "tf": "D",
@@ -7417,10 +7417,10 @@
      "position": "above",
      "dist_pips": 996.0,
      "last_respected": "2026-08-28",
-     "age_days": 112.0,
-     "freshness": 0.025,
+     "age_days": 115.0,
+     "freshness": 0.022,
      "recent_touches": 0,
-     "score": 1.0
+     "score": 0.9
     },
     {
      "tf": "W",
@@ -7432,8 +7432,8 @@
      "position": "below",
      "dist_pips": 685.2,
      "last_respected": "2025-10-24",
-     "age_days": 420.0,
-     "freshness": 0.006,
+     "age_days": 423.0,
+     "freshness": 0.005,
      "recent_touches": 0,
      "score": 0.3
     },
@@ -7447,8 +7447,8 @@
      "position": "below",
      "dist_pips": 616.3,
      "last_respected": "2025-10-24",
-     "age_days": 420.0,
-     "freshness": 0.006,
+     "age_days": 423.0,
+     "freshness": 0.005,
      "recent_touches": 0,
      "score": 0.2
     },
@@ -7462,7 +7462,7 @@
      "position": "below",
      "dist_pips": 918.5,
      "last_respected": "2025-08-29",
-     "age_days": 476.0,
+     "age_days": 479.0,
      "freshness": 0.003,
      "recent_touches": 0,
      "score": 0.1
@@ -7477,7 +7477,7 @@
      "position": "below",
      "dist_pips": 1022.5,
      "last_respected": "2025-06-27",
-     "age_days": 539.0,
+     "age_days": 542.0,
      "freshness": 0.001,
      "recent_touches": 0,
      "score": 0.0
@@ -7492,7 +7492,7 @@
      "position": "below",
      "dist_pips": 1127.6,
      "last_respected": "2025-06-06",
-     "age_days": 560.0,
+     "age_days": 563.0,
      "freshness": 0.001,
      "recent_touches": 0,
      "score": 0.0
@@ -7507,7 +7507,7 @@
      "position": "below",
      "dist_pips": 1215.1,
      "last_respected": "2025-05-30",
-     "age_days": 567.0,
+     "age_days": 570.0,
      "freshness": 0.001,
      "recent_touches": 0,
      "score": 0.0
@@ -7524,9 +7524,9 @@
      "dist_pips": 0.0,
      "score": 58.4,
      "freshness": 1.0,
-     "last_respected": "2026-12-18",
+     "last_respected": "2026-12-21",
      "in_trend_direction": true,
-     "reason": "D zone, price inside · 3 touches · last body touch 2026-12-18"
+     "reason": "D zone, price inside · 3 touches · last body touch 2026-12-21"
     },
     {
      "role": "secondary",
@@ -7536,8 +7536,8 @@
      "touches": 3,
      "position": "above",
      "dist_pips": 43.2,
-     "score": 51.2,
-     "freshness": 0.876,
+     "score": 46.4,
+     "freshness": 0.794,
      "last_respected": "2026-12-14",
      "in_trend_direction": true,
      "reason": "D resistance 43 pips above · 3 touches · last body touch 2026-12-14"
@@ -7555,8 +7555,8 @@
    "h4_now": "bearish",
    "bias": "bearish",
    "bias_basis": "weekly + daily in sync (4H also)",
-   "price": 1.20649,
-   "price_asof_utc": "2026-12-18 22:00",
+   "price": 1.20772,
+   "price_asof_utc": "2026-12-21 06:00",
    "sunday_price": 1.20649,
    "pip": 0.0001,
    "leg_weekly": [
@@ -7571,6 +7571,21 @@
    "aois": [
     {
      "tf": "D",
+     "lo": 1.2037,
+     "hi": 1.20624,
+     "touches": 5,
+     "width_pips": 25.4,
+     "in_leg": true,
+     "position": "below",
+     "dist_pips": 2.5,
+     "last_respected": "2026-12-21",
+     "age_days": 0.0,
+     "freshness": 1.0,
+     "recent_touches": 4,
+     "score": 69.1
+    },
+    {
+     "tf": "D",
      "lo": 1.20913,
      "hi": 1.21253,
      "touches": 7,
@@ -7579,25 +7594,10 @@
      "position": "above",
      "dist_pips": 26.4,
      "last_respected": "2026-12-14",
-     "age_days": 4.0,
-     "freshness": 0.876,
+     "age_days": 7.0,
+     "freshness": 0.794,
      "recent_touches": 8,
-     "score": 69.8
-    },
-    {
-     "tf": "D",
-     "lo": 1.2037,
-     "hi": 1.20624,
-     "touches": 5,
-     "width_pips": 25.4,
-     "in_leg": true,
-     "position": "below",
-     "dist_pips": 2.5,
-     "last_respected": "2026-12-18",
-     "age_days": 0.0,
-     "freshness": 1.0,
-     "recent_touches": 3,
-     "score": 69.1
+     "score": 63.3
     },
     {
      "tf": "D",
@@ -7609,10 +7609,10 @@
      "position": "above",
      "dist_pips": 90.1,
      "last_respected": "2026-12-08",
-     "age_days": 10.0,
-     "freshness": 0.719,
+     "age_days": 13.0,
+     "freshness": 0.651,
      "recent_touches": 6,
-     "score": 53.5
+     "score": 48.4
     },
     {
      "tf": "D",
@@ -7624,10 +7624,10 @@
      "position": "above",
      "dist_pips": 184.0,
      "last_respected": "2026-12-04",
-     "age_days": 14.0,
-     "freshness": 0.63,
+     "age_days": 17.0,
+     "freshness": 0.571,
      "recent_touches": 8,
-     "score": 43.5
+     "score": 39.4
     },
     {
      "tf": "D",
@@ -7639,10 +7639,10 @@
      "position": "above",
      "dist_pips": 133.7,
      "last_respected": "2026-12-07",
-     "age_days": 11.0,
-     "freshness": 0.696,
+     "age_days": 14.0,
+     "freshness": 0.63,
      "recent_touches": 3,
-     "score": 40.7
+     "score": 36.8
     },
     {
      "tf": "D",
@@ -7654,10 +7654,10 @@
      "position": "below",
      "dist_pips": 75.0,
      "last_respected": "2026-12-16",
-     "age_days": 2.0,
-     "freshness": 0.936,
+     "age_days": 5.0,
+     "freshness": 0.848,
      "recent_touches": 1,
-     "score": 35.8
+     "score": 32.4
     },
     {
      "tf": "D",
@@ -7669,10 +7669,10 @@
      "position": "above",
      "dist_pips": 258.3,
      "last_respected": "2026-11-09",
-     "age_days": 39.0,
-     "freshness": 0.276,
-     "recent_touches": 6,
-     "score": 9.7
+     "age_days": 42.0,
+     "freshness": 0.25,
+     "recent_touches": 5,
+     "score": 8.8
     },
     {
      "tf": "D",
@@ -7684,10 +7684,10 @@
      "position": "above",
      "dist_pips": 378.8,
      "last_respected": "2026-11-05",
-     "age_days": 43.0,
-     "freshness": 0.242,
+     "age_days": 46.0,
+     "freshness": 0.219,
      "recent_touches": 5,
-     "score": 9.3
+     "score": 8.4
     },
     {
      "tf": "D",
@@ -7699,25 +7699,10 @@
      "position": "below",
      "dist_pips": 121.9,
      "last_respected": "2026-08-04",
-     "age_days": 136.0,
-     "freshness": 0.011,
+     "age_days": 139.0,
+     "freshness": 0.01,
      "recent_touches": 0,
      "score": 0.4
-    },
-    {
-     "tf": "W",
-     "lo": 1.09934,
-     "hi": 1.10257,
-     "touches": 7,
-     "width_pips": 32.3,
-     "in_leg": false,
-     "position": "below",
-     "dist_pips": 1039.2,
-     "last_respected": "2025-08-22",
-     "age_days": 483.0,
-     "freshness": 0.003,
-     "recent_touches": 0,
-     "score": 0.2
     },
     {
      "tf": "W",
@@ -7729,8 +7714,23 @@
      "position": "below",
      "dist_pips": 974.4,
      "last_respected": "2025-09-05",
-     "age_days": 469.0,
+     "age_days": 472.0,
      "freshness": 0.003,
+     "recent_touches": 0,
+     "score": 0.1
+    },
+    {
+     "tf": "W",
+     "lo": 1.09934,
+     "hi": 1.10257,
+     "touches": 7,
+     "width_pips": 32.3,
+     "in_leg": false,
+     "position": "below",
+     "dist_pips": 1039.2,
+     "last_respected": "2025-08-22",
+     "age_days": 486.0,
+     "freshness": 0.002,
      "recent_touches": 0,
      "score": 0.1
     },
@@ -7744,7 +7744,7 @@
      "position": "below",
      "dist_pips": 1104.9,
      "last_respected": "2025-08-15",
-     "age_days": 490.0,
+     "age_days": 493.0,
      "freshness": 0.002,
      "recent_touches": 0,
      "score": 0.1
@@ -7759,7 +7759,7 @@
      "position": "below",
      "dist_pips": 1154.3,
      "last_respected": "2025-07-25",
-     "age_days": 511.0,
+     "age_days": 514.0,
      "freshness": 0.002,
      "recent_touches": 0,
      "score": 0.1
@@ -7774,7 +7774,7 @@
      "position": "below",
      "dist_pips": 402.4,
      "last_respected": "2026-02-09",
-     "age_days": 312.0,
+     "age_days": 315.0,
      "freshness": 0.0,
      "recent_touches": 0,
      "score": 0.0
@@ -7789,7 +7789,7 @@
      "position": "below",
      "dist_pips": 1275.3,
      "last_respected": "2025-07-04",
-     "age_days": 532.0,
+     "age_days": 535.0,
      "freshness": 0.001,
      "recent_touches": 0,
      "score": 0.0
@@ -7804,7 +7804,7 @@
      "position": "below",
      "dist_pips": 1346.7,
      "last_respected": "2025-05-02",
-     "age_days": 595.0,
+     "age_days": 598.0,
      "freshness": 0.001,
      "recent_touches": 0,
      "score": 0.0
@@ -7819,7 +7819,7 @@
      "position": "below",
      "dist_pips": 1422.4,
      "last_respected": "2024-03-01",
-     "age_days": 1022.0,
+     "age_days": 1025.0,
      "freshness": 0.0,
      "recent_touches": 0,
      "score": 0.0
@@ -7834,8 +7834,8 @@
      "touches": 7,
      "position": "above",
      "dist_pips": 26.4,
-     "score": 69.8,
-     "freshness": 0.876,
+     "score": 63.3,
+     "freshness": 0.794,
      "last_respected": "2026-12-14",
      "in_trend_direction": true,
      "reason": "D resistance 26 pips above · 7 touches · last body touch 2026-12-14"
@@ -7848,8 +7848,8 @@
      "touches": 6,
      "position": "above",
      "dist_pips": 90.1,
-     "score": 53.5,
-     "freshness": 0.719,
+     "score": 48.4,
+     "freshness": 0.651,
      "last_respected": "2026-12-08",
      "in_trend_direction": true,
      "reason": "D resistance 90 pips above · 6 touches · last body touch 2026-12-08"
@@ -7867,8 +7867,8 @@
    "h4_now": "bearish",
    "bias": "bearish",
    "bias_basis": "weekly + daily in sync (4H also)",
-   "price": 0.77185,
-   "price_asof_utc": "2026-12-18 22:00",
+   "price": 0.77182,
+   "price_asof_utc": "2026-12-21 06:00",
    "sunday_price": 0.77185,
    "pip": 0.0001,
    "leg_weekly": [
@@ -7891,10 +7891,10 @@
      "position": "above",
      "dist_pips": 273.6,
      "last_respected": "2026-10-30",
-     "age_days": 49.0,
-     "freshness": 0.545,
+     "age_days": 52.0,
+     "freshness": 0.525,
      "recent_touches": 8,
-     "score": 47.7
+     "score": 45.9
     },
     {
      "tf": "W",
@@ -7906,10 +7906,10 @@
      "position": "above",
      "dist_pips": 170.0,
      "last_respected": "2026-10-30",
-     "age_days": 49.0,
-     "freshness": 0.545,
+     "age_days": 52.0,
+     "freshness": 0.525,
      "recent_touches": 1,
-     "score": 40.9
+     "score": 39.4
     },
     {
      "tf": "W",
@@ -7921,10 +7921,10 @@
      "position": "above",
      "dist_pips": 231.7,
      "last_respected": "2026-10-30",
-     "age_days": 49.0,
-     "freshness": 0.545,
+     "age_days": 52.0,
+     "freshness": 0.525,
      "recent_touches": 1,
-     "score": 40.9
+     "score": 39.4
     },
     {
      "tf": "W",
@@ -7936,10 +7936,10 @@
      "position": "above",
      "dist_pips": 351.2,
      "last_respected": "2026-09-11",
-     "age_days": 98.0,
-     "freshness": 0.297,
+     "age_days": 101.0,
+     "freshness": 0.286,
      "recent_touches": 3,
-     "score": 29.7
+     "score": 28.6
     },
     {
      "tf": "W",
@@ -7951,10 +7951,10 @@
      "position": "above",
      "dist_pips": 507.1,
      "last_respected": "2026-08-28",
-     "age_days": 112.0,
-     "freshness": 0.25,
+     "age_days": 115.0,
+     "freshness": 0.241,
      "recent_touches": 4,
-     "score": 25.0
+     "score": 24.1
     },
     {
      "tf": "W",
@@ -7966,10 +7966,10 @@
      "position": "above",
      "dist_pips": 421.1,
      "last_respected": "2026-09-04",
-     "age_days": 105.0,
-     "freshness": 0.273,
+     "age_days": 108.0,
+     "freshness": 0.263,
      "recent_touches": 7,
-     "score": 23.9
+     "score": 23.0
     },
     {
      "tf": "D",
@@ -7981,10 +7981,10 @@
      "position": "above",
      "dist_pips": 228.7,
      "last_respected": "2026-11-10",
-     "age_days": 38.0,
-     "freshness": 0.285,
+     "age_days": 41.0,
+     "freshness": 0.258,
      "recent_touches": 7,
-     "score": 14.5
+     "score": 13.2
     },
     {
      "tf": "D",
@@ -7996,10 +7996,10 @@
      "position": "above",
      "dist_pips": 174.6,
      "last_respected": "2026-11-13",
-     "age_days": 35.0,
-     "freshness": 0.315,
+     "age_days": 38.0,
+     "freshness": 0.285,
      "recent_touches": 4,
-     "score": 12.0
+     "score": 10.9
     },
     {
      "tf": "D",
@@ -8011,10 +8011,10 @@
      "position": "above",
      "dist_pips": 254.5,
      "last_respected": "2026-10-28",
-     "age_days": 51.0,
-     "freshness": 0.186,
-     "recent_touches": 7,
-     "score": 9.5
+     "age_days": 54.0,
+     "freshness": 0.168,
+     "recent_touches": 4,
+     "score": 8.6
     },
     {
      "tf": "W",
@@ -8026,10 +8026,10 @@
      "position": "above",
      "dist_pips": 543.0,
      "last_respected": "2026-08-07",
-     "age_days": 133.0,
-     "freshness": 0.193,
+     "age_days": 136.0,
+     "freshness": 0.186,
      "recent_touches": 1,
-     "score": 8.7
+     "score": 8.4
     },
     {
      "tf": "D",
@@ -8041,10 +8041,10 @@
      "position": "above",
      "dist_pips": 327.4,
      "last_respected": "2026-09-23",
-     "age_days": 86.0,
-     "freshness": 0.059,
+     "age_days": 89.0,
+     "freshness": 0.053,
      "recent_touches": 0,
-     "score": 3.0
+     "score": 2.7
     },
     {
      "tf": "D",
@@ -8056,10 +8056,10 @@
      "position": "above",
      "dist_pips": 413.7,
      "last_respected": "2026-09-04",
-     "age_days": 105.0,
-     "freshness": 0.031,
+     "age_days": 108.0,
+     "freshness": 0.028,
      "recent_touches": 0,
-     "score": 1.6
+     "score": 1.4
     },
     {
      "tf": "D",
@@ -8071,10 +8071,10 @@
      "position": "above",
      "dist_pips": 381.9,
      "last_respected": "2026-09-08",
-     "age_days": 101.0,
-     "freshness": 0.036,
+     "age_days": 104.0,
+     "freshness": 0.032,
      "recent_touches": 0,
-     "score": 1.4
+     "score": 1.2
     },
     {
      "tf": "D",
@@ -8086,10 +8086,10 @@
      "position": "above",
      "dist_pips": 489.9,
      "last_respected": "2026-08-31",
-     "age_days": 109.0,
-     "freshness": 0.027,
+     "age_days": 112.0,
+     "freshness": 0.025,
      "recent_touches": 0,
-     "score": 1.1
+     "score": 1.0
     },
     {
      "tf": "D",
@@ -8101,10 +8101,10 @@
      "position": "above",
      "dist_pips": 538.5,
      "last_respected": "2026-08-26",
-     "age_days": 114.0,
-     "freshness": 0.023,
+     "age_days": 117.0,
+     "freshness": 0.021,
      "recent_touches": 0,
-     "score": 0.8
+     "score": 0.7
     },
     {
      "tf": "W",
@@ -8116,7 +8116,7 @@
      "position": "above",
      "dist_pips": 630.7,
      "last_respected": "2024-10-25",
-     "age_days": 784.0,
+     "age_days": 787.0,
      "freshness": 0.0,
      "recent_touches": 0,
      "score": 0.0
@@ -8131,7 +8131,7 @@
      "position": "above",
      "dist_pips": 698.0,
      "last_respected": "2024-10-04",
-     "age_days": 805.0,
+     "age_days": 808.0,
      "freshness": 0.0,
      "recent_touches": 0,
      "score": 0.0
@@ -8146,7 +8146,7 @@
      "position": "above",
      "dist_pips": 1009.6,
      "last_respected": "2022-12-16",
-     "age_days": 1463.0,
+     "age_days": 1466.0,
      "freshness": 0.0,
      "recent_touches": 0,
      "score": 0.0
@@ -8161,8 +8161,8 @@
      "touches": 4,
      "position": "above",
      "dist_pips": 170.0,
-     "score": 40.9,
-     "freshness": 0.545,
+     "score": 39.4,
+     "freshness": 0.525,
      "last_respected": "2026-10-30",
      "in_trend_direction": true,
      "reason": "W resistance 170 pips above · 4 touches · last body touch 2026-10-30"
@@ -8175,8 +8175,8 @@
      "touches": 8,
      "position": "above",
      "dist_pips": 228.7,
-     "score": 14.5,
-     "freshness": 0.285,
+     "score": 13.2,
+     "freshness": 0.258,
      "last_respected": "2026-11-10",
      "in_trend_direction": true,
      "reason": "D resistance 229 pips above · 8 touches · last body touch 2026-11-10"
@@ -8194,8 +8194,8 @@
    "h4_now": "bullish",
    "bias": "bullish",
    "bias_basis": "daily + 4H in sync (weekly against)",
-   "price": 0.46456,
-   "price_asof_utc": "2026-12-18 22:00",
+   "price": 0.4647,
+   "price_asof_utc": "2026-12-21 06:00",
    "sunday_price": 0.46456,
    "pip": 0.0001,
    "leg_weekly": [
@@ -8217,10 +8217,10 @@
      "in_leg": true,
      "position": "IN",
      "dist_pips": 0.0,
-     "last_respected": "2026-12-18",
+     "last_respected": "2026-12-21",
      "age_days": 0.0,
      "freshness": 1.0,
-     "recent_touches": 10,
+     "recent_touches": 9,
      "score": 85.0
     },
     {
@@ -8232,10 +8232,10 @@
      "in_leg": true,
      "position": "below",
      "dist_pips": 1.3,
-     "last_respected": "2026-12-18",
+     "last_respected": "2026-12-25",
      "age_days": 0.0,
      "freshness": 1.0,
-     "recent_touches": 6,
+     "recent_touches": 7,
      "score": 68.8
     },
     {
@@ -8248,10 +8248,25 @@
      "position": "below",
      "dist_pips": 53.4,
      "last_respected": "2026-12-11",
-     "age_days": 7.0,
-     "freshness": 0.917,
+     "age_days": 10.0,
+     "freshness": 0.884,
      "recent_touches": 9,
-     "score": 63.0
+     "score": 60.8
+    },
+    {
+     "tf": "D",
+     "lo": 0.46314000000000005,
+     "hi": 0.46364,
+     "touches": 3,
+     "width_pips": 5.0,
+     "in_leg": true,
+     "position": "below",
+     "dist_pips": 9.2,
+     "last_respected": "2026-12-21",
+     "age_days": 0.0,
+     "freshness": 1.0,
+     "recent_touches": 9,
+     "score": 58.4
     },
     {
      "tf": "D",
@@ -8263,10 +8278,10 @@
      "position": "below",
      "dist_pips": 17.7,
      "last_respected": "2026-12-08",
-     "age_days": 10.0,
-     "freshness": 0.719,
+     "age_days": 13.0,
+     "freshness": 0.651,
      "recent_touches": 15,
-     "score": 61.1
+     "score": 55.3
     },
     {
      "tf": "D",
@@ -8278,25 +8293,10 @@
      "position": "below",
      "dist_pips": 64.4,
      "last_respected": "2026-12-07",
-     "age_days": 11.0,
-     "freshness": 0.696,
+     "age_days": 14.0,
+     "freshness": 0.63,
      "recent_touches": 12,
-     "score": 59.2
-    },
-    {
-     "tf": "D",
-     "lo": 0.46314000000000005,
-     "hi": 0.46364,
-     "touches": 3,
-     "width_pips": 5.0,
-     "in_leg": true,
-     "position": "below",
-     "dist_pips": 9.2,
-     "last_respected": "2026-12-18",
-     "age_days": 0.0,
-     "freshness": 1.0,
-     "recent_touches": 8,
-     "score": 58.4
+     "score": 53.5
     },
     {
      "tf": "W",
@@ -8308,10 +8308,10 @@
      "position": "below",
      "dist_pips": 102.9,
      "last_respected": "2026-11-06",
-     "age_days": 42.0,
-     "freshness": 0.595,
+     "age_days": 45.0,
+     "freshness": 0.573,
      "recent_touches": 1,
-     "score": 44.6
+     "score": 43.0
     },
     {
      "tf": "W",
@@ -8323,10 +8323,10 @@
      "position": "above",
      "dist_pips": 19.4,
      "last_respected": "2026-10-30",
-     "age_days": 49.0,
-     "freshness": 0.545,
+     "age_days": 52.0,
+     "freshness": 0.525,
      "recent_touches": 5,
-     "score": 40.9
+     "score": 39.4
     },
     {
      "tf": "D",
@@ -8338,10 +8338,10 @@
      "position": "below",
      "dist_pips": 57.4,
      "last_respected": "2026-12-07",
-     "age_days": 11.0,
-     "freshness": 0.696,
+     "age_days": 14.0,
+     "freshness": 0.63,
      "recent_touches": 10,
-     "score": 40.7
+     "score": 36.8
     },
     {
      "tf": "D",
@@ -8353,10 +8353,10 @@
      "position": "below",
      "dist_pips": 102.9,
      "last_respected": "2026-11-06",
-     "age_days": 42.0,
-     "freshness": 0.25,
+     "age_days": 45.0,
+     "freshness": 0.226,
      "recent_touches": 1,
-     "score": 9.6
+     "score": 8.6
     },
     {
      "tf": "D",
@@ -8368,10 +8368,10 @@
      "position": "above",
      "dist_pips": 60.5,
      "last_respected": "2026-10-27",
-     "age_days": 52.0,
-     "freshness": 0.18,
+     "age_days": 55.0,
+     "freshness": 0.163,
      "recent_touches": 1,
-     "score": 9.2
+     "score": 8.3
     },
     {
      "tf": "D",
@@ -8383,10 +8383,10 @@
      "position": "above",
      "dist_pips": 118.7,
      "last_respected": "2026-09-02",
-     "age_days": 107.0,
-     "freshness": 0.029,
+     "age_days": 110.0,
+     "freshness": 0.026,
      "recent_touches": 0,
-     "score": 1.1
+     "score": 1.0
     },
     {
      "tf": "W",
@@ -8398,7 +8398,7 @@
      "position": "above",
      "dist_pips": 287.2,
      "last_respected": "2025-06-06",
-     "age_days": 560.0,
+     "age_days": 563.0,
      "freshness": 0.001,
      "recent_touches": 0,
      "score": 0.0
@@ -8413,7 +8413,7 @@
      "position": "above",
      "dist_pips": 523.8,
      "last_respected": "2025-01-24",
-     "age_days": 693.0,
+     "age_days": 696.0,
      "freshness": 0.0,
      "recent_touches": 0,
      "score": 0.0
@@ -8428,7 +8428,7 @@
      "position": "above",
      "dist_pips": 663.9,
      "last_respected": "2024-10-04",
-     "age_days": 805.0,
+     "age_days": 808.0,
      "freshness": 0.0,
      "recent_touches": 0,
      "score": 0.0
@@ -8443,7 +8443,7 @@
      "position": "above",
      "dist_pips": 723.8,
      "last_respected": "2024-07-19",
-     "age_days": 882.0,
+     "age_days": 885.0,
      "freshness": 0.0,
      "recent_touches": 0,
      "score": 0.0
@@ -8458,7 +8458,7 @@
      "position": "above",
      "dist_pips": 811.5,
      "last_respected": "2024-07-12",
-     "age_days": 889.0,
+     "age_days": 892.0,
      "freshness": 0.0,
      "recent_touches": 0,
      "score": 0.0
@@ -8475,9 +8475,9 @@
      "dist_pips": 0.0,
      "score": 85.0,
      "freshness": 1.0,
-     "last_respected": "2026-12-18",
+     "last_respected": "2026-12-21",
      "in_trend_direction": true,
-     "reason": "D zone, price inside · 14 touches · last body touch 2026-12-18"
+     "reason": "D zone, price inside · 14 touches · last body touch 2026-12-21"
     },
     {
      "role": "secondary",
@@ -8489,9 +8489,9 @@
      "dist_pips": 1.3,
      "score": 68.8,
      "freshness": 1.0,
-     "last_respected": "2026-12-18",
+     "last_respected": "2026-12-25",
      "in_trend_direction": true,
-     "reason": "W support 1 pips below · 3 touches · last body touch 2026-12-18"
+     "reason": "W support 1 pips below · 3 touches · last body touch 2026-12-25"
     }
    ]
   },
@@ -8503,11 +8503,11 @@
    "weekly": "bearish",
    "daily": "bearish",
    "h4_sunday": "bearish",
-   "h4_now": "bearish",
+   "h4_now": "bullish",
    "bias": "bearish",
    "bias_basis": "weekly + daily in sync (4H also)",
-   "price": 0.5352,
-   "price_asof_utc": "2026-12-18 22:00",
+   "price": 0.53588,
+   "price_asof_utc": "2026-12-21 06:00",
    "sunday_price": 0.5352,
    "pip": 0.0001,
    "leg_weekly": [
@@ -8530,10 +8530,10 @@
      "position": "above",
      "dist_pips": 224.0,
      "last_respected": "2026-11-06",
-     "age_days": 42.0,
-     "freshness": 0.595,
+     "age_days": 45.0,
+     "freshness": 0.573,
      "recent_touches": 3,
-     "score": 48.3
+     "score": 46.6
     },
     {
      "tf": "W",
@@ -8545,10 +8545,10 @@
      "position": "above",
      "dist_pips": 344.2,
      "last_respected": "2026-10-23",
-     "age_days": 56.0,
-     "freshness": 0.5,
+     "age_days": 59.0,
+     "freshness": 0.482,
      "recent_touches": 6,
-     "score": 37.5
+     "score": 36.1
     },
     {
      "tf": "W",
@@ -8560,10 +8560,10 @@
      "position": "above",
      "dist_pips": 512.0,
      "last_respected": "2026-09-11",
-     "age_days": 98.0,
-     "freshness": 0.297,
+     "age_days": 101.0,
+     "freshness": 0.286,
      "recent_touches": 5,
-     "score": 24.1
+     "score": 23.2
     },
     {
      "tf": "W",
@@ -8575,10 +8575,10 @@
      "position": "above",
      "dist_pips": 609.0,
      "last_respected": "2026-08-28",
-     "age_days": 112.0,
-     "freshness": 0.25,
+     "age_days": 115.0,
+     "freshness": 0.241,
      "recent_touches": 2,
-     "score": 21.9
+     "score": 21.1
     },
     {
      "tf": "W",
@@ -8590,10 +8590,10 @@
      "position": "above",
      "dist_pips": 454.9,
      "last_respected": "2026-09-11",
-     "age_days": 98.0,
-     "freshness": 0.297,
-     "recent_touches": 5,
-     "score": 20.4
+     "age_days": 101.0,
+     "freshness": 0.286,
+     "recent_touches": 4,
+     "score": 19.7
     },
     {
      "tf": "D",
@@ -8605,10 +8605,10 @@
      "position": "above",
      "dist_pips": 269.6,
      "last_respected": "2026-11-10",
-     "age_days": 38.0,
-     "freshness": 0.285,
+     "age_days": 41.0,
+     "freshness": 0.258,
      "recent_touches": 6,
-     "score": 10.9
+     "score": 9.9
     },
     {
      "tf": "D",
@@ -8620,10 +8620,10 @@
      "position": "above",
      "dist_pips": 232.9,
      "last_respected": "2026-11-11",
-     "age_days": 37.0,
-     "freshness": 0.295,
+     "age_days": 40.0,
+     "freshness": 0.267,
      "recent_touches": 6,
-     "score": 10.3
+     "score": 9.4
     },
     {
      "tf": "D",
@@ -8635,10 +8635,10 @@
      "position": "above",
      "dist_pips": 347.4,
      "last_respected": "2026-10-21",
-     "age_days": 58.0,
-     "freshness": 0.147,
-     "recent_touches": 1,
-     "score": 6.1
+     "age_days": 61.0,
+     "freshness": 0.134,
+     "recent_touches": 0,
+     "score": 5.6
     },
     {
      "tf": "D",
@@ -8650,10 +8650,10 @@
      "position": "above",
      "dist_pips": 417.3,
      "last_respected": "2026-09-15",
-     "age_days": 94.0,
-     "freshness": 0.045,
+     "age_days": 97.0,
+     "freshness": 0.041,
      "recent_touches": 0,
-     "score": 2.3
+     "score": 2.1
     },
     {
      "tf": "D",
@@ -8665,10 +8665,10 @@
      "position": "above",
      "dist_pips": 488.9,
      "last_respected": "2026-09-09",
-     "age_days": 100.0,
-     "freshness": 0.037,
+     "age_days": 103.0,
+     "freshness": 0.033,
      "recent_touches": 0,
-     "score": 1.9
+     "score": 1.7
     },
     {
      "tf": "D",
@@ -8680,10 +8680,10 @@
      "position": "above",
      "dist_pips": 385.3,
      "last_respected": "2026-09-16",
-     "age_days": 93.0,
-     "freshness": 0.046,
+     "age_days": 96.0,
+     "freshness": 0.042,
      "recent_touches": 0,
-     "score": 1.6
+     "score": 1.5
     },
     {
      "tf": "D",
@@ -8695,10 +8695,10 @@
      "position": "above",
      "dist_pips": 472.6,
      "last_respected": "2026-09-10",
-     "age_days": 99.0,
-     "freshness": 0.038,
+     "age_days": 102.0,
+     "freshness": 0.035,
      "recent_touches": 0,
-     "score": 1.5
+     "score": 1.3
     },
     {
      "tf": "D",
@@ -8710,10 +8710,10 @@
      "position": "above",
      "dist_pips": 535.8,
      "last_respected": "2026-09-02",
-     "age_days": 107.0,
-     "freshness": 0.029,
+     "age_days": 110.0,
+     "freshness": 0.026,
      "recent_touches": 0,
-     "score": 1.3
+     "score": 1.2
     },
     {
      "tf": "D",
@@ -8725,10 +8725,10 @@
      "position": "above",
      "dist_pips": 596.1,
      "last_respected": "2026-08-28",
-     "age_days": 112.0,
-     "freshness": 0.025,
+     "age_days": 115.0,
+     "freshness": 0.022,
      "recent_touches": 0,
-     "score": 1.0
+     "score": 0.9
     },
     {
      "tf": "W",
@@ -8740,10 +8740,10 @@
      "position": "above",
      "dist_pips": 685.7,
      "last_respected": "2026-02-13",
-     "age_days": 308.0,
-     "freshness": 0.022,
+     "age_days": 311.0,
+     "freshness": 0.021,
      "recent_touches": 0,
-     "score": 1.0
+     "score": 0.9
     },
     {
      "tf": "D",
@@ -8755,7 +8755,7 @@
      "position": "above",
      "dist_pips": 694.8,
      "last_respected": "2026-02-18",
-     "age_days": 303.0,
+     "age_days": 306.0,
      "freshness": 0.0,
      "recent_touches": 0,
      "score": 0.0
@@ -8770,7 +8770,7 @@
      "position": "above",
      "dist_pips": 771.2,
      "last_respected": "2024-10-11",
-     "age_days": 798.0,
+     "age_days": 801.0,
      "freshness": 0.0,
      "recent_touches": 0,
      "score": 0.0
@@ -8785,7 +8785,7 @@
      "position": "above",
      "dist_pips": 896.4,
      "last_respected": "2024-10-04",
-     "age_days": 805.0,
+     "age_days": 808.0,
      "freshness": 0.0,
      "recent_touches": 0,
      "score": 0.0
@@ -8800,8 +8800,8 @@
      "touches": 5,
      "position": "above",
      "dist_pips": 224.0,
-     "score": 48.3,
-     "freshness": 0.595,
+     "score": 46.6,
+     "freshness": 0.573,
      "last_respected": "2026-11-06",
      "in_trend_direction": true,
      "reason": "W resistance 224 pips above · 5 touches · last body touch 2026-11-06"
@@ -8814,8 +8814,8 @@
      "touches": 4,
      "position": "above",
      "dist_pips": 269.6,
-     "score": 10.9,
-     "freshness": 0.285,
+     "score": 9.9,
+     "freshness": 0.258,
      "last_respected": "2026-11-10",
      "in_trend_direction": true,
      "reason": "D resistance 270 pips above · 4 touches · last body touch 2026-11-10"
@@ -8833,8 +8833,8 @@
    "h4_now": "bullish",
    "bias": "bullish",
    "bias_basis": "weekly + daily in sync (4H also)",
-   "price": 0.86918,
-   "price_asof_utc": "2026-12-18 22:00",
+   "price": 0.86723,
+   "price_asof_utc": "2026-12-21 06:00",
    "sunday_price": 0.86918,
    "pip": 0.0001,
    "leg_weekly": [
@@ -8877,10 +8877,10 @@
      "position": "below",
      "dist_pips": 290.2,
      "last_respected": "2026-12-04",
-     "age_days": 14.0,
-     "freshness": 0.841,
+     "age_days": 17.0,
+     "freshness": 0.81,
      "recent_touches": 4,
-     "score": 57.8
+     "score": 55.7
     },
     {
      "tf": "D",
@@ -8892,10 +8892,10 @@
      "position": "below",
      "dist_pips": 335.0,
      "last_respected": "2026-11-27",
-     "age_days": 21.0,
-     "freshness": 0.5,
+     "age_days": 24.0,
+     "freshness": 0.453,
      "recent_touches": 6,
-     "score": 29.2
+     "score": 26.5
     },
     {
      "tf": "W",
@@ -8907,10 +8907,10 @@
      "position": "below",
      "dist_pips": 592.6,
      "last_respected": "2026-09-11",
-     "age_days": 98.0,
-     "freshness": 0.297,
+     "age_days": 101.0,
+     "freshness": 0.286,
      "recent_touches": 10,
-     "score": 20.4
+     "score": 19.7
     },
     {
      "tf": "W",
@@ -8922,10 +8922,10 @@
      "position": "below",
      "dist_pips": 662.7,
      "last_respected": "2026-08-28",
-     "age_days": 112.0,
-     "freshness": 0.25,
-     "recent_touches": 4,
-     "score": 18.8
+     "age_days": 115.0,
+     "freshness": 0.241,
+     "recent_touches": 3,
+     "score": 18.1
     },
     {
      "tf": "D",
@@ -8937,10 +8937,10 @@
      "position": "below",
      "dist_pips": 382.6,
      "last_respected": "2026-11-26",
-     "age_days": 22.0,
-     "freshness": 0.484,
+     "age_days": 25.0,
+     "freshness": 0.438,
      "recent_touches": 5,
-     "score": 18.5
+     "score": 16.8
     },
     {
      "tf": "D",
@@ -8952,10 +8952,10 @@
      "position": "below",
      "dist_pips": 488.9,
      "last_respected": "2026-11-10",
-     "age_days": 38.0,
-     "freshness": 0.285,
+     "age_days": 41.0,
+     "freshness": 0.258,
      "recent_touches": 6,
-     "score": 10.0
+     "score": 9.0
     },
     {
      "tf": "W",
@@ -8967,10 +8967,10 @@
      "position": "below",
      "dist_pips": 753.1,
      "last_respected": "2026-06-05",
-     "age_days": 196.0,
-     "freshness": 0.088,
+     "age_days": 199.0,
+     "freshness": 0.085,
      "recent_touches": 0,
-     "score": 4.0
+     "score": 3.8
     },
     {
      "tf": "D",
@@ -8982,10 +8982,10 @@
      "position": "below",
      "dist_pips": 548.0,
      "last_respected": "2026-09-11",
-     "age_days": 98.0,
-     "freshness": 0.039,
+     "age_days": 101.0,
+     "freshness": 0.036,
      "recent_touches": 0,
-     "score": 1.6
+     "score": 1.5
     },
     {
      "tf": "D",
@@ -8997,10 +8997,10 @@
      "position": "below",
      "dist_pips": 618.2,
      "last_respected": "2026-09-04",
-     "age_days": 105.0,
-     "freshness": 0.031,
+     "age_days": 108.0,
+     "freshness": 0.028,
      "recent_touches": 0,
-     "score": 1.2
+     "score": 1.1
     },
     {
      "tf": "D",
@@ -9012,10 +9012,10 @@
      "position": "below",
      "dist_pips": 662.7,
      "last_respected": "2026-08-26",
-     "age_days": 114.0,
-     "freshness": 0.023,
+     "age_days": 117.0,
+     "freshness": 0.021,
      "recent_touches": 0,
-     "score": 0.8
+     "score": 0.7
     },
     {
      "tf": "D",
@@ -9027,8 +9027,8 @@
      "position": "below",
      "dist_pips": 695.9,
      "last_respected": "2026-08-20",
-     "age_days": 120.0,
-     "freshness": 0.019,
+     "age_days": 123.0,
+     "freshness": 0.017,
      "recent_touches": 0,
      "score": 0.7
     },
@@ -9042,7 +9042,7 @@
      "position": "below",
      "dist_pips": 752.3,
      "last_respected": "2026-06-17",
-     "age_days": 184.0,
+     "age_days": 187.0,
      "freshness": 0.002,
      "recent_touches": 0,
      "score": 0.1
@@ -9057,7 +9057,7 @@
      "position": "above",
      "dist_pips": 57.9,
      "last_respected": "2025-04-04",
-     "age_days": 623.0,
+     "age_days": 626.0,
      "freshness": 0.0,
      "recent_touches": 0,
      "score": 0.0
@@ -9072,7 +9072,7 @@
      "position": "above",
      "dist_pips": 202.1,
      "last_respected": "2025-03-07",
-     "age_days": 651.0,
+     "age_days": 654.0,
      "freshness": 0.0,
      "recent_touches": 0,
      "score": 0.0
@@ -9087,7 +9087,7 @@
      "position": "above",
      "dist_pips": 446.9,
      "last_respected": "2025-02-07",
-     "age_days": 679.0,
+     "age_days": 682.0,
      "freshness": 0.0,
      "recent_touches": 0,
      "score": 0.0
@@ -9102,7 +9102,7 @@
      "position": "above",
      "dist_pips": 706.9,
      "last_respected": "2023-02-24",
-     "age_days": 1393.0,
+     "age_days": 1396.0,
      "freshness": 0.0,
      "recent_touches": 0,
      "score": 0.0
@@ -9117,7 +9117,7 @@
      "position": "below",
      "dist_pips": 823.7,
      "last_respected": "2026-06-02",
-     "age_days": 199.0,
+     "age_days": 202.0,
      "freshness": 0.001,
      "recent_touches": 0,
      "score": 0.0
@@ -9132,7 +9132,7 @@
      "position": "below",
      "dist_pips": 885.0,
      "last_respected": "2026-06-01",
-     "age_days": 200.0,
+     "age_days": 203.0,
      "freshness": 0.001,
      "recent_touches": 0,
      "score": 0.0
@@ -9147,7 +9147,7 @@
      "position": "below",
      "dist_pips": 931.6,
      "last_respected": "2026-05-08",
-     "age_days": 224.0,
+     "age_days": 227.0,
      "freshness": 0.001,
      "recent_touches": 0,
      "score": 0.0
@@ -9162,7 +9162,7 @@
      "position": "below",
      "dist_pips": 1019.2,
      "last_respected": "2026-03-02",
-     "age_days": 291.0,
+     "age_days": 294.0,
      "freshness": 0.0,
      "recent_touches": 0,
      "score": 0.0
@@ -9177,8 +9177,8 @@
      "touches": 3,
      "position": "below",
      "dist_pips": 290.2,
-     "score": 57.8,
-     "freshness": 0.841,
+     "score": 55.7,
+     "freshness": 0.81,
      "last_respected": "2026-12-04",
      "in_trend_direction": true,
      "reason": "W support 290 pips below · 3 touches · last body touch 2026-12-04"
@@ -9191,8 +9191,8 @@
      "touches": 3,
      "position": "below",
      "dist_pips": 335.0,
-     "score": 29.2,
-     "freshness": 0.5,
+     "score": 26.5,
+     "freshness": 0.453,
      "last_respected": "2026-11-27",
      "in_trend_direction": true,
      "reason": "D support 335 pips below · 3 touches · last body touch 2026-11-27"
@@ -9210,8 +9210,8 @@
    "h4_now": "bearish",
    "bias": "bearish",
    "bias_basis": "weekly + daily in sync (4H also)",
-   "price": 3657.095,
-   "price_asof_utc": "2026-12-18 22:00",
+   "price": 3658.665,
+   "price_asof_utc": "2026-12-21 06:00",
    "sunday_price": 3657.095,
    "pip": 0.01,
    "leg_weekly": [
@@ -9234,10 +9234,10 @@
      "position": "above",
      "dist_pips": 44722.0,
      "last_respected": "2026-11-10",
-     "age_days": 38.0,
-     "freshness": 0.285,
-     "recent_touches": 6,
-     "score": 14.5
+     "age_days": 41.0,
+     "freshness": 0.258,
+     "recent_touches": 3,
+     "score": 13.2
     },
     {
      "tf": "D",
@@ -9249,10 +9249,10 @@
      "position": "above",
      "dist_pips": 33811.6,
      "last_respected": "2026-11-11",
-     "age_days": 37.0,
-     "freshness": 0.295,
+     "age_days": 40.0,
+     "freshness": 0.267,
      "recent_touches": 8,
-     "score": 12.2
+     "score": 11.1
     },
     {
      "tf": "D",
@@ -9264,10 +9264,10 @@
      "position": "above",
      "dist_pips": 40332.0,
      "last_respected": "2026-11-10",
-     "age_days": 38.0,
-     "freshness": 0.285,
+     "age_days": 41.0,
+     "freshness": 0.258,
      "recent_touches": 7,
-     "score": 10.0
+     "score": 9.0
     },
     {
      "tf": "D",
@@ -9279,10 +9279,10 @@
      "position": "above",
      "dist_pips": 66158.4,
      "last_respected": "2026-09-23",
-     "age_days": 86.0,
-     "freshness": 0.059,
+     "age_days": 89.0,
+     "freshness": 0.053,
      "recent_touches": 0,
-     "score": 2.4
+     "score": 2.2
     },
     {
      "tf": "D",
@@ -9294,10 +9294,10 @@
      "position": "above",
      "dist_pips": 71950.0,
      "last_respected": "2026-09-18",
-     "age_days": 91.0,
-     "freshness": 0.05,
+     "age_days": 94.0,
+     "freshness": 0.045,
      "recent_touches": 0,
-     "score": 1.8
+     "score": 1.6
     },
     {
      "tf": "D",
@@ -9309,10 +9309,10 @@
      "position": "above",
      "dist_pips": 79478.0,
      "last_respected": "2026-09-04",
-     "age_days": 105.0,
-     "freshness": 0.031,
+     "age_days": 108.0,
+     "freshness": 0.028,
      "recent_touches": 0,
-     "score": 1.1
+     "score": 1.0
     },
     {
      "tf": "D",
@@ -9324,10 +9324,10 @@
      "position": "above",
      "dist_pips": 86489.0,
      "last_respected": "2026-08-28",
-     "age_days": 112.0,
-     "freshness": 0.025,
+     "age_days": 115.0,
+     "freshness": 0.022,
      "recent_touches": 0,
-     "score": 0.9
+     "score": 0.8
     },
     {
      "tf": "D",
@@ -9339,10 +9339,10 @@
      "position": "above",
      "dist_pips": 97790.3,
      "last_respected": "2026-08-26",
-     "age_days": 114.0,
-     "freshness": 0.023,
+     "age_days": 117.0,
+     "freshness": 0.021,
      "recent_touches": 0,
-     "score": 0.9
+     "score": 0.8
     },
     {
      "tf": "W",
@@ -9354,8 +9354,8 @@
      "position": "below",
      "dist_pips": 29414.7,
      "last_respected": "2025-08-22",
-     "age_days": 483.0,
-     "freshness": 0.003,
+     "age_days": 486.0,
+     "freshness": 0.002,
      "recent_touches": 0,
      "score": 0.1
     },
@@ -9369,7 +9369,7 @@
      "position": "below",
      "dist_pips": 158457.0,
      "last_respected": "2024-03-01",
-     "age_days": 1022.0,
+     "age_days": 1025.0,
      "freshness": 0.0,
      "recent_touches": 0,
      "score": 0.0
@@ -9384,7 +9384,7 @@
      "position": "below",
      "dist_pips": 163918.0,
      "last_respected": "2024-02-23",
-     "age_days": 1029.0,
+     "age_days": 1032.0,
      "freshness": 0.0,
      "recent_touches": 0,
      "score": 0.0
@@ -9399,7 +9399,7 @@
      "position": "below",
      "dist_pips": 169559.7,
      "last_respected": "2023-11-17",
-     "age_days": 1127.0,
+     "age_days": 1130.0,
      "freshness": 0.0,
      "recent_touches": 0,
      "score": 0.0
@@ -9414,7 +9414,7 @@
      "position": "below",
      "dist_pips": 182439.7,
      "last_respected": "2023-10-06",
-     "age_days": 1169.0,
+     "age_days": 1172.0,
      "freshness": 0.0,
      "recent_touches": 0,
      "score": 0.0
@@ -9429,8 +9429,8 @@
      "touches": 5,
      "position": "above",
      "dist_pips": 33811.6,
-     "score": 12.2,
-     "freshness": 0.295,
+     "score": 11.1,
+     "freshness": 0.267,
      "last_respected": "2026-11-11",
      "in_trend_direction": true,
      "reason": "D resistance 338 pts above · 5 touches · last body touch 2026-11-11"
@@ -9443,8 +9443,8 @@
      "touches": 3,
      "position": "above",
      "dist_pips": 40332.0,
-     "score": 10.0,
-     "freshness": 0.285,
+     "score": 9.0,
+     "freshness": 0.258,
      "last_respected": "2026-11-10",
      "in_trend_direction": true,
      "reason": "D resistance 403 pts above · 3 touches · last body touch 2026-11-10"

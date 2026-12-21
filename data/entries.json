@@ -1,6 +1,126 @@
 {
  "entries": [
   {
+   "id": "20261221_0600_USDCHF_LONG",
+   "type": "near_miss",
+   "pair": "USDCHF",
+   "dp": 5,
+   "direction": "LONG",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-12-21 06:00",
+   "date_uk": "Mon 21 Dec 06:00",
+   "entry": 0.86733,
+   "sl": 0.86419,
+   "tp": 0.87419,
+   "rr": 2.04,
+   "aoi": {
+    "lo": 0.86523,
+    "hi": 0.86662
+   },
+   "status": "waiting for trigger (near-miss)",
+   "outcome": "unknown",
+   "outcome_r": null,
+   "exit_utc": null,
+   "outcome_source": null,
+   "failed": [
+    {
+     "category": "body_close",
+     "condition": "engulfing/rejection 4H body close at the AOI edge",
+     "value": "doji / tiny candle (body 0.06 ATR, 14% of range)",
+     "threshold": "close above 0.86733",
+     "detail": "WAITING for trigger: a 4H candle CLOSING above 0.86733 as a true bullish engulfing (covering the prior body) or a clean bullish rejection pin from the AOI; last candle: doji / tiny candle (body 0.06 ATR, 14% of range). SL then beyond the trigger wick if it goes past 0.86419"
+    }
+   ],
+   "note": null,
+   "reason": "weekly bullish, daily bullish, 4H bullish (3/3 aligned, W+D ideal); 4H AOI 0.86523-0.86662 (3 touches) broken by a 4H body close on Mon 14 Dec 22:00 UK, 10 retest wick(s) back to the AOI edge, 2 chop crossings",
+   "chart": "charts/scan4h_20261221_0613__charts__USDCHF_LONG_4H.png",
+   "plan": false,
+   "seen_count": 1
+  },
+  {
+   "id": "20261221_0600_GBPAUD_LONG",
+   "type": "near_miss",
+   "pair": "GBPAUD",
+   "dp": 5,
+   "direction": "LONG",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-12-21 06:00",
+   "date_uk": "Mon 21 Dec 06:00",
+   "entry": 1.97463,
+   "sl": 1.97095,
+   "tp": 1.98406,
+   "rr": 2.25,
+   "aoi": {
+    "lo": 1.97252,
+    "hi": 1.97371
+   },
+   "status": "waiting for trigger (near-miss)",
+   "outcome": "unknown",
+   "outcome_r": null,
+   "exit_utc": null,
+   "outcome_source": null,
+   "failed": [
+    {
+     "category": "body_close",
+     "condition": "engulfing/rejection 4H body close at the AOI edge",
+     "value": "doji / tiny candle (body 0.12 ATR, 20% of range)",
+     "threshold": "close above 1.97463",
+     "detail": "WAITING for trigger: a 4H candle CLOSING above 1.97463 as a true bullish engulfing (covering the prior body) or a clean bullish rejection pin from the AOI; last candle: doji / tiny candle (body 0.12 ATR, 20% of range). SL then beyond the trigger wick if it goes past 1.97095"
+    }
+   ],
+   "note": null,
+   "reason": "weekly bullish, daily bullish, 4H bearish (2/3 aligned, W+D ideal); 4H AOI 1.97252-1.97371 (3 touches) broken by a 4H body close on Tue 08 Dec 02:00 UK, 3 retest wick(s) back to the AOI edge, 0 chop crossings",
+   "chart": "charts/scan4h_20261221_0613__charts__GBPAUD_LONG_4H.png",
+   "plan": false,
+   "seen_count": 1
+  },
+  {
+   "id": "20261221_0600_EURNZD_LONG",
+   "type": "near_miss",
+   "pair": "EURNZD",
+   "dp": 5,
+   "direction": "LONG",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-12-21 06:00",
+   "date_uk": "Mon 21 Dec 06:00",
+   "entry": 1.99372,
+   "sl": 1.98823,
+   "tp": 2.00028,
+   "rr": 1.06,
+   "aoi": {
+    "lo": 1.98935,
+    "hi": 1.99144
+   },
+   "status": "near-miss (upstream log)",
+   "outcome": "unknown",
+   "outcome_r": null,
+   "exit_utc": null,
+   "outcome_source": null,
+   "failed": [
+    {
+     "category": "rr",
+     "tag": "1:2 RR",
+     "condition": "rr",
+     "value": "1.06 (TP capped by opposing D/W AOI)",
+     "threshold": ">= 2.0 from the trigger close",
+     "detail": null
+    },
+    {
+     "category": "ema",
+     "tag": "EMA",
+     "condition": "EMA (label only)",
+     "value": "against (price on wrong side of 4H EMA50)",
+     "threshold": "price on trade side of 4H EMA50",
+     "detail": null
+    }
+   ],
+   "note": null,
+   "reason": null,
+   "chart": null,
+   "plan": false,
+   "seen_count": 1
+  },
+  {
    "id": "plan:USDJPY:LONG",
    "type": "plan",
    "pair": "USDJPY",
@@ -47,10 +167,10 @@
     "hi": 0.8666
    },
    "status": "planned",
-   "outcome": "unknown",
+   "outcome": "open",
    "outcome_r": null,
    "exit_utc": null,
-   "outcome_source": null,
+   "outcome_source": "simulated",
    "failed": [],
    "note": null,
    "reason": "Weekly plan trade (entry at the zone edge on a with-trend 4H trigger close).",
@@ -76,10 +196,10 @@
     "hi": 1.4424
    },
    "status": "planned",
-   "outcome": "unknown",
+   "outcome": "not triggered",
    "outcome_r": null,
    "exit_utc": null,
-   "outcome_source": null,
+   "outcome_source": "simulated",
    "failed": [],
    "note": null,
    "reason": "Weekly plan trade (entry at the zone edge on a with-trend 4H trigger close).",
@@ -105,10 +225,10 @@
     "hi": 207.39
    },
    "status": "planned",
-   "outcome": "unknown",
+   "outcome": "not triggered",
    "outcome_r": null,
    "exit_utc": null,
-   "outcome_source": null,
+   "outcome_source": "simulated",
    "failed": [],
    "note": null,
    "reason": "Weekly plan trade (entry at the zone edge on a with-trend 4H trigger close).",
@@ -163,10 +283,10 @@
     "hi": 1.0746
    },
    "status": "planned",
-   "outcome": "unknown",
+   "outcome": "not triggered",
    "outcome_r": null,
    "exit_utc": null,
-   "outcome_source": null,
+   "outcome_source": "simulated",
    "failed": [],
    "note": null,
    "reason": "Weekly plan trade (entry at the zone edge on a with-trend 4H trigger close).",
@@ -192,10 +312,10 @@
     "hi": 173.47
    },
    "status": "planned",
-   "outcome": "unknown",
+   "outcome": "not triggered",
    "outcome_r": null,
    "exit_utc": null,
-   "outcome_source": null,
+   "outcome_source": "simulated",
    "failed": [],
    "note": null,
    "reason": "Weekly plan trade (entry at the zone edge on a with-trend 4H trigger close).",
@@ -221,10 +341,10 @@
     "hi": 0.6514
    },
    "status": "planned",
-   "outcome": "unknown",
+   "outcome": "not triggered",
    "outcome_r": null,
    "exit_utc": null,
-   "outcome_source": null,
+   "outcome_source": "simulated",
    "failed": [],
    "note": null,
    "reason": "Weekly plan trade (entry at the zone edge on a with-trend 4H trigger close).",
@@ -250,10 +370,10 @@
     "hi": 105.13
    },
    "status": "planned",
-   "outcome": "unknown",
+   "outcome": "open",
    "outcome_r": null,
    "exit_utc": null,
-   "outcome_source": null,
+   "outcome_source": "simulated",
    "failed": [],
    "note": null,
    "reason": "Weekly plan trade (entry at the zone edge on a with-trend 4H trigger close).",
@@ -279,10 +399,10 @@
     "hi": 0.56182
    },
    "status": "triggered",
-   "outcome": "unknown",
+   "outcome": "open",
    "outcome_r": null,
    "exit_utc": null,
-   "outcome_source": null,
+   "outcome_source": "simulated",
    "failed": [
     {
      "category": "session",
@@ -315,10 +435,10 @@
     "hi": 0.9366
    },
    "status": "planned",
-   "outcome": "unknown",
+   "outcome": "not triggered",
    "outcome_r": null,
    "exit_utc": null,
-   "outcome_source": null,
+   "outcome_source": "simulated",
    "failed": [],
    "note": null,
    "reason": "Weekly plan trade (entry at the zone edge on a with-trend 4H trigger close).",
@@ -432,9 +552,9 @@
     "hi": 1.97907
    },
    "status": "waiting for trigger (near-miss)",
-   "outcome": "open",
-   "outcome_r": null,
-   "exit_utc": null,
+   "outcome": "SL",
+   "outcome_r": -1.0,
+   "exit_utc": "2026-12-21 02:00",
    "outcome_source": "simulated",
    "failed": [
     {
@@ -683,9 +803,9 @@
     "hi": 112.176
    },
    "status": "near-miss (upstream log)",
-   "outcome": "open",
-   "outcome_r": null,
-   "exit_utc": null,
+   "outcome": "SL",
+   "outcome_r": -1.0,
+   "exit_utc": "2026-12-21 01:00",
    "outcome_source": "simulated",
    "failed": [
     {
@@ -2256,7 +2376,7 @@
     "hi": 3760.865
    },
    "status": "waiting for trigger (near-miss)",
-   "outcome": "open",
+   "outcome": "expired",
    "outcome_r": null,
    "exit_utc": null,
    "outcome_source": "simulated",
@@ -6520,12 +6640,12 @@
  ],
  "summary": {
   "all": {
-   "count": 163,
-   "closed": 119,
+   "count": 166,
+   "closed": 121,
    "wins": 41,
-   "win_rate": 0.345,
-   "avg_r": -0.02,
-   "total_r": -2.85
+   "win_rate": 0.339,
+   "avg_r": -0.04,
+   "total_r": -4.85
   },
   "logged_only": {
    "count": 19,
@@ -6545,20 +6665,20 @@
     "total_r": -0.68
    },
    "near_miss": {
-    "count": 107,
-    "closed": 83,
+    "count": 110,
+    "closed": 84,
     "wins": 34,
-    "win_rate": 0.41,
-    "avg_r": 0.11,
-    "total_r": 8.76
+    "win_rate": 0.405,
+    "avg_r": 0.09,
+    "total_r": 7.76
    },
    "out_of_session": {
     "count": 37,
-    "closed": 27,
+    "closed": 28,
     "wins": 5,
-    "win_rate": 0.185,
-    "avg_r": -0.4,
-    "total_r": -10.93
+    "win_rate": 0.179,
+    "avg_r": -0.43,
+    "total_r": -11.93
    },
    "plan": {
     "count": 10,
