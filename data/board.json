@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "generated_utc": "2026-12-21 10:14:32",
+ "generated_utc": "2026-12-21 14:12:53",
  "latest_scan": {
-  "scan": "scan4h_20261221_1012",
-  "close_utc": "2026-12-21 10:00",
-  "close_uk": "Mon 21 Dec 10:00",
-  "run_uk": "Mon 21 Dec 2026 10:12",
+  "scan": "scan4h_20261221_1411",
+  "close_utc": "2026-12-21 14:00",
+  "close_uk": "Mon 21 Dec 14:00",
+  "run_uk": "Mon 21 Dec 2026 14:11",
   "in_session": true,
   "n_markets": 29,
   "forced": false
  },
  "next_scan": {
-  "close_uk": "Mon 21 Dec 14:00",
-  "close_utc": "2026-12-21 14:00"
+  "close_uk": "Mon 21 Dec 18:00",
+  "close_utc": "2026-12-21 18:00"
  },
  "reset": {
   "cutoff_uk": "Wed 09 Dec 18:00",
@@ -25,26 +25,26 @@
   "ready": [],
   "near_miss": [
    {
-    "pair": "GBPCHF",
+    "pair": "GBPAUD",
     "dp": 5,
     "direction": "LONG",
     "side": "Buy",
-    "bar_close_utc": "2026-12-21 10:00",
-    "bar_close_uk": "Mon 21 Dec 10:00",
-    "scan": "scan4h_20261221_1012",
+    "bar_close_utc": "2026-12-21 14:00",
+    "bar_close_uk": "Mon 21 Dec 14:00",
+    "scan": "scan4h_20261221_1411",
     "in_session": true,
     "aoi": {
-     "lo": 1.10502,
-     "hi": 1.10819,
-     "tf": "W",
-     "touches": 3
+     "lo": 1.96589,
+     "hi": 1.96908,
+     "tf": "4H",
+     "touches": 6
     },
-    "entry": 1.10928,
-    "sl": 1.10437,
-    "tp": 1.11491,
-    "rr": 1.0,
-    "trigger": "2-body engulfing",
-    "reason": "W bull/D bull/4H bear (2/3) · 2-body engulfing",
+    "entry": 1.97243,
+    "sl": 1.9647,
+    "tp": 1.99094,
+    "rr": 2.25,
+    "trigger": "plain close",
+    "reason": "W bull/D bull/4H bear (2/3) · plain close",
     "labels": {
      "EMA": "against (price on wrong side of 4H EMA50)",
      "news": "clear"
@@ -53,26 +53,21 @@
     "n_failed": 1,
     "failed": [
      {
-      "tag": "1:2 RR",
-      "condition": "rr",
-      "value": "1.00 (TP capped by opposing D/W AOI)",
-      "threshold": ">= 2.0 from the trigger close"
+      "tag": "4H body close",
+      "condition": "candle",
+      "value": "no engulfing (body 0.32 ATR vs prior body 0.65 ATR)",
+      "threshold": "TRUE with-trend engulfing: body covers prior body (open to close), closes beyond it, body >= 0.3 ATR"
      }
     ],
-    "missing": "1:2 R:R (1.00 (TP capped by opposing D/W AOI))"
+    "missing": "4H body close"
    }
   ],
   "missed": [],
   "clean": {
    "pairs": [
     "EURUSD",
-    "GBPUSD",
-    "AUDUSD",
     "EURGBP",
-    "EURJPY",
     "GBPJPY",
-    "AUDJPY",
-    "AUDCAD",
     "GBPCAD",
     "CADJPY",
     "AUDCHF",
@@ -80,7 +75,7 @@
    ],
    "n_scanned": 29,
    "n_markets": 29,
-   "coverage": "29/29 scanned · 10:00 UK",
+   "coverage": "29/29 scanned · 14:00 UK",
    "rule": "both sides counter-trend or no AOI retested, and not listed above"
   }
  },
