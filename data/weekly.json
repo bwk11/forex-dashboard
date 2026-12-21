@@ -49,8 +49,8 @@
    "h4_now": "bearish",
    "bias": "bullish",
    "bias_basis": "weekly + daily in sync",
-   "price": 161.693,
-   "price_asof_utc": "2026-12-21 14:00",
+   "price": 161.623,
+   "price_asof_utc": "2026-12-21 18:00",
    "sunday_price": 161.736,
    "pip": 0.01,
    "leg_weekly": [
@@ -306,8 +306,8 @@
    "h4_now": "bearish",
    "bias": "bearish",
    "bias_basis": "weekly + daily in sync (4H also)",
-   "price": 0.6485,
-   "price_asof_utc": "2026-12-21 14:00",
+   "price": 0.64899,
+   "price_asof_utc": "2026-12-21 18:00",
    "sunday_price": 0.64569,
    "pip": 0.0001,
    "leg_weekly": [
@@ -638,8 +638,8 @@
    "h4_now": "bullish",
    "bias": "bullish",
    "bias_basis": "weekly + daily in sync (4H also)",
-   "price": 1.44069,
-   "price_asof_utc": "2026-12-21 14:00",
+   "price": 1.43806,
+   "price_asof_utc": "2026-12-21 18:00",
    "sunday_price": 1.44286,
    "pip": 0.0001,
    "leg_weekly": [
@@ -955,8 +955,8 @@
    "h4_now": "bearish",
    "bias": "bullish",
    "bias_basis": "weekly + daily in sync",
-   "price": 1.65135,
-   "price_asof_utc": "2026-12-21 14:00",
+   "price": 1.64873,
+   "price_asof_utc": "2026-12-21 18:00",
    "sunday_price": 1.65106,
    "pip": 0.0001,
    "leg_weekly": [
@@ -978,11 +978,11 @@
      "in_leg": true,
      "position": "below",
      "dist_pips": 0.7,
-     "last_respected": "2026-12-11",
-     "age_days": 10.0,
-     "freshness": 0.884,
-     "recent_touches": 5,
-     "score": 66.3
+     "last_respected": "2026-12-25",
+     "age_days": 0.0,
+     "freshness": 1.0,
+     "recent_touches": 6,
+     "score": 75.0
     },
     {
      "tf": "W",
@@ -1023,11 +1023,11 @@
      "in_leg": true,
      "position": "IN",
      "dist_pips": 0.0,
-     "last_respected": "2026-12-18",
-     "age_days": 3.0,
-     "freshness": 0.906,
-     "recent_touches": 9,
-     "score": 52.9
+     "last_respected": "2026-12-21",
+     "age_days": 0.0,
+     "freshness": 1.0,
+     "recent_touches": 10,
+     "score": 58.4
     },
     {
      "tf": "W",
@@ -1204,11 +1204,11 @@
      "touches": 3,
      "position": "IN",
      "dist_pips": 0.0,
-     "score": 52.9,
-     "freshness": 0.906,
-     "last_respected": "2026-12-18",
+     "score": 58.4,
+     "freshness": 1.0,
+     "last_respected": "2026-12-21",
      "in_trend_direction": true,
-     "reason": "D zone, price inside · 3 touches · last body touch 2026-12-18"
+     "reason": "D zone, price inside · 3 touches · last body touch 2026-12-21"
     },
     {
      "role": "secondary",
@@ -1237,8 +1237,8 @@
    "h4_now": "bearish",
    "bias": "bullish",
    "bias_basis": "weekly + daily in sync",
-   "price": 1.10839,
-   "price_asof_utc": "2026-12-21 14:00",
+   "price": 1.10614,
+   "price_asof_utc": "2026-12-21 18:00",
    "sunday_price": 1.10946,
    "pip": 0.0001,
    "leg_weekly": [
@@ -1275,11 +1275,11 @@
      "in_leg": true,
      "position": "below",
      "dist_pips": 12.7,
-     "last_respected": "2026-12-11",
-     "age_days": 10.0,
-     "freshness": 0.884,
-     "recent_touches": 4,
-     "score": 60.8
+     "last_respected": "2026-12-25",
+     "age_days": 0.0,
+     "freshness": 1.0,
+     "recent_touches": 5,
+     "score": 68.8
     },
     {
      "tf": "W",
@@ -1620,11 +1620,11 @@
      "touches": 3,
      "position": "below",
      "dist_pips": 12.7,
-     "score": 60.8,
-     "freshness": 0.884,
-     "last_respected": "2026-12-11",
+     "score": 68.8,
+     "freshness": 1.0,
+     "last_respected": "2026-12-25",
      "in_trend_direction": true,
-     "reason": "W support 13 pips below · 3 touches · last body touch 2026-12-11"
+     "reason": "W support 13 pips below · 3 touches · last body touch 2026-12-25"
     }
    ]
   },
@@ -1639,8 +1639,8 @@
    "h4_now": "bullish",
    "bias": "bearish",
    "bias_basis": "daily + 4H in sync (weekly against)",
-   "price": 0.56189,
-   "price_asof_utc": "2026-12-21 14:00",
+   "price": 0.5619,
+   "price_asof_utc": "2026-12-21 18:00",
    "sunday_price": 0.56081,
    "pip": 0.0001,
    "leg_weekly": [
@@ -2011,8 +2011,8 @@
    "h4_now": "bullish",
    "bias": "bearish",
    "bias_basis": "weekly + daily in sync (4H also)",
-   "price": 186.596,
-   "price_asof_utc": "2026-12-21 14:00",
+   "price": 186.659,
+   "price_asof_utc": "2026-12-21 18:00",
    "sunday_price": 186.096,
    "pip": 0.01,
    "leg_weekly": [
@@ -2203,8 +2203,8 @@
    "h4_now": "bearish",
    "bias": "bullish",
    "bias_basis": "weekly + daily in sync",
-   "price": 1.97243,
-   "price_asof_utc": "2026-12-21 14:00",
+   "price": 1.96845,
+   "price_asof_utc": "2026-12-21 18:00",
    "sunday_price": 1.97699,
    "pip": 0.0001,
    "leg_weekly": [
@@ -2490,8 +2490,8 @@
    "h4_now": "bullish",
    "bias": "bearish",
    "bias_basis": "weekly + daily in sync",
-   "price": 206.838,
-   "price_asof_utc": "2026-12-21 14:00",
+   "price": 206.489,
+   "price_asof_utc": "2026-12-21 18:00",
    "sunday_price": 206.603,
    "pip": 0.01,
    "leg_weekly": [
@@ -2792,8 +2792,8 @@
    "h4_now": "bearish",
    "bias": "bullish",
    "bias_basis": "weekly + daily in sync",
-   "price": 0.92797,
-   "price_asof_utc": "2026-12-21 14:00",
+   "price": 0.92652,
+   "price_asof_utc": "2026-12-21 18:00",
    "sunday_price": 0.92674,
    "pip": 0.0001,
    "leg_weekly": [
@@ -2815,11 +2815,11 @@
      "in_leg": true,
      "position": "IN",
      "dist_pips": 0.0,
-     "last_respected": "2026-12-18",
-     "age_days": 3.0,
-     "freshness": 0.964,
-     "recent_touches": 6,
-     "score": 90.4
+     "last_respected": "2026-12-25",
+     "age_days": 0.0,
+     "freshness": 1.0,
+     "recent_touches": 7,
+     "score": 93.8
     },
     {
      "tf": "D",
@@ -3056,11 +3056,11 @@
      "touches": 7,
      "position": "IN",
      "dist_pips": 0.0,
-     "score": 90.4,
-     "freshness": 0.964,
-     "last_respected": "2026-12-18",
+     "score": 93.8,
+     "freshness": 1.0,
+     "last_respected": "2026-12-25",
      "in_trend_direction": true,
-     "reason": "W zone, price inside · 7 touches · last body touch 2026-12-18"
+     "reason": "W zone, price inside · 7 touches · last body touch 2026-12-25"
     },
     {
      "role": "secondary",
@@ -3089,8 +3089,8 @@
    "h4_now": "bearish",
    "bias": "bullish",
    "bias_basis": "weekly + daily in sync",
-   "price": 1.99539,
-   "price_asof_utc": "2026-12-21 14:00",
+   "price": 1.99335,
+   "price_asof_utc": "2026-12-21 18:00",
    "sunday_price": 1.99216,
    "pip": 0.0001,
    "leg_weekly": [
@@ -3386,8 +3386,8 @@
    "h4_now": "bearish",
    "bias": "bullish",
    "bias_basis": "weekly + daily in sync",
-   "price": 2.3833,
-   "price_asof_utc": "2026-12-21 14:00",
+   "price": 2.37974,
+   "price_asof_utc": "2026-12-21 18:00",
    "sunday_price": 2.38625,
    "pip": 0.0001,
    "leg_weekly": [
@@ -3713,8 +3713,8 @@
    "h4_now": "bearish",
    "bias": "bearish",
    "bias_basis": "weekly + daily in sync (4H also)",
-   "price": 1.27921,
-   "price_asof_utc": "2026-12-21 14:00",
+   "price": 1.2776,
+   "price_asof_utc": "2026-12-21 18:00",
    "sunday_price": 1.27702,
    "pip": 0.0001,
    "leg_weekly": [
@@ -3980,8 +3980,8 @@
    "h4_now": "bearish",
    "bias": "bearish",
    "bias_basis": "weekly + daily in sync (4H also)",
-   "price": 0.93423,
-   "price_asof_utc": "2026-12-21 14:00",
+   "price": 0.93325,
+   "price_asof_utc": "2026-12-21 18:00",
    "sunday_price": 0.9319,
    "pip": 0.0001,
    "leg_weekly": [
@@ -4402,8 +4402,8 @@
    "h4_now": "bullish",
    "bias": "bullish",
    "bias_basis": "weekly + daily in sync (4H also)",
-   "price": 0.60138,
-   "price_asof_utc": "2026-12-21 14:00",
+   "price": 0.60202,
+   "price_asof_utc": "2026-12-21 18:00",
    "sunday_price": 0.60213,
    "pip": 0.0001,
    "leg_weekly": [
@@ -4714,8 +4714,8 @@
    "h4_now": "bearish",
    "bias": "bearish",
    "bias_basis": "daily + 4H in sync (weekly against)",
-   "price": 1.84286,
-   "price_asof_utc": "2026-12-21 14:00",
+   "price": 1.8372,
+   "price_asof_utc": "2026-12-21 18:00",
    "sunday_price": 1.8426,
    "pip": 0.0001,
    "leg_weekly": [
@@ -4728,21 +4728,6 @@
    ],
    "plan": null,
    "aois": [
-    {
-     "tf": "D",
-     "lo": 1.84091,
-     "hi": 1.84277,
-     "touches": 6,
-     "width_pips": 18.6,
-     "in_leg": true,
-     "position": "IN",
-     "dist_pips": 0.0,
-     "last_respected": "2026-12-21",
-     "age_days": 0.0,
-     "freshness": 1.0,
-     "recent_touches": 2,
-     "score": 74.4
-    },
     {
      "tf": "W",
      "lo": 1.83877,
@@ -4757,6 +4742,21 @@
      "freshness": 1.0,
      "recent_touches": 1,
      "score": 68.8
+    },
+    {
+     "tf": "D",
+     "lo": 1.84091,
+     "hi": 1.84277,
+     "touches": 6,
+     "width_pips": 18.6,
+     "in_leg": true,
+     "position": "IN",
+     "dist_pips": 0.0,
+     "last_respected": "2026-12-18",
+     "age_days": 3.0,
+     "freshness": 0.906,
+     "recent_touches": 1,
+     "score": 67.4
     },
     {
      "tf": "D",
@@ -5008,11 +5008,11 @@
      "touches": 6,
      "position": "IN",
      "dist_pips": 0.0,
-     "score": 74.4,
-     "freshness": 1.0,
-     "last_respected": "2026-12-21",
+     "score": 67.4,
+     "freshness": 0.906,
+     "last_respected": "2026-12-18",
      "in_trend_direction": true,
-     "reason": "D zone, price inside · 6 touches · last body touch 2026-12-21"
+     "reason": "D zone, price inside · 6 touches · last body touch 2026-12-18"
     },
     {
      "role": "secondary",
@@ -5041,8 +5041,8 @@
    "h4_now": "bullish",
    "bias": "mixed",
    "bias_basis": "weekly, daily and 4H disagree",
-   "price": 112.23,
-   "price_asof_utc": "2026-12-21 14:00",
+   "price": 112.388,
+   "price_asof_utc": "2026-12-21 18:00",
    "sunday_price": 112.061,
    "pip": 0.01,
    "leg_weekly": [
@@ -5458,8 +5458,8 @@
    "h4_now": "bearish",
    "bias": "bearish",
    "bias_basis": "weekly + daily in sync (4H also)",
-   "price": 1.07099,
-   "price_asof_utc": "2026-12-21 14:00",
+   "price": 1.07014,
+   "price_asof_utc": "2026-12-21 18:00",
    "sunday_price": 1.06655,
    "pip": 0.0001,
    "leg_weekly": [
@@ -5805,8 +5805,8 @@
    "h4_now": "bearish",
    "bias": "mixed",
    "bias_basis": "weekly, daily and 4H disagree",
-   "price": 0.83718,
-   "price_asof_utc": "2026-12-21 14:00",
+   "price": 0.83757,
+   "price_asof_utc": "2026-12-21 18:00",
    "sunday_price": 0.83522,
    "pip": 0.0001,
    "leg_weekly": [
@@ -6147,8 +6147,8 @@
    "h4_now": "bearish",
    "bias": "bearish",
    "bias_basis": "weekly + daily in sync (4H also)",
-   "price": 173.171,
-   "price_asof_utc": "2026-12-21 14:00",
+   "price": 172.96,
+   "price_asof_utc": "2026-12-21 18:00",
    "sunday_price": 172.595,
    "pip": 0.01,
    "leg_weekly": [
@@ -6404,8 +6404,8 @@
    "h4_now": "bearish",
    "bias": "bearish",
    "bias_basis": "weekly + daily in sync (4H also)",
-   "price": 1.54289,
-   "price_asof_utc": "2026-12-21 14:00",
+   "price": 1.53884,
+   "price_asof_utc": "2026-12-21 18:00",
    "sunday_price": 1.53884,
    "pip": 0.0001,
    "leg_weekly": [
@@ -6746,8 +6746,8 @@
    "h4_now": "bearish",
    "bias": "bearish",
    "bias_basis": "weekly + daily in sync (4H also)",
-   "price": 86.777,
-   "price_asof_utc": "2026-12-21 14:00",
+   "price": 86.758,
+   "price_asof_utc": "2026-12-21 18:00",
    "sunday_price": 86.587,
    "pip": 0.01,
    "leg_weekly": [
@@ -7163,8 +7163,8 @@
    "h4_now": "bearish",
    "bias": "bearish",
    "bias_basis": "weekly + daily in sync (4H also)",
-   "price": 104.862,
-   "price_asof_utc": "2026-12-21 14:00",
+   "price": 104.897,
+   "price_asof_utc": "2026-12-21 18:00",
    "sunday_price": 104.496,
    "pip": 0.01,
    "leg_weekly": [
@@ -7555,8 +7555,8 @@
    "h4_now": "bearish",
    "bias": "bearish",
    "bias_basis": "weekly + daily in sync (4H also)",
-   "price": 1.20829,
-   "price_asof_utc": "2026-12-21 14:00",
+   "price": 1.20893,
+   "price_asof_utc": "2026-12-21 18:00",
    "sunday_price": 1.20649,
    "pip": 0.0001,
    "leg_weekly": [
@@ -7867,8 +7867,8 @@
    "h4_now": "bearish",
    "bias": "bearish",
    "bias_basis": "weekly + daily in sync (4H also)",
-   "price": 0.77309,
-   "price_asof_utc": "2026-12-21 14:00",
+   "price": 0.77187,
+   "price_asof_utc": "2026-12-21 18:00",
    "sunday_price": 0.77185,
    "pip": 0.0001,
    "leg_weekly": [
@@ -8194,8 +8194,8 @@
    "h4_now": "bullish",
    "bias": "bullish",
    "bias_basis": "daily + 4H in sync (weekly against)",
-   "price": 0.46498,
-   "price_asof_utc": "2026-12-21 14:00",
+   "price": 0.46472,
+   "price_asof_utc": "2026-12-21 18:00",
    "sunday_price": 0.46456,
    "pip": 0.0001,
    "leg_weekly": [
@@ -8506,8 +8506,8 @@
    "h4_now": "bullish",
    "bias": "bearish",
    "bias_basis": "weekly + daily in sync (4H also)",
-   "price": 0.53666,
-   "price_asof_utc": "2026-12-21 14:00",
+   "price": 0.53677,
+   "price_asof_utc": "2026-12-21 18:00",
    "sunday_price": 0.5352,
    "pip": 0.0001,
    "leg_weekly": [
@@ -8833,8 +8833,8 @@
    "h4_now": "bullish",
    "bias": "bullish",
    "bias_basis": "weekly + daily in sync (4H also)",
-   "price": 0.86645,
-   "price_asof_utc": "2026-12-21 14:00",
+   "price": 0.86581,
+   "price_asof_utc": "2026-12-21 18:00",
    "sunday_price": 0.86918,
    "pip": 0.0001,
    "leg_weekly": [
@@ -9210,8 +9210,8 @@
    "h4_now": "bearish",
    "bias": "bearish",
    "bias_basis": "weekly + daily in sync (4H also)",
-   "price": 3627.785,
-   "price_asof_utc": "2026-12-21 14:00",
+   "price": 3621.815,
+   "price_asof_utc": "2026-12-21 18:00",
    "sunday_price": 3657.095,
    "pip": 0.01,
    "leg_weekly": [

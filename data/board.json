@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "generated_utc": "2026-12-21 14:12:53",
+ "generated_utc": "2026-12-21 18:09:43",
  "latest_scan": {
-  "scan": "scan4h_20261221_1411",
-  "close_utc": "2026-12-21 14:00",
-  "close_uk": "Mon 21 Dec 14:00",
-  "run_uk": "Mon 21 Dec 2026 14:11",
+  "scan": "scan4h_20261221_1808",
+  "close_utc": "2026-12-21 18:00",
+  "close_uk": "Mon 21 Dec 18:00",
+  "run_uk": "Mon 21 Dec 2026 18:08",
   "in_session": true,
   "n_markets": 29,
   "forced": false
  },
  "next_scan": {
-  "close_uk": "Mon 21 Dec 18:00",
-  "close_utc": "2026-12-21 18:00"
+  "close_uk": "Mon 21 Dec 22:00",
+  "close_utc": "2026-12-21 22:00"
  },
  "reset": {
   "cutoff_uk": "Wed 09 Dec 18:00",
@@ -25,28 +25,28 @@
   "ready": [],
   "near_miss": [
    {
-    "pair": "GBPAUD",
-    "dp": 5,
-    "direction": "LONG",
-    "side": "Buy",
-    "bar_close_utc": "2026-12-21 14:00",
-    "bar_close_uk": "Mon 21 Dec 14:00",
-    "scan": "scan4h_20261221_1411",
+    "pair": "EURJPY",
+    "dp": 3,
+    "direction": "SHORT",
+    "side": "Sell",
+    "bar_close_utc": "2026-12-21 18:00",
+    "bar_close_uk": "Mon 21 Dec 18:00",
+    "scan": "scan4h_20261221_1808",
     "in_session": true,
     "aoi": {
-     "lo": 1.96589,
-     "hi": 1.96908,
+     "lo": 173.208,
+     "hi": 173.461,
      "tf": "4H",
-     "touches": 6
+     "touches": 4
     },
-    "entry": 1.97243,
-    "sl": 1.9647,
-    "tp": 1.99094,
-    "rr": 2.25,
+    "entry": 172.96,
+    "sl": 173.562,
+    "tp": 171.697,
+    "rr": 2.0,
     "trigger": "plain close",
-    "reason": "W bull/D bull/4H bear (2/3) · plain close",
+    "reason": "W bear/D bear/4H bear (3/3) · plain close",
     "labels": {
-     "EMA": "against (price on wrong side of 4H EMA50)",
+     "EMA": "with trend",
      "news": "clear"
     },
     "tiered_category": "NEAR_MISS",
@@ -55,7 +55,81 @@
      {
       "tag": "4H body close",
       "condition": "candle",
-      "value": "no engulfing (body 0.32 ATR vs prior body 0.65 ATR)",
+      "value": "no engulfing (body 0.53 ATR vs prior body 0.95 ATR)",
+      "threshold": "TRUE with-trend engulfing: body covers prior body (open to close), closes beyond it, body >= 0.3 ATR"
+     }
+    ],
+    "missing": "4H body close"
+   },
+   {
+    "pair": "GBPJPY",
+    "dp": 3,
+    "direction": "SHORT",
+    "side": "Sell",
+    "bar_close_utc": "2026-12-21 18:00",
+    "bar_close_uk": "Mon 21 Dec 18:00",
+    "scan": "scan4h_20261221_1808",
+    "in_session": true,
+    "aoi": {
+     "lo": 206.929,
+     "hi": 207.392,
+     "tf": "4H",
+     "touches": 5
+    },
+    "entry": 206.489,
+    "sl": 207.532,
+    "tp": 204.328,
+    "rr": 2.0,
+    "trigger": "plain close",
+    "reason": "W bear/D bear/4H bull (2/3) · plain close",
+    "labels": {
+     "EMA": "with trend",
+     "news": "clear"
+    },
+    "tiered_category": "NEAR_MISS",
+    "n_failed": 1,
+    "failed": [
+     {
+      "tag": "4H body close",
+      "condition": "candle",
+      "value": "no engulfing (body 0.63 ATR vs prior body 0.73 ATR)",
+      "threshold": "TRUE with-trend engulfing: body covers prior body (open to close), closes beyond it, body >= 0.3 ATR"
+     }
+    ],
+    "missing": "4H body close"
+   },
+   {
+    "pair": "CADCHF",
+    "dp": 5,
+    "direction": "LONG",
+    "side": "Buy",
+    "bar_close_utc": "2026-12-21 18:00",
+    "bar_close_uk": "Mon 21 Dec 18:00",
+    "scan": "scan4h_20261221_1808",
+    "in_session": true,
+    "aoi": {
+     "lo": 0.59968,
+     "hi": 0.60102,
+     "tf": "4H",
+     "touches": 9
+    },
+    "entry": 0.60202,
+    "sl": 0.59932,
+    "tp": 0.60817,
+    "rr": 2.0,
+    "trigger": "plain close",
+    "reason": "W bull/D bull/4H bull (3/3) · plain close",
+    "labels": {
+     "EMA": "with trend",
+     "news": "clear"
+    },
+    "tiered_category": "NEAR_MISS",
+    "n_failed": 1,
+    "failed": [
+     {
+      "tag": "4H body close",
+      "condition": "candle",
+      "value": "no engulfing (body 0.45 ATR vs prior body 0.54 ATR)",
       "threshold": "TRUE with-trend engulfing: body covers prior body (open to close), closes beyond it, body >= 0.3 ATR"
      }
     ],
@@ -67,7 +141,6 @@
    "pairs": [
     "EURUSD",
     "EURGBP",
-    "GBPJPY",
     "GBPCAD",
     "CADJPY",
     "AUDCHF",
@@ -75,7 +148,7 @@
    ],
    "n_scanned": 29,
    "n_markets": 29,
-   "coverage": "29/29 scanned · 14:00 UK",
+   "coverage": "29/29 scanned · 18:00 UK",
    "rule": "both sides counter-trend or no AOI retested, and not listed above"
   }
  },
@@ -170,14 +243,28 @@
    "bar_close_utc": "2026-12-21 10:00",
    "reason": "Visual reject: scanner tiered VALID, but CHFJPY is a sideways 4H range about 185.5-186.6 (legacy check: chop, 5 closes across the 186.269-186.654 zone middle; Sunday plan: nothing clean, sideways 185.2-186.5). The bearish engulfing closed 186.074 back into the middle of that range, and its low 185.816 already tagged the 185.5-185.8 range lows, so this sells into support rather than a clean break-and-retest. TP 184.560 is a fixed 1:2 in open space, not a structure target beyond that support. Ben: skip choppy charts.",
    "rule": "other"
+  },
+  {
+   "pair": "NZDCAD",
+   "direction": "SHORT",
+   "bar_close_utc": "2026-12-21 18:00",
+   "reason": "Visual reject: scanner tiered VALID, but NZDCAD is a sideways 4H range about 0.770-0.774 since 16 Dec. The bearish candle O0.77310 C0.77187 does cover the prior small bullish body, but it closed in the middle of that chop, 0.72 ATR below the 0.77322-0.77455 AOI edge, not on a clean break-and-retest at the zone. Ben: skip choppy charts; enter on the actual break-and-retest, not after it played out.",
+   "rule": "other"
+  },
+  {
+   "pair": "EURCAD",
+   "direction": "SHORT",
+   "bar_close_utc": "2026-12-21 18:00",
+   "reason": "Visual reject: scanner tiered VALID (2-body engulfing), but the trigger O1.54289 C1.53884 closed 0.98 ATR past the 1.54192-1.54423 AOI edge, down at the 1.537-1.539 lows from Friday 18 Dec. The retest was the earlier rally into 1.54466; this close is after that move played out and sells into the recent lows. Ben: enter on the actual break-and-retest, not after it played out.",
+   "rule": "other"
   }
  ],
  "pile2_ranking": [
   {
    "category": "other",
-   "resolved": 3,
+   "resolved": 4,
    "win_rate": 0.0,
-   "avg_r": 2.201,
+   "avg_r": 1.401,
    "promotion_candidate": false
   },
   {
@@ -189,16 +276,16 @@
   },
   {
    "category": "4H body close",
-   "resolved": 87,
-   "win_rate": 0.4598,
-   "avg_r": 0.587,
+   "resolved": 91,
+   "win_rate": 0.4396,
+   "avg_r": 0.518,
    "promotion_candidate": true
   },
   {
    "category": "session window",
-   "resolved": 18,
-   "win_rate": 0.4444,
-   "avg_r": 0.583,
+   "resolved": 19,
+   "win_rate": 0.4211,
+   "avg_r": 0.5,
    "promotion_candidate": false
   },
   {
