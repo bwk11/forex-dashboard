@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "generated_utc": "2026-12-21 06:15:08",
+ "generated_utc": "2026-12-21 10:14:32",
  "latest_scan": {
-  "scan": "scan4h_20261221_0613",
-  "close_utc": "2026-12-21 06:00",
-  "close_uk": "Mon 21 Dec 06:00",
-  "run_uk": "Mon 21 Dec 2026 06:13",
+  "scan": "scan4h_20261221_1012",
+  "close_utc": "2026-12-21 10:00",
+  "close_uk": "Mon 21 Dec 10:00",
+  "run_uk": "Mon 21 Dec 2026 10:12",
   "in_session": true,
   "n_markets": 29,
   "forced": false
  },
  "next_scan": {
-  "close_uk": "Mon 21 Dec 10:00",
-  "close_utc": "2026-12-21 10:00"
+  "close_uk": "Mon 21 Dec 14:00",
+  "close_utc": "2026-12-21 14:00"
  },
  "reset": {
   "cutoff_uk": "Wed 09 Dec 18:00",
@@ -25,24 +25,24 @@
   "ready": [],
   "near_miss": [
    {
-    "pair": "EURNZD",
+    "pair": "GBPCHF",
     "dp": 5,
     "direction": "LONG",
     "side": "Buy",
-    "bar_close_utc": "2026-12-21 06:00",
-    "bar_close_uk": "Mon 21 Dec 06:00",
-    "scan": "scan4h_20261221_0613",
+    "bar_close_utc": "2026-12-21 10:00",
+    "bar_close_uk": "Mon 21 Dec 10:00",
+    "scan": "scan4h_20261221_1012",
     "in_session": true,
     "aoi": {
-     "lo": 1.98935,
-     "hi": 1.99144,
-     "tf": "D",
-     "touches": 5
+     "lo": 1.10502,
+     "hi": 1.10819,
+     "tf": "W",
+     "touches": 3
     },
-    "entry": 1.99372,
-    "sl": 1.98823,
-    "tp": 2.00028,
-    "rr": 1.06,
+    "entry": 1.10928,
+    "sl": 1.10437,
+    "tp": 1.11491,
+    "rr": 1.0,
     "trigger": "2-body engulfing",
     "reason": "W bull/D bull/4H bear (2/3) · 2-body engulfing",
     "labels": {
@@ -55,11 +55,11 @@
      {
       "tag": "1:2 RR",
       "condition": "rr",
-      "value": "1.06 (TP capped by opposing D/W AOI)",
+      "value": "1.00 (TP capped by opposing D/W AOI)",
       "threshold": ">= 2.0 from the trigger close"
      }
     ],
-    "missing": "1:2 R:R (1.06 (TP capped by opposing D/W AOI))"
+    "missing": "1:2 R:R (1.00 (TP capped by opposing D/W AOI))"
    }
   ],
   "missed": [],
@@ -73,7 +73,6 @@
     "GBPJPY",
     "AUDJPY",
     "AUDCAD",
-    "EURCAD",
     "GBPCAD",
     "CADJPY",
     "AUDCHF",
@@ -81,7 +80,7 @@
    ],
    "n_scanned": 29,
    "n_markets": 29,
-   "coverage": "29/29 scanned · 06:00 UK",
+   "coverage": "29/29 scanned · 10:00 UK",
    "rule": "both sides counter-trend or no AOI retested, and not listed above"
   }
  },
@@ -169,6 +168,13 @@
    "bar_close_utc": "2026-12-21 06:00",
    "reason": "Visual reject: small weak trigger (body 0.33 ATR) after a small bearish candle (0.28 ATR) at the bottom of a 4H down-leg of lower highs from 2.405; price drifted down into the 2.37892-2.38317 support from above with no prior 4H body-close break and retest (tiered soft: pullback to AOI, no flip; legacy check: price was not on the other side of the whole zone). 4H bearish, EMA against. Ben: skip small weak candles; entry needs break, retest, then true engulfing.",
    "rule": "4H body close"
+  },
+  {
+   "pair": "CHFJPY",
+   "direction": "SHORT",
+   "bar_close_utc": "2026-12-21 10:00",
+   "reason": "Visual reject: scanner tiered VALID, but CHFJPY is a sideways 4H range about 185.5-186.6 (legacy check: chop, 5 closes across the 186.269-186.654 zone middle; Sunday plan: nothing clean, sideways 185.2-186.5). The bearish engulfing closed 186.074 back into the middle of that range, and its low 185.816 already tagged the 185.5-185.8 range lows, so this sells into support rather than a clean break-and-retest. TP 184.560 is a fixed 1:2 in open space, not a structure target beyond that support. Ben: skip choppy charts.",
+   "rule": "other"
   }
  ],
  "pile2_ranking": [
