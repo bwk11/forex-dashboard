@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "generated_utc": "2026-12-22 06:09:50",
+ "generated_utc": "2026-12-22 10:07:54",
  "latest_scan": {
-  "scan": "scan4h_20261222_0608",
-  "close_utc": "2026-12-22 06:00",
-  "close_uk": "Tue 22 Dec 06:00",
-  "run_uk": "Tue 22 Dec 2026 06:08",
+  "scan": "scan4h_20261222_1006",
+  "close_utc": "2026-12-22 10:00",
+  "close_uk": "Tue 22 Dec 10:00",
+  "run_uk": "Tue 22 Dec 2026 10:06",
   "in_session": true,
   "n_markets": 29,
   "forced": false
  },
  "next_scan": {
-  "close_uk": "Tue 22 Dec 10:00",
-  "close_utc": "2026-12-22 10:00"
+  "close_uk": "Tue 22 Dec 14:00",
+  "close_utc": "2026-12-22 14:00"
  },
  "reset": {
   "cutoff_uk": "Wed 09 Dec 18:00",
@@ -25,50 +25,51 @@
   "ready": [],
   "near_miss": [
    {
-    "pair": "EURCAD",
+    "pair": "EURCHF",
     "dp": 5,
-    "direction": "SHORT",
-    "side": "Sell",
-    "bar_close_utc": "2026-12-22 06:00",
-    "bar_close_uk": "Tue 22 Dec 06:00",
-    "scan": "scan4h_20261222_0608",
+    "direction": "LONG",
+    "side": "Buy",
+    "bar_close_utc": "2026-12-22 10:00",
+    "bar_close_uk": "Tue 22 Dec 10:00",
+    "scan": "scan4h_20261222_1006",
     "in_session": true,
     "aoi": {
-     "lo": 1.53808,
-     "hi": 1.53884,
+     "lo": 0.92521,
+     "hi": 0.92652,
      "tf": "4H",
-     "touches": 3
+     "touches": 12
     },
-    "entry": 1.53461,
-    "sl": 1.53981,
-    "tp": 1.51429,
-    "rr": 3.68,
-    "trigger": "plain close",
-    "reason": "W bear/D bear/4H bear (3/3) · plain close",
+    "entry": 0.92665,
+    "sl": 0.92481,
+    "tp": 0.93017,
+    "rr": 1.63,
+    "trigger": "true engulfing",
+    "reason": "W bull/D bull/4H bear (2/3) · true engulfing",
     "labels": {
-     "EMA": "with trend",
+     "EMA": "against (price on wrong side of 4H EMA50)",
      "news": "clear"
     },
     "tiered_category": "NEAR_MISS",
     "n_failed": 1,
     "failed": [
      {
-      "tag": "4H body close",
-      "condition": "candle",
-      "value": "no engulfing (body 0.77 ATR vs prior body 0.06 ATR)",
-      "threshold": "TRUE with-trend engulfing: body covers prior body (open to close), closes beyond it, body >= 0.3 ATR"
+      "tag": "1:2 RR",
+      "condition": "rr",
+      "value": "1.63 (TP capped by opposing D/W AOI)",
+      "threshold": ">= 2.0 from the trigger close"
      }
     ],
-    "missing": "4H body close"
+    "missing": "1:2 R:R (1.63 (TP capped by opposing D/W AOI))",
+    "chart": "charts/scan4h_20261222_1006__charts__EURCHF_LONG_4H.png"
    },
    {
     "pair": "XAUUSD",
     "dp": 2,
     "direction": "SHORT",
     "side": "Sell",
-    "bar_close_utc": "2026-12-22 06:00",
-    "bar_close_uk": "Tue 22 Dec 06:00",
-    "scan": "scan4h_20261222_0608",
+    "bar_close_utc": "2026-12-22 10:00",
+    "bar_close_uk": "Tue 22 Dec 10:00",
+    "scan": "scan4h_20261222_1006",
     "in_session": true,
     "aoi": {
      "lo": 3622.18,
@@ -76,10 +77,10 @@
      "tf": "4H",
      "touches": 4
     },
-    "entry": 3607.66,
-    "sl": 3647.83,
-    "tp": 3514.36,
-    "rr": 2.3,
+    "entry": 3587.3,
+    "sl": 3647.76,
+    "tp": 3426.41,
+    "rr": 2.64,
     "trigger": "plain close",
     "reason": "W bear/D bear/4H bear (3/3) · plain close",
     "labels": {
@@ -92,7 +93,7 @@
      {
       "tag": "4H body close",
       "condition": "candle",
-      "value": "no engulfing (body 0.17 ATR vs prior body 0.15 ATR)",
+      "value": "no engulfing (body 0.71 ATR vs prior body 0.18 ATR)",
       "threshold": "TRUE with-trend engulfing: body covers prior body (open to close), closes beyond it, body >= 0.3 ATR"
      }
     ],
@@ -114,7 +115,7 @@
    ],
    "n_scanned": 29,
    "n_markets": 29,
-   "coverage": "29/29 scanned · 06:00 UK",
+   "coverage": "29/29 scanned · 10:00 UK",
    "rule": "both sides counter-trend or no AOI retested, and not listed above"
   }
  },
@@ -242,9 +243,9 @@
   },
   {
    "category": "4H body close",
-   "resolved": 92,
-   "win_rate": 0.4457,
-   "avg_r": 0.541,
+   "resolved": 94,
+   "win_rate": 0.4362,
+   "avg_r": 0.535,
    "promotion_candidate": true
   },
   {

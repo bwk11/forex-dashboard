@@ -1,6 +1,88 @@
 {
  "entries": [
   {
+   "id": "20261222_1000_EURCHF_LONG",
+   "type": "near_miss",
+   "pair": "EURCHF",
+   "dp": 5,
+   "direction": "LONG",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-12-22 10:00",
+   "date_uk": "Tue 22 Dec 10:00",
+   "entry": 0.92665,
+   "sl": 0.92376,
+   "tp": 0.93243,
+   "rr": 1.8,
+   "aoi": {
+    "lo": 0.92416,
+    "hi": 0.92709
+   },
+   "status": "triggered",
+   "outcome": "unknown",
+   "outcome_r": null,
+   "exit_utc": null,
+   "outcome_source": null,
+   "failed": [
+    {
+     "category": "rr",
+     "condition": "minimum risk:reward from the realistic entry",
+     "value": 1.8,
+     "threshold": 2.0
+    }
+   ],
+   "note": null,
+   "reason": "weekly bullish, daily bullish, 4H bearish (2/3 aligned, consecutive W+D); 4H inverse H&S neck retest: LS 0.92260, head 0.91931, RS 0.92129; neck W AOI 0.92416-0.92709 (7 touches) broken Tue 08 Dec 06:00 UK, then retested. Trigger: bullish engulfing (2-body) (body covers the last two candle bodies).",
+   "chart": "charts/scan4h_20261222_1006__charts__EURCHF_LONG_4H.png",
+   "plan": false,
+   "seen_count": 2
+  },
+  {
+   "id": "20261222_1000_AUDCHF_LONG",
+   "type": "near_miss",
+   "pair": "AUDCHF",
+   "dp": 5,
+   "direction": "LONG",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-12-22 10:00",
+   "date_uk": "Tue 22 Dec 10:00",
+   "entry": 0.56208,
+   "sl": 0.55845,
+   "tp": 0.56245,
+   "rr": 0.03,
+   "aoi": {
+    "lo": 0.55882,
+    "hi": 0.56182
+   },
+   "status": "near-miss (upstream log)",
+   "outcome": "unknown",
+   "outcome_r": null,
+   "exit_utc": null,
+   "outcome_source": null,
+   "failed": [
+    {
+     "category": "daily_aoi",
+     "tag": "daily AOI",
+     "condition": "aoi",
+     "value": "D zone, in current leg True, last body reaction 2.1w ago, opposing D/W AOI 0.0R away",
+     "threshold": "inside current W/D leg, reaction <= 26w, not trading into an opposing AOI (< 1R)",
+     "detail": null
+    },
+    {
+     "category": "rr",
+     "tag": "1:2 RR",
+     "condition": "rr",
+     "value": "0.03 (TP capped by opposing D/W AOI)",
+     "threshold": ">= 2.0 from the trigger close",
+     "detail": null
+    }
+   ],
+   "note": null,
+   "reason": null,
+   "chart": null,
+   "plan": false,
+   "seen_count": 1
+  },
+  {
    "id": "20261222_0600_XAUUSD_SHORT",
    "type": "near_miss",
    "pair": "XAUUSD",
@@ -18,10 +100,10 @@
     "hi": 3640.53
    },
    "status": "near-miss (upstream log)",
-   "outcome": "unknown",
+   "outcome": "open",
    "outcome_r": null,
    "exit_utc": null,
-   "outcome_source": null,
+   "outcome_source": "simulated",
    "failed": [
     {
      "category": "body_close",
@@ -36,7 +118,8 @@
    "reason": null,
    "chart": null,
    "plan": false,
-   "seen_count": 1
+   "seen_count": 2,
+   "last_seen_utc": "2026-12-22 10:00"
   },
   {
    "id": "20261222_0600_EURCAD_SHORT",
@@ -56,10 +139,10 @@
     "hi": 1.53884
    },
    "status": "near-miss (upstream log)",
-   "outcome": "unknown",
+   "outcome": "open",
    "outcome_r": null,
    "exit_utc": null,
-   "outcome_source": null,
+   "outcome_source": "simulated",
    "failed": [
     {
      "category": "body_close",
@@ -94,10 +177,10 @@
     "hi": 186.659
    },
    "status": "waiting for trigger (near-miss)",
-   "outcome": "unknown",
+   "outcome": "not triggered",
    "outcome_r": null,
    "exit_utc": null,
-   "outcome_source": null,
+   "outcome_source": "simulated",
    "failed": [
     {
      "category": "body_close",
@@ -131,10 +214,10 @@
     "hi": 1.21253
    },
    "status": "near-miss (upstream log)",
-   "outcome": "unknown",
+   "outcome": "open",
    "outcome_r": null,
    "exit_utc": null,
-   "outcome_source": null,
+   "outcome_source": "simulated",
    "failed": [
     {
      "category": "daily_aoi",
@@ -185,10 +268,10 @@
     "hi": 105.039
    },
    "status": "near-miss (upstream log)",
-   "outcome": "unknown",
+   "outcome": "open",
    "outcome_r": null,
    "exit_utc": null,
-   "outcome_source": null,
+   "outcome_source": "simulated",
    "failed": [
     {
      "category": "daily_aoi",
@@ -390,9 +473,9 @@
     "hi": 1.96908
    },
    "status": "near-miss (upstream log)",
-   "outcome": "open",
-   "outcome_r": null,
-   "exit_utc": null,
+   "outcome": "SL",
+   "outcome_r": -1.0,
+   "exit_utc": "2026-12-22 07:00",
    "outcome_source": "simulated",
    "failed": [
     {
@@ -474,9 +557,9 @@
     "hi": 1.65032
    },
    "status": "near-miss (upstream log)",
-   "outcome": "open",
-   "outcome_r": null,
-   "exit_utc": null,
+   "outcome": "SL",
+   "outcome_r": -1.0,
+   "exit_utc": "2026-12-22 07:00",
    "outcome_source": "simulated",
    "failed": [
     {
@@ -648,9 +731,9 @@
     "hi": 1.65099
    },
    "status": "waiting for trigger (near-miss)",
-   "outcome": "open",
-   "outcome_r": null,
-   "exit_utc": null,
+   "outcome": "SL",
+   "outcome_r": -1.0,
+   "exit_utc": "2026-12-22 06:00",
    "outcome_source": "simulated",
    "failed": [
     {
@@ -7307,12 +7390,12 @@
  ],
  "summary": {
   "all": {
-   "count": 182,
-   "closed": 127,
+   "count": 184,
+   "closed": 130,
    "wins": 42,
-   "win_rate": 0.331,
-   "avg_r": -0.05,
-   "total_r": -6.76
+   "win_rate": 0.323,
+   "avg_r": -0.08,
+   "total_r": -9.76
   },
   "logged_only": {
    "count": 19,
@@ -7332,12 +7415,12 @@
     "total_r": -0.68
    },
    "near_miss": {
-    "count": 126,
-    "closed": 87,
+    "count": 128,
+    "closed": 90,
     "wins": 34,
-    "win_rate": 0.391,
-    "avg_r": 0.05,
-    "total_r": 4.76
+    "win_rate": 0.378,
+    "avg_r": 0.02,
+    "total_r": 1.76
    },
    "out_of_session": {
     "count": 37,
