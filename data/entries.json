@@ -1,6 +1,42 @@
 {
  "entries": [
   {
+   "id": "20261223_1400_EURNZD_SHORT",
+   "type": "near_miss",
+   "pair": "EURNZD",
+   "dp": 5,
+   "direction": "SHORT",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-12-23 14:00",
+   "date_uk": "Wed 23 Dec 14:00",
+   "entry": 1.98727,
+   "sl": 1.9935,
+   "tp": 1.97452,
+   "rr": 1.89,
+   "aoi": {
+    "lo": 1.98935,
+    "hi": 1.99144
+   },
+   "status": "triggered",
+   "outcome": "unknown",
+   "outcome_r": null,
+   "exit_utc": null,
+   "outcome_source": null,
+   "failed": [
+    {
+     "category": "rr",
+     "condition": "minimum risk:reward from the realistic entry",
+     "value": 1.89,
+     "threshold": 2.0
+    }
+   ],
+   "note": null,
+   "reason": "weekly bullish, daily bearish, 4H bearish (2/3 aligned, consecutive D+4H); 4H H&S neck retest: LS 2.00599, head 2.01107, RS 2.00899; neck D AOI 1.98935-1.99144 (5 touches) broken Tue 22 Dec 14:00 UK, then retested. Trigger: true engulfing (body fully covers the previous candle body).",
+   "chart": "charts/scan4h_20261223_1407__charts__EURNZD_SHORT_4H.png",
+   "plan": false,
+   "seen_count": 2
+  },
+  {
    "id": "20261223_0600_USDCAD_LONG",
    "type": "near_miss",
    "pair": "USDCAD",
@@ -181,8 +217,8 @@
    "reason": "weekly bearish, daily bearish, 4H bullish (2/3 aligned, W+D ideal); 4H AOI 186.838-187.236 (3 touches) broken by a 4H body close on Mon 14 Dec 18:00 UK, 7 retest wick(s) back to the AOI edge, 2 chop crossings",
    "chart": "charts/scan4h_20261223_0606__charts__CHFJPY_SHORT_4H.png",
    "plan": false,
-   "seen_count": 2,
-   "last_seen_utc": "2026-12-23 10:00"
+   "seen_count": 3,
+   "last_seen_utc": "2026-12-23 14:00"
   },
   {
    "id": "20261223_0600_AUDUSD_SHORT",
@@ -236,7 +272,8 @@
    "reason": null,
    "chart": null,
    "plan": false,
-   "seen_count": 1
+   "seen_count": 2,
+   "last_seen_utc": "2026-12-23 14:00"
   },
   {
    "id": "20261222_2200_NZDCAD_SHORT",
@@ -698,7 +735,8 @@
    "reason": null,
    "chart": null,
    "plan": false,
-   "seen_count": 1
+   "seen_count": 2,
+   "last_seen_utc": "2026-12-23 14:00"
   },
   {
    "id": "20261222_0600_AUDJPY_SHORT",
@@ -7840,7 +7878,7 @@
  ],
  "summary": {
   "all": {
-   "count": 194,
+   "count": 195,
    "closed": 139,
    "wins": 45,
    "win_rate": 0.324,
@@ -7865,7 +7903,7 @@
     "total_r": -0.68
    },
    "near_miss": {
-    "count": 137,
+    "count": 138,
     "closed": 98,
     "wins": 37,
     "win_rate": 0.378,
