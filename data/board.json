@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "generated_utc": "2026-12-23 14:11:20",
+ "generated_utc": "2026-12-23 18:08:25",
  "latest_scan": {
-  "scan": "scan4h_20261223_1407",
-  "close_utc": "2026-12-23 14:00",
-  "close_uk": "Wed 23 Dec 14:00",
-  "run_uk": "Wed 23 Dec 2026 14:08",
+  "scan": "scan4h_20261223_1806",
+  "close_utc": "2026-12-23 18:00",
+  "close_uk": "Wed 23 Dec 18:00",
+  "run_uk": "Wed 23 Dec 2026 18:06",
   "in_session": true,
   "n_markets": 29,
   "forced": false
  },
  "next_scan": {
-  "close_uk": "Wed 23 Dec 18:00",
-  "close_utc": "2026-12-23 18:00"
+  "close_uk": "Wed 23 Dec 22:00",
+  "close_utc": "2026-12-23 22:00"
  },
  "reset": {
   "cutoff_uk": "Wed 09 Dec 18:00",
@@ -22,7 +22,122 @@
  "legend": "Ready: all rules · Near miss: 1 away · Missed: earlier valid",
  "source": "tiered",
  "sections": {
-  "ready": [
+  "ready": [],
+  "near_miss": [
+   {
+    "pair": "NZDCAD",
+    "dp": 5,
+    "direction": "SHORT",
+    "side": "Sell",
+    "bar_close_utc": "2026-12-23 18:00",
+    "bar_close_uk": "Wed 23 Dec 18:00",
+    "scan": "scan4h_20261223_1806",
+    "in_session": true,
+    "aoi": {
+     "lo": 0.77245,
+     "hi": 0.77402,
+     "tf": "4H",
+     "touches": 9
+    },
+    "entry": 0.77141,
+    "sl": 0.77447,
+    "tp": 0.76296,
+    "rr": 2.48,
+    "trigger": "plain close",
+    "reason": "W bear/D bear/4H bear (3/3) · plain close",
+    "labels": {
+     "EMA": "with trend",
+     "news": "clear"
+    },
+    "tiered_category": "NEAR_MISS",
+    "n_failed": 1,
+    "failed": [
+     {
+      "tag": "4H body close",
+      "condition": "candle",
+      "value": "no engulfing (body 0.33 ATR vs prior body 0.69 ATR)",
+      "threshold": "TRUE with-trend engulfing: body covers prior body (open to close), closes beyond it, body >= 0.3 ATR"
+     }
+    ],
+    "missing": "4H body close"
+   },
+   {
+    "pair": "GBPNZD",
+    "dp": 5,
+    "direction": "SHORT",
+    "side": "Sell",
+    "bar_close_utc": "2026-12-23 18:00",
+    "bar_close_uk": "Wed 23 Dec 18:00",
+    "scan": "scan4h_20261223_1806",
+    "in_session": true,
+    "aoi": {
+     "lo": 2.3762,
+     "hi": 2.38039,
+     "tf": "4H",
+     "touches": 4
+    },
+    "entry": 2.37228,
+    "sl": 2.38153,
+    "tp": 2.35261,
+    "rr": 2.01,
+    "trigger": "plain close",
+    "reason": "W bull/D bear/4H bear (2/3) · plain close",
+    "labels": {
+     "EMA": "with trend",
+     "news": "clear"
+    },
+    "tiered_category": "NEAR_MISS",
+    "n_failed": 1,
+    "failed": [
+     {
+      "tag": "4H body close",
+      "condition": "candle",
+      "value": "no engulfing (body 0.37 ATR vs prior body 1.03 ATR)",
+      "threshold": "TRUE with-trend engulfing: body covers prior body (open to close), closes beyond it, body >= 0.3 ATR"
+     }
+    ],
+    "missing": "4H body close"
+   },
+   {
+    "pair": "CADCHF",
+    "dp": 5,
+    "direction": "LONG",
+    "side": "Buy",
+    "bar_close_utc": "2026-12-23 18:00",
+    "bar_close_uk": "Wed 23 Dec 18:00",
+    "scan": "scan4h_20261223_1806",
+    "in_session": true,
+    "aoi": {
+     "lo": 0.59983,
+     "hi": 0.60279,
+     "tf": "D",
+     "touches": 3
+    },
+    "entry": 0.60285,
+    "sl": 0.59949,
+    "tp": 0.61972,
+    "rr": 4.61,
+    "trigger": "rejection (not engulfing)",
+    "reason": "W bull/D bull/4H bull (3/3) · rejection (not engulfing)",
+    "labels": {
+     "EMA": "with trend",
+     "news": "clear"
+    },
+    "tiered_category": "NEAR_MISS",
+    "n_failed": 1,
+    "failed": [
+     {
+      "tag": "4H body close",
+      "condition": "candle",
+      "value": "rejection/pin, not an engulfing (body 0.31 ATR vs prior body 0.51 ATR)",
+      "threshold": "TRUE with-trend engulfing: body covers prior body (open to close), closes beyond it, body >= 0.3 ATR"
+     }
+    ],
+    "missing": "4H body close",
+    "chart": "charts/scan4h_20261223_1806__charts__CADCHF_LONG_4H.png"
+   }
+  ],
+  "missed": [
    {
     "pair": "GBPNZD",
     "dp": 5,
@@ -49,11 +164,10 @@
      "news": "clear"
     },
     "tiered_category": "VALID",
-    "n_failed": 0
-   }
-  ],
-  "near_miss": [],
-  "missed": [
+    "n_failed": 0,
+    "what_happened": "moved 16 pips in favour (best 17) · valid Wed 23 Dec 14:00 UK",
+    "result_r": null
+   },
    {
     "pair": "CHFJPY",
     "dp": 3,
@@ -93,11 +207,12 @@
     "GBPCAD",
     "CADJPY",
     "AUDCHF",
-    "NZDCHF"
+    "NZDCHF",
+    "EURNZD"
    ],
    "n_scanned": 29,
    "n_markets": 29,
-   "coverage": "29/29 scanned · 14:00 UK",
+   "coverage": "29/29 scanned · 18:00 UK",
    "rule": "both sides counter-trend or no AOI retested, and not listed above"
   }
  },
@@ -218,9 +333,9 @@
  "pile2_ranking": [
   {
    "category": "other",
-   "resolved": 4,
+   "resolved": 5,
    "win_rate": 0.0,
-   "avg_r": 1.401,
+   "avg_r": 1.222,
    "promotion_candidate": false
   },
   {

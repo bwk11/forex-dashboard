@@ -1,6 +1,111 @@
 {
  "entries": [
   {
+   "id": "20261223_1800_NZDCAD_SHORT",
+   "type": "near_miss",
+   "pair": "NZDCAD",
+   "dp": 5,
+   "direction": "SHORT",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-12-23 18:00",
+   "date_uk": "Wed 23 Dec 18:00",
+   "entry": 0.77141,
+   "sl": 0.77447,
+   "tp": 0.76296,
+   "rr": 2.48,
+   "aoi": {
+    "lo": 0.77245,
+    "hi": 0.77402
+   },
+   "status": "near-miss (upstream log)",
+   "outcome": "unknown",
+   "outcome_r": null,
+   "exit_utc": null,
+   "outcome_source": null,
+   "failed": [
+    {
+     "category": "body_close",
+     "tag": "4H body close",
+     "condition": "candle",
+     "value": "no engulfing (body 0.33 ATR vs prior body 0.69 ATR)",
+     "threshold": "TRUE with-trend engulfing: body covers prior body (open to close), closes beyond it, body >= 0.3 ATR",
+     "detail": null
+    }
+   ],
+   "note": null,
+   "reason": null,
+   "chart": null,
+   "plan": false,
+   "seen_count": 1
+  },
+  {
+   "id": "20261223_1800_GBPNZD_SHORT",
+   "type": "near_miss",
+   "pair": "GBPNZD",
+   "dp": 5,
+   "direction": "SHORT",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-12-23 18:00",
+   "date_uk": "Wed 23 Dec 18:00",
+   "entry": 2.37228,
+   "sl": 2.38153,
+   "tp": 2.35261,
+   "rr": 2.01,
+   "aoi": {
+    "lo": 2.3762,
+    "hi": 2.38039
+   },
+   "status": "near-miss (upstream log)",
+   "outcome": "unknown",
+   "outcome_r": null,
+   "exit_utc": null,
+   "outcome_source": null,
+   "failed": [
+    {
+     "category": "body_close",
+     "tag": "4H body close",
+     "condition": "candle",
+     "value": "no engulfing (body 0.37 ATR vs prior body 1.03 ATR)",
+     "threshold": "TRUE with-trend engulfing: body covers prior body (open to close), closes beyond it, body >= 0.3 ATR",
+     "detail": null
+    }
+   ],
+   "note": null,
+   "reason": null,
+   "chart": null,
+   "plan": false,
+   "seen_count": 1
+  },
+  {
+   "id": "20261223_1800_CADCHF_LONG",
+   "type": "near_miss",
+   "pair": "CADCHF",
+   "dp": 5,
+   "direction": "LONG",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-12-23 18:00",
+   "date_uk": "Wed 23 Dec 18:00",
+   "entry": 0.60285,
+   "sl": 0.59868,
+   "tp": 0.61972,
+   "rr": 3.76,
+   "aoi": {
+    "lo": 0.59983,
+    "hi": 0.60279
+   },
+   "status": "waiting for trigger (near-miss)",
+   "outcome": "unknown",
+   "outcome_r": null,
+   "exit_utc": null,
+   "outcome_source": null,
+   "failed": [],
+   "note": null,
+   "reason": "weekly bullish, daily bullish, 4H bullish (3/3 aligned, consecutive W+D); 4H inverse H&S neck retest: LS 0.59774, head 0.59494, RS 0.59669; neck D AOI 0.59983-0.60279 (3 touches) broken Wed 16 Dec 14:00 UK, then retested. Trigger: rejection pin (clean rejection wick into the zone (heads-up until engulfed)).",
+   "chart": "charts/scan4h_20261223_1806__charts__CADCHF_LONG_4H.png",
+   "plan": false,
+   "seen_count": 2
+  },
+  {
    "id": "20261223_1400_EURNZD_SHORT",
    "type": "near_miss",
    "pair": "EURNZD",
@@ -18,10 +123,10 @@
     "hi": 1.99144
    },
    "status": "triggered",
-   "outcome": "unknown",
+   "outcome": "open",
    "outcome_r": null,
    "exit_utc": null,
-   "outcome_source": null,
+   "outcome_source": "simulated",
    "failed": [
     {
      "category": "rr",
@@ -217,8 +322,8 @@
    "reason": "weekly bearish, daily bearish, 4H bullish (2/3 aligned, W+D ideal); 4H AOI 186.838-187.236 (3 touches) broken by a 4H body close on Mon 14 Dec 18:00 UK, 7 retest wick(s) back to the AOI edge, 2 chop crossings",
    "chart": "charts/scan4h_20261223_0606__charts__CHFJPY_SHORT_4H.png",
    "plan": false,
-   "seen_count": 3,
-   "last_seen_utc": "2026-12-23 14:00"
+   "seen_count": 4,
+   "last_seen_utc": "2026-12-23 18:00"
   },
   {
    "id": "20261223_0600_AUDUSD_SHORT",
@@ -2376,7 +2481,7 @@
     "hi": 207.28
    },
    "status": "near-miss (upstream log)",
-   "outcome": "open",
+   "outcome": "expired",
    "outcome_r": null,
    "exit_utc": null,
    "outcome_source": "simulated",
@@ -7878,7 +7983,7 @@
  ],
  "summary": {
   "all": {
-   "count": 195,
+   "count": 198,
    "closed": 139,
    "wins": 45,
    "win_rate": 0.324,
@@ -7903,7 +8008,7 @@
     "total_r": -0.68
    },
    "near_miss": {
-    "count": 138,
+    "count": 141,
     "closed": 98,
     "wins": 37,
     "win_rate": 0.378,
