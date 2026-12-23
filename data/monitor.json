@@ -1,19 +1,19 @@
 {
  "latest_scan": {
-  "scan": "scan4h_20261222_2211",
-  "bar_close_utc": "2026-12-22 22:00",
-  "bar_close_uk": "Tue 22 Dec 22:00",
-  "in_session": false,
-  "run_uk": "Tue 22 Dec 2026 22:11",
+  "scan": "scan4h_20261223_0606",
+  "bar_close_utc": "2026-12-23 06:00",
+  "bar_close_uk": "Wed 23 Dec 06:00",
+  "in_session": true,
+  "run_uk": "Wed 23 Dec 2026 06:06",
   "n_markets": 29,
   "refresh": "ok, no errors",
   "stale_markets": []
  },
  "shown_scan": {
-  "scan": "scan4h_20261222_1815",
-  "bar_close_utc": "2026-12-22 18:00",
-  "bar_close_uk": "Tue 22 Dec 18:00",
-  "note": "Latest scan was outside the tradable session; the panels below show the most recent in-session close."
+  "scan": "scan4h_20261223_0606",
+  "bar_close_utc": "2026-12-23 06:00",
+  "bar_close_uk": "Wed 23 Dec 06:00",
+  "note": null
  },
  "session_rule": "Mon-Thu 4H closes at 06:00, 10:00, 14:00, 18:00 UK are tradable; other closes are out-of-session.",
  "min_rr": 2.0,
@@ -30,73 +30,28 @@
  "valid": [],
  "near_misses": [
   {
-   "id": "20261222_1800_USDCAD_LONG",
-   "pair": "USDCAD",
-   "dp": 5,
-   "direction": "LONG",
-   "timeframe": "4H",
-   "bar_close_utc": "2026-12-22 18:00",
-   "bar_close_uk": "Tue 22 Dec 18:00",
-   "aoi": {
-    "lo": 1.43217,
-    "hi": 1.43409,
-    "tf": "4H",
-    "touches": 5
-   },
-   "entry": 1.43464,
-   "sl": 1.43153,
-   "tp": 1.44143,
-   "rr": 2.04,
-   "structure_reason": "weekly bullish, daily bullish, 4H bullish (3/3 aligned, W+D ideal); 4H AOI 1.43217-1.43409 (5 touches) broken by a 4H body close on Thu 10 Dec 18:00 UK, 4 retest wick(s) back to the AOI edge, 0 chop crossings",
-   "trigger_text": "WAITING for trigger: a 4H candle CLOSING above 1.43464 as a true bullish engulfing (covering the prior body) or a clean bullish rejection pin from the AOI; last candle: doji / tiny candle (body 0.12 ATR, 13% of range). SL then beyond the trigger wick if it goes past 1.43153",
-   "setup": null,
-   "confluences": [
-    "4H structure also agrees (3/3 timeframes)",
-    "strong AOI (5 touches)"
-   ],
-   "W": "bullish",
-   "D": "bullish",
-   "H4": "bullish",
-   "tradable_note": "tradable (Mon-Thu, 06:00-21:00 UK)",
-   "in_session": true,
-   "session_reason": null,
-   "scanner_status": "very_close",
-   "chart": "charts/scan4h_20261222_1815__charts__USDCAD_LONG_4H.png",
-   "failed": [
-    {
-     "category": "body_close",
-     "condition": "engulfing/rejection 4H body close at the AOI edge",
-     "value": "doji / tiny candle (body 0.12 ATR, 13% of range)",
-     "threshold": "close above 1.43464",
-     "detail": "WAITING for trigger: a 4H candle CLOSING above 1.43464 as a true bullish engulfing (covering the prior body) or a clean bullish rejection pin from the AOI; last candle: doji / tiny candle (body 0.12 ATR, 13% of range). SL then beyond the trigger wick if it goes past 1.43153"
-    }
-   ]
-  },
-  {
-   "id": "20261222_1800_GBPJPY_SHORT",
-   "pair": "GBPJPY",
+   "id": "20261223_0600_CHFJPY_SHORT",
+   "pair": "CHFJPY",
    "dp": 3,
    "direction": "SHORT",
    "timeframe": "4H",
-   "bar_close_utc": "2026-12-22 18:00",
-   "bar_close_uk": "Tue 22 Dec 18:00",
+   "bar_close_utc": "2026-12-23 06:00",
+   "bar_close_uk": "Wed 23 Dec 06:00",
    "aoi": {
-    "lo": 206.839,
-    "hi": 207.28,
+    "lo": 186.838,
+    "hi": 187.236,
     "tf": "4H",
-    "touches": 5
+    "touches": 3
    },
-   "entry": 206.743,
-   "sl": 207.40854,
-   "tp": 205.33692,
+   "entry": 186.693,
+   "sl": 187.45869,
+   "tp": 185.08663,
    "rr": 2.0,
-   "structure_reason": "weekly bearish, daily bearish, 4H bullish (2/3 aligned, W+D ideal); 4H AOI 206.839-207.280 (5 touches) broken by a 4H body close on Wed 16 Dec 18:00 UK, 13 retest wick(s) back to the AOI edge, 0 chop crossings",
-   "trigger_text": "WAITING for trigger: a 4H candle CLOSING below 206.743 as a true bearish engulfing (covering the prior body) or a clean bearish rejection pin from the AOI; last candle: not a true engulfing or clean pin (body 0.23 ATR). SL then beyond the trigger wick if it goes past 207.409",
+   "structure_reason": "weekly bearish, daily bearish, 4H bullish (2/3 aligned, W+D ideal); 4H AOI 186.838-187.236 (3 touches) broken by a 4H body close on Mon 14 Dec 18:00 UK, 7 retest wick(s) back to the AOI edge, 2 chop crossings",
+   "trigger_text": "WAITING for trigger: a 4H candle CLOSING below 186.693 as a true bearish engulfing (covering the prior body) or a clean bearish rejection pin from the AOI; last candle: passes alexg rules but not flag_candidates' strict confirmation - wait for the next candle. SL then beyond the trigger wick if it goes past 187.459",
    "setup": null,
    "confluences": [
-    "round number 207.000 at the AOI",
-    "strong AOI (5 touches)",
-    "4H trendline (falling highs) projects to 206.992, at the AOI"
+    "round number 187.000 at the AOI"
    ],
    "W": "bearish",
    "D": "bearish",
@@ -105,44 +60,304 @@
    "in_session": true,
    "session_reason": null,
    "scanner_status": "very_close",
-   "chart": "charts/scan4h_20261222_1815__charts__GBPJPY_SHORT_4H.png",
+   "chart": "charts/scan4h_20261223_0606__charts__CHFJPY_SHORT_4H.png",
+   "failed": []
+  },
+  {
+   "id": "20261223_0600_USDCAD_LONG",
+   "pair": "USDCAD",
+   "dp": 5,
+   "direction": "LONG",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-12-23 06:00",
+   "bar_close_uk": "Wed 23 Dec 06:00",
+   "aoi": {
+    "lo": 1.43217,
+    "hi": 1.43423,
+    "tf": "4H",
+    "touches": 6.0
+   },
+   "labels": {
+    "EMA": "against (price on wrong side of 4H EMA50)",
+    "news": "clear"
+   },
+   "freshness": 0.55,
+   "entry": 1.43621,
+   "sl": 1.43159,
+   "tp": 1.44919,
+   "rr": 2.69,
+   "structure_reason": null,
+   "trigger_text": null,
+   "setup": null,
+   "confluences": null,
+   "W": null,
+   "D": null,
+   "H4": null,
+   "tradable_note": null,
+   "in_session": true,
+   "session_reason": null,
+   "scanner_status": "near_miss",
+   "chart": null,
    "failed": [
     {
      "category": "body_close",
-     "condition": "engulfing/rejection 4H body close at the AOI edge",
-     "value": "not a true engulfing or clean pin (body 0.23 ATR)",
-     "threshold": "close below 206.743",
-     "detail": "WAITING for trigger: a 4H candle CLOSING below 206.743 as a true bearish engulfing (covering the prior body) or a clean bearish rejection pin from the AOI; last candle: not a true engulfing or clean pin (body 0.23 ATR). SL then beyond the trigger wick if it goes past 207.409"
+     "tag": "4H body close",
+     "condition": "candle",
+     "value": "no engulfing (body 0.71 ATR vs prior body 0.06 ATR)",
+     "threshold": "TRUE with-trend engulfing: body covers prior body (open to close), closes beyond it, body >= 0.3 ATR",
+     "detail": null
+    },
+    {
+     "category": "ema",
+     "tag": "EMA",
+     "condition": "EMA (label only)",
+     "value": "against (price on wrong side of 4H EMA50)",
+     "threshold": "price on trade side of 4H EMA50",
+     "detail": null
     }
    ],
-   "tiered": {
-    "category": "NEAR_MISS",
-    "failed": [
-     {
-      "category": "body_close",
-      "tag": "4H body close",
-      "condition": "candle",
-      "value": "no engulfing (body 0.23 ATR vs prior body 0.70 ATR)",
-      "threshold": "TRUE with-trend engulfing: body covers prior body (open to close), closes beyond it, body >= 0.3 ATR",
-      "detail": null
-     }
-    ],
-    "entry": 206.753,
-    "sl": 207.409,
-    "tp": 205.367,
-    "rr": 2.0,
-    "aoi": {
-     "lo": 206.839,
-     "hi": 207.28,
-     "tf": "4H",
-     "touches": 5.0
+   "tier_score": "60.2",
+   "source": "near_misses.csv"
+  },
+  {
+   "id": "20261223_0600_AUDUSD_SHORT",
+   "pair": "AUDUSD",
+   "dp": 5,
+   "direction": "SHORT",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-12-23 06:00",
+   "bar_close_uk": "Wed 23 Dec 06:00",
+   "aoi": {
+    "lo": 0.64925,
+    "hi": 0.65142,
+    "tf": "W",
+    "touches": 4.0
+   },
+   "labels": {
+    "EMA": "against (price on wrong side of 4H EMA50)",
+    "news": "clear"
+   },
+   "freshness": 0.0,
+   "entry": 0.64896,
+   "sl": 0.65181,
+   "tp": 0.64696,
+   "rr": 0.62,
+   "structure_reason": null,
+   "trigger_text": null,
+   "setup": null,
+   "confluences": null,
+   "W": null,
+   "D": null,
+   "H4": null,
+   "tradable_note": null,
+   "in_session": true,
+   "session_reason": null,
+   "scanner_status": "near_miss",
+   "chart": null,
+   "failed": [
+    {
+     "category": "daily_aoi",
+     "tag": "daily AOI",
+     "condition": "aoi",
+     "value": "W zone, in current leg True, last body reaction 82.3w ago, opposing D/W AOI 0.6R away",
+     "threshold": "inside current W/D leg, reaction <= 26w, not trading into an opposing AOI (< 1R)",
+     "detail": null
+    },
+    {
+     "category": "rr",
+     "tag": "1:2 RR",
+     "condition": "rr",
+     "value": "0.62 (TP capped by opposing D/W AOI)",
+     "threshold": ">= 2.0 from the trigger close",
+     "detail": null
+    },
+    {
+     "category": "ema",
+     "tag": "EMA",
+     "condition": "EMA (label only)",
+     "value": "against (price on wrong side of 4H EMA50)",
+     "threshold": "price on trade side of 4H EMA50",
+     "detail": null
     }
+   ],
+   "tier_score": "73.1",
+   "source": "near_misses.csv"
+  },
+  {
+   "id": "20261223_0600_GBPJPY_SHORT",
+   "pair": "GBPJPY",
+   "dp": 3,
+   "direction": "SHORT",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-12-23 06:00",
+   "bar_close_uk": "Wed 23 Dec 06:00",
+   "aoi": {
+    "lo": 206.839,
+    "hi": 207.28,
+    "tf": "4H",
+    "touches": 6.0
    },
    "labels": {
     "EMA": "with trend",
     "news": "clear"
    },
-   "freshness": 0.57
+   "freshness": 0.56,
+   "entry": 206.335,
+   "sl": 207.398,
+   "tp": 204.133,
+   "rr": 2.0,
+   "structure_reason": null,
+   "trigger_text": null,
+   "setup": null,
+   "confluences": null,
+   "W": null,
+   "D": null,
+   "H4": null,
+   "tradable_note": null,
+   "in_session": true,
+   "session_reason": null,
+   "scanner_status": "near_miss",
+   "chart": null,
+   "failed": [
+    {
+     "category": "body_close",
+     "tag": "4H body close",
+     "condition": "candle",
+     "value": "no engulfing (body 0.81 ATR vs prior body 0.12 ATR)",
+     "threshold": "TRUE with-trend engulfing: body covers prior body (open to close), closes beyond it, body >= 0.3 ATR",
+     "detail": null
+    }
+   ],
+   "tier_score": "60.3",
+   "source": "near_misses.csv"
+  },
+  {
+   "id": "20261223_0600_NZDJPY_SHORT",
+   "pair": "NZDJPY",
+   "dp": 3,
+   "direction": "SHORT",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-12-23 06:00",
+   "bar_close_uk": "Wed 23 Dec 06:00",
+   "aoi": {
+    "lo": 86.809,
+    "hi": 87.135,
+    "tf": "W",
+    "touches": 5.0
+   },
+   "labels": {
+    "EMA": "against (price on wrong side of 4H EMA50)",
+    "news": "clear"
+   },
+   "freshness": 0.0,
+   "entry": 86.777,
+   "sl": 87.21,
+   "tp": 86.6,
+   "rr": 0.33,
+   "structure_reason": null,
+   "trigger_text": null,
+   "setup": null,
+   "confluences": null,
+   "W": null,
+   "D": null,
+   "H4": null,
+   "tradable_note": null,
+   "in_session": true,
+   "session_reason": null,
+   "scanner_status": "near_miss",
+   "chart": null,
+   "failed": [
+    {
+     "category": "daily_aoi",
+     "tag": "daily AOI",
+     "condition": "aoi",
+     "value": "W zone, in current leg True, last body reaction 100.3w ago, opposing D/W AOI 0.3R away",
+     "threshold": "inside current W/D leg, reaction <= 26w, not trading into an opposing AOI (< 1R)",
+     "detail": null
+    },
+    {
+     "category": "rr",
+     "tag": "1:2 RR",
+     "condition": "rr",
+     "value": "0.33 (TP capped by opposing D/W AOI)",
+     "threshold": ">= 2.0 from the trigger close",
+     "detail": null
+    },
+    {
+     "category": "ema",
+     "tag": "EMA",
+     "condition": "EMA (label only)",
+     "value": "against (price on wrong side of 4H EMA50)",
+     "threshold": "price on trade side of 4H EMA50",
+     "detail": null
+    }
+   ],
+   "tier_score": "69.2",
+   "source": "near_misses.csv"
+  },
+  {
+   "id": "20261223_0600_EURAUD_LONG",
+   "pair": "EURAUD",
+   "dp": 5,
+   "direction": "LONG",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-12-23 06:00",
+   "bar_close_uk": "Wed 23 Dec 06:00",
+   "aoi": {
+    "lo": 1.64235,
+    "hi": 1.64509,
+    "tf": "W",
+    "touches": 4.0
+   },
+   "labels": {
+    "EMA": "against (price on wrong side of 4H EMA50)",
+    "news": "clear"
+   },
+   "freshness": 0.0,
+   "entry": 1.64526,
+   "sl": 1.64155,
+   "tp": 1.64826,
+   "rr": 0.69,
+   "structure_reason": null,
+   "trigger_text": null,
+   "setup": null,
+   "confluences": null,
+   "W": null,
+   "D": null,
+   "H4": null,
+   "tradable_note": null,
+   "in_session": true,
+   "session_reason": null,
+   "scanner_status": "near_miss",
+   "chart": null,
+   "failed": [
+    {
+     "category": "daily_aoi",
+     "tag": "daily AOI",
+     "condition": "aoi",
+     "value": "W zone, in current leg True, last body reaction 94.3w ago, opposing D/W AOI 0.7R away",
+     "threshold": "inside current W/D leg, reaction <= 26w, not trading into an opposing AOI (< 1R)",
+     "detail": null
+    },
+    {
+     "category": "rr",
+     "tag": "1:2 RR",
+     "condition": "rr",
+     "value": "0.69 (TP capped by opposing D/W AOI)",
+     "threshold": ">= 2.0 from the trigger close",
+     "detail": null
+    },
+    {
+     "category": "ema",
+     "tag": "EMA",
+     "condition": "EMA (label only)",
+     "value": "against (price on wrong side of 4H EMA50)",
+     "threshold": "price on trade side of 4H EMA50",
+     "detail": null
+    }
+   ],
+   "tier_score": "69.2",
+   "source": "near_misses.csv"
   }
  ],
  "out_of_session": [
@@ -348,7 +563,7 @@
   {
    "pair": "USDJPY",
    "priority": true,
-   "last_closed_uk": "Tue 22 Dec 22:00",
+   "last_closed_uk": "Wed 23 Dec 06:00",
    "w": "bullish",
    "d": "bullish",
    "h4": "bearish",
@@ -366,7 +581,7 @@
   {
    "pair": "AUDUSD",
    "priority": true,
-   "last_closed_uk": "Tue 22 Dec 22:00",
+   "last_closed_uk": "Wed 23 Dec 06:00",
    "w": "bearish",
    "d": "bearish",
    "h4": "bearish",
@@ -376,7 +591,7 @@
     "flagged": false
    },
    "short": {
-    "text": "4H AOI 0.64828-0.64899: closed through the far side of the zone",
+    "text": "4H AOI 0.64828-0.64899: closed back through the far side of the zone after the break",
     "category": "daily_aoi",
     "flagged": false
    }
@@ -384,14 +599,14 @@
   {
    "pair": "USDCAD",
    "priority": true,
-   "last_closed_uk": "Tue 22 Dec 22:00",
+   "last_closed_uk": "Wed 23 Dec 06:00",
    "w": "bullish",
    "d": "bullish",
    "h4": "bullish",
    "long": {
-    "text": "scanner flagged a setup - see setups above",
-    "category": null,
-    "flagged": true
+    "text": "4H AOI 1.43217-1.43423: closed 0.85 ATR past the AOI edge (> 0.5) - entry not at the edge",
+    "category": "body_close",
+    "flagged": false
    },
    "short": {
     "text": "counter-trend: weekly bullish, daily bullish, 4H bullish",
@@ -402,12 +617,12 @@
   {
    "pair": "EURAUD",
    "priority": true,
-   "last_closed_uk": "Tue 22 Dec 22:00",
+   "last_closed_uk": "Wed 23 Dec 06:00",
    "w": "bullish",
    "d": "bullish",
    "h4": "bearish",
    "long": {
-    "text": "4H AOI 1.64204-1.64530: price was not on the other side of the whole zone before the break",
+    "text": "4H AOI 1.64204-1.64454: price was not on the other side of the whole zone before the break",
     "category": "daily_aoi",
     "flagged": false
    },
@@ -420,12 +635,12 @@
   {
    "pair": "GBPCHF",
    "priority": true,
-   "last_closed_uk": "Tue 22 Dec 22:00",
+   "last_closed_uk": "Wed 23 Dec 06:00",
    "w": "bullish",
    "d": "bullish",
    "h4": "bearish",
    "long": {
-    "text": "4H AOI 1.10477-1.10644: price was not on the other side of the whole zone before the break",
+    "text": "4H AOI 1.10229-1.10451: price was not on the other side of the whole zone before the break",
     "category": "daily_aoi",
     "flagged": false
    },
@@ -438,7 +653,7 @@
   {
    "pair": "AUDCHF",
    "priority": true,
-   "last_closed_uk": "Tue 22 Dec 22:00",
+   "last_closed_uk": "Wed 23 Dec 06:00",
    "w": "bullish",
    "d": "bearish",
    "h4": "bullish",
@@ -456,7 +671,7 @@
   {
    "pair": "CHFJPY",
    "priority": true,
-   "last_closed_uk": "Tue 22 Dec 22:00",
+   "last_closed_uk": "Wed 23 Dec 06:00",
    "w": "bearish",
    "d": "bearish",
    "h4": "bullish",
@@ -466,15 +681,15 @@
     "flagged": false
    },
    "short": {
-    "text": "4H AOI 186.269-186.659: closed through the far side of the zone",
-    "category": "daily_aoi",
-    "flagged": false
+    "text": "scanner flagged a setup - see setups above",
+    "category": null,
+    "flagged": true
    }
   },
   {
    "pair": "GBPAUD",
    "priority": true,
-   "last_closed_uk": "Tue 22 Dec 22:00",
+   "last_closed_uk": "Wed 23 Dec 06:00",
    "w": "bullish",
    "d": "bullish",
    "h4": "bearish",
@@ -492,7 +707,7 @@
   {
    "pair": "GBPJPY",
    "priority": true,
-   "last_closed_uk": "Tue 22 Dec 22:00",
+   "last_closed_uk": "Wed 23 Dec 06:00",
    "w": "bearish",
    "d": "bearish",
    "h4": "bullish",
@@ -502,21 +717,21 @@
     "flagged": false
    },
    "short": {
-    "text": "scanner flagged a setup - see setups above",
-    "category": null,
-    "flagged": true
+    "text": "4H AOI 206.839-207.280: closed 1.07 ATR past the AOI edge (> 0.5) - entry not at the edge",
+    "category": "body_close",
+    "flagged": false
    }
   },
   {
    "pair": "EURCHF",
    "priority": true,
-   "last_closed_uk": "Tue 22 Dec 22:00",
+   "last_closed_uk": "Wed 23 Dec 06:00",
    "w": "bullish",
    "d": "bullish",
    "h4": "bearish",
    "long": {
-    "text": "4H AOI 0.92521-0.92652: closed back through the far side of the zone after the break",
-    "category": "daily_aoi",
+    "text": "4H AOI 0.92378-0.92456: opposing D/W AOI only 0.45R away (< 1:2)",
+    "category": "rr",
     "flagged": false
    },
    "short": {
@@ -528,7 +743,7 @@
   {
    "pair": "EURNZD",
    "priority": true,
-   "last_closed_uk": "Tue 22 Dec 22:00",
+   "last_closed_uk": "Wed 23 Dec 06:00",
    "w": "bullish",
    "d": "bearish",
    "h4": "bearish",
@@ -546,7 +761,7 @@
   {
    "pair": "GBPNZD",
    "priority": true,
-   "last_closed_uk": "Tue 22 Dec 22:00",
+   "last_closed_uk": "Wed 23 Dec 06:00",
    "w": "bullish",
    "d": "bearish",
    "h4": "bearish",
@@ -564,7 +779,7 @@
   {
    "pair": "GBPUSD",
    "priority": true,
-   "last_closed_uk": "Tue 22 Dec 22:00",
+   "last_closed_uk": "Wed 23 Dec 06:00",
    "w": "bearish",
    "d": "bearish",
    "h4": "bearish",
@@ -574,15 +789,15 @@
     "flagged": false
    },
    "short": {
-    "text": "4H AOI 1.27922-1.28210: opposing D/W AOI only 0.87R away (< 1:2)",
-    "category": "rr",
+    "text": "4H AOI 1.27922-1.28016: chop: 4 closes across the zone middle",
+    "category": "daily_aoi",
     "flagged": false
    }
   },
   {
    "pair": "AUDCAD",
    "priority": true,
-   "last_closed_uk": "Tue 22 Dec 22:00",
+   "last_closed_uk": "Wed 23 Dec 06:00",
    "w": "bearish",
    "d": "bearish",
    "h4": "bearish",
@@ -600,13 +815,13 @@
   {
    "pair": "CADCHF",
    "priority": true,
-   "last_closed_uk": "Tue 22 Dec 22:00",
+   "last_closed_uk": "Wed 23 Dec 06:00",
    "w": "bullish",
    "d": "bullish",
    "h4": "bullish",
    "long": {
-    "text": "4H AOI 0.60208-0.60334: no body-close break >= 0.3 ATR beyond the zone in the last 24 candles",
-    "category": "daily_aoi",
+    "text": "4H AOI 0.59968-0.60102: closed 1.46 ATR past the AOI edge (> 0.5) - entry not at the edge",
+    "category": "body_close",
     "flagged": false
    },
    "short": {
@@ -618,7 +833,7 @@
   {
    "pair": "GBPCAD",
    "priority": true,
-   "last_closed_uk": "Tue 22 Dec 22:00",
+   "last_closed_uk": "Wed 23 Dec 06:00",
    "w": "bullish",
    "d": "bearish",
    "h4": "bearish",
@@ -636,7 +851,7 @@
   {
    "pair": "CADJPY",
    "priority": true,
-   "last_closed_uk": "Tue 22 Dec 22:00",
+   "last_closed_uk": "Wed 23 Dec 06:00",
    "w": "bullish",
    "d": "bearish",
    "h4": "bullish",
@@ -654,25 +869,25 @@
   {
    "pair": "EURUSD",
    "priority": true,
-   "last_closed_uk": "Tue 22 Dec 22:00",
+   "last_closed_uk": "Wed 23 Dec 06:00",
    "w": "bearish",
    "d": "bearish",
-   "h4": "bullish",
+   "h4": "bearish",
    "long": {
-    "text": "counter-trend: weekly bearish, daily bearish, 4H bullish",
+    "text": "counter-trend: weekly bearish, daily bearish, 4H bearish",
     "category": "weekly_bias",
     "flagged": false
    },
    "short": {
-    "text": "4H AOI 1.07162-1.07364: closed 0.76 ATR past the AOI edge (> 0.5) - entry not at the edge",
-    "category": "body_close",
+    "text": "4H AOI 1.06655-1.06866: no body-close break >= 0.3 ATR beyond the zone in the last 24 candles",
+    "category": "daily_aoi",
     "flagged": false
    }
   },
   {
    "pair": "EURGBP",
    "priority": true,
-   "last_closed_uk": "Tue 22 Dec 22:00",
+   "last_closed_uk": "Wed 23 Dec 06:00",
    "w": "bearish",
    "d": "bullish",
    "h4": "bearish",
@@ -690,7 +905,7 @@
   {
    "pair": "EURJPY",
    "priority": true,
-   "last_closed_uk": "Tue 22 Dec 22:00",
+   "last_closed_uk": "Wed 23 Dec 06:00",
    "w": "bearish",
    "d": "bearish",
    "h4": "bearish",
@@ -700,7 +915,7 @@
     "flagged": false
    },
    "short": {
-    "text": "4H AOI 172.968-173.320: chop: 8 closes across the zone middle",
+    "text": "4H AOI 172.507-172.787: no body-close break >= 0.3 ATR beyond the zone in the last 24 candles",
     "category": "daily_aoi",
     "flagged": false
    }
@@ -708,7 +923,7 @@
   {
    "pair": "EURCAD",
    "priority": true,
-   "last_closed_uk": "Tue 22 Dec 22:00",
+   "last_closed_uk": "Wed 23 Dec 06:00",
    "w": "bearish",
    "d": "bearish",
    "h4": "bearish",
@@ -718,15 +933,15 @@
     "flagged": false
    },
    "short": {
-    "text": "4H AOI 1.53808-1.53890: closed 1.05 ATR past the AOI edge (> 0.5) - entry not at the edge",
-    "category": "body_close",
+    "text": "no 4H AOI retested in the last 3 candles",
+    "category": "daily_aoi",
     "flagged": false
    }
   },
   {
    "pair": "NZDJPY",
    "priority": true,
-   "last_closed_uk": "Tue 22 Dec 22:00",
+   "last_closed_uk": "Wed 23 Dec 06:00",
    "w": "bearish",
    "d": "bearish",
    "h4": "bullish",
@@ -736,15 +951,15 @@
     "flagged": false
    },
    "short": {
-    "text": "4H AOI 87.059-87.290: opposing D/W AOI only 1.23R away (< 1:2)",
-    "category": "rr",
+    "text": "4H AOI 86.708-86.808: closed back through the far side of the zone after the break",
+    "category": "daily_aoi",
     "flagged": false
    }
   },
   {
    "pair": "AUDJPY",
    "priority": false,
-   "last_closed_uk": "Tue 22 Dec 22:00",
+   "last_closed_uk": "Wed 23 Dec 06:00",
    "w": "bearish",
    "d": "bearish",
    "h4": "bearish",
@@ -762,7 +977,7 @@
   {
    "pair": "AUDNZD",
    "priority": false,
-   "last_closed_uk": "Tue 22 Dec 22:00",
+   "last_closed_uk": "Wed 23 Dec 06:00",
    "w": "bearish",
    "d": "bearish",
    "h4": "bearish",
@@ -780,7 +995,7 @@
   {
    "pair": "NZDCAD",
    "priority": false,
-   "last_closed_uk": "Tue 22 Dec 22:00",
+   "last_closed_uk": "Wed 23 Dec 06:00",
    "w": "bearish",
    "d": "bearish",
    "h4": "bearish",
@@ -790,15 +1005,15 @@
     "flagged": false
    },
    "short": {
-    "text": "scanner flagged a setup - see setups above",
-    "category": null,
-    "flagged": true
+    "text": "4H AOI 0.77018-0.77108: closed back through the far side of the zone after the break",
+    "category": "daily_aoi",
+    "flagged": false
    }
   },
   {
    "pair": "NZDCHF",
    "priority": false,
-   "last_closed_uk": "Tue 22 Dec 22:00",
+   "last_closed_uk": "Wed 23 Dec 06:00",
    "w": "bearish",
    "d": "bullish",
    "h4": "bullish",
@@ -816,7 +1031,7 @@
   {
    "pair": "NZDUSD",
    "priority": false,
-   "last_closed_uk": "Tue 22 Dec 22:00",
+   "last_closed_uk": "Wed 23 Dec 06:00",
    "w": "bearish",
    "d": "bearish",
    "h4": "bullish",
@@ -826,15 +1041,15 @@
     "flagged": false
    },
    "short": {
-    "text": "4H AOI 0.53917-0.54042: trigger would have to close 0.53 ATR past the AOI edge - entry no longer at the edge",
-    "category": "body_close",
+    "text": "4H AOI 0.53534-0.53677: closed back through the far side of the zone after the break",
+    "category": "daily_aoi",
     "flagged": false
    }
   },
   {
    "pair": "USDCHF",
    "priority": false,
-   "last_closed_uk": "Tue 22 Dec 22:00",
+   "last_closed_uk": "Wed 23 Dec 06:00",
    "w": "bullish",
    "d": "bullish",
    "h4": "bearish",
@@ -852,7 +1067,7 @@
   {
    "pair": "XAUUSD",
    "priority": false,
-   "last_closed_uk": "Tue 22 Dec 22:00",
+   "last_closed_uk": "Wed 23 Dec 06:00",
    "w": "bearish",
    "d": "bearish",
    "h4": "bearish",
@@ -868,8 +1083,18 @@
    }
   }
  ],
- "per_market_scan": "scan4h_20261222_2211",
+ "per_market_scan": "scan4h_20261223_0606",
  "recent_scans": [
+  {
+   "scan": "scan4h_20261223_0606",
+   "bar_close_utc": "2026-12-23 06:00",
+   "bar_close_uk": "Wed 23 Dec 06:00",
+   "in_session": true,
+   "n_valid": 0,
+   "n_near": 1,
+   "run_uk": "Wed 23 Dec 2026 06:06",
+   "markets": 29
+  },
   {
    "scan": "scan4h_20261222_2211",
    "bar_close_utc": "2026-12-22 22:00",
@@ -978,16 +1203,6 @@
    "n_valid": 1,
    "n_near": 0,
    "run_uk": "Fri 18 Dec 2026 22:13",
-   "markets": 29
-  },
-  {
-   "scan": "scan4h_20261218_1812",
-   "bar_close_utc": "2026-12-18 18:00",
-   "bar_close_uk": "Fri 18 Dec 18:00",
-   "in_session": false,
-   "n_valid": 0,
-   "n_near": 2,
-   "run_uk": "Fri 18 Dec 2026 18:13",
    "markets": 29
   }
  ]

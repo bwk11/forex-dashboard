@@ -1,19 +1,158 @@
 {
  "schema_version": 1,
- "generated_utc": "2026-12-22 22:12",
+ "generated_utc": "2026-12-23 06:10",
  "note": "Pile 1 = strict setups (real candidates) · Pile 2 = failed exactly one rule (tracked, not traded)",
  "scan": {
-  "scan": "scan4h_20261222_2211",
-  "close_utc": "2026-12-22 22:00",
-  "close_uk": "Tue 22 Dec 22:00",
-  "in_session": false
+  "scan": "scan4h_20261223_0606",
+  "close_utc": "2026-12-23 06:00",
+  "close_uk": "Wed 23 Dec 06:00",
+  "in_session": true
  },
  "rules": {
   "pile1": "Strict VALID: trend (any 2 of W/D/4H), body-based AOI <= 60 pips in recent structure, 4H engulfing/rejection body close, R:R >= 1:2 from the entry, Mon-Thu 06/10/14/18 UK close. Rules unchanged.",
   "pile2": "Passes the hard gates but fails EXACTLY ONE strict rule. Tracked as hypothetical trades, not traded. EMA/news are labels only."
  },
- "pile1": [],
- "pile2": [],
+ "pile1": [
+  {
+   "id": "P1_CHFJPY_S_202612230600",
+   "pair": "CHFJPY",
+   "dp": 3,
+   "direction": "SHORT",
+   "timeframe": "4H",
+   "scan_close_utc": "2026-12-23 06:00",
+   "scan_close_uk": "Wed 23 Dec 06:00",
+   "scan": "scan4h_20261223_0606",
+   "in_session": true,
+   "aoi": {
+    "lo": 186.838,
+    "hi": 187.236,
+    "tf": "4H",
+    "touches": 3
+   },
+   "entry": 186.693,
+   "sl": 187.459,
+   "tp": 185.087,
+   "rr": 2.0,
+   "risk_pips": 76.6,
+   "trigger": "true engulfing",
+   "tp_note": "open space: fixed 1:2",
+   "ema_label": "with trend",
+   "news_label": "clear",
+   "chart_src": null,
+   "bar_close_utc": "2026-12-23 06:00",
+   "bar_close_uk": "Wed 23 Dec 06:00",
+   "setup": "true engulfing",
+   "labels": {
+    "EMA": "with trend",
+    "news": "clear"
+   },
+   "status": "strict VALID - trade candidate",
+   "outcome_so_far": {
+    "outcome": "still_open",
+    "r": null
+   }
+  }
+ ],
+ "pile2": [
+  {
+   "id": "P2_USDCAD_L_202612230600",
+   "pair": "USDCAD",
+   "dp": 5,
+   "direction": "LONG",
+   "timeframe": "4H",
+   "scan_close_utc": "2026-12-23 06:00",
+   "scan_close_uk": "Wed 23 Dec 06:00",
+   "scan": "scan4h_20261223_0606",
+   "in_session": true,
+   "aoi": {
+    "lo": 1.43217,
+    "hi": 1.43423,
+    "tf": "4H",
+    "touches": 6
+   },
+   "entry": 1.43621,
+   "sl": 1.43159,
+   "tp": 1.44919,
+   "rr": 2.69,
+   "risk_pips": 46.2,
+   "trigger": "plain close",
+   "tp_note": "next structure",
+   "ema_label": "against (price on wrong side of 4H EMA50)",
+   "news_label": "clear",
+   "chart_src": null,
+   "bar_close_utc": "2026-12-23 06:00",
+   "bar_close_uk": "Wed 23 Dec 06:00",
+   "setup": "plain close",
+   "labels": {
+    "EMA": "against (price on wrong side of 4H EMA50)",
+    "news": "clear"
+   },
+   "failed": [
+    {
+     "category": "body_close",
+     "tag": "4H body close",
+     "condition": "candle",
+     "value": "no engulfing (body 0.71 ATR vs prior body 0.06 ATR)",
+     "threshold": "TRUE with-trend engulfing: body covers prior body (open to close), closes beyond it, body >= 0.3 ATR"
+    }
+   ],
+   "failed_rule": "4H body close",
+   "status": "tracked, not traded",
+   "outcome_so_far": {
+    "outcome": "still_open",
+    "r": null
+   }
+  },
+  {
+   "id": "P2_GBPJPY_S_202612230600",
+   "pair": "GBPJPY",
+   "dp": 3,
+   "direction": "SHORT",
+   "timeframe": "4H",
+   "scan_close_utc": "2026-12-23 06:00",
+   "scan_close_uk": "Wed 23 Dec 06:00",
+   "scan": "scan4h_20261223_0606",
+   "in_session": true,
+   "aoi": {
+    "lo": 206.839,
+    "hi": 207.28,
+    "tf": "4H",
+    "touches": 6
+   },
+   "entry": 206.335,
+   "sl": 207.398,
+   "tp": 204.133,
+   "rr": 2.0,
+   "risk_pips": 106.3,
+   "trigger": "plain close",
+   "tp_note": "open space: fixed 1:2",
+   "ema_label": "with trend",
+   "news_label": "clear",
+   "chart_src": null,
+   "bar_close_utc": "2026-12-23 06:00",
+   "bar_close_uk": "Wed 23 Dec 06:00",
+   "setup": "plain close",
+   "labels": {
+    "EMA": "with trend",
+    "news": "clear"
+   },
+   "failed": [
+    {
+     "category": "body_close",
+     "tag": "4H body close",
+     "condition": "candle",
+     "value": "no engulfing (body 0.81 ATR vs prior body 0.12 ATR)",
+     "threshold": "TRUE with-trend engulfing: body covers prior body (open to close), closes beyond it, body >= 0.3 ATR"
+    }
+   ],
+   "failed_rule": "4H body close",
+   "status": "tracked, not traded",
+   "outcome_so_far": {
+    "outcome": "still_open",
+    "r": null
+   }
+  }
+ ],
  "categories": [
   "weekly bias",
   "daily AOI",
@@ -128,12 +267,12 @@
   {
    "category": "4H body close",
    "n": 96,
-   "tracked": 113,
+   "tracked": 115,
    "resolved": 96,
    "wins": 41,
    "losses": 47,
    "expired": 8,
-   "open": 17,
+   "open": 19,
    "invalid": 0,
    "win_rate": 0.4271,
    "wilson_lo": 0.3328,
@@ -146,11 +285,11 @@
     "description": "No engulfing / rejection 4H body close"
    },
    "independent": {
-    "tracked": 77,
+    "tracked": 78,
     "resolved": 65,
     "wins": 29,
     "losses": 33,
-    "open": 12,
+    "open": 13,
     "win_rate": 0.4462,
     "wilson_lo": 0.3317,
     "wilson_hi": 0.5666,
@@ -332,12 +471,12 @@
  ],
  "pile1_baseline": {
   "basis": "replayed + live strict VALID since 9 Nov",
-  "tracked": 43,
+  "tracked": 44,
   "resolved": 38,
   "wins": 9,
   "losses": 26,
   "expired": 3,
-  "open": 5,
+  "open": 6,
   "invalid": 0,
   "win_rate": 0.2368,
   "wilson_lo": 0.1299,
@@ -360,15 +499,51 @@
  },
  "tracking": {
   "since": "2026-11-09 00:00",
-  "items": 170,
+  "items": 172,
   "resolved": 145,
-  "open": 25,
-  "data_through_utc": "2026-12-22 22:00",
+  "open": 27,
+  "data_through_utc": "2026-12-23 06:00",
   "history_file": "forward/pile2_history.csv (as-of replay)",
   "outcomes_file": "forward/pile2_outcomes.csv",
   "repeat_rule": "repeat sightings within 48 h on an overlapping zone are collapsed in the 'independent' stats"
  },
  "pile2_open": [
+  {
+   "id": "P2_GBPJPY_S_202612230600",
+   "pair": "GBPJPY",
+   "dp": 3,
+   "direction": "SHORT",
+   "bar_close_utc": "2026-12-23 06:00",
+   "failed_rule": "4H body close",
+   "aoi_tf": "4H",
+   "entry": 206.335,
+   "sl": 207.398,
+   "tp": 204.133,
+   "planned_rr": 2.0,
+   "outcome": "still_open",
+   "r": null,
+   "resolved_utc": null,
+   "independent": false,
+   "source": "live"
+  },
+  {
+   "id": "P2_USDCAD_L_202612230600",
+   "pair": "USDCAD",
+   "dp": 5,
+   "direction": "LONG",
+   "bar_close_utc": "2026-12-23 06:00",
+   "failed_rule": "4H body close",
+   "aoi_tf": "4H",
+   "entry": 1.43621,
+   "sl": 1.43159,
+   "tp": 1.44919,
+   "planned_rr": 2.69,
+   "outcome": "still_open",
+   "r": null,
+   "resolved_utc": null,
+   "independent": true,
+   "source": "live"
+  },
   {
    "id": "P2_GBPJPY_S_202612221800",
    "pair": "GBPJPY",
@@ -382,7 +557,7 @@
    "tp": 205.367,
    "planned_rr": 2.0,
    "outcome": "still_open",
-   "r": -0.084,
+   "r": 0.599,
    "resolved_utc": null,
    "independent": false,
    "source": "live"
@@ -400,7 +575,7 @@
    "tp": 3426.41,
    "planned_rr": 2.64,
    "outcome": "still_open",
-   "r": -0.194,
+   "r": -0.15,
    "resolved_utc": null,
    "independent": false,
    "source": "live"
@@ -418,7 +593,7 @@
    "tp": 1.51429,
    "planned_rr": 3.68,
    "outcome": "still_open",
-   "r": -0.079,
+   "r": 0.221,
    "resolved_utc": null,
    "independent": true,
    "source": "live"
@@ -436,7 +611,7 @@
    "tp": 3514.36,
    "planned_rr": 2.3,
    "outcome": "still_open",
-   "r": 0.215,
+   "r": 0.281,
    "resolved_utc": null,
    "independent": true,
    "source": "live"
@@ -454,7 +629,7 @@
    "tp": 0.60817,
    "planned_rr": 2.0,
    "outcome": "still_open",
-   "r": 0.278,
+   "r": 0.268,
    "resolved_utc": null,
    "independent": true,
    "source": "live"
@@ -472,7 +647,7 @@
    "tp": 171.697,
    "planned_rr": 2.0,
    "outcome": "still_open",
-   "r": -0.05,
+   "r": 0.45,
    "resolved_utc": null,
    "independent": true,
    "source": "live"
@@ -490,7 +665,7 @@
    "tp": 204.328,
    "planned_rr": 2.0,
    "outcome": "still_open",
-   "r": -0.306,
+   "r": 0.124,
    "resolved_utc": null,
    "independent": true,
    "source": "live"
@@ -526,7 +701,7 @@
    "tp": 1.51429,
    "planned_rr": 4.34,
    "outcome": "still_open",
-   "r": 1.353,
+   "r": 1.593,
    "resolved_utc": null,
    "independent": true,
    "source": "live"
@@ -544,7 +719,7 @@
    "tp": 163.383,
    "planned_rr": 2.22,
    "outcome": "still_open",
-   "r": 0.206,
+   "r": 0.264,
    "resolved_utc": null,
    "independent": true,
    "source": "live"
@@ -562,7 +737,7 @@
    "tp": 163.383,
    "planned_rr": 2.28,
    "outcome": "still_open",
-   "r": 0.157,
+   "r": 0.218,
    "resolved_utc": null,
    "independent": true,
    "source": "live"
@@ -580,7 +755,7 @@
    "tp": 0.60781,
    "planned_rr": 2.0,
    "outcome": "still_open",
-   "r": 0.338,
+   "r": 0.327,
    "resolved_utc": null,
    "independent": false,
    "source": "live"
@@ -598,7 +773,7 @@
    "tp": 199.49,
    "planned_rr": 2.77,
    "outcome": "still_open",
-   "r": -0.547,
+   "r": -0.341,
    "resolved_utc": null,
    "independent": true,
    "source": "live"
@@ -616,7 +791,7 @@
    "tp": 1.05073,
    "planned_rr": 3.32,
    "outcome": "still_open",
-   "r": 0.344,
+   "r": 0.678,
    "resolved_utc": null,
    "independent": true,
    "source": "live"
@@ -634,7 +809,7 @@
    "tp": 0.61972,
    "planned_rr": 4.68,
    "outcome": "still_open",
-   "r": 0.142,
+   "r": 0.134,
    "resolved_utc": null,
    "independent": true,
    "source": "live"
@@ -652,7 +827,7 @@
    "tp": 0.61972,
    "planned_rr": 3.52,
    "outcome": "still_open",
-   "r": 0.395,
+   "r": 0.389,
    "resolved_utc": null,
    "independent": true,
    "source": "live"
@@ -670,7 +845,7 @@
    "tp": 3514.36,
    "planned_rr": 2.15,
    "outcome": "still_open",
-   "r": 1.118,
+   "r": 1.15,
    "resolved_utc": null,
    "independent": true,
    "source": "live"
@@ -688,7 +863,7 @@
    "tp": 162.958,
    "planned_rr": 2.36,
    "outcome": "still_open",
-   "r": 0.416,
+   "r": 0.49,
    "resolved_utc": null,
    "independent": true,
    "source": "live"
@@ -706,7 +881,7 @@
    "tp": 1.51429,
    "planned_rr": 3.68,
    "outcome": "still_open",
-   "r": 1.553,
+   "r": 1.722,
    "resolved_utc": null,
    "independent": true,
    "source": "live"
@@ -724,7 +899,7 @@
    "tp": 163.383,
    "planned_rr": 2.06,
    "outcome": "still_open",
-   "r": 0.133,
+   "r": 0.188,
    "resolved_utc": null,
    "independent": false,
    "source": "live"
@@ -742,7 +917,7 @@
    "tp": 0.76296,
    "planned_rr": 2.35,
    "outcome": "still_open",
-   "r": 0.209,
+   "r": 0.673,
    "resolved_utc": null,
    "independent": false,
    "source": "live"
@@ -760,7 +935,7 @@
    "tp": 162.958,
    "planned_rr": 2.63,
    "outcome": "still_open",
-   "r": 0.591,
+   "r": 0.669,
    "resolved_utc": null,
    "independent": true,
    "source": "live"
@@ -778,7 +953,7 @@
    "tp": 0.76296,
    "planned_rr": 3.51,
    "outcome": "still_open",
-   "r": 0.662,
+   "r": 1.301,
    "resolved_utc": null,
    "independent": true,
    "source": "live"
@@ -796,7 +971,7 @@
    "tp": 0.87497,
    "planned_rr": 1.99,
    "outcome": "still_open",
-   "r": 0.84,
+   "r": 0.923,
    "resolved_utc": null,
    "independent": true,
    "source": "live"
@@ -814,13 +989,49 @@
    "tp": 1.45367,
    "planned_rr": 2.0,
    "outcome": "still_open",
-   "r": 0.396,
+   "r": 0.523,
    "resolved_utc": null,
    "independent": true,
    "source": "live"
   }
  ],
  "pile2_recent": [
+  {
+   "id": "P2_GBPJPY_S_202612230600",
+   "pair": "GBPJPY",
+   "dp": 3,
+   "direction": "SHORT",
+   "bar_close_utc": "2026-12-23 06:00",
+   "failed_rule": "4H body close",
+   "aoi_tf": "4H",
+   "entry": 206.335,
+   "sl": 207.398,
+   "tp": 204.133,
+   "planned_rr": 2.0,
+   "outcome": "still_open",
+   "r": null,
+   "resolved_utc": null,
+   "independent": false,
+   "source": "live"
+  },
+  {
+   "id": "P2_USDCAD_L_202612230600",
+   "pair": "USDCAD",
+   "dp": 5,
+   "direction": "LONG",
+   "bar_close_utc": "2026-12-23 06:00",
+   "failed_rule": "4H body close",
+   "aoi_tf": "4H",
+   "entry": 1.43621,
+   "sl": 1.43159,
+   "tp": 1.44919,
+   "planned_rr": 2.69,
+   "outcome": "still_open",
+   "r": null,
+   "resolved_utc": null,
+   "independent": true,
+   "source": "live"
+  },
   {
    "id": "P2_GBPJPY_S_202612221800",
    "pair": "GBPJPY",
@@ -834,7 +1045,7 @@
    "tp": 205.367,
    "planned_rr": 2.0,
    "outcome": "still_open",
-   "r": -0.084,
+   "r": 0.599,
    "resolved_utc": null,
    "independent": false,
    "source": "live"
@@ -870,7 +1081,7 @@
    "tp": 3426.41,
    "planned_rr": 2.64,
    "outcome": "still_open",
-   "r": -0.194,
+   "r": -0.15,
    "resolved_utc": null,
    "independent": false,
    "source": "live"
@@ -888,7 +1099,7 @@
    "tp": 1.51429,
    "planned_rr": 3.68,
    "outcome": "still_open",
-   "r": -0.079,
+   "r": 0.221,
    "resolved_utc": null,
    "independent": true,
    "source": "live"
@@ -906,7 +1117,7 @@
    "tp": 3514.36,
    "planned_rr": 2.3,
    "outcome": "still_open",
-   "r": 0.215,
+   "r": 0.281,
    "resolved_utc": null,
    "independent": true,
    "source": "live"
@@ -924,7 +1135,7 @@
    "tp": 0.60817,
    "planned_rr": 2.0,
    "outcome": "still_open",
-   "r": 0.278,
+   "r": 0.268,
    "resolved_utc": null,
    "independent": true,
    "source": "live"
@@ -942,7 +1153,7 @@
    "tp": 171.697,
    "planned_rr": 2.0,
    "outcome": "still_open",
-   "r": -0.05,
+   "r": 0.45,
    "resolved_utc": null,
    "independent": true,
    "source": "live"
@@ -960,7 +1171,7 @@
    "tp": 204.328,
    "planned_rr": 2.0,
    "outcome": "still_open",
-   "r": -0.306,
+   "r": 0.124,
    "resolved_utc": null,
    "independent": true,
    "source": "live"
@@ -1050,7 +1261,7 @@
    "tp": 1.51429,
    "planned_rr": 4.34,
    "outcome": "still_open",
-   "r": 1.353,
+   "r": 1.593,
    "resolved_utc": null,
    "independent": true,
    "source": "live"
@@ -1104,7 +1315,7 @@
    "tp": 163.383,
    "planned_rr": 2.22,
    "outcome": "still_open",
-   "r": 0.206,
+   "r": 0.264,
    "resolved_utc": null,
    "independent": true,
    "source": "live"
@@ -1122,7 +1333,7 @@
    "tp": 163.383,
    "planned_rr": 2.28,
    "outcome": "still_open",
-   "r": 0.157,
+   "r": 0.218,
    "resolved_utc": null,
    "independent": true,
    "source": "live"
@@ -1140,7 +1351,7 @@
    "tp": 0.60781,
    "planned_rr": 2.0,
    "outcome": "still_open",
-   "r": 0.338,
+   "r": 0.327,
    "resolved_utc": null,
    "independent": false,
    "source": "live"
@@ -1176,7 +1387,7 @@
    "tp": 199.49,
    "planned_rr": 2.77,
    "outcome": "still_open",
-   "r": -0.547,
+   "r": -0.341,
    "resolved_utc": null,
    "independent": true,
    "source": "live"
@@ -1248,7 +1459,7 @@
    "tp": 1.05073,
    "planned_rr": 3.32,
    "outcome": "still_open",
-   "r": 0.344,
+   "r": 0.678,
    "resolved_utc": null,
    "independent": true,
    "source": "live"
@@ -1302,7 +1513,7 @@
    "tp": 0.61972,
    "planned_rr": 4.68,
    "outcome": "still_open",
-   "r": 0.142,
+   "r": 0.134,
    "resolved_utc": null,
    "independent": true,
    "source": "live"
@@ -1410,7 +1621,7 @@
    "tp": 0.61972,
    "planned_rr": 3.52,
    "outcome": "still_open",
-   "r": 0.395,
+   "r": 0.389,
    "resolved_utc": null,
    "independent": true,
    "source": "live"
@@ -1446,7 +1657,7 @@
    "tp": 3514.36,
    "planned_rr": 2.15,
    "outcome": "still_open",
-   "r": 1.118,
+   "r": 1.15,
    "resolved_utc": null,
    "independent": true,
    "source": "live"
@@ -1464,7 +1675,7 @@
    "tp": 162.958,
    "planned_rr": 2.36,
    "outcome": "still_open",
-   "r": 0.416,
+   "r": 0.49,
    "resolved_utc": null,
    "independent": true,
    "source": "live"
@@ -1482,7 +1693,7 @@
    "tp": 1.51429,
    "planned_rr": 3.68,
    "outcome": "still_open",
-   "r": 1.553,
+   "r": 1.722,
    "resolved_utc": null,
    "independent": true,
    "source": "live"
@@ -1518,7 +1729,7 @@
    "tp": 163.383,
    "planned_rr": 2.06,
    "outcome": "still_open",
-   "r": 0.133,
+   "r": 0.188,
    "resolved_utc": null,
    "independent": false,
    "source": "live"
@@ -1572,7 +1783,7 @@
    "tp": 0.76296,
    "planned_rr": 2.35,
    "outcome": "still_open",
-   "r": 0.209,
+   "r": 0.673,
    "resolved_utc": null,
    "independent": false,
    "source": "live"
@@ -1608,7 +1819,7 @@
    "tp": 162.958,
    "planned_rr": 2.63,
    "outcome": "still_open",
-   "r": 0.591,
+   "r": 0.669,
    "resolved_utc": null,
    "independent": true,
    "source": "live"
@@ -1644,7 +1855,7 @@
    "tp": 0.76296,
    "planned_rr": 3.51,
    "outcome": "still_open",
-   "r": 0.662,
+   "r": 1.301,
    "resolved_utc": null,
    "independent": true,
    "source": "live"
@@ -1680,7 +1891,7 @@
    "tp": 0.87497,
    "planned_rr": 1.99,
    "outcome": "still_open",
-   "r": 0.84,
+   "r": 0.923,
    "resolved_utc": null,
    "independent": true,
    "source": "live"
@@ -1734,7 +1945,7 @@
    "tp": 1.45367,
    "planned_rr": 2.0,
    "outcome": "still_open",
-   "r": 0.396,
+   "r": 0.523,
    "resolved_utc": null,
    "independent": true,
    "source": "live"
@@ -2222,42 +2433,6 @@
    "outcome": "stopped_out",
    "r": -1.0,
    "resolved_utc": "2026-12-09 13:00",
-   "independent": true,
-   "source": "replay"
-  },
-  {
-   "id": "P2_GBPNZD_L_202612021400",
-   "pair": "GBPNZD",
-   "dp": 5,
-   "direction": "LONG",
-   "bar_close_utc": "2026-12-02 14:00",
-   "failed_rule": "4H body close",
-   "aoi_tf": "4H",
-   "entry": 2.40193,
-   "sl": 2.393047514138209,
-   "tp": 2.4207449717235825,
-   "planned_rr": 2.0,
-   "outcome": "stopped_out",
-   "r": -1.0,
-   "resolved_utc": "2026-12-09 02:00",
-   "independent": false,
-   "source": "replay"
-  },
-  {
-   "id": "P2_AUDCAD_S_202612011800",
-   "pair": "AUDCAD",
-   "dp": 5,
-   "direction": "SHORT",
-   "bar_close_utc": "2026-12-01 18:00",
-   "failed_rule": "daily AOI",
-   "aoi_tf": "D",
-   "entry": 0.94632,
-   "sl": 0.953039263510527,
-   "tp": 0.92713,
-   "planned_rr": 2.72,
-   "outcome": "hit_target",
-   "r": 2.856,
-   "resolved_utc": "2026-12-15 16:00",
    "independent": true,
    "source": "replay"
   }
