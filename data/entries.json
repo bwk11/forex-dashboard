@@ -1,6 +1,81 @@
 {
  "entries": [
   {
+   "id": "20261224_1800_XAUUSD_SHORT",
+   "type": "near_miss",
+   "pair": "XAUUSD",
+   "dp": 2,
+   "direction": "SHORT",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-12-24 18:00",
+   "date_uk": "Thu 24 Dec 18:00",
+   "entry": 3629.78,
+   "sl": 3680.41,
+   "tp": 3514.36,
+   "rr": 2.26,
+   "aoi": {
+    "lo": 3649.8,
+    "hi": 3673.76
+   },
+   "status": "near-miss (upstream log)",
+   "outcome": "unknown",
+   "outcome_r": null,
+   "exit_utc": null,
+   "outcome_source": null,
+   "failed": [
+    {
+     "category": "body_close",
+     "tag": "4H body close",
+     "condition": "candle",
+     "value": "no engulfing (body 0.52 ATR vs prior body 0.39 ATR)",
+     "threshold": "TRUE with-trend engulfing: body covers prior body (open to close), closes beyond it, body >= 0.3 ATR",
+     "detail": null
+    }
+   ],
+   "note": null,
+   "reason": null,
+   "chart": null,
+   "plan": false,
+   "seen_count": 1
+  },
+  {
+   "id": "20261224_1800_USDCAD_LONG",
+   "type": "near_miss",
+   "pair": "USDCAD",
+   "dp": 5,
+   "direction": "LONG",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-12-24 18:00",
+   "date_uk": "Thu 24 Dec 18:00",
+   "entry": 1.43526,
+   "sl": 1.43031,
+   "tp": 1.44919,
+   "rr": 2.7,
+   "aoi": {
+    "lo": 1.43375,
+    "hi": 1.43516
+   },
+   "status": "waiting for trigger (near-miss)",
+   "outcome": "unknown",
+   "outcome_r": null,
+   "exit_utc": null,
+   "outcome_source": null,
+   "failed": [
+    {
+     "category": "body_close",
+     "condition": "engulfing/rejection 4H body close at the AOI edge",
+     "value": "no qualifying trigger candle yet",
+     "threshold": "close above 1.43526",
+     "detail": "WAITING for trigger: a 4H candle CLOSING above 1.43526 as a true bullish engulfing (covering the prior body) or a clean bullish rejection pin from the AOI; last candle: closed back inside the zone. SL then beyond the trigger wick if it goes past 1.43031"
+    }
+   ],
+   "note": null,
+   "reason": "weekly bullish, daily bullish, 4H bearish (2/3 aligned, W+D ideal); 4H AOI 1.43375-1.43516 (6 touches) broken by a 4H body close on Thu 10 Dec 18:00 UK, 12 retest wick(s) back to the AOI edge, 3 chop crossings",
+   "chart": "charts/scan4h_20261224_1810__charts__USDCAD_LONG_4H.png",
+   "plan": false,
+   "seen_count": 1
+  },
+  {
    "id": "XAUUSD_S_202612241400",
    "type": "valid",
    "pair": "XAUUSD",
@@ -47,10 +122,10 @@
     "hi": 207.133
    },
    "status": "waiting for trigger (near-miss)",
-   "outcome": "unknown",
+   "outcome": "not triggered",
    "outcome_r": null,
    "exit_utc": null,
-   "outcome_source": null,
+   "outcome_source": "simulated",
    "failed": [
     {
      "category": "body_close",
@@ -84,10 +159,10 @@
     "hi": 173.32
    },
    "status": "waiting for trigger (near-miss)",
-   "outcome": "unknown",
+   "outcome": "not triggered",
    "outcome_r": null,
    "exit_utc": null,
-   "outcome_source": null,
+   "outcome_source": "simulated",
    "failed": [
     {
      "category": "body_close",
@@ -121,10 +196,10 @@
     "hi": 1.64055
    },
    "status": "near-miss (upstream log)",
-   "outcome": "unknown",
-   "outcome_r": null,
-   "exit_utc": null,
-   "outcome_source": null,
+   "outcome": "TP",
+   "outcome_r": 0.48,
+   "exit_utc": "2026-12-24 16:00",
+   "outcome_source": "simulated",
    "failed": [
     {
      "category": "daily_aoi",
@@ -175,10 +250,10 @@
     "hi": 112.722
    },
    "status": "near-miss (upstream log)",
-   "outcome": "unknown",
+   "outcome": "open",
    "outcome_r": null,
    "exit_utc": null,
-   "outcome_source": null,
+   "outcome_source": "simulated",
    "failed": [
     {
      "category": "daily_aoi",
@@ -368,7 +443,8 @@
    "reason": null,
    "chart": null,
    "plan": false,
-   "seen_count": 1
+   "seen_count": 2,
+   "last_seen_utc": "2026-12-24 18:00"
   },
   {
    "id": "20261224_1000_EURCHF_LONG",
@@ -489,7 +565,8 @@
    "reason": "weekly bearish, daily bearish, 4H bullish (2/3 aligned, W+D ideal); 4H AOI 0.93555-0.93655 (4 touches) broken by a 4H body close on Mon 14 Dec 10:00 UK, 4 retest wick(s) back to the AOI edge, 0 chop crossings",
    "chart": "charts/scan4h_20261224_1010__charts__AUDCAD_SHORT_4H.png",
    "plan": false,
-   "seen_count": 1
+   "seen_count": 3,
+   "last_seen_utc": "2026-12-24 18:00"
   },
   {
    "id": "20261224_0600_NZDUSD_SHORT",
@@ -526,8 +603,8 @@
    "reason": "weekly bearish, daily bearish, 4H bullish (2/3 aligned, W+D ideal); 4H AOI 0.53879-0.54001 (6 touches) broken by a 4H body close on Thu 10 Dec 18:00 UK, 10 retest wick(s) back to the AOI edge, 0 chop crossings",
    "chart": "charts/scan4h_20261224_0610__charts__NZDUSD_SHORT_4H.png",
    "plan": false,
-   "seen_count": 4,
-   "last_seen_utc": "2026-12-24 14:00"
+   "seen_count": 5,
+   "last_seen_utc": "2026-12-24 18:00"
   },
   {
    "id": "20261224_0600_NZDCHF_LONG",
@@ -593,7 +670,7 @@
     "hi": 0.93655
    },
    "status": "waiting for trigger (near-miss)",
-   "outcome": "not triggered",
+   "outcome": "open",
    "outcome_r": null,
    "exit_utc": null,
    "outcome_source": "simulated",
@@ -734,8 +811,8 @@
    "reason": null,
    "chart": null,
    "plan": false,
-   "seen_count": 3,
-   "last_seen_utc": "2026-12-24 14:00"
+   "seen_count": 4,
+   "last_seen_utc": "2026-12-24 18:00"
   },
   {
    "id": "20261223_1800_GBPNZD_SHORT",
@@ -858,9 +935,9 @@
     "hi": 1.43423
    },
    "status": "near-miss (upstream log)",
-   "outcome": "open",
-   "outcome_r": null,
-   "exit_utc": null,
+   "outcome": "SL",
+   "outcome_r": -1.0,
+   "exit_utc": "2026-12-24 14:00",
    "outcome_source": "simulated",
    "failed": [
     {
@@ -1140,9 +1217,9 @@
     "hi": 1.43409
    },
    "status": "waiting for trigger (near-miss)",
-   "outcome": "open",
-   "outcome_r": null,
-   "exit_utc": null,
+   "outcome": "SL",
+   "outcome_r": -1.0,
+   "exit_utc": "2026-12-24 14:00",
    "outcome_source": "simulated",
    "failed": [
     {
@@ -1178,9 +1255,9 @@
     "hi": 207.28
    },
    "status": "waiting for trigger (near-miss)",
-   "outcome": "open",
-   "outcome_r": null,
-   "exit_utc": null,
+   "outcome": "SL",
+   "outcome_r": -1.0,
+   "exit_utc": "2026-12-24 15:00",
    "outcome_source": "simulated",
    "failed": [
     {
@@ -1195,8 +1272,8 @@
    "reason": "weekly bearish, daily bearish, 4H bullish (2/3 aligned, W+D ideal); 4H AOI 206.839-207.280 (5 touches) broken by a 4H body close on Wed 16 Dec 18:00 UK, 13 retest wick(s) back to the AOI edge, 0 chop crossings",
    "chart": "charts/scan4h_20261222_1815__charts__GBPJPY_SHORT_4H.png",
    "plan": false,
-   "seen_count": 4,
-   "last_seen_utc": "2026-12-23 06:00"
+   "seen_count": 5,
+   "last_seen_utc": "2026-12-24 18:00"
   },
   {
    "id": "20261222_1400_EURGBP_SHORT",
@@ -1614,9 +1691,9 @@
     "hi": 207.392
    },
    "status": "near-miss (upstream log)",
-   "outcome": "open",
-   "outcome_r": null,
-   "exit_utc": null,
+   "outcome": "SL",
+   "outcome_r": -1.0,
+   "exit_utc": "2026-12-24 15:00",
    "outcome_source": "simulated",
    "failed": [
     {
@@ -2267,9 +2344,9 @@
     "hi": 207.39
    },
    "status": "planned",
-   "outcome": "open",
-   "outcome_r": null,
-   "exit_utc": null,
+   "outcome": "SL",
+   "outcome_r": -1.0,
+   "exit_utc": "2026-12-24 15:00",
    "outcome_source": "simulated",
    "failed": [],
    "note": null,
@@ -2694,7 +2771,7 @@
     "hi": 161.073
    },
    "status": "near-miss (upstream log)",
-   "outcome": "open",
+   "outcome": "expired",
    "outcome_r": null,
    "exit_utc": null,
    "outcome_source": "simulated",
@@ -8653,12 +8730,12 @@
  ],
  "summary": {
   "all": {
-   "count": 212,
-   "closed": 150,
-   "wins": 46,
-   "win_rate": 0.307,
-   "avg_r": -0.15,
-   "total_r": -22.92
+   "count": 214,
+   "closed": 156,
+   "wins": 47,
+   "win_rate": 0.301,
+   "avg_r": -0.18,
+   "total_r": -27.44
   },
   "logged_only": {
    "count": 20,
@@ -8678,12 +8755,12 @@
     "total_r": -0.68
    },
    "near_miss": {
-    "count": 153,
-    "closed": 104,
-    "wins": 38,
-    "win_rate": 0.365,
-    "avg_r": -0.05,
-    "total_r": -5.4
+    "count": 155,
+    "closed": 109,
+    "wins": 39,
+    "win_rate": 0.358,
+    "avg_r": -0.08,
+    "total_r": -8.92
    },
    "out_of_session": {
     "count": 40,
@@ -8695,11 +8772,11 @@
    },
    "plan": {
     "count": 9,
-    "closed": 3,
+    "closed": 4,
     "wins": 0,
     "win_rate": 0.0,
     "avg_r": -1.0,
-    "total_r": -3.0
+    "total_r": -4.0
    }
   }
  },
