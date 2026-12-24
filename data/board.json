@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "generated_utc": "2026-12-23 22:08:40",
+ "generated_utc": "2026-12-24 06:13:01",
  "latest_scan": {
-  "scan": "scan4h_20261223_2206",
-  "close_utc": "2026-12-23 22:00",
-  "close_uk": "Wed 23 Dec 22:00",
-  "run_uk": "Wed 23 Dec 2026 22:06",
-  "in_session": false,
+  "scan": "scan4h_20261224_0610",
+  "close_utc": "2026-12-24 06:00",
+  "close_uk": "Thu 24 Dec 06:00",
+  "run_uk": "Thu 24 Dec 2026 06:10",
+  "in_session": true,
   "n_markets": 29,
   "forced": false
  },
  "next_scan": {
-  "close_uk": "Thu 24 Dec 02:00",
-  "close_utc": "2026-12-24 02:00"
+  "close_uk": "Thu 24 Dec 10:00",
+  "close_utc": "2026-12-24 10:00"
  },
  "reset": {
   "cutoff_uk": "Wed 09 Dec 18:00",
@@ -52,7 +52,7 @@
     },
     "tiered_category": "VALID",
     "n_failed": 0,
-    "what_happened": "moved 27 pips in favour (best 30) · valid Wed 23 Dec 14:00 UK",
+    "what_happened": "moved 44 pips in favour (best 51) · valid Wed 23 Dec 14:00 UK",
     "result_r": null
    },
    {
@@ -82,14 +82,13 @@
     },
     "tiered_category": "VALID",
     "n_failed": 0,
-    "what_happened": "moved 27 pips against · valid Wed 23 Dec 06:00 UK",
+    "what_happened": "moved 66 pips against · valid Wed 23 Dec 06:00 UK",
     "result_r": null,
     "chart": "charts/scan4h_20261223_0606__charts__CHFJPY_SHORT_4H.png"
    }
   ],
   "clean": {
    "pairs": [
-    "EURUSD",
     "EURGBP",
     "GBPCAD",
     "CADJPY",
@@ -99,7 +98,7 @@
    ],
    "n_scanned": 29,
    "n_markets": 29,
-   "coverage": "29/29 scanned · 22:00 UK",
+   "coverage": "29/29 scanned · 06:00 UK",
    "rule": "both sides counter-trend or no AOI retested, and not listed above"
   }
  },
@@ -234,9 +233,9 @@
   },
   {
    "category": "4H body close",
-   "resolved": 96,
-   "win_rate": 0.4271,
-   "avg_r": 0.555,
+   "resolved": 98,
+   "win_rate": 0.4184,
+   "avg_r": 0.524,
    "promotion_candidate": true
   },
   {
