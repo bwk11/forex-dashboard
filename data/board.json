@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "generated_utc": "2026-12-24 18:13:25",
+ "generated_utc": "2026-12-24 22:11:52",
  "latest_scan": {
-  "scan": "scan4h_20261224_1810",
-  "close_utc": "2026-12-24 18:00",
-  "close_uk": "Thu 24 Dec 18:00",
-  "run_uk": "Thu 24 Dec 2026 18:11",
-  "in_session": true,
+  "scan": "scan4h_20261224_2209",
+  "close_utc": "2026-12-24 22:00",
+  "close_uk": "Thu 24 Dec 22:00",
+  "run_uk": "Thu 24 Dec 2026 22:10",
+  "in_session": false,
   "n_markets": 29,
   "forced": false
  },
  "next_scan": {
-  "close_uk": "Thu 24 Dec 22:00",
-  "close_utc": "2026-12-24 22:00"
+  "close_uk": "Fri 25 Dec 02:00",
+  "close_utc": "2026-12-25 02:00"
  },
  "reset": {
   "cutoff_uk": "Wed 09 Dec 18:00",
@@ -25,51 +25,13 @@
   "ready": [],
   "near_miss": [
    {
-    "pair": "AUDCAD",
-    "dp": 5,
-    "direction": "SHORT",
-    "side": "Sell",
-    "bar_close_utc": "2026-12-24 18:00",
-    "bar_close_uk": "Thu 24 Dec 18:00",
-    "scan": "scan4h_20261224_1810",
-    "in_session": true,
-    "aoi": {
-     "lo": 0.93555,
-     "hi": 0.93655,
-     "tf": "4H",
-     "touches": 4
-    },
-    "entry": 0.93484,
-    "sl": 0.93701,
-    "tp": 0.92713,
-    "rr": 3.08,
-    "trigger": "plain close",
-    "reason": "W bear/D bear/4H bull (2/3) · plain close",
-    "labels": {
-     "EMA": "against (price on wrong side of 4H EMA50)",
-     "news": "clear"
-    },
-    "tiered_category": "NEAR_MISS",
-    "n_failed": 1,
-    "failed": [
-     {
-      "tag": "4H body close",
-      "condition": "candle",
-      "value": "no engulfing (body 0.24 ATR vs prior body 0.19 ATR)",
-      "threshold": "TRUE with-trend engulfing: body covers prior body (open to close), closes beyond it, body >= 0.3 ATR"
-     }
-    ],
-    "missing": "4H body close",
-    "chart": "charts/scan4h_20261224_1810__charts__AUDCAD_SHORT_4H.png"
-   },
-   {
     "pair": "XAUUSD",
     "dp": 2,
     "direction": "SHORT",
     "side": "Sell",
-    "bar_close_utc": "2026-12-24 18:00",
-    "bar_close_uk": "Thu 24 Dec 18:00",
-    "scan": "scan4h_20261224_1810",
+    "bar_close_utc": "2026-12-24 22:00",
+    "bar_close_uk": "Thu 24 Dec 22:00",
+    "scan": "scan4h_20261224_2209",
     "in_session": true,
     "aoi": {
      "lo": 3649.8,
@@ -128,7 +90,7 @@
     },
     "tiered_category": "VALID",
     "n_failed": 0,
-    "what_happened": "moved 137 pips in favour (best 163) · valid Thu 24 Dec 14:00 UK",
+    "what_happened": "moved 78 pips in favour (best 163) · valid Thu 24 Dec 14:00 UK",
     "result_r": null,
     "chart": "charts/scan4h_20261224_1408__charts__XAUUSD_SHORT_4H.png"
    }
@@ -145,7 +107,7 @@
    ],
    "n_scanned": 29,
    "n_markets": 29,
-   "coverage": "29/29 scanned · 18:00 UK",
+   "coverage": "29/29 scanned · 22:00 UK",
    "rule": "both sides counter-trend or no AOI retested, and not listed above"
   }
  },
@@ -294,9 +256,9 @@
   },
   {
    "category": "session window",
-   "resolved": 19,
-   "win_rate": 0.4211,
-   "avg_r": 0.5,
+   "resolved": 20,
+   "win_rate": 0.4,
+   "avg_r": 0.549,
    "promotion_candidate": false
   },
   {
