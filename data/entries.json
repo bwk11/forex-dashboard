@@ -1,6 +1,239 @@
 {
  "entries": [
   {
+   "id": "XAUUSD_S_202612241400",
+   "type": "valid",
+   "pair": "XAUUSD",
+   "dp": 2,
+   "direction": "SHORT",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-12-24 14:00",
+   "date_uk": "Thu 24 Dec 14:00",
+   "entry": 3643.465,
+   "sl": 3696.73996,
+   "tp": 3514.355,
+   "rr": 2.4,
+   "aoi": {
+    "lo": 3649.8,
+    "hi": 3673.755
+   },
+   "status": "flagged",
+   "outcome": "open",
+   "outcome_r": null,
+   "exit_utc": null,
+   "outcome_source": "forward_log",
+   "failed": [],
+   "note": null,
+   "reason": "AOI 3649.80000–3673.75500 with 9 touches; body-close break 0.45 ATR beyond the zone on 18 Dec 14:00 UTC; 9 retest wick(s) back into the zone; confirmation: true bearish engulfing; close 0.23 ATR past the AOI edge (<= 0.5); timeframes: weekly bearish, daily bearish, 4H bearish (adj); chop crossings 2 (< 4); HTF with trend; SL beyond retest wicks + zone + buffer; TP at previous price/next AOI; R:R 2.40 net of spread",
+   "chart": "charts/scan4h_20261224_1408__charts__XAUUSD_SHORT_4H.png",
+   "plan": false,
+   "seen_count": 1
+  },
+  {
+   "id": "20261224_1400_GBPJPY_SHORT",
+   "type": "near_miss",
+   "pair": "GBPJPY",
+   "dp": 3,
+   "direction": "SHORT",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-12-24 14:00",
+   "date_uk": "Thu 24 Dec 14:00",
+   "entry": 206.757,
+   "sl": 207.34486,
+   "tp": 205.419,
+   "rr": 2.14,
+   "aoi": {
+    "lo": 206.839,
+    "hi": 207.133
+   },
+   "status": "waiting for trigger (near-miss)",
+   "outcome": "unknown",
+   "outcome_r": null,
+   "exit_utc": null,
+   "outcome_source": null,
+   "failed": [
+    {
+     "category": "body_close",
+     "condition": "engulfing/rejection 4H body close at the AOI edge",
+     "value": "no qualifying trigger candle yet",
+     "threshold": "close below 206.757",
+     "detail": "WAITING for trigger: a 4H candle CLOSING below 206.757 as a true bearish engulfing (covering the prior body) or a clean bearish rejection pin from the AOI; last candle: closed back inside the zone. SL then beyond the trigger wick if it goes past 207.345"
+    }
+   ],
+   "note": null,
+   "reason": "weekly bearish, daily bearish, 4H bullish (2/3 aligned, W+D ideal); 4H AOI 206.839-207.133 (5 touches) broken by a 4H body close on Wed 16 Dec 18:00 UK, 15 retest wick(s) back to the AOI edge, 1 chop crossings",
+   "chart": "charts/scan4h_20261224_1408__charts__GBPJPY_SHORT_4H.png",
+   "plan": false,
+   "seen_count": 1
+  },
+  {
+   "id": "20261224_1400_EURJPY_SHORT",
+   "type": "near_miss",
+   "pair": "EURJPY",
+   "dp": 3,
+   "direction": "SHORT",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-12-24 14:00",
+   "date_uk": "Thu 24 Dec 14:00",
+   "entry": 172.961,
+   "sl": 173.55257,
+   "tp": 171.71787,
+   "rr": 2.0,
+   "aoi": {
+    "lo": 173.084,
+    "hi": 173.32
+   },
+   "status": "waiting for trigger (near-miss)",
+   "outcome": "unknown",
+   "outcome_r": null,
+   "exit_utc": null,
+   "outcome_source": null,
+   "failed": [
+    {
+     "category": "body_close",
+     "condition": "engulfing/rejection 4H body close at the AOI edge",
+     "value": "no qualifying trigger candle yet",
+     "threshold": "close below 172.961",
+     "detail": "WAITING for trigger: a 4H candle CLOSING below 172.961 as a true bearish engulfing (covering the prior body) or a clean bearish rejection pin from the AOI; last candle: closed back inside the zone. SL then beyond the trigger wick if it goes past 173.553"
+    }
+   ],
+   "note": null,
+   "reason": "weekly bearish, daily bearish, 4H bullish (2/3 aligned, W+D ideal); 4H AOI 173.084-173.320 (5 touches) broken by a 4H body close on Wed 16 Dec 18:00 UK, 18 retest wick(s) back to the AOI edge, 1 chop crossings",
+   "chart": "charts/scan4h_20261224_1408__charts__EURJPY_SHORT_4H.png",
+   "plan": false,
+   "seen_count": 1
+  },
+  {
+   "id": "20261224_1400_EURAUD_LONG",
+   "type": "near_miss",
+   "pair": "EURAUD",
+   "dp": 5,
+   "direction": "LONG",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-12-24 14:00",
+   "date_uk": "Thu 24 Dec 14:00",
+   "entry": 1.64057,
+   "sl": 1.63683,
+   "tp": 1.64235,
+   "rr": 0.38,
+   "aoi": {
+    "lo": 1.6376,
+    "hi": 1.64055
+   },
+   "status": "near-miss (upstream log)",
+   "outcome": "unknown",
+   "outcome_r": null,
+   "exit_utc": null,
+   "outcome_source": null,
+   "failed": [
+    {
+     "category": "daily_aoi",
+     "tag": "daily AOI",
+     "condition": "aoi",
+     "value": "4H zone, in current leg True, last body reaction 3.2w ago, opposing D/W AOI 0.4R away",
+     "threshold": "inside current W/D leg, reaction <= 26w, not trading into an opposing AOI (< 1R)",
+     "detail": null
+    },
+    {
+     "category": "rr",
+     "tag": "1:2 RR",
+     "condition": "rr",
+     "value": "0.38 (TP capped by opposing D/W AOI)",
+     "threshold": ">= 2.0 from the trigger close",
+     "detail": null
+    },
+    {
+     "category": "ema",
+     "tag": "EMA",
+     "condition": "EMA (label only)",
+     "value": "against (price on wrong side of 4H EMA50)",
+     "threshold": "price on trade side of 4H EMA50",
+     "detail": null
+    }
+   ],
+   "note": null,
+   "reason": null,
+   "chart": null,
+   "plan": false,
+   "seen_count": 1
+  },
+  {
+   "id": "20261224_1400_CADJPY_LONG",
+   "type": "near_miss",
+   "pair": "CADJPY",
+   "dp": 3,
+   "direction": "LONG",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-12-24 14:00",
+   "date_uk": "Thu 24 Dec 14:00",
+   "entry": 112.924,
+   "sl": 112.469,
+   "tp": 113.289,
+   "rr": 0.71,
+   "aoi": {
+    "lo": 112.522,
+    "hi": 112.722
+   },
+   "status": "near-miss (upstream log)",
+   "outcome": "unknown",
+   "outcome_r": null,
+   "exit_utc": null,
+   "outcome_source": null,
+   "failed": [
+    {
+     "category": "daily_aoi",
+     "tag": "daily AOI",
+     "condition": "aoi",
+     "value": "4H zone, in current leg True, last body reaction 0.1w ago, opposing D/W AOI 0.7R away",
+     "threshold": "inside current W/D leg, reaction <= 26w, not trading into an opposing AOI (< 1R)",
+     "detail": null
+    },
+    {
+     "category": "rr",
+     "tag": "1:2 RR",
+     "condition": "rr",
+     "value": "0.71 (TP capped by opposing D/W AOI)",
+     "threshold": ">= 2.0 from the trigger close",
+     "detail": null
+    }
+   ],
+   "note": null,
+   "reason": null,
+   "chart": null,
+   "plan": false,
+   "seen_count": 1
+  },
+  {
+   "id": "AUDCAD_S_202612241400",
+   "type": "invalidated",
+   "pair": "AUDCAD",
+   "dp": 5,
+   "direction": "SHORT",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-12-24 14:00",
+   "date_uk": "Thu 24 Dec 14:00",
+   "entry": 0.93527,
+   "sl": 0.93702,
+   "tp": 0.93041,
+   "rr": 2.31,
+   "aoi": {
+    "lo": 0.93555,
+    "hi": 0.93655
+   },
+   "status": "invalidated",
+   "outcome": "open",
+   "outcome_r": null,
+   "exit_utc": null,
+   "outcome_source": "forward_log",
+   "failed": [],
+   "note": "INVALIDATED: Visual reject: tiny 3.6-pip weak candle on thin Christmas Eve action (tiered also flagged NEAR_MISS on 4H body close)",
+   "reason": "AOI 0.93555–0.93655 with 4 touches; body-close break 0.98 ATR beyond the zone on 18 Dec 14:00 UTC; 3 retest wick(s) back into the zone; confirmation: true bearish engulfing; close 0.15 ATR past the AOI edge (<= 0.5); timeframes: weekly bearish, daily bearish, 4H bullish (adj); chop crossings 0 (< 4); HTF with trend; SL beyond retest wicks + zone + buffer; TP at previous price/next AOI; R:R 2.31 net of spread",
+   "chart": "charts/scan4h_20261224_1408__charts__AUDCAD_SHORT_4H.png",
+   "plan": true,
+   "seen_count": 1,
+   "invalidated": true
+  },
+  {
    "id": "20261224_1000_XAUUSD_SHORT",
    "type": "near_miss",
    "pair": "XAUUSD",
@@ -18,10 +251,10 @@
     "hi": 3673.755
    },
    "status": "waiting for trigger (near-miss)",
-   "outcome": "unknown",
+   "outcome": "open",
    "outcome_r": null,
    "exit_utc": null,
-   "outcome_source": null,
+   "outcome_source": "simulated",
    "failed": [
     {
      "category": "body_close",
@@ -55,10 +288,10 @@
     "hi": 1.10477
    },
    "status": "near-miss (upstream log)",
-   "outcome": "unknown",
-   "outcome_r": null,
-   "exit_utc": null,
-   "outcome_source": null,
+   "outcome": "TP",
+   "outcome_r": 0.05,
+   "exit_utc": "2026-12-24 11:00",
+   "outcome_source": "simulated",
    "failed": [
     {
      "category": "daily_aoi",
@@ -109,10 +342,10 @@
     "hi": 0.83812
    },
    "status": "near-miss (upstream log)",
-   "outcome": "unknown",
+   "outcome": "open",
    "outcome_r": null,
    "exit_utc": null,
-   "outcome_source": null,
+   "outcome_source": "simulated",
    "failed": [
     {
      "category": "daily_aoi",
@@ -155,10 +388,10 @@
     "hi": 0.92378
    },
    "status": "near-miss (upstream log)",
-   "outcome": "unknown",
+   "outcome": "open",
    "outcome_r": null,
    "exit_utc": null,
-   "outcome_source": null,
+   "outcome_source": "simulated",
    "failed": [
     {
      "category": "daily_aoi",
@@ -209,10 +442,10 @@
     "hi": 0.60279
    },
    "status": "invalidated",
-   "outcome": "unknown",
+   "outcome": "open",
    "outcome_r": null,
    "exit_utc": null,
-   "outcome_source": null,
+   "outcome_source": "simulated",
    "failed": [],
    "note": "INVALIDATED: Visual reject: two-week flat sideways chop 0.599-0.603 grinding inside the Daily AOI 0.59983-0.60279 with no clean body-close break and retest; trigger O0.60179 C0.60240 (6.1 pips, 0.50 ATR) is a tiny low-liquidity candle closing still inside the Daily AOI and only covering two tiny 1-2 pip candles. Ben: skip choppy charts and small weak candles, require full body-close break of the daily AOI.",
    "reason": "weekly bullish, daily bullish, 4H bullish (3/3 aligned, consecutive W+D); 4H inverse H&S neck retest: LS 0.59774, head 0.59494, RS 0.59669; neck D AOI 0.59983-0.60279 (3 touches) broken Wed 16 Dec 14:00 UK, then retested. Trigger: bullish engulfing (2-body) (body covers the last two candle bodies).",
@@ -239,10 +472,10 @@
     "hi": 0.93655
    },
    "status": "waiting for trigger (near-miss)",
-   "outcome": "unknown",
+   "outcome": "open",
    "outcome_r": null,
    "exit_utc": null,
-   "outcome_source": null,
+   "outcome_source": "simulated",
    "failed": [
     {
      "category": "body_close",
@@ -293,8 +526,8 @@
    "reason": "weekly bearish, daily bearish, 4H bullish (2/3 aligned, W+D ideal); 4H AOI 0.53879-0.54001 (6 touches) broken by a 4H body close on Thu 10 Dec 18:00 UK, 10 retest wick(s) back to the AOI edge, 0 chop crossings",
    "chart": "charts/scan4h_20261224_0610__charts__NZDUSD_SHORT_4H.png",
    "plan": false,
-   "seen_count": 3,
-   "last_seen_utc": "2026-12-24 10:00"
+   "seen_count": 4,
+   "last_seen_utc": "2026-12-24 14:00"
   },
   {
    "id": "20261224_0600_NZDCHF_LONG",
@@ -501,8 +734,8 @@
    "reason": null,
    "chart": null,
    "plan": false,
-   "seen_count": 2,
-   "last_seen_utc": "2026-12-24 06:00"
+   "seen_count": 3,
+   "last_seen_utc": "2026-12-24 14:00"
   },
   {
    "id": "20261223_1800_GBPNZD_SHORT",
@@ -779,9 +1012,9 @@
     "hi": 187.236
    },
    "status": "waiting for trigger (near-miss)",
-   "outcome": "open",
-   "outcome_r": null,
-   "exit_utc": null,
+   "outcome": "SL",
+   "outcome_r": -1.0,
+   "exit_utc": "2026-12-24 13:00",
    "outcome_source": "simulated",
    "failed": [],
    "note": null,
@@ -2227,35 +2460,6 @@
    "seen_count": 1
   },
   {
-   "id": "plan:AUDCAD:SHORT",
-   "type": "plan",
-   "pair": "AUDCAD",
-   "dp": 5,
-   "direction": "SHORT",
-   "timeframe": "W/D plan",
-   "bar_close_utc": "2026-12-18 22:00",
-   "date_uk": "Fri 18 Dec 22:00",
-   "entry": 0.9343,
-   "sl": 0.938,
-   "tp": 0.9232,
-   "rr": 2.75,
-   "aoi": {
-    "lo": 0.9347,
-    "hi": 0.9366
-   },
-   "status": "planned",
-   "outcome": "open",
-   "outcome_r": null,
-   "exit_utc": null,
-   "outcome_source": "simulated",
-   "failed": [],
-   "note": null,
-   "reason": "Weekly plan trade (entry at the zone edge on a with-trend 4H trigger close).",
-   "chart": "charts/rescan_sunday_20261220__10_AUDCAD_SELL.png",
-   "plan": true,
-   "seen_count": 1
-  },
-  {
    "id": "20261218_1400_NZDCAD_SHORT",
    "type": "out_of_session",
    "pair": "NZDCAD",
@@ -2528,7 +2732,7 @@
     "hi": 207.661
    },
    "status": "near-miss (upstream log)",
-   "outcome": "open",
+   "outcome": "expired",
    "outcome_r": null,
    "exit_utc": null,
    "outcome_source": "simulated",
@@ -2658,7 +2862,7 @@
     "hi": 0.60102
    },
    "status": "near-miss (upstream log)",
-   "outcome": "open",
+   "outcome": "expired",
    "outcome_r": null,
    "exit_utc": null,
    "outcome_source": "simulated",
@@ -8449,15 +8653,15 @@
  ],
  "summary": {
   "all": {
-   "count": 208,
-   "closed": 148,
-   "wins": 45,
-   "win_rate": 0.304,
+   "count": 212,
+   "closed": 150,
+   "wins": 46,
+   "win_rate": 0.307,
    "avg_r": -0.15,
-   "total_r": -21.97
+   "total_r": -22.92
   },
   "logged_only": {
-   "count": 19,
+   "count": 20,
    "closed": 16,
    "wins": 3,
    "win_rate": 0.188,
@@ -8466,7 +8670,7 @@
   },
   "by_type": {
    "valid": {
-    "count": 9,
+    "count": 10,
     "closed": 9,
     "wins": 2,
     "win_rate": 0.222,
@@ -8474,12 +8678,12 @@
     "total_r": -0.68
    },
    "near_miss": {
-    "count": 149,
-    "closed": 102,
-    "wins": 37,
-    "win_rate": 0.363,
-    "avg_r": -0.04,
-    "total_r": -4.45
+    "count": 153,
+    "closed": 104,
+    "wins": 38,
+    "win_rate": 0.365,
+    "avg_r": -0.05,
+    "total_r": -5.4
    },
    "out_of_session": {
     "count": 40,
@@ -8490,7 +8694,7 @@
     "total_r": -13.84
    },
    "plan": {
-    "count": 10,
+    "count": 9,
     "closed": 3,
     "wins": 0,
     "win_rate": 0.0,

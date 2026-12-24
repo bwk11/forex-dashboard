@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "generated_utc": "2026-12-24 10:13:13",
+ "generated_utc": "2026-12-24 14:11:39",
  "latest_scan": {
-  "scan": "scan4h_20261224_1010",
-  "close_utc": "2026-12-24 10:00",
-  "close_uk": "Thu 24 Dec 10:00",
-  "run_uk": "Thu 24 Dec 2026 10:11",
+  "scan": "scan4h_20261224_1408",
+  "close_utc": "2026-12-24 14:00",
+  "close_uk": "Thu 24 Dec 14:00",
+  "run_uk": "Thu 24 Dec 2026 14:08",
   "in_session": true,
   "n_markets": 29,
   "forced": false
  },
  "next_scan": {
-  "close_uk": "Thu 24 Dec 14:00",
-  "close_utc": "2026-12-24 14:00"
+  "close_uk": "Thu 24 Dec 18:00",
+  "close_utc": "2026-12-24 18:00"
  },
  "reset": {
   "cutoff_uk": "Wed 09 Dec 18:00",
@@ -22,47 +22,38 @@
  "legend": "Ready: all rules · Near miss: 1 away · Missed: earlier valid",
  "source": "tiered",
  "sections": {
-  "ready": [],
-  "near_miss": [
+  "ready": [
    {
-    "pair": "NZDUSD",
-    "dp": 5,
+    "pair": "XAUUSD",
+    "dp": 2,
     "direction": "SHORT",
     "side": "Sell",
-    "bar_close_utc": "2026-12-24 10:00",
-    "bar_close_uk": "Thu 24 Dec 10:00",
-    "scan": "scan4h_20261224_1010",
+    "bar_close_utc": "2026-12-24 14:00",
+    "bar_close_uk": "Thu 24 Dec 14:00",
+    "scan": "scan4h_20261224_1408",
     "in_session": true,
     "aoi": {
-     "lo": 0.53879,
-     "hi": 0.54001,
+     "lo": 3649.8,
+     "hi": 3673.76,
      "tf": "4H",
-     "touches": 6
+     "touches": 9
     },
-    "entry": 0.53835,
-    "sl": 0.54035,
-    "tp": 0.5339,
-    "rr": 2.0,
-    "trigger": "plain close",
-    "reason": "W bear/D bear/4H bull (2/3) · plain close",
+    "entry": 3643.47,
+    "sl": 3680.51,
+    "tp": 3567.85,
+    "rr": 2.02,
+    "trigger": "true engulfing",
+    "reason": "W bear/D bear/4H bear (3/3) · true engulfing",
     "labels": {
-     "EMA": "against (price on wrong side of 4H EMA50)",
+     "EMA": "with trend",
      "news": "clear"
     },
-    "tiered_category": "NEAR_MISS",
-    "n_failed": 1,
-    "failed": [
-     {
-      "tag": "4H body close",
-      "condition": "candle",
-      "value": "no engulfing (body 0.41 ATR vs prior body 0.44 ATR)",
-      "threshold": "TRUE with-trend engulfing: body covers prior body (open to close), closes beyond it, body >= 0.3 ATR"
-     }
-    ],
-    "missing": "4H body close",
-    "chart": "charts/scan4h_20261224_1010__charts__NZDUSD_SHORT_4H.png"
+    "tiered_category": "VALID",
+    "n_failed": 0,
+    "chart": "charts/scan4h_20261224_1408__charts__XAUUSD_SHORT_4H.png"
    }
   ],
+  "near_miss": [],
   "missed": [
    {
     "pair": "GBPNZD",
@@ -91,7 +82,7 @@
     },
     "tiered_category": "VALID",
     "n_failed": 0,
-    "what_happened": "moved 23 pips in favour (best 51) · valid Wed 23 Dec 14:00 UK",
+    "what_happened": "moved 28 pips in favour (best 51) · valid Wed 23 Dec 14:00 UK",
     "result_r": null
    }
   ],
@@ -106,7 +97,7 @@
    ],
    "n_scanned": 29,
    "n_markets": 29,
-   "coverage": "29/29 scanned · 10:00 UK",
+   "coverage": "29/29 scanned · 14:00 UK",
    "rule": "both sides counter-trend or no AOI retested, and not listed above"
   }
  },
@@ -229,6 +220,13 @@
    "bar_close_utc": "2026-12-24 10:00",
    "reason": "Visual reject: two-week flat sideways chop 0.599-0.603 grinding inside the Daily AOI 0.59983-0.60279 with no clean body-close break and retest; trigger O0.60179 C0.60240 (6.1 pips, 0.50 ATR) is a tiny low-liquidity candle closing still inside the Daily AOI and only covering two tiny 1-2 pip candles. Ben: skip choppy charts and small weak candles, require full body-close break of the daily AOI.",
    "rule": "other"
+  },
+  {
+   "pair": "AUDCAD",
+   "direction": "SHORT",
+   "bar_close_utc": "2026-12-24 14:00",
+   "reason": "Visual reject: tiny 3.6-pip weak candle on thin Christmas Eve action (tiered also flagged NEAR_MISS on 4H body close)",
+   "rule": "4H body close"
   }
  ],
  "pile2_ranking": [
@@ -248,8 +246,8 @@
   },
   {
    "category": "4H body close",
-   "resolved": 99,
-   "win_rate": 0.4141,
+   "resolved": 101,
+   "win_rate": 0.4059,
    "avg_r": 0.523,
    "promotion_candidate": true
   },
