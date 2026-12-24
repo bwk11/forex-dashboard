@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "generated_utc": "2026-12-24 06:13:01",
+ "generated_utc": "2026-12-24 10:13:13",
  "latest_scan": {
-  "scan": "scan4h_20261224_0610",
-  "close_utc": "2026-12-24 06:00",
-  "close_uk": "Thu 24 Dec 06:00",
-  "run_uk": "Thu 24 Dec 2026 06:10",
+  "scan": "scan4h_20261224_1010",
+  "close_utc": "2026-12-24 10:00",
+  "close_uk": "Thu 24 Dec 10:00",
+  "run_uk": "Thu 24 Dec 2026 10:11",
   "in_session": true,
   "n_markets": 29,
   "forced": false
  },
  "next_scan": {
-  "close_uk": "Thu 24 Dec 10:00",
-  "close_utc": "2026-12-24 10:00"
+  "close_uk": "Thu 24 Dec 14:00",
+  "close_utc": "2026-12-24 14:00"
  },
  "reset": {
   "cutoff_uk": "Wed 09 Dec 18:00",
@@ -23,7 +23,46 @@
  "source": "tiered",
  "sections": {
   "ready": [],
-  "near_miss": [],
+  "near_miss": [
+   {
+    "pair": "NZDUSD",
+    "dp": 5,
+    "direction": "SHORT",
+    "side": "Sell",
+    "bar_close_utc": "2026-12-24 10:00",
+    "bar_close_uk": "Thu 24 Dec 10:00",
+    "scan": "scan4h_20261224_1010",
+    "in_session": true,
+    "aoi": {
+     "lo": 0.53879,
+     "hi": 0.54001,
+     "tf": "4H",
+     "touches": 6
+    },
+    "entry": 0.53835,
+    "sl": 0.54035,
+    "tp": 0.5339,
+    "rr": 2.0,
+    "trigger": "plain close",
+    "reason": "W bear/D bear/4H bull (2/3) · plain close",
+    "labels": {
+     "EMA": "against (price on wrong side of 4H EMA50)",
+     "news": "clear"
+    },
+    "tiered_category": "NEAR_MISS",
+    "n_failed": 1,
+    "failed": [
+     {
+      "tag": "4H body close",
+      "condition": "candle",
+      "value": "no engulfing (body 0.41 ATR vs prior body 0.44 ATR)",
+      "threshold": "TRUE with-trend engulfing: body covers prior body (open to close), closes beyond it, body >= 0.3 ATR"
+     }
+    ],
+    "missing": "4H body close",
+    "chart": "charts/scan4h_20261224_1010__charts__NZDUSD_SHORT_4H.png"
+   }
+  ],
   "missed": [
    {
     "pair": "GBPNZD",
@@ -52,39 +91,8 @@
     },
     "tiered_category": "VALID",
     "n_failed": 0,
-    "what_happened": "moved 44 pips in favour (best 51) · valid Wed 23 Dec 14:00 UK",
+    "what_happened": "moved 23 pips in favour (best 51) · valid Wed 23 Dec 14:00 UK",
     "result_r": null
-   },
-   {
-    "pair": "CHFJPY",
-    "dp": 3,
-    "direction": "SHORT",
-    "side": "Sell",
-    "bar_close_utc": "2026-12-23 06:00",
-    "bar_close_uk": "Wed 23 Dec 06:00",
-    "scan": "scan4h_20261223_0606",
-    "in_session": true,
-    "aoi": {
-     "lo": 186.838,
-     "hi": 187.236,
-     "tf": "4H",
-     "touches": 3
-    },
-    "entry": 186.693,
-    "sl": 187.459,
-    "tp": 185.087,
-    "rr": 2.0,
-    "trigger": "true engulfing",
-    "reason": "W bear/D bear/4H bull (2/3) · true engulfing",
-    "labels": {
-     "EMA": "with trend",
-     "news": "clear"
-    },
-    "tiered_category": "VALID",
-    "n_failed": 0,
-    "what_happened": "moved 66 pips against · valid Wed 23 Dec 06:00 UK",
-    "result_r": null,
-    "chart": "charts/scan4h_20261223_0606__charts__CHFJPY_SHORT_4H.png"
    }
   ],
   "clean": {
@@ -98,7 +106,7 @@
    ],
    "n_scanned": 29,
    "n_markets": 29,
-   "coverage": "29/29 scanned · 06:00 UK",
+   "coverage": "29/29 scanned · 10:00 UK",
    "rule": "both sides counter-trend or no AOI retested, and not listed above"
   }
  },
@@ -214,6 +222,13 @@
    "bar_close_utc": "2026-12-22 14:00",
    "reason": "Visual reject: scanner tiered VALID buy, but the 4H has fallen in lower highs from about 1.998 and body-closed through the Sunday 1.9752-1.9791 support and its 1.9723 SL. The trigger O1.96674 C1.96871 is a modest bullish candle (body about 0.46 ATR) whose low 1.96495 never reached the scanner AOI 1.96036-1.96388, and it closed about 48 pips above that zone edge, so the entry is not at the AOI after a break-and-retest. It only just covers the prior bearish body (prior O1.96856 C1.96675). EMA against. Buying a small bounce in a 4H down-leg, not a clean retest.",
    "rule": "other"
+  },
+  {
+   "pair": "CADCHF",
+   "direction": "LONG",
+   "bar_close_utc": "2026-12-24 10:00",
+   "reason": "Visual reject: two-week flat sideways chop 0.599-0.603 grinding inside the Daily AOI 0.59983-0.60279 with no clean body-close break and retest; trigger O0.60179 C0.60240 (6.1 pips, 0.50 ATR) is a tiny low-liquidity candle closing still inside the Daily AOI and only covering two tiny 1-2 pip candles. Ben: skip choppy charts and small weak candles, require full body-close break of the daily AOI.",
+   "rule": "other"
   }
  ],
  "pile2_ranking": [
@@ -233,9 +248,9 @@
   },
   {
    "category": "4H body close",
-   "resolved": 98,
-   "win_rate": 0.4184,
-   "avg_r": 0.524,
+   "resolved": 99,
+   "win_rate": 0.4141,
+   "avg_r": 0.523,
    "promotion_candidate": true
   },
   {
@@ -247,9 +262,9 @@
   },
   {
    "category": "1:2 RR",
-   "resolved": 21,
-   "win_rate": 0.4762,
-   "avg_r": 0.13,
+   "resolved": 22,
+   "win_rate": 0.4545,
+   "avg_r": 0.162,
    "promotion_candidate": false
   },
   {
