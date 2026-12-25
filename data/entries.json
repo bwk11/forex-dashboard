@@ -18,10 +18,10 @@
     "hi": 207.215
    },
    "status": "waiting for trigger (near-miss)",
-   "outcome": "unknown",
+   "outcome": "open",
    "outcome_r": null,
    "exit_utc": null,
-   "outcome_source": null,
+   "outcome_source": "simulated",
    "failed": [
     {
      "category": "body_close",
@@ -39,7 +39,7 @@
    ],
    "note": null,
    "reason": "weekly bearish, daily bearish, 4H bullish (2/3 aligned, W+D ideal); 4H AOI 206.839-207.215 (6 touches) broken by a 4H body close on Wed 16 Dec 18:00 UK, 19 retest wick(s) back to the AOI edge, 2 chop crossings",
-   "chart": "charts/scan4h_20261225_0610__charts__GBPJPY_SHORT_4H.png",
+   "chart": "charts/scan4h_20261225_1013__charts__GBPJPY_SHORT_4H.png",
    "plan": false,
    "seen_count": 1
   },
@@ -61,10 +61,10 @@
     "hi": 173.335
    },
    "status": "waiting for trigger (near-miss)",
-   "outcome": "unknown",
+   "outcome": "open",
    "outcome_r": null,
    "exit_utc": null,
-   "outcome_source": null,
+   "outcome_source": "simulated",
    "failed": [
     {
      "category": "body_close",
@@ -82,7 +82,7 @@
    ],
    "note": null,
    "reason": "weekly bearish, daily bearish, 4H bullish (2/3 aligned, W+D ideal); 4H AOI 173.084-173.335 (6 touches) broken by a 4H body close on Wed 16 Dec 18:00 UK, 22 retest wick(s) back to the AOI edge, 3 chop crossings",
-   "chart": "charts/scan4h_20261225_0610__charts__EURJPY_SHORT_4H.png",
+   "chart": "charts/scan4h_20261225_1013__charts__EURJPY_SHORT_4H.png",
    "plan": false,
    "seen_count": 1
   },
@@ -104,10 +104,10 @@
     "hi": 0.60102
    },
    "status": "waiting for trigger (near-miss)",
-   "outcome": "unknown",
+   "outcome": "not triggered",
    "outcome_r": null,
    "exit_utc": null,
-   "outcome_source": null,
+   "outcome_source": "simulated",
    "failed": [
     {
      "category": "body_close",
@@ -125,7 +125,7 @@
    ],
    "note": null,
    "reason": "weekly bullish, daily bullish, 4H bullish (3/3 aligned, W+D ideal); 4H AOI 0.59968-0.60102 (9 touches) broken by a 4H body close on Tue 15 Dec 06:00 UK, 20 retest wick(s) back to the AOI edge, 0 chop crossings",
-   "chart": "charts/scan4h_20261225_0610__charts__CADCHF_LONG_4H.png",
+   "chart": "charts/scan4h_20261225_1013__charts__CADCHF_LONG_4H.png",
    "plan": false,
    "seen_count": 1
   },
@@ -374,7 +374,7 @@
     "hi": 173.32
    },
    "status": "waiting for trigger (near-miss)",
-   "outcome": "not triggered",
+   "outcome": "open",
    "outcome_r": null,
    "exit_utc": null,
    "outcome_source": "simulated",
@@ -1508,9 +1508,9 @@
     "hi": 0.83893
    },
    "status": "near-miss (upstream log)",
-   "outcome": "open",
-   "outcome_r": null,
-   "exit_utc": null,
+   "outcome": "TP",
+   "outcome_r": 0.67,
+   "exit_utc": "2026-12-25 07:00",
    "outcome_source": "simulated",
    "failed": [
     {
@@ -8946,11 +8946,11 @@
  "summary": {
   "all": {
    "count": 219,
-   "closed": 162,
-   "wins": 48,
-   "win_rate": 0.296,
-   "avg_r": -0.2,
-   "total_r": -31.74
+   "closed": 163,
+   "wins": 49,
+   "win_rate": 0.301,
+   "avg_r": -0.19,
+   "total_r": -31.07
   },
   "logged_only": {
    "count": 20,
@@ -8971,11 +8971,11 @@
    },
    "near_miss": {
     "count": 155,
-    "closed": 114,
-    "wins": 40,
-    "win_rate": 0.351,
-    "avg_r": -0.11,
-    "total_r": -12.22
+    "closed": 115,
+    "wins": 41,
+    "win_rate": 0.357,
+    "avg_r": -0.1,
+    "total_r": -11.55
    },
    "out_of_session": {
     "count": 45,

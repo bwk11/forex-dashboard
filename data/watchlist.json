@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
- "generated_utc": "2026-12-25 06:12",
+ "generated_utc": "2026-12-25 10:16",
  "note": "Pile 1 = strict setups (real candidates) · Pile 2 = failed exactly one rule (tracked, not traded)",
  "scan": {
-  "scan": "scan4h_20261225_0610",
-  "close_utc": "2026-12-25 06:00",
-  "close_uk": "Fri 25 Dec 06:00",
+  "scan": "scan4h_20261225_1013",
+  "close_utc": "2026-12-25 10:00",
+  "close_uk": "Fri 25 Dec 10:00",
   "in_session": false
  },
  "rules": {
@@ -22,7 +22,7 @@
    "timeframe": "4H",
    "scan_close_utc": "2026-12-24 18:00",
    "scan_close_uk": "Thu 24 Dec 18:00",
-   "scan": "scan4h_20261225_0610",
+   "scan": "scan4h_20261225_1013",
    "in_session": true,
    "aoi": {
     "lo": 3649.8,
@@ -411,7 +411,7 @@
   "items": 179,
   "resolved": 162,
   "open": 17,
-  "data_through_utc": "2026-12-25 06:00",
+  "data_through_utc": "2026-12-25 08:00",
   "history_file": "forward/pile2_history.csv (as-of replay)",
   "outcomes_file": "forward/pile2_outcomes.csv",
   "repeat_rule": "repeat sightings within 48 h on an overlapping zone are collapsed in the 'independent' stats"
@@ -430,7 +430,7 @@
    "tp": 0.92713,
    "planned_rr": 3.08,
    "outcome": "still_open",
-   "r": 0.152,
+   "r": 0.415,
    "resolved_utc": null,
    "independent": false,
    "source": "live"
@@ -466,7 +466,7 @@
    "tp": 0.93041,
    "planned_rr": 2.31,
    "outcome": "still_open",
-   "r": 0.434,
+   "r": 0.76,
    "resolved_utc": null,
    "independent": true,
    "source": "live"
@@ -484,7 +484,7 @@
    "tp": 0.5339,
    "planned_rr": 2.0,
    "outcome": "still_open",
-   "r": -0.28,
+   "r": 0.485,
    "resolved_utc": null,
    "independent": true,
    "source": "live"
@@ -520,7 +520,7 @@
    "tp": 0.76296,
    "planned_rr": 2.48,
    "outcome": "still_open",
-   "r": 0.314,
+   "r": -0.248,
    "resolved_utc": null,
    "independent": true,
    "source": "live"
@@ -538,7 +538,7 @@
    "tp": 1.51429,
    "planned_rr": 3.68,
    "outcome": "still_open",
-   "r": 0.021,
+   "r": 0.225,
    "resolved_utc": null,
    "independent": true,
    "source": "live"
@@ -556,7 +556,7 @@
    "tp": 171.697,
    "planned_rr": 2.0,
    "outcome": "still_open",
-   "r": -0.517,
+   "r": -0.106,
    "resolved_utc": null,
    "independent": true,
    "source": "live"
@@ -592,7 +592,7 @@
    "tp": 1.51429,
    "planned_rr": 4.34,
    "outcome": "still_open",
-   "r": 1.433,
+   "r": 1.596,
    "resolved_utc": null,
    "independent": true,
    "source": "live"
@@ -610,7 +610,7 @@
    "tp": 163.383,
    "planned_rr": 2.22,
    "outcome": "still_open",
-   "r": 0.566,
+   "r": 0.299,
    "resolved_utc": null,
    "independent": true,
    "source": "live"
@@ -628,7 +628,7 @@
    "tp": 163.383,
    "planned_rr": 2.28,
    "outcome": "still_open",
-   "r": 0.537,
+   "r": 0.255,
    "resolved_utc": null,
    "independent": true,
    "source": "live"
@@ -646,7 +646,7 @@
    "tp": 199.49,
    "planned_rr": 2.77,
    "outcome": "still_open",
-   "r": -0.589,
+   "r": -0.594,
    "resolved_utc": null,
    "independent": true,
    "source": "live"
@@ -664,7 +664,7 @@
    "tp": 1.05073,
    "planned_rr": 3.32,
    "outcome": "still_open",
-   "r": 0.357,
+   "r": 0.33,
    "resolved_utc": null,
    "independent": true,
    "source": "live"
@@ -682,7 +682,7 @@
    "tp": 0.61972,
    "planned_rr": 3.52,
    "outcome": "still_open",
-   "r": -0.019,
+   "r": -0.15,
    "resolved_utc": null,
    "independent": true,
    "source": "live"
@@ -718,7 +718,7 @@
    "tp": 162.958,
    "planned_rr": 2.36,
    "outcome": "still_open",
-   "r": 0.879,
+   "r": 0.535,
    "resolved_utc": null,
    "independent": true,
    "source": "live"
@@ -738,7 +738,7 @@
    "tp": 0.92713,
    "planned_rr": 3.08,
    "outcome": "still_open",
-   "r": 0.152,
+   "r": 0.415,
    "resolved_utc": null,
    "independent": false,
    "source": "live"
@@ -774,7 +774,7 @@
    "tp": 0.93041,
    "planned_rr": 2.31,
    "outcome": "still_open",
-   "r": 0.434,
+   "r": 0.76,
    "resolved_utc": null,
    "independent": true,
    "source": "live"
@@ -792,7 +792,7 @@
    "tp": 0.5339,
    "planned_rr": 2.0,
    "outcome": "still_open",
-   "r": -0.28,
+   "r": 0.485,
    "resolved_utc": null,
    "independent": true,
    "source": "live"
@@ -846,7 +846,7 @@
    "tp": 0.76296,
    "planned_rr": 2.48,
    "outcome": "still_open",
-   "r": 0.314,
+   "r": -0.248,
    "resolved_utc": null,
    "independent": true,
    "source": "live"
@@ -954,7 +954,7 @@
    "tp": 1.51429,
    "planned_rr": 3.68,
    "outcome": "still_open",
-   "r": 0.021,
+   "r": 0.225,
    "resolved_utc": null,
    "independent": true,
    "source": "live"
@@ -1008,7 +1008,7 @@
    "tp": 171.697,
    "planned_rr": 2.0,
    "outcome": "still_open",
-   "r": -0.517,
+   "r": -0.106,
    "resolved_utc": null,
    "independent": true,
    "source": "live"
@@ -1116,7 +1116,7 @@
    "tp": 1.51429,
    "planned_rr": 4.34,
    "outcome": "still_open",
-   "r": 1.433,
+   "r": 1.596,
    "resolved_utc": null,
    "independent": true,
    "source": "live"
@@ -1170,7 +1170,7 @@
    "tp": 163.383,
    "planned_rr": 2.22,
    "outcome": "still_open",
-   "r": 0.566,
+   "r": 0.299,
    "resolved_utc": null,
    "independent": true,
    "source": "live"
@@ -1188,7 +1188,7 @@
    "tp": 163.383,
    "planned_rr": 2.28,
    "outcome": "still_open",
-   "r": 0.537,
+   "r": 0.255,
    "resolved_utc": null,
    "independent": true,
    "source": "live"
@@ -1242,7 +1242,7 @@
    "tp": 199.49,
    "planned_rr": 2.77,
    "outcome": "still_open",
-   "r": -0.589,
+   "r": -0.594,
    "resolved_utc": null,
    "independent": true,
    "source": "live"
@@ -1314,7 +1314,7 @@
    "tp": 1.05073,
    "planned_rr": 3.32,
    "outcome": "still_open",
-   "r": 0.357,
+   "r": 0.33,
    "resolved_utc": null,
    "independent": true,
    "source": "live"
@@ -1476,7 +1476,7 @@
    "tp": 0.61972,
    "planned_rr": 3.52,
    "outcome": "still_open",
-   "r": -0.019,
+   "r": -0.15,
    "resolved_utc": null,
    "independent": true,
    "source": "live"
@@ -1530,7 +1530,7 @@
    "tp": 162.958,
    "planned_rr": 2.36,
    "outcome": "still_open",
-   "r": 0.879,
+   "r": 0.535,
    "resolved_utc": null,
    "independent": true,
    "source": "live"
