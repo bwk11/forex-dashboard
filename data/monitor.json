@@ -1,10 +1,10 @@
 {
  "latest_scan": {
-  "scan": "scan4h_20261225_1807",
+  "scan": "scan4h_20261225_2205",
   "bar_close_utc": "2026-12-25 06:00",
   "bar_close_uk": "Fri 25 Dec 06:00",
   "in_session": false,
-  "run_uk": "Fri 25 Dec 2026 18:07",
+  "run_uk": "Fri 25 Dec 2026 22:06",
   "n_markets": 29,
   "refresh": "ok, no errors",
   "stale_markets": [
@@ -738,7 +738,7 @@
    "in_session": false,
    "session_reason": "no trades on Friday",
    "scanner_status": "very_close",
-   "chart": "charts/scan4h_20261225_1807__charts__EURJPY_SHORT_4H.png",
+   "chart": "charts/scan4h_20261225_2205__charts__EURJPY_SHORT_4H.png",
    "failed": [
     {
      "category": "body_close",
@@ -787,7 +787,7 @@
    "in_session": false,
    "session_reason": "no trades on Friday",
    "scanner_status": "very_close",
-   "chart": "charts/scan4h_20261225_1807__charts__GBPJPY_SHORT_4H.png",
+   "chart": "charts/scan4h_20261225_2205__charts__GBPJPY_SHORT_4H.png",
    "failed": [
     {
      "category": "body_close",
@@ -838,7 +838,7 @@
    "in_session": false,
    "session_reason": "no trades on Friday",
    "scanner_status": "very_close",
-   "chart": "charts/scan4h_20261225_1807__charts__CADCHF_LONG_4H.png",
+   "chart": "charts/scan4h_20261225_2205__charts__CADCHF_LONG_4H.png",
    "failed": [
     {
      "category": "body_close",
@@ -1380,8 +1380,18 @@
    }
   }
  ],
- "per_market_scan": "scan4h_20261225_1807",
+ "per_market_scan": "scan4h_20261225_2205",
  "recent_scans": [
+  {
+   "scan": "scan4h_20261225_2205",
+   "bar_close_utc": "2026-12-25 06:00",
+   "bar_close_uk": "Fri 25 Dec 06:00",
+   "in_session": false,
+   "n_valid": 0,
+   "n_near": 3,
+   "run_uk": "Fri 25 Dec 2026 22:06",
+   "markets": 29
+  },
   {
    "scan": "scan4h_20261225_1807",
    "bar_close_utc": "2026-12-25 06:00",
@@ -1490,16 +1500,6 @@
    "n_valid": 0,
    "n_near": 2,
    "run_uk": "Wed 23 Dec 2026 18:06",
-   "markets": 29
-  },
-  {
-   "scan": "scan4h_20261223_1407",
-   "bar_close_utc": "2026-12-23 14:00",
-   "bar_close_uk": "Wed 23 Dec 14:00",
-   "in_session": true,
-   "n_valid": 1,
-   "n_near": 1,
-   "run_uk": "Wed 23 Dec 2026 14:08",
    "markets": 29
   }
  ]
