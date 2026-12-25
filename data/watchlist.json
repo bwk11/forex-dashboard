@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
- "generated_utc": "2026-12-25 14:11",
+ "generated_utc": "2026-12-25 18:08",
  "note": "Pile 1 = strict setups (real candidates) · Pile 2 = failed exactly one rule (tracked, not traded)",
  "scan": {
-  "scan": "scan4h_20261225_1410",
-  "close_utc": "2026-12-25 14:00",
-  "close_uk": "Fri 25 Dec 14:00",
+  "scan": "scan4h_20261225_1807",
+  "close_utc": "2026-12-25 18:00",
+  "close_uk": "Fri 25 Dec 18:00",
   "in_session": false
  },
  "rules": {
@@ -22,7 +22,7 @@
    "timeframe": "4H",
    "scan_close_utc": "2026-12-24 18:00",
    "scan_close_uk": "Thu 24 Dec 18:00",
-   "scan": "scan4h_20261225_1410",
+   "scan": "scan4h_20261225_1807",
    "in_session": true,
    "aoi": {
     "lo": 3649.8,

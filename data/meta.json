@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "generated_utc": "2026-12-25 14:11:49",
- "generated_uk": "Fri 25 Dec 2026 14:11",
+ "generated_utc": "2026-12-25 18:08:44",
+ "generated_uk": "Fri 25 Dec 2026 18:08",
  "last_4h_close_utc": "2026-12-25 06:00",
  "last_4h_close_uk": "Fri 25 Dec 06:00",
- "last_scan": "scan4h_20261225_1410",
+ "last_scan": "scan4h_20261225_1807",
  "shown_scan": "scan4h_20261224_1810",
  "price_data_through_utc": "2026-12-25 08:00",
  "weekly_structure_asof_uk": "Fri 18 Dec 22:00",
  "sources": {
   "scan4h": {
-   "path": "results/scan4h_20261225_1410",
+   "path": "results/scan4h_20261225_1807",
    "found": true,
-   "detail": "227 scan folders"
+   "detail": "228 scan folders"
   },
   "near_misses_csv": {
    "path": "forward/near_misses.csv",
