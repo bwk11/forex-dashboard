@@ -39,7 +39,7 @@
    ],
    "note": null,
    "reason": "weekly bearish, daily bearish, 4H bullish (2/3 aligned, W+D ideal); 4H AOI 206.839-207.215 (6 touches) broken by a 4H body close on Wed 16 Dec 18:00 UK, 19 retest wick(s) back to the AOI edge, 2 chop crossings",
-   "chart": "charts/scan4h_20261225_1013__charts__GBPJPY_SHORT_4H.png",
+   "chart": "charts/scan4h_20261225_1410__charts__GBPJPY_SHORT_4H.png",
    "plan": false,
    "seen_count": 1
   },
@@ -82,7 +82,7 @@
    ],
    "note": null,
    "reason": "weekly bearish, daily bearish, 4H bullish (2/3 aligned, W+D ideal); 4H AOI 173.084-173.335 (6 touches) broken by a 4H body close on Wed 16 Dec 18:00 UK, 22 retest wick(s) back to the AOI edge, 3 chop crossings",
-   "chart": "charts/scan4h_20261225_1013__charts__EURJPY_SHORT_4H.png",
+   "chart": "charts/scan4h_20261225_1410__charts__EURJPY_SHORT_4H.png",
    "plan": false,
    "seen_count": 1
   },
@@ -125,7 +125,7 @@
    ],
    "note": null,
    "reason": "weekly bullish, daily bullish, 4H bullish (3/3 aligned, W+D ideal); 4H AOI 0.59968-0.60102 (9 touches) broken by a 4H body close on Tue 15 Dec 06:00 UK, 20 retest wick(s) back to the AOI edge, 0 chop crossings",
-   "chart": "charts/scan4h_20261225_1013__charts__CADCHF_LONG_4H.png",
+   "chart": "charts/scan4h_20261225_1410__charts__CADCHF_LONG_4H.png",
    "plan": false,
    "seen_count": 1
   },

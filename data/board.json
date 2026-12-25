@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
- "generated_utc": "2026-12-25 10:16:24",
+ "generated_utc": "2026-12-25 14:11:50",
  "latest_scan": {
-  "scan": "scan4h_20261225_1013",
+  "scan": "scan4h_20261225_1410",
   "close_utc": "2026-12-25 06:00",
   "close_uk": "Fri 25 Dec 06:00",
-  "run_uk": "Fri 25 Dec 2026 10:14",
+  "run_uk": "Fri 25 Dec 2026 14:10",
   "in_session": false,
   "n_markets": 29,
   "forced": false
@@ -31,7 +31,7 @@
     "side": "Sell",
     "bar_close_utc": "2026-12-25 06:00",
     "bar_close_uk": "Fri 25 Dec 06:00",
-    "scan": "scan4h_20261225_1013",
+    "scan": "scan4h_20261225_1410",
     "in_session": true,
     "aoi": {
      "lo": 3649.8,
