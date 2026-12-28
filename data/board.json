@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "generated_utc": "2026-12-28 06:15:53",
+ "generated_utc": "2026-12-28 10:08:24",
  "latest_scan": {
-  "scan": "scan4h_20261228_0613",
-  "close_utc": "2026-12-28 06:00",
-  "close_uk": "Mon 28 Dec 06:00",
-  "run_uk": "Mon 28 Dec 2026 06:14",
+  "scan": "scan4h_20261228_1007",
+  "close_utc": "2026-12-28 10:00",
+  "close_uk": "Mon 28 Dec 10:00",
+  "run_uk": "Mon 28 Dec 2026 10:07",
   "in_session": true,
   "n_markets": 29,
   "forced": false
  },
  "next_scan": {
-  "close_uk": "Mon 28 Dec 10:00",
-  "close_utc": "2026-12-28 10:00"
+  "close_uk": "Mon 28 Dec 14:00",
+  "close_utc": "2026-12-28 14:00"
  },
  "reset": {
   "cutoff_uk": "Wed 09 Dec 18:00",
@@ -25,63 +25,63 @@
   "ready": [],
   "near_miss": [
    {
-    "pair": "EURUSD",
+    "pair": "USDCAD",
     "dp": 5,
-    "direction": "SHORT",
-    "side": "Sell",
-    "bar_close_utc": "2026-12-28 06:00",
-    "bar_close_uk": "Mon 28 Dec 06:00",
-    "scan": "scan4h_20261228_0613",
+    "direction": "LONG",
+    "side": "Buy",
+    "bar_close_utc": "2026-12-28 10:00",
+    "bar_close_uk": "Mon 28 Dec 10:00",
+    "scan": "scan4h_20261228_1007",
     "in_session": true,
     "aoi": {
-     "lo": 1.07087,
-     "hi": 1.07162,
+     "lo": 1.43211,
+     "hi": 1.43423,
      "tf": "4H",
-     "touches": 3
+     "touches": 8
     },
-    "entry": 1.06803,
-    "sl": 1.0721,
-    "tp": 1.05073,
-    "rr": 4.13,
-    "trigger": "true engulfing",
-    "reason": "W bear/D bear/4H bear (3/3) · true engulfing",
+    "entry": 1.43623,
+    "sl": 1.43142,
+    "tp": 1.44919,
+    "rr": 2.58,
+    "trigger": "rejection (not engulfing)",
+    "reason": "W bull/D bull/4H bear (2/3) · rejection (not engulfing)",
     "labels": {
-     "EMA": "with trend",
+     "EMA": "against (price on wrong side of 4H EMA50)",
      "news": "clear"
     },
     "tiered_category": "NEAR_MISS",
     "n_failed": 1,
     "failed": [
      {
-      "tag": "daily AOI",
-      "condition": "aoi",
-      "value": "4H zone, in current leg True, last body reaction 111.4w ago, opposing D/W AOI 4.1R away",
-      "threshold": "inside current W/D leg, reaction <= 26w, not trading into an opposing AOI (< 1R)"
+      "tag": "4H body close",
+      "condition": "candle",
+      "value": "rejection/pin, not an engulfing (body 0.30 ATR vs prior body 0.12 ATR)",
+      "threshold": "TRUE with-trend engulfing: body covers prior body (open to close), closes beyond it, body >= 0.3 ATR"
      }
     ],
-    "missing": "AOI"
+    "missing": "4H body close"
    },
    {
-    "pair": "NZDUSD",
+    "pair": "GBPNZD",
     "dp": 5,
     "direction": "SHORT",
     "side": "Sell",
-    "bar_close_utc": "2026-12-28 06:00",
-    "bar_close_uk": "Mon 28 Dec 06:00",
-    "scan": "scan4h_20261228_0613",
+    "bar_close_utc": "2026-12-28 10:00",
+    "bar_close_uk": "Mon 28 Dec 10:00",
+    "scan": "scan4h_20261228_1007",
     "in_session": true,
     "aoi": {
-     "lo": 0.53879,
-     "hi": 0.54001,
+     "lo": 2.3762,
+     "hi": 2.38039,
      "tf": "4H",
-     "touches": 7
+     "touches": 5
     },
-    "entry": 0.53699,
-    "sl": 0.54033,
-    "tp": 0.52985,
-    "rr": 2.0,
-    "trigger": "plain close",
-    "reason": "W bear/D bear/4H bull (2/3) · plain close",
+    "entry": 2.3751,
+    "sl": 2.38144,
+    "tp": 2.35899,
+    "rr": 2.36,
+    "trigger": "rejection (not engulfing)",
+    "reason": "W bull/D bear/4H bear (2/3) · rejection (not engulfing)",
     "labels": {
      "EMA": "with trend",
      "news": "clear"
@@ -92,7 +92,7 @@
      {
       "tag": "4H body close",
       "condition": "candle",
-      "value": "no engulfing (body 0.71 ATR vs prior body 0.49 ATR)",
+      "value": "rejection/pin, not an engulfing (body 0.32 ATR vs prior body 0.56 ATR)",
       "threshold": "TRUE with-trend engulfing: body covers prior body (open to close), closes beyond it, body >= 0.3 ATR"
      }
     ],
@@ -107,12 +107,11 @@
     "CADJPY",
     "AUDCHF",
     "NZDCHF",
-    "EURNZD",
-    "GBPNZD"
+    "EURNZD"
    ],
    "n_scanned": 29,
    "n_markets": 29,
-   "coverage": "29/29 scanned · 06:00 UK",
+   "coverage": "29/29 scanned · 10:00 UK",
    "rule": "both sides counter-trend or no AOI retested, and not listed above"
   }
  },
@@ -267,17 +266,17 @@
  ],
  "pile2_ranking": [
   {
-   "category": "other",
-   "resolved": 5,
-   "win_rate": 0.0,
-   "avg_r": 1.222,
-   "promotion_candidate": false
-  },
-  {
    "category": "daily AOI",
    "resolved": 5,
    "win_rate": 0.6,
    "avg_r": 1.07,
+   "promotion_candidate": false
+  },
+  {
+   "category": "other",
+   "resolved": 6,
+   "win_rate": 0.0,
+   "avg_r": 0.852,
    "promotion_candidate": false
   },
   {
@@ -289,9 +288,9 @@
   },
   {
    "category": "4H body close",
-   "resolved": 110,
-   "win_rate": 0.3727,
-   "avg_r": 0.411,
+   "resolved": 114,
+   "win_rate": 0.3684,
+   "avg_r": 0.423,
    "promotion_candidate": false
   },
   {

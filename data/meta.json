@@ -1,23 +1,23 @@
 {
  "schema_version": 1,
- "generated_utc": "2026-12-28 06:15:51",
- "generated_uk": "Mon 28 Dec 2026 06:15",
- "last_4h_close_utc": "2026-12-28 06:00",
- "last_4h_close_uk": "Mon 28 Dec 06:00",
- "last_scan": "scan4h_20261228_0613",
- "shown_scan": "scan4h_20261228_0613",
- "price_data_through_utc": "2026-12-28 06:00",
+ "generated_utc": "2026-12-28 10:08:23",
+ "generated_uk": "Mon 28 Dec 2026 10:08",
+ "last_4h_close_utc": "2026-12-28 10:00",
+ "last_4h_close_uk": "Mon 28 Dec 10:00",
+ "last_scan": "scan4h_20261228_1007",
+ "shown_scan": "scan4h_20261228_1007",
+ "price_data_through_utc": "2026-12-28 10:00",
  "weekly_structure_asof_uk": "Thu 24 Dec 22:00",
  "sources": {
   "scan4h": {
-   "path": "results/scan4h_20261228_0613",
+   "path": "results/scan4h_20261228_1007",
    "found": true,
-   "detail": "230 scan folders"
+   "detail": "231 scan folders"
   },
   "near_misses_csv": {
    "path": "forward/near_misses.csv",
    "found": true,
-   "detail": "111 rows"
+   "detail": "114 rows"
   },
   "sunday_data": {
    "path": "results/sunday_20261227/data.json",
@@ -59,9 +59,9 @@
  "counts": {
   "pairs": 29,
   "valid": 0,
-  "near_misses": 6,
+  "near_misses": 3,
   "out_of_session_recent": 0,
-  "entries": 228,
+  "entries": 231,
   "charts": 141
  },
  "disclaimer": "Alert/research only - not financial advice"
