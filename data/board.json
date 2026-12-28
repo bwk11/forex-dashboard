@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "generated_utc": "2026-12-28 14:09:29",
+ "generated_utc": "2026-12-28 18:14:49",
  "latest_scan": {
-  "scan": "scan4h_20261228_1407",
-  "close_utc": "2026-12-28 14:00",
-  "close_uk": "Mon 28 Dec 14:00",
-  "run_uk": "Mon 28 Dec 2026 14:08",
+  "scan": "scan4h_20261228_1813",
+  "close_utc": "2026-12-28 18:00",
+  "close_uk": "Mon 28 Dec 18:00",
+  "run_uk": "Mon 28 Dec 2026 18:13",
   "in_session": true,
   "n_markets": 29,
   "forced": false
  },
  "next_scan": {
-  "close_uk": "Mon 28 Dec 18:00",
-  "close_utc": "2026-12-28 18:00"
+  "close_uk": "Mon 28 Dec 22:00",
+  "close_utc": "2026-12-28 22:00"
  },
  "reset": {
   "cutoff_uk": "Wed 09 Dec 18:00",
@@ -29,20 +29,20 @@
     "dp": 3,
     "direction": "SHORT",
     "side": "Sell",
-    "bar_close_utc": "2026-12-28 14:00",
-    "bar_close_uk": "Mon 28 Dec 14:00",
-    "scan": "scan4h_20261228_1407",
+    "bar_close_utc": "2026-12-28 18:00",
+    "bar_close_uk": "Mon 28 Dec 18:00",
+    "scan": "scan4h_20261228_1813",
     "in_session": true,
     "aoi": {
-     "lo": 208.006,
-     "hi": 208.309,
-     "tf": "D",
-     "touches": 4
+     "lo": 207.772,
+     "hi": 208.223,
+     "tf": "4H",
+     "touches": 15
     },
-    "entry": 207.741,
-    "sl": 208.431,
-    "tp": 206.07,
-    "rr": 2.3,
+    "entry": 207.545,
+    "sl": 208.343,
+    "tp": 205.419,
+    "rr": 2.55,
     "trigger": "plain close",
     "reason": "W bear/D bear/4H bull (2/3) · plain close",
     "labels": {
@@ -55,12 +55,12 @@
      {
       "tag": "4H body close",
       "condition": "candle",
-      "value": "no engulfing (body 0.29 ATR vs prior body 1.03 ATR)",
+      "value": "no engulfing (body 0.41 ATR vs prior body 0.29 ATR)",
       "threshold": "TRUE with-trend engulfing: body covers prior body (open to close), closes beyond it, body >= 0.3 ATR"
      }
     ],
     "missing": "4H body close",
-    "chart": "charts/scan4h_20261228_1407__charts__GBPJPY_SHORT_4H.png"
+    "chart": "charts/scan4h_20261228_1813__charts__GBPJPY_SHORT_4H.png"
    }
   ],
   "missed": [],
@@ -70,12 +70,13 @@
     "GBPCAD",
     "CADJPY",
     "AUDCHF",
+    "NZDCHF",
     "EURNZD",
     "GBPNZD"
    ],
    "n_scanned": 29,
    "n_markets": 29,
-   "coverage": "29/29 scanned · 14:00 UK",
+   "coverage": "29/29 scanned · 18:00 UK",
    "rule": "both sides counter-trend or no AOI retested, and not listed above"
   }
  },
@@ -225,6 +226,13 @@
    "direction": "LONG",
    "bar_close_utc": "2026-12-28 06:00",
    "reason": "Visual reject: the 4H is still in a lower-high down-leg from about 2.00. The move up came from a weekend gap (Fri close 1.96038 to Sun open 1.96643), not a body-close break-and-retest. Trigger O1.96518 C1.96649 is a 13-pip candle that only matches the prior bearish body by 0.6 pip, closes about 43 pips above the zone, and EMA is against. Not a clean retest.",
+   "rule": "other"
+  },
+  {
+   "pair": "USDCAD",
+   "direction": "LONG",
+   "bar_close_utc": "2026-12-28 18:00",
+   "reason": "Visual reject: price is going sideways in a 1.4334-1.4374 holiday range above the 1.43211-1.43423 zone (4 closes across the zone middle) after a lower-high down-leg from 1.449. Trigger O1.43564 C1.43704 is a 14-pip candle over a 6-pip bearish body, closes about 28 pips (1.15 ATR) above the zone, so not entered at the zone edge, and there was no clean retest into the zone. Small, weak candles.",
    "rule": "other"
   }
  ],
