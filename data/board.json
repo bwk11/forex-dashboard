@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "generated_utc": "2026-12-28 18:14:49",
+ "generated_utc": "2026-12-28 22:13:40",
  "latest_scan": {
-  "scan": "scan4h_20261228_1813",
-  "close_utc": "2026-12-28 18:00",
-  "close_uk": "Mon 28 Dec 18:00",
-  "run_uk": "Mon 28 Dec 2026 18:13",
-  "in_session": true,
+  "scan": "scan4h_20261228_2212",
+  "close_utc": "2026-12-28 22:00",
+  "close_uk": "Mon 28 Dec 22:00",
+  "run_uk": "Mon 28 Dec 2026 22:12",
+  "in_session": false,
   "n_markets": 29,
   "forced": false
  },
  "next_scan": {
-  "close_uk": "Mon 28 Dec 22:00",
-  "close_utc": "2026-12-28 22:00"
+  "close_uk": "Tue 29 Dec 02:00",
+  "close_utc": "2026-12-29 02:00"
  },
  "reset": {
   "cutoff_uk": "Wed 09 Dec 18:00",
@@ -25,42 +25,41 @@
   "ready": [],
   "near_miss": [
    {
-    "pair": "GBPJPY",
-    "dp": 3,
+    "pair": "EURCAD",
+    "dp": 5,
     "direction": "SHORT",
     "side": "Sell",
-    "bar_close_utc": "2026-12-28 18:00",
-    "bar_close_uk": "Mon 28 Dec 18:00",
-    "scan": "scan4h_20261228_1813",
-    "in_session": true,
+    "bar_close_utc": "2026-12-28 22:00",
+    "bar_close_uk": "Mon 28 Dec 22:00",
+    "scan": "scan4h_20261228_2212",
+    "in_session": false,
     "aoi": {
-     "lo": 207.772,
-     "hi": 208.223,
+     "lo": 1.53215,
+     "hi": 1.53454,
      "tf": "4H",
-     "touches": 15
+     "touches": 6
     },
-    "entry": 207.545,
-    "sl": 208.343,
-    "tp": 205.419,
-    "rr": 2.55,
-    "trigger": "plain close",
-    "reason": "W bear/D bear/4H bull (2/3) · plain close",
+    "entry": 1.53079,
+    "sl": 1.5352,
+    "tp": 1.51429,
+    "rr": 3.48,
+    "trigger": "true engulfing",
+    "reason": "W bear/D bear/4H bear (3/3) · true engulfing",
     "labels": {
-     "EMA": "against (price on wrong side of 4H EMA50)",
+     "EMA": "with trend",
      "news": "clear"
     },
-    "tiered_category": "NEAR_MISS",
+    "tiered_category": "OUT_OF_SESSION",
     "n_failed": 1,
     "failed": [
      {
-      "tag": "4H body close",
-      "condition": "candle",
-      "value": "no engulfing (body 0.41 ATR vs prior body 0.29 ATR)",
-      "threshold": "TRUE with-trend engulfing: body covers prior body (open to close), closes beyond it, body >= 0.3 ATR"
+      "tag": "session window",
+      "condition": "session",
+      "value": "Mon 28 Dec 2026 22:00",
+      "threshold": "Mon-Thu 06/10/14/18 UK"
      }
     ],
-    "missing": "4H body close",
-    "chart": "charts/scan4h_20261228_1813__charts__GBPJPY_SHORT_4H.png"
+    "missing": "Session"
    }
   ],
   "missed": [],
@@ -68,7 +67,6 @@
    "pairs": [
     "EURGBP",
     "GBPCAD",
-    "CADJPY",
     "AUDCHF",
     "NZDCHF",
     "EURNZD",
@@ -76,7 +74,7 @@
    ],
    "n_scanned": 29,
    "n_markets": 29,
-   "coverage": "29/29 scanned · 18:00 UK",
+   "coverage": "29/29 scanned · 22:00 UK",
    "rule": "both sides counter-trend or no AOI retested, and not listed above"
   }
  },
