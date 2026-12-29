@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "generated_utc": "2026-12-29 10:15:43",
+ "generated_utc": "2026-12-29 14:14:12",
  "latest_scan": {
-  "scan": "scan4h_20261229_1014",
-  "close_utc": "2026-12-29 10:00",
-  "close_uk": "Tue 29 Dec 10:00",
-  "run_uk": "Tue 29 Dec 2026 10:14",
+  "scan": "scan4h_20261229_1412",
+  "close_utc": "2026-12-29 14:00",
+  "close_uk": "Tue 29 Dec 14:00",
+  "run_uk": "Tue 29 Dec 2026 14:12",
   "in_session": true,
   "n_markets": 29,
   "forced": false
  },
  "next_scan": {
-  "close_uk": "Tue 29 Dec 14:00",
-  "close_utc": "2026-12-29 14:00"
+  "close_uk": "Tue 29 Dec 18:00",
+  "close_utc": "2026-12-29 18:00"
  },
  "reset": {
   "cutoff_uk": "Wed 09 Dec 18:00",
@@ -23,45 +23,7 @@
  "source": "tiered",
  "sections": {
   "ready": [],
-  "near_miss": [
-   {
-    "pair": "GBPNZD",
-    "dp": 5,
-    "direction": "SHORT",
-    "side": "Sell",
-    "bar_close_utc": "2026-12-29 10:00",
-    "bar_close_uk": "Tue 29 Dec 10:00",
-    "scan": "scan4h_20261229_1014",
-    "in_session": true,
-    "aoi": {
-     "lo": 2.3786,
-     "hi": 2.38039,
-     "tf": "4H",
-     "touches": 4
-    },
-    "entry": 2.37603,
-    "sl": 2.38136,
-    "tp": 2.35899,
-    "rr": 2.94,
-    "trigger": "plain close",
-    "reason": "W bull/D bear/4H bear (2/3) · plain close",
-    "labels": {
-     "EMA": "with trend",
-     "news": "clear"
-    },
-    "tiered_category": "NEAR_MISS",
-    "n_failed": 1,
-    "failed": [
-     {
-      "tag": "4H body close",
-      "condition": "candle",
-      "value": "no engulfing (body 0.27 ATR vs prior body 0.44 ATR)",
-      "threshold": "TRUE with-trend engulfing: body covers prior body (open to close), closes beyond it, body >= 0.3 ATR"
-     }
-    ],
-    "missing": "4H body close"
-   }
-  ],
+  "near_miss": [],
   "missed": [],
   "clean": {
    "pairs": [
@@ -69,11 +31,12 @@
     "GBPCAD",
     "AUDCHF",
     "NZDCHF",
-    "EURNZD"
+    "EURNZD",
+    "GBPNZD"
    ],
    "n_scanned": 29,
    "n_markets": 29,
-   "coverage": "29/29 scanned · 10:00 UK",
+   "coverage": "29/29 scanned · 14:00 UK",
    "rule": "both sides counter-trend or no AOI retested, and not listed above"
   }
  },
@@ -245,6 +208,34 @@
    "bar_close_utc": "2026-12-29 10:00",
    "reason": "Visual reject: choppy week-long holiday range around the 1.53215-1.53454 zone (scanner's own per-market check counts 11 closes across the zone middle). Trigger O1.53221 C1.53126 is a 9.5-pip bearish candle over a 2.5-pip prior body, with a 17-pip upper wick, closing only 9 pips below the zone. Small, weak candles; chart doesn't look right.",
    "rule": "other"
+  },
+  {
+   "pair": "GBPNZD",
+   "direction": "LONG",
+   "bar_close_utc": "2026-12-29 14:00",
+   "reason": "Visual reject: 4H is still a lower-high down-leg from 2.41. Price sat sideways inside the 2.37302-2.37644 zone for two days (closes 2.3747-2.3771) and the trigger O2.37603 C2.38192 is the first breakout candle, not a break-and-retest; it closes straight into the 2.380 lower high. No retest yet.",
+   "rule": "other"
+  },
+  {
+   "pair": "NZDUSD",
+   "direction": "SHORT",
+   "bar_close_utc": "2026-12-29 14:00",
+   "reason": "Visual reject: week-long sideways holiday range 0.5365-0.5392 under the 0.53879-0.54001 zone after a 4H up-leg from 0.531. Trigger O0.53811 C0.53679 (13 pips) closes in the middle of that range; choppy chart, doesn't look right.",
+   "rule": "other"
+  },
+  {
+   "pair": "GBPAUD",
+   "direction": "LONG",
+   "bar_close_utc": "2026-12-29 14:00",
+   "reason": "Visual reject: same as 28 Dec 06:00 - 4H still a lower-high down-leg from 2.00, price ranging 1.958-1.968 at the lows with closes back and forth across the 1.95894-1.96218 zone. Trigger O1.95984 C1.96465 closes inside that range; no clean body-close break-and-retest.",
+   "rule": "other"
+  },
+  {
+   "pair": "CHFJPY",
+   "direction": "SHORT",
+   "bar_close_utc": "2026-12-29 14:00",
+   "reason": "Visual reject: selling against a clean 4H up-leg from 185.4; price has gone sideways inside the 188.002-188.345 zone for two days (6 closes inside it). Trigger O188.321 C187.972 closes only 3 pips under the zone; no body-close break-and-retest, choppy.",
+   "rule": "other"
   }
  ],
  "pile2_ranking": [
@@ -264,16 +255,16 @@
   },
   {
    "category": "session window",
-   "resolved": 21,
-   "win_rate": 0.381,
-   "avg_r": 0.548,
+   "resolved": 22,
+   "win_rate": 0.3636,
+   "avg_r": 0.478,
    "promotion_candidate": false
   },
   {
    "category": "4H body close",
-   "resolved": 116,
-   "win_rate": 0.3621,
-   "avg_r": 0.399,
+   "resolved": 119,
+   "win_rate": 0.3529,
+   "avg_r": 0.363,
    "promotion_candidate": false
   },
   {
