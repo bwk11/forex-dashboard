@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "generated_utc": "2026-12-29 18:10:54",
+ "generated_utc": "2026-12-29 22:15:24",
  "latest_scan": {
-  "scan": "scan4h_20261229_1808",
-  "close_utc": "2026-12-29 18:00",
-  "close_uk": "Tue 29 Dec 18:00",
-  "run_uk": "Tue 29 Dec 2026 18:09",
-  "in_session": true,
+  "scan": "scan4h_20261229_2214",
+  "close_utc": "2026-12-29 22:00",
+  "close_uk": "Tue 29 Dec 22:00",
+  "run_uk": "Tue 29 Dec 2026 22:14",
+  "in_session": false,
   "n_markets": 29,
   "forced": false
  },
  "next_scan": {
-  "close_uk": "Tue 29 Dec 22:00",
-  "close_utc": "2026-12-29 22:00"
+  "close_uk": "Wed 30 Dec 02:00",
+  "close_utc": "2026-12-30 02:00"
  },
  "reset": {
   "cutoff_uk": "Wed 09 Dec 18:00",
@@ -22,7 +22,9 @@
  "legend": "Ready: all rules · Near miss: 1 away · Missed: earlier valid",
  "source": "tiered",
  "sections": {
-  "ready": [
+  "ready": [],
+  "near_miss": [],
+  "missed": [
    {
     "pair": "EURJPY",
     "dp": 3,
@@ -49,7 +51,9 @@
      "news": "clear"
     },
     "tiered_category": "VALID",
-    "n_failed": 0
+    "n_failed": 0,
+    "what_happened": "moved 7 pips in favour (best 17) · valid Tue 29 Dec 18:00 UK",
+    "result_r": null
    },
    {
     "pair": "GBPJPY",
@@ -77,86 +81,11 @@
      "news": "clear"
     },
     "tiered_category": "VALID",
-    "n_failed": 0
+    "n_failed": 0,
+    "what_happened": "moved 1 pips against · valid Tue 29 Dec 18:00 UK",
+    "result_r": null
    }
   ],
-  "near_miss": [
-   {
-    "pair": "NZDUSD",
-    "dp": 5,
-    "direction": "SHORT",
-    "side": "Sell",
-    "bar_close_utc": "2026-12-29 18:00",
-    "bar_close_uk": "Tue 29 Dec 18:00",
-    "scan": "scan4h_20261229_1808",
-    "in_session": true,
-    "aoi": {
-     "lo": 0.53879,
-     "hi": 0.54001,
-     "tf": "4H",
-     "touches": 7
-    },
-    "entry": 0.53631,
-    "sl": 0.54038,
-    "tp": 0.52773,
-    "rr": 2.0,
-    "trigger": "plain close",
-    "reason": "W bear/D bear/4H bear (3/3) · plain close",
-    "labels": {
-     "EMA": "with trend",
-     "news": "clear"
-    },
-    "tiered_category": "NEAR_MISS",
-    "n_failed": 1,
-    "failed": [
-     {
-      "tag": "4H body close",
-      "condition": "candle",
-      "value": "no engulfing (body 0.35 ATR vs prior body 0.90 ATR)",
-      "threshold": "TRUE with-trend engulfing: body covers prior body (open to close), closes beyond it, body >= 0.3 ATR"
-     }
-    ],
-    "missing": "4H body close"
-   },
-   {
-    "pair": "CHFJPY",
-    "dp": 3,
-    "direction": "SHORT",
-    "side": "Sell",
-    "bar_close_utc": "2026-12-29 18:00",
-    "bar_close_uk": "Tue 29 Dec 18:00",
-    "scan": "scan4h_20261229_1808",
-    "in_session": true,
-    "aoi": {
-     "lo": 188.002,
-     "hi": 188.345,
-     "tf": "4H",
-     "touches": 5
-    },
-    "entry": 187.56,
-    "sl": 188.633,
-    "tp": 185.23,
-    "rr": 2.1,
-    "trigger": "plain close",
-    "reason": "W bear/D bear/4H bull (2/3) · plain close",
-    "labels": {
-     "EMA": "against (price on wrong side of 4H EMA50)",
-     "news": "clear"
-    },
-    "tiered_category": "NEAR_MISS",
-    "n_failed": 1,
-    "failed": [
-     {
-      "tag": "4H body close",
-      "condition": "candle",
-      "value": "no engulfing (body 0.91 ATR vs prior body 0.77 ATR)",
-      "threshold": "TRUE with-trend engulfing: body covers prior body (open to close), closes beyond it, body >= 0.3 ATR"
-     }
-    ],
-    "missing": "4H body close"
-   }
-  ],
-  "missed": [],
   "clean": {
    "pairs": [
     "EURGBP",
@@ -168,7 +97,7 @@
    ],
    "n_scanned": 29,
    "n_markets": 29,
-   "coverage": "29/29 scanned · 18:00 UK",
+   "coverage": "29/29 scanned · 22:00 UK",
    "rule": "both sides counter-trend or no AOI retested, and not listed above"
   }
  },
