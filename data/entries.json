@@ -1,6 +1,44 @@
 {
  "entries": [
   {
+   "id": "20261230_0600_USDCAD_LONG",
+   "type": "near_miss",
+   "pair": "USDCAD",
+   "dp": 5,
+   "direction": "LONG",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-12-30 06:00",
+   "date_uk": "Wed 30 Dec 06:00",
+   "entry": 1.44173,
+   "sl": 1.43643,
+   "tp": 1.45277,
+   "rr": 2.0,
+   "aoi": {
+    "lo": 1.43705,
+    "hi": 1.43862
+   },
+   "status": "near-miss (upstream log)",
+   "outcome": "unknown",
+   "outcome_r": null,
+   "exit_utc": null,
+   "outcome_source": null,
+   "failed": [
+    {
+     "category": "body_close",
+     "tag": "4H body close",
+     "condition": "candle",
+     "value": "no engulfing (body 0.17 ATR vs prior body 0.31 ATR)",
+     "threshold": "TRUE with-trend engulfing: body covers prior body (open to close), closes beyond it, body >= 0.3 ATR",
+     "detail": null
+    }
+   ],
+   "note": null,
+   "reason": null,
+   "chart": null,
+   "plan": false,
+   "seen_count": 1
+  },
+  {
    "id": "20261229_1800_CHFJPY_SHORT",
    "type": "near_miss",
    "pair": "CHFJPY",
@@ -100,9 +138,9 @@
     "hi": 208.478
    },
    "status": "invalidated",
-   "outcome": "open",
-   "outcome_r": null,
-   "exit_utc": null,
+   "outcome": "TP",
+   "outcome_r": 2.38,
+   "exit_utc": "2026-12-30 04:00",
    "outcome_source": "simulated",
    "failed": [
     {
@@ -226,7 +264,8 @@
    "reason": null,
    "chart": null,
    "plan": false,
-   "seen_count": 1
+   "seen_count": 2,
+   "last_seen_utc": "2026-12-30 06:00"
   },
   {
    "id": "20261229_1000_GBPNZD_SHORT",
@@ -2248,9 +2287,9 @@
     "hi": 0.77402
    },
    "status": "near-miss (upstream log)",
-   "outcome": "open",
-   "outcome_r": null,
-   "exit_utc": null,
+   "outcome": "SL",
+   "outcome_r": -1.0,
+   "exit_utc": "2026-12-30 02:00",
    "outcome_source": "simulated",
    "failed": [
     {
@@ -9924,12 +9963,12 @@
  ],
  "summary": {
   "all": {
-   "count": 240,
-   "closed": 184,
+   "count": 241,
+   "closed": 185,
    "wins": 56,
-   "win_rate": 0.304,
+   "win_rate": 0.303,
    "avg_r": -0.22,
-   "total_r": -39.71
+   "total_r": -40.71
   },
   "logged_only": {
    "count": 19,
@@ -9949,12 +9988,12 @@
     "total_r": -0.68
    },
    "near_miss": {
-    "count": 176,
-    "closed": 135,
+    "count": 177,
+    "closed": 136,
     "wins": 48,
-    "win_rate": 0.356,
-    "avg_r": -0.14,
-    "total_r": -19.19
+    "win_rate": 0.353,
+    "avg_r": -0.15,
+    "total_r": -20.19
    },
    "out_of_session": {
     "count": 46,
