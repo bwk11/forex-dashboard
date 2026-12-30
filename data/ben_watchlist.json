@@ -1,537 +1,353 @@
 {
  "schema_version": 1,
- "week_of": "Mon 14 Dec 2026",
+ "week_of": "Mon 28 Dec 2026",
  "last_checked_close_uk": "Wed 30 Dec 06:00",
  "price_asof_uk": "Wed 30 Dec 06:00",
  "counts": {
-  "invalidated": 5,
-  "waiting": 4,
-  "at_aoi": 1,
-  "skip": 4
+  "waiting": 6,
+  "invalidated": 2,
+  "skip": 1
  },
  "items": [
   {
-   "id": "USDJPY_L",
-   "pair": "USDJPY",
-   "dir": "LONG",
-   "verdict": "STRONG",
-   "src": "Ben",
-   "tf": "Bull/Bull/Bull",
-   "aoi": [
-    161.19,
-    161.29
-   ],
-   "aoi2": [
-    160.81,
-    161.07
-   ],
-   "aoi_tf": "4H",
-   "trigger": "Dip to AOI, then bullish engulfing close ~161.40",
-   "entry": 161.4,
-   "sl": 160.92,
-   "tp": 162.55,
-   "rr": 2.3,
-   "lots105": 0.45,
-   "lots200": 0.85,
-   "spread_pips": 1,
-   "pip": 0.01,
-   "dp": 3,
-   "change": "SL to 160.92 (yours 84 pips, 1:1.4); AOI nearer price",
-   "inval": {
-    "side": "below",
-    "level": 160.92
-   },
-   "chart": "ben_charts/01_USDJPY_LONG.png",
-   "status": {
-    "price": 162.553,
-    "dist_pips": 126.3,
-    "last_close_uk": "Wed 30 Dec 06:00",
-    "price_asof_uk": "Wed 30 Dec 06:00",
-    "state": "invalidated",
-    "label": "Invalidated",
-    "detail": "4H closed beyond 160.92 at Fri 06:00"
-   }
-  },
-  {
-   "id": "AUDJPY_S",
+   "id": "AUDJPY_S_20261228",
    "pair": "AUDJPY",
    "dir": "SHORT",
    "verdict": "WATCH",
-   "src": "Ben",
-   "priority": true,
-   "tf": "Bear/Bear/Bear",
+   "src": "Sunday review",
+   "tf": "",
    "aoi": [
-    105.6,
-    105.98
+    106.287,
+    106.587
    ],
-   "aoi2": [
-    104.68,
-    104.93
-   ],
-   "aoi_tf": "4H",
-   "trigger": "Rally to AOI, then bearish engulfing close 105.65+",
-   "entry": 105.7,
-   "sl": 106.17,
-   "tp": 104.55,
-   "rr": 2.3,
-   "lots105": 0.45,
-   "lots200": 0.85,
-   "spread_pips": 2,
+   "aoi_tf": "D",
+   "trigger": "Rally into 106.29-106.59, then a true bearish 4H engulfing closing back below 106.29",
+   "entry": 106.25,
+   "sl": 106.9,
+   "tp": 104.85,
+   "rr": 2.06,
+   "lots105": 0.32,
+   "lots200": 0.62,
+   "spread_pips": 2.0,
    "pip": 0.01,
    "dp": 3,
-   "change": "SELL, not buy: your long was against all 3 trends",
    "inval": {
     "side": "above",
-    "level": 106.17
+    "level": 106.9
    },
-   "chart": "ben_charts/12_AUDJPY_REDO.png",
-   "alt": "Backup: 4H close below 104.68, retest, entry 104.62, SL 105.10, TP 102.65",
+   "chart": "ben_charts/ben_watchlist_20261228__01_AUDJPY.png",
+   "track_wicks": true,
+   "priority": true,
+   "alt": "Same yen idea as EURJPY; only one first if both trigger",
    "status": {
     "price": 105.558,
-    "dist_pips": 4.2,
+    "dist_pips": 72.9,
     "last_close_uk": "Wed 30 Dec 06:00",
     "price_asof_uk": "Wed 30 Dec 06:00",
-    "state": "invalidated",
-    "label": "Invalidated",
-    "detail": "4H closed beyond 106.17 at Tue 10:00"
+    "state": "waiting",
+    "label": "Waiting",
+    "detail": "73 pips to the AOI"
    }
   },
   {
-   "id": "EURJPY_S",
+   "id": "EURJPY_S_20261228",
    "pair": "EURJPY",
    "dir": "SHORT",
    "verdict": "WATCH",
-   "src": "Bot pick",
-   "priority": true,
-   "tf": "Bear/Bear/Bear",
+   "src": "Sunday review",
+   "tf": "",
    "aoi": [
-    174.54,
-    174.94
-   ],
-   "aoi2": [
     173.32,
     173.65
    ],
    "aoi_tf": "4H",
-   "trigger": "Rally to AOI, then bearish engulfing close 174.61+",
-   "entry": 174.65,
-   "sl": 175.05,
-   "tp": 173.65,
-   "rr": 2.3,
-   "lots105": 0.52,
-   "lots200": 0.99,
-   "spread_pips": 2,
+   "trigger": "Retest 173.32-173.65 from below, then a true bearish 4H engulfing",
+   "entry": 173.28,
+   "sl": 173.95,
+   "tp": 171.55,
+   "rr": 2.48,
+   "lots105": 0.44,
+   "lots200": 0.83,
+   "spread_pips": 2.0,
    "pip": 0.01,
    "dp": 3,
-   "change": "New: retest of the zone broken Thu. Floor sell 173.32 kept as backup",
    "inval": {
     "side": "above",
-    "level": 175.05
+    "level": 173.95
    },
-   "chart": "ben_charts/13_EURJPY_SHORT.png",
+   "chart": "ben_charts/ben_watchlist_20261228__02_EURJPY.png",
+   "track_wicks": true,
+   "priority": true,
    "status": {
     "price": 172.755,
     "dist_pips": 56.5,
     "last_close_uk": "Wed 30 Dec 06:00",
     "price_asof_uk": "Wed 30 Dec 06:00",
-    "state": "waiting",
-    "label": "Waiting",
-    "detail": "56 pips to the AOI"
+    "state": "invalidated",
+    "label": "Invalidated",
+    "detail": "Price reached SL 173.95 at Mon 28 Dec 10:00"
    }
   },
   {
-   "id": "USDCAD_L",
+   "id": "USDCAD_L_20261228",
    "pair": "USDCAD",
    "dir": "LONG",
    "verdict": "WATCH",
-   "src": "Bot pick",
-   "priority": true,
-   "tf": "Bull/Bull/Bull",
+   "src": "Sunday review",
+   "tf": "",
    "aoi": [
-    1.4338,
-    1.4361
+    1.42593,
+    1.42801
    ],
-   "aoi_tf": "4H",
-   "trigger": "Dip to AOI, then bullish engulfing close 1.4369 or lower",
-   "entry": 1.4365,
-   "sl": 1.4322,
-   "tp": 1.447,
-   "rr": 2.3,
-   "lots105": 0.44,
-   "lots200": 0.83,
+   "aoi_tf": "D",
+   "trigger": "Dip into 1.4259-1.4280, then a true bullish 4H engulfing closing back above 1.4280",
+   "entry": 1.4285,
+   "sl": 1.4245,
+   "tp": 1.44,
+   "rr": 2.73,
+   "lots105": 0.46,
+   "lots200": 0.88,
    "spread_pips": 1.5,
    "pip": 0.0001,
    "dp": 5,
-   "change": "New: retest done Fri; needs a dip. Double top 1.4414 on the way",
    "inval": {
     "side": "below",
-    "level": 1.4322
+    "level": 1.4245
    },
-   "chart": "ben_charts/14_USDCAD_LONG.png",
+   "chart": "ben_charts/ben_watchlist_20261228__03_USDCAD.png",
+   "track_wicks": true,
+   "priority": true,
    "status": {
     "price": 1.44173,
-    "dist_pips": 56.3,
-    "last_close_uk": "Wed 30 Dec 06:00",
-    "price_asof_uk": "Wed 30 Dec 06:00",
-    "state": "invalidated",
-    "label": "Invalidated",
-    "detail": "4H closed beyond 1.4322 at Fri 02:00"
-   }
-  },
-  {
-   "id": "GBPAUD_L",
-   "pair": "GBPAUD",
-   "dir": "LONG",
-   "verdict": "WATCH",
-   "src": "Ben",
-   "tf": "Bull/Bull/Bull",
-   "aoi": [
-    1.977,
-    1.9798
-   ],
-   "aoi_tf": "4H",
-   "trigger": "Bullish engulfing in AOI, close 1.9806 or lower",
-   "entry": 1.9806,
-   "sl": 1.97627,
-   "tp": 1.9906,
-   "rr": 2,
-   "lots105": 0.44,
-   "lots200": 0.84,
-   "spread_pips": 3.5,
-   "pip": 0.0001,
-   "dp": 5,
-   "change": "TP to 1.9906 (under 1.9909 double top); entry must be 1.9806 or lower",
-   "inval": {
-    "side": "below",
-    "level": 1.97627
-   },
-   "chart": "ben_charts/02_GBPAUD_LONG.png",
-   "status": {
-    "price": 1.96049,
-    "dist_pips": 165.1,
-    "last_close_uk": "Wed 30 Dec 06:00",
-    "price_asof_uk": "Wed 30 Dec 06:00",
-    "state": "invalidated",
-    "label": "Invalidated",
-    "detail": "4H closed beyond 1.97627 at Fri 18:00"
-   }
-  },
-  {
-   "id": "EURUSD_S",
-   "pair": "EURUSD",
-   "dir": "SHORT",
-   "verdict": "WATCH",
-   "src": "Ben",
-   "tf": "Bear/Bear/Bear",
-   "aoi": [
-    1.0806,
-    1.0837
-   ],
-   "aoi_tf": "4H",
-   "trigger": "Bounce to AOI, then bearish engulfing close 1.0805+",
-   "entry": 1.0815,
-   "sl": 1.0856,
-   "tp": 1.07,
-   "rr": 2.7,
-   "lots105": 0.32,
-   "lots200": 0.61,
-   "spread_pips": 1,
-   "pip": 0.0001,
-   "dp": 5,
-   "change": "SL to 1.0856 (yours 1.08418 sits inside the 1.0850 high)",
-   "inval": {
-    "side": "above",
-    "level": 1.0856
-   },
-   "chart": "ben_charts/03_EURUSD_SHORT.png",
-   "status": {
-    "price": 1.06272,
-    "dist_pips": 178.8,
+    "dist_pips": 137.2,
     "last_close_uk": "Wed 30 Dec 06:00",
     "price_asof_uk": "Wed 30 Dec 06:00",
     "state": "waiting",
     "label": "Waiting",
-    "detail": "179 pips to the AOI"
+    "detail": "137 pips to the AOI. Price already reached TP at Tue 29 Dec 18:00"
    }
   },
   {
-   "id": "CHFJPY_S",
-   "pair": "CHFJPY",
-   "dir": "SHORT",
-   "verdict": "WATCH",
-   "src": "Ben",
-   "tf": "Bear/Bear/Bear",
+   "id": "CADJPY_20261228",
+   "pair": "CADJPY",
+   "dir": "",
+   "verdict": "SKIP",
+   "src": "Sunday review",
+   "tf": "",
    "aoi": [
-    187.67,
-    188.15
+    113.29,
+    113.56
    ],
    "aoi_tf": "4H",
-   "trigger": "Rally to AOI, then bearish engulfing",
-   "entry": 187.6,
-   "sl": 188.5,
-   "tp": 185.7,
-   "rr": 2,
-   "lots105": 0.24,
-   "lots200": 0.45,
-   "spread_pips": 2.5,
-   "pip": 0.01,
+   "trigger": "Skip: no trade plan",
+   "entry": null,
+   "sl": null,
+   "tp": null,
    "dp": 3,
-   "change": "SL to 188.50 (yours 158 pips, 1:1.1); AOI 90 to 48 pips",
-   "inval": {
-    "side": "above",
-    "level": 188.5
-   },
-   "chart": "ben_charts/04_CHFJPY_SHORT.png",
+   "pip": 0.01,
+   "chart": null,
    "status": {
-    "price": 187.475,
-    "dist_pips": 19.5,
+    "price": 112.77,
+    "dist_pips": 52.0,
     "last_close_uk": "Wed 30 Dec 06:00",
     "price_asof_uk": "Wed 30 Dec 06:00",
-    "state": "at_aoi",
-    "label": "Touched AOI",
-    "detail": "Last 4H touched the zone, waiting for the engulfing"
+    "state": "skip",
+    "label": "Skip",
+    "detail": ""
    }
   },
   {
-   "id": "GBPCHF_L",
+   "id": "XAUUSD_S_20261228",
+   "pair": "XAUUSD",
+   "dir": "SHORT",
+   "verdict": "WATCH",
+   "src": "Sunday review",
+   "tf": "",
+   "aoi": [
+    3643.5,
+    3654.0
+   ],
+   "aoi_tf": "4H",
+   "trigger": "Rally into 3643-3654, then a true bearish 4H engulfing closing back below 3643",
+   "entry": 3638.0,
+   "sl": 3668.0,
+   "tp": 3570.0,
+   "rr": 2.23,
+   "lots105": 0.04,
+   "lots200": 0.08,
+   "spread_pips": 30.0,
+   "pip": 0.01,
+   "dp": 2,
+   "inval": {
+    "side": "above",
+    "level": 3668.0
+   },
+   "chart": "ben_charts/ben_watchlist_20261228__04_XAUUSD.png",
+   "track_wicks": true,
+   "status": {
+    "price": 3566.47,
+    "dist_pips": 7703.5,
+    "last_close_uk": "Wed 30 Dec 06:00",
+    "price_asof_uk": "Wed 30 Dec 06:00",
+    "state": "waiting",
+    "label": "Waiting",
+    "detail": "$77.03 to the AOI. Price already reached TP at Tue 29 Dec 18:00"
+   }
+  },
+  {
+   "id": "GBPCHF_L_20261228",
    "pair": "GBPCHF",
    "dir": "LONG",
    "verdict": "WATCH",
-   "src": "Ben",
-   "tf": "Bull/Bull/Bear",
+   "src": "Sunday review",
+   "tf": "",
    "aoi": [
-    1.111,
-    1.1135
+    1.10008,
+    1.1024
    ],
-   "aoi_tf": "4H",
-   "trigger": "Dip into AOI, bullish engulfing close 1.1118 or lower",
-   "entry": 1.1118,
-   "sl": 1.1084,
-   "tp": 1.1196,
-   "rr": 2,
-   "lots105": 0.31,
-   "lots200": 0.59,
+   "aoi_tf": "W",
+   "trigger": "Hold of 1.1001-1.1024, then a true bullish 4H engulfing closing back above 1.1024",
+   "entry": 1.103,
+   "sl": 1.099,
+   "tp": 1.1125,
+   "rr": 2.1,
+   "lots105": 0.26,
+   "lots200": 0.5,
    "spread_pips": 3.5,
    "pip": 0.0001,
    "dp": 5,
-   "change": "Entry 1.1118 or lower, SL 1.1084 (yours 1:1.8, SL on the low)",
    "inval": {
     "side": "below",
-    "level": 1.1084
+    "level": 1.099
    },
-   "chart": "ben_charts/05_GBPCHF_LONG.png",
+   "chart": "ben_charts/ben_watchlist_20261228__05_GBPCHF.png",
+   "track_wicks": true,
    "status": {
     "price": 1.10396,
-    "dist_pips": 70.4,
+    "dist_pips": 15.6,
+    "last_close_uk": "Wed 30 Dec 06:00",
+    "price_asof_uk": "Wed 30 Dec 06:00",
+    "state": "waiting",
+    "label": "Waiting",
+    "detail": "16 pips to the AOI"
+   }
+  },
+  {
+   "id": "EURAUD_L_20261228",
+   "pair": "EURAUD",
+   "dir": "LONG",
+   "verdict": "WATCH",
+   "src": "Sunday review",
+   "tf": "",
+   "aoi": [
+    1.63969,
+    1.64317
+   ],
+   "aoi_tf": "D",
+   "trigger": "Hold of 1.6397-1.6432, then a true bullish 4H engulfing closing above 1.6436 (last 4H lower high)",
+   "entry": 1.644,
+   "sl": 1.6365,
+   "tp": 1.662,
+   "rr": 2.29,
+   "lots105": 0.26,
+   "lots200": 0.5,
+   "spread_pips": 2.5,
+   "pip": 0.0001,
+   "dp": 5,
+   "inval": {
+    "side": "below",
+    "level": 1.6365
+   },
+   "chart": "ben_charts/ben_watchlist_20261228__06_EURAUD.png",
+   "track_wicks": true,
+   "status": {
+    "price": 1.63642,
+    "dist_pips": 32.7,
     "last_close_uk": "Wed 30 Dec 06:00",
     "price_asof_uk": "Wed 30 Dec 06:00",
     "state": "invalidated",
     "label": "Invalidated",
-    "detail": "4H closed beyond 1.1084 at Fri 02:00"
+    "detail": "Price reached SL 1.6365 at Tue 29 Dec 10:00"
    }
   },
   {
-   "id": "EURCAD_S",
-   "pair": "EURCAD",
+   "id": "EURUSD_S_20261228",
+   "pair": "EURUSD",
    "dir": "SHORT",
    "verdict": "WATCH",
-   "src": "Bot pick",
-   "tf": "Bear/Bear/Bull",
+   "src": "Sunday review",
+   "tf": "",
    "aoi": [
-    1.5539,
-    1.5565
+    1.0663,
+    1.0676
    ],
    "aoi_tf": "4H",
-   "trigger": "Rally to AOI, then bearish engulfing close 1.5525+",
-   "entry": 1.5535,
-   "sl": 1.5582,
-   "tp": 1.539,
-   "rr": 2.9,
-   "lots105": 0.39,
-   "lots200": 0.75,
-   "spread_pips": 2.5,
+   "trigger": "Breakdown confirmed 29 Dec. Retest 1.0663-1.0676 from below, then a true bearish 4H engulfing",
+   "entry": 1.0655,
+   "sl": 1.0722,
+   "tp": 1.051,
+   "rr": 2.12,
+   "lots105": 0.19,
+   "lots200": 0.37,
+   "spread_pips": 1.0,
    "pip": 0.0001,
    "dp": 5,
-   "change": "New: no clash with USDJPY or GBPAUD. Under weekly resistance",
    "inval": {
     "side": "above",
-    "level": 1.5582
+    "level": 1.0722
    },
-   "chart": "ben_charts/15_EURCAD_SHORT.png",
+   "chart": "ben_charts/ben_watchlist_20261228__07_EURUSD.png",
+   "track_wicks": true,
    "status": {
-    "price": 1.53183,
-    "dist_pips": 220.7,
+    "price": 1.06272,
+    "dist_pips": 35.8,
     "last_close_uk": "Wed 30 Dec 06:00",
     "price_asof_uk": "Wed 30 Dec 06:00",
     "state": "waiting",
     "label": "Waiting",
-    "detail": "221 pips to the AOI"
+    "detail": "36 pips to the AOI"
    }
   },
   {
-   "id": "GBPCAD_S",
-   "pair": "GBPCAD",
+   "id": "AUDUSD_S_20261228",
+   "pair": "AUDUSD",
    "dir": "SHORT",
    "verdict": "WATCH",
-   "src": "Ben",
-   "tf": "Range/Bear/Bull",
+   "src": "Sunday review",
+   "tf": "",
    "aoi": [
-    1.858,
-    1.8645
+    0.65665,
+    0.65785
    ],
-   "aoi_tf": "4H",
-   "trigger": "Needs 4H trend turn: close below 1.8541, then engulfing 1.8563+",
-   "entry": 1.857,
-   "sl": 1.8619,
-   "tp": 1.8439,
-   "rr": 2.4,
-   "lots105": 0.37,
-   "lots200": 0.71,
-   "spread_pips": 3.5,
+   "aoi_tf": "W",
+   "trigger": "Rally into 0.6567-0.6579, then a true bearish 4H engulfing closing back below 0.6567",
+   "entry": 0.656,
+   "sl": 0.6595,
+   "tp": 0.6485,
+   "rr": 2.01,
+   "lots105": 0.36,
+   "lots200": 0.69,
+   "spread_pips": 1.5,
    "pip": 0.0001,
    "dp": 5,
-   "change": "Trend fails today (only daily bear). Levels fine",
    "inval": {
     "side": "above",
-    "level": 1.8619
+    "level": 0.6595
    },
-   "chart": "ben_charts/06_GBPCAD_SHORT.png",
+   "chart": "ben_charts/ben_watchlist_20261228__08_AUDUSD.png",
+   "track_wicks": true,
    "status": {
-    "price": 1.83513,
-    "dist_pips": 228.7,
+    "price": 0.64935,
+    "dist_pips": 73.0,
     "last_close_uk": "Wed 30 Dec 06:00",
     "price_asof_uk": "Wed 30 Dec 06:00",
     "state": "waiting",
     "label": "Waiting",
-    "detail": "229 pips to the AOI"
-   }
-  },
-  {
-   "id": "EURAUD_L",
-   "pair": "EURAUD",
-   "dir": "LONG",
-   "verdict": "SKIP",
-   "src": "Ben",
-   "tf": "Bull/Bull/Bull",
-   "aoi": [
-    1.6513,
-    1.6532
-   ],
-   "aoi_tf": "4H",
-   "trigger": "Mid-range chop. Revisit after a 4H close above 1.6603",
-   "entry": 1.65369,
-   "sl": 1.64924,
-   "tp": 1.66589,
-   "yours": true,
-   "dp": 5,
-   "pip": 0.0001,
-   "change": "Your SL is inside the swing lows; a real SL gives 1:1.4",
-   "chart": "ben_charts/07_EURAUD_LONG.png",
-   "status": {
-    "price": 1.63642,
-    "dist_pips": 148.8,
-    "last_close_uk": "Wed 30 Dec 06:00",
-    "price_asof_uk": "Wed 30 Dec 06:00",
-    "state": "skip",
-    "label": "Skip",
-    "detail": ""
-   }
-  },
-  {
-   "id": "CADJPY_L",
-   "pair": "CADJPY",
-   "dir": "LONG",
-   "verdict": "SKIP",
-   "src": "Ben",
-   "tf": "Bull/Bear/Bear",
-   "aoi": [
-    111.85,
-    112.15
-   ],
-   "aoi_tf": "4H",
-   "trigger": "Only weekly is bull. Chop 112.0 to 112.5",
-   "entry": 112.236,
-   "sl": 111.988,
-   "tp": 113.11,
-   "yours": true,
-   "dp": 3,
-   "pip": 0.01,
-   "change": "Entering before any break and retest",
-   "chart": "ben_charts/08_CADJPY_LONG.png",
-   "status": {
-    "price": 112.77,
-    "dist_pips": 62.0,
-    "last_close_uk": "Wed 30 Dec 06:00",
-    "price_asof_uk": "Wed 30 Dec 06:00",
-    "state": "skip",
-    "label": "Skip",
-    "detail": ""
-   }
-  },
-  {
-   "id": "AUDCHF_S",
-   "pair": "AUDCHF",
-   "dir": "SHORT",
-   "verdict": "SKIP",
-   "src": "Ben",
-   "tf": "Bull/Bear/Bear",
-   "aoi": [
-    0.563,
-    0.568
-   ],
-   "aoi_tf": "4H",
-   "trigger": "Two-week range, small candles, no retest",
-   "entry": 0.56286,
-   "sl": 0.56489,
-   "tp": 0.55876,
-   "yours": true,
-   "dp": 5,
-   "pip": 0.0001,
-   "change": "SL inside the 0.5662 high; a real SL gives 1:0.9",
-   "chart": "ben_charts/09_AUDCHF_SHORT.png",
-   "status": {
-    "price": 0.56306,
-    "dist_pips": 0.0,
-    "last_close_uk": "Wed 30 Dec 06:00",
-    "price_asof_uk": "Wed 30 Dec 06:00",
-    "state": "skip",
-    "label": "Skip",
-    "detail": ""
-   }
-  },
-  {
-   "id": "NZDCHF_L",
-   "pair": "NZDCHF",
-   "dir": "LONG",
-   "verdict": "SKIP",
-   "src": "Ben",
-   "tf": "Bear/Bull/Bear",
-   "aoi": [
-    0.4628,
-    0.4638
-   ],
-   "aoi_tf": "4H",
-   "trigger": "Only daily is bull. 45-pip range of small candles",
-   "entry": 0.46413,
-   "sl": 0.46271,
-   "tp": 0.46723,
-   "yours": true,
-   "dp": 5,
-   "pip": 0.0001,
-   "change": "SL above the swing lows; a real SL gives 1:0.8",
-   "chart": "ben_charts/10_NZDCHF_LONG.png",
-   "status": {
-    "price": 0.4656,
-    "dist_pips": 18.0,
-    "last_close_uk": "Wed 30 Dec 06:00",
-    "price_asof_uk": "Wed 30 Dec 06:00",
-    "state": "skip",
-    "label": "Skip",
-    "detail": ""
+    "detail": "73 pips to the AOI. Price already reached TP at Mon 28 Dec 10:00"
    }
   }
  ],
  "rule": "Strict: any 2 of W/D/4H agree, body AOI, 4H break then retest then a true with-trend engulfing at a Mon-Thu 06/10/14/18 UK close, 1:2 or better. Market entries only.",
  "disclaimer": "Watch ideas, not positions. Screening aid, not financial advice.",
- "generated_utc": "2026-12-30 06:15"
+ "generated_utc": "2026-12-30 08:08"
 }

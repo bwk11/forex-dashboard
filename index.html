@@ -1126,6 +1126,7 @@ function renderBoard(){
 
 /* ---------- This Week's Watchlist (data/ben_watchlist.json) ---------- */
 function wlCard(x){
+  if(x.id==="CADJPY_20261228")return '<div class="brow wl skip skip"><div class="top"><b class="pair">CADJPY</b><span class="st">Skip</span></div><div class="why">No trade plan. Resistance '+fx(x.aoi[0],x.dp)+'–'+fx(x.aoi[1],x.dp)+'</div></div>';
   var st=x.status||{},dp=x.dp,k=(x.verdict||"").toLowerCase(),h='';
   var vcls=st.state==="trigger"?"strong":k;
   h+='<div class="brow wl '+k+' '+esc(st.state||"")+'"><div class="top"><b class="pair">'+esc(x.pair)+'</b>'+dirPill(x.dir)+'<span class="pill vd '+k+'">'+esc(x.verdict)+'</span>'+(x.src==="Bot pick"?'<span class="pill pick">Bot pick</span>':'')+'<span class="st">'+esc(st.label||"")+'</span></div>';
@@ -1143,9 +1144,10 @@ function wlCard(x){
 function renderBenWatch(){
   var w=D.ben_watchlist,el=$("#b-wl");if(!el)return;
   if(!w||!Array.isArray(w.items)){$("#wl-sec").classList.add("hidden");return}
-  var act=w.items.filter(function(x){return x.verdict!=="SKIP"}),sk=w.items.filter(function(x){return x.verdict==="SKIP"});
-  $("#bn-wl").textContent="· "+act.length;
-  $("#wl-head").textContent="Checked "+(w.last_checked_close_uk||"–")+" close · price "+(w.price_asof_uk||"–");
+  var top=function(x){return x.id==="CADJPY_20261228"};
+  var act=w.items.filter(function(x){return x.verdict!=="SKIP"||top(x)}),sk=w.items.filter(function(x){return x.verdict==="SKIP"&&!top(x)});
+  $("#bn-wl").textContent="· "+act.filter(function(x){return x.verdict!=="SKIP"}).length;
+  $("#wl-head").textContent=(w.week_of?"Week of "+w.week_of+" · ":"")+"Checked "+(w.last_checked_close_uk||"–")+" close · price "+(w.price_asof_uk||"–");
   var order={STRONG:0,WATCH:1};
   act.sort(function(a,b){return (order[a.verdict]-order[b.verdict])});
   el.innerHTML=act.map(wlCard).join("");
