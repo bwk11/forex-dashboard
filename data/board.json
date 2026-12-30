@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "generated_utc": "2026-12-30 06:15:30",
+ "generated_utc": "2026-12-30 14:12:08",
  "latest_scan": {
-  "scan": "scan4h_20261230_0614",
-  "close_utc": "2026-12-30 06:00",
-  "close_uk": "Wed 30 Dec 06:00",
-  "run_uk": "Wed 30 Dec 2026 06:14",
+  "scan": "scan4h_20261230_1410",
+  "close_utc": "2026-12-30 14:00",
+  "close_uk": "Wed 30 Dec 14:00",
+  "run_uk": "Wed 30 Dec 2026 14:10",
   "in_session": true,
   "n_markets": 29,
   "forced": false
  },
  "next_scan": {
-  "close_uk": "Wed 30 Dec 10:00",
-  "close_utc": "2026-12-30 10:00"
+  "close_uk": "Wed 30 Dec 18:00",
+  "close_utc": "2026-12-30 18:00"
  },
  "reset": {
   "cutoff_uk": "Wed 09 Dec 18:00",
@@ -25,26 +25,63 @@
   "ready": [],
   "near_miss": [
    {
-    "pair": "USDCAD",
+    "pair": "AUDCAD",
     "dp": 5,
-    "direction": "LONG",
-    "side": "Buy",
-    "bar_close_utc": "2026-12-30 06:00",
-    "bar_close_uk": "Wed 30 Dec 06:00",
-    "scan": "scan4h_20261230_0614",
+    "direction": "SHORT",
+    "side": "Sell",
+    "bar_close_utc": "2026-12-30 14:00",
+    "bar_close_uk": "Wed 30 Dec 14:00",
+    "scan": "scan4h_20261230_1410",
     "in_session": true,
     "aoi": {
-     "lo": 1.43705,
-     "hi": 1.43862,
+     "lo": 0.93465,
+     "hi": 0.93655,
      "tf": "4H",
-     "touches": 3
+     "touches": 9
     },
-    "entry": 1.44173,
-    "sl": 1.43643,
-    "tp": 1.45277,
-    "rr": 2.0,
+    "entry": 0.93418,
+    "sl": 0.93789,
+    "tp": 0.92305,
+    "rr": 2.75,
     "trigger": "plain close",
-    "reason": "W bull/D bull/4H bull (3/3) · plain close",
+    "reason": "W bear/D bear/4H bull (2/3) · plain close",
+    "labels": {
+     "EMA": "against (price on wrong side of 4H EMA50)",
+     "news": "clear"
+    },
+    "tiered_category": "NEAR_MISS",
+    "n_failed": 1,
+    "failed": [
+     {
+      "tag": "4H body close",
+      "condition": "candle",
+      "value": "no engulfing (body 0.55 ATR vs prior body 0.36 ATR)",
+      "threshold": "TRUE with-trend engulfing: body covers prior body (open to close), closes beyond it, body >= 0.3 ATR"
+     }
+    ],
+    "missing": "4H body close"
+   },
+   {
+    "pair": "XAUUSD",
+    "dp": 2,
+    "direction": "SHORT",
+    "side": "Sell",
+    "bar_close_utc": "2026-12-30 14:00",
+    "bar_close_uk": "Wed 30 Dec 14:00",
+    "scan": "scan4h_20261230_1410",
+    "in_session": true,
+    "aoi": {
+     "lo": 3565.7,
+     "hi": 3590.53,
+     "tf": "4H",
+     "touches": 8
+    },
+    "entry": 3538.32,
+    "sl": 3596.91,
+    "tp": 3362.95,
+    "rr": 2.97,
+    "trigger": "plain close",
+    "reason": "W bear/D bear/4H bear (3/3) · plain close",
     "labels": {
      "EMA": "with trend",
      "news": "clear"
@@ -55,7 +92,7 @@
      {
       "tag": "4H body close",
       "condition": "candle",
-      "value": "no engulfing (body 0.17 ATR vs prior body 0.31 ATR)",
+      "value": "no engulfing (body 0.41 ATR vs prior body 0.69 ATR)",
       "threshold": "TRUE with-trend engulfing: body covers prior body (open to close), closes beyond it, body >= 0.3 ATR"
      }
     ],
@@ -63,6 +100,37 @@
    }
   ],
   "missed": [
+   {
+    "pair": "XAUUSD",
+    "dp": 2,
+    "direction": "SHORT",
+    "side": "Sell",
+    "bar_close_utc": "2026-12-30 10:00",
+    "bar_close_uk": "Wed 30 Dec 10:00",
+    "scan": "scan4h_20261230_1009",
+    "in_session": true,
+    "aoi": {
+     "lo": 3565.7,
+     "hi": 3590.53,
+     "tf": "4H",
+     "touches": 8
+    },
+    "entry": 3548.86,
+    "sl": 3596.84,
+    "tp": 3426.41,
+    "rr": 2.53,
+    "trigger": "true engulfing",
+    "reason": "W bear/D bear/4H bear (3/3) · true engulfing",
+    "labels": {
+     "EMA": "with trend",
+     "news": "clear"
+    },
+    "tiered_category": "VALID",
+    "n_failed": 0,
+    "what_happened": "moved 105 pips in favour (best 276) · valid Wed 30 Dec 10:00 UK",
+    "result_r": null,
+    "chart": "charts/scan4h_20261230_1009__charts__XAUUSD_SHORT_4H.png"
+   },
    {
     "pair": "EURJPY",
     "dp": 3,
@@ -90,7 +158,7 @@
     },
     "tiered_category": "VALID",
     "n_failed": 0,
-    "what_happened": "moved 28 pips in favour (best 77) · valid Tue 29 Dec 18:00 UK",
+    "what_happened": "moved 66 pips in favour (best 83) · valid Tue 29 Dec 18:00 UK",
     "result_r": null
    },
    {
@@ -120,7 +188,7 @@
     },
     "tiered_category": "VALID",
     "n_failed": 0,
-    "what_happened": "moved 22 pips in favour (best 81) · valid Tue 29 Dec 18:00 UK",
+    "what_happened": "moved 59 pips in favour (best 83) · valid Tue 29 Dec 18:00 UK",
     "result_r": null
    }
   ],
@@ -129,7 +197,6 @@
     "EURUSD",
     "GBPUSD",
     "EURGBP",
-    "EURCAD",
     "GBPCAD",
     "AUDCHF",
     "NZDCHF",
@@ -138,7 +205,7 @@
    ],
    "n_scanned": 29,
    "n_markets": 29,
-   "coverage": "29/29 scanned · 06:00 UK",
+   "coverage": "29/29 scanned · 14:00 UK",
    "rule": "both sides counter-trend or no AOI retested, and not listed above"
   }
  },
@@ -359,6 +426,20 @@
    "bar_close_utc": "2026-12-30 06:00",
    "reason": "Visual reject: same 1.957-1.968 range as the 28-29 Dec rejects; 4H still a lower-high down-leg from 2.00 and the 29 Dec 14:00 VALID at this zone stopped out on the next candle. Trigger O1.95800 C1.96049 is a small bounce after the big 14:00 bear candle (O1.96462 C1.95823), closing inside the range; buying at daily support, no clean body-close break-and-retest. Choppy.",
    "rule": "other"
+  },
+  {
+   "pair": "USDCHF",
+   "direction": "LONG",
+   "bar_close_utc": "2026-12-30 10:00",
+   "reason": "Visual reject: trigger O0.86709 C0.86779 is a 7-pip bullish candle over a 4-pip prior body inside a week-long 0.862-0.869 holiday range; scanner's own per-market check says weak break (only 1.0 ATR beyond the 0.86518-0.86690 zone). Small, weak candles, choppy chart; doesn't look right.",
+   "rule": "other"
+  },
+  {
+   "pair": "GBPAUD",
+   "direction": "LONG",
+   "bar_close_utc": "2026-12-30 14:00",
+   "reason": "Visual reject: still the same choppy 1.957-1.968 range as the 28-30 Dec rejects (06:00 GBPAUD VALID already rejected). 4H trend is a lower-high down-leg from 2.00; trigger O1.96044 C1.96348 is a bullish candle after a doji, closing mid-range, so it 'engulfs' only a doji. No clean body-close break-and-retest of 1.95799-1.96101, the zone has been crossed repeatedly. Choppy, doesn't look right.",
+   "rule": "other"
   }
  ],
  "pile2_ranking": [
@@ -385,9 +466,9 @@
   },
   {
    "category": "4H body close",
-   "resolved": 121,
-   "win_rate": 0.3471,
-   "avg_r": 0.341,
+   "resolved": 122,
+   "win_rate": 0.3443,
+   "avg_r": 0.353,
    "promotion_candidate": false
   },
   {
