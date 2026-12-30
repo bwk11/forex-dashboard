@@ -1,13 +1,12 @@
 {
  "schema_version": 1,
  "week_of": "Mon 28 Dec 2026",
- "last_checked_close_uk": "Wed 30 Dec 14:00",
- "price_asof_uk": "Wed 30 Dec 14:00",
+ "last_checked_close_uk": "Wed 30 Dec 18:00",
+ "price_asof_uk": "Wed 30 Dec 18:00",
  "counts": {
-  "waiting": 5,
+  "waiting": 6,
   "invalidated": 2,
-  "skip": 1,
-  "at_aoi": 1
+  "skip": 1
  },
  "items": [
   {
@@ -41,13 +40,13 @@
    "priority": true,
    "alt": "Same yen idea as EURJPY; only one first if both trigger",
    "status": {
-    "price": 105.205,
-    "dist_pips": 108.2,
-    "last_close_uk": "Wed 30 Dec 14:00",
-    "price_asof_uk": "Wed 30 Dec 14:00",
+    "price": 105.132,
+    "dist_pips": 115.5,
+    "last_close_uk": "Wed 30 Dec 18:00",
+    "price_asof_uk": "Wed 30 Dec 18:00",
     "state": "waiting",
     "label": "Waiting",
-    "detail": "108 pips to the AOI"
+    "detail": "116 pips to the AOI"
    }
   },
   {
@@ -80,10 +79,10 @@
    "track_wicks": true,
    "priority": true,
    "status": {
-    "price": 172.37,
-    "dist_pips": 95.0,
-    "last_close_uk": "Wed 30 Dec 14:00",
-    "price_asof_uk": "Wed 30 Dec 14:00",
+    "price": 172.227,
+    "dist_pips": 109.3,
+    "last_close_uk": "Wed 30 Dec 18:00",
+    "price_asof_uk": "Wed 30 Dec 18:00",
     "state": "invalidated",
     "label": "Invalidated",
     "detail": "Price reached SL 173.95 at Mon 28 Dec 10:00"
@@ -119,13 +118,13 @@
    "track_wicks": true,
    "priority": true,
    "status": {
-    "price": 1.44302,
-    "dist_pips": 150.1,
-    "last_close_uk": "Wed 30 Dec 14:00",
-    "price_asof_uk": "Wed 30 Dec 14:00",
+    "price": 1.44244,
+    "dist_pips": 144.3,
+    "last_close_uk": "Wed 30 Dec 18:00",
+    "price_asof_uk": "Wed 30 Dec 18:00",
     "state": "waiting",
     "label": "Waiting",
-    "detail": "150 pips to the AOI. Price already reached TP at Tue 29 Dec 18:00"
+    "detail": "144 pips to the AOI. Price already reached TP at Tue 29 Dec 18:00"
    }
   },
   {
@@ -148,10 +147,10 @@
    "pip": 0.01,
    "chart": null,
    "status": {
-    "price": 112.61,
-    "dist_pips": 68.0,
-    "last_close_uk": "Wed 30 Dec 14:00",
-    "price_asof_uk": "Wed 30 Dec 14:00",
+    "price": 112.608,
+    "dist_pips": 68.2,
+    "last_close_uk": "Wed 30 Dec 18:00",
+    "price_asof_uk": "Wed 30 Dec 18:00",
     "state": "skip",
     "label": "Skip",
     "detail": ""
@@ -186,13 +185,13 @@
    "chart": "ben_charts/ben_watchlist_20261228__04_XAUUSD.png",
    "track_wicks": true,
    "status": {
-    "price": 3538.32,
-    "dist_pips": 10518.5,
-    "last_close_uk": "Wed 30 Dec 14:00",
-    "price_asof_uk": "Wed 30 Dec 14:00",
+    "price": 3516.66,
+    "dist_pips": 12684.5,
+    "last_close_uk": "Wed 30 Dec 18:00",
+    "price_asof_uk": "Wed 30 Dec 18:00",
     "state": "waiting",
     "label": "Waiting",
-    "detail": "$105.19 to the AOI. Price already reached TP at Tue 29 Dec 18:00"
+    "detail": "$126.84 to the AOI. Price already reached TP at Tue 29 Dec 18:00"
    }
   },
   {
@@ -224,13 +223,13 @@
    "chart": "ben_charts/ben_watchlist_20261228__05_GBPCHF.png",
    "track_wicks": true,
    "status": {
-    "price": 1.10338,
-    "dist_pips": 9.8,
-    "last_close_uk": "Wed 30 Dec 14:00",
-    "price_asof_uk": "Wed 30 Dec 14:00",
-    "state": "at_aoi",
-    "label": "Touched AOI",
-    "detail": "Last 4H touched the zone, waiting for the engulfing"
+    "price": 1.10351,
+    "dist_pips": 11.1,
+    "last_close_uk": "Wed 30 Dec 18:00",
+    "price_asof_uk": "Wed 30 Dec 18:00",
+    "state": "waiting",
+    "label": "Waiting",
+    "detail": "11 pips to the AOI"
    }
   },
   {
@@ -262,10 +261,10 @@
    "chart": "ben_charts/ben_watchlist_20261228__06_EURAUD.png",
    "track_wicks": true,
    "status": {
-    "price": 1.63823,
-    "dist_pips": 14.6,
-    "last_close_uk": "Wed 30 Dec 14:00",
-    "price_asof_uk": "Wed 30 Dec 14:00",
+    "price": 1.63801,
+    "dist_pips": 16.8,
+    "last_close_uk": "Wed 30 Dec 18:00",
+    "price_asof_uk": "Wed 30 Dec 18:00",
     "state": "invalidated",
     "label": "Invalidated",
     "detail": "Price reached SL 1.6365 at Tue 29 Dec 10:00"
@@ -300,13 +299,13 @@
    "chart": "ben_charts/ben_watchlist_20261228__07_EURUSD.png",
    "track_wicks": true,
    "status": {
-    "price": 1.06092,
-    "dist_pips": 53.8,
-    "last_close_uk": "Wed 30 Dec 14:00",
-    "price_asof_uk": "Wed 30 Dec 14:00",
+    "price": 1.06049,
+    "dist_pips": 58.1,
+    "last_close_uk": "Wed 30 Dec 18:00",
+    "price_asof_uk": "Wed 30 Dec 18:00",
     "state": "waiting",
     "label": "Waiting",
-    "detail": "54 pips to the AOI"
+    "detail": "58 pips to the AOI"
    }
   },
   {
@@ -338,17 +337,17 @@
    "chart": "ben_charts/ben_watchlist_20261228__08_AUDUSD.png",
    "track_wicks": true,
    "status": {
-    "price": 0.64753,
-    "dist_pips": 91.2,
-    "last_close_uk": "Wed 30 Dec 14:00",
-    "price_asof_uk": "Wed 30 Dec 14:00",
+    "price": 0.64737,
+    "dist_pips": 92.8,
+    "last_close_uk": "Wed 30 Dec 18:00",
+    "price_asof_uk": "Wed 30 Dec 18:00",
     "state": "waiting",
     "label": "Waiting",
-    "detail": "91 pips to the AOI. Price already reached TP at Mon 28 Dec 10:00"
+    "detail": "93 pips to the AOI. Price already reached TP at Mon 28 Dec 10:00"
    }
   }
  ],
  "rule": "Strict: any 2 of W/D/4H agree, body AOI, 4H break then retest then a true with-trend engulfing at a Mon-Thu 06/10/14/18 UK close, 1:2 or better. Market entries only.",
  "disclaimer": "Watch ideas, not positions. Screening aid, not financial advice.",
- "generated_utc": "2026-12-30 14:12"
+ "generated_utc": "2026-12-30 18:08"
 }
