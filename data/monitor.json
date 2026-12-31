@@ -1,16 +1,16 @@
 {
  "latest_scan": {
-  "scan": "scan4h_20261231_1413",
+  "scan": "scan4h_20261231_1806",
   "bar_close_utc": "2026-12-31 14:00",
   "bar_close_uk": "Thu 31 Dec 14:00",
   "in_session": true,
-  "run_uk": "Thu 31 Dec 2026 14:13",
+  "run_uk": "Thu 31 Dec 2026 18:06",
   "n_markets": 29,
   "refresh": "ok, no errors",
   "stale_markets": []
  },
  "shown_scan": {
-  "scan": "scan4h_20261231_1413",
+  "scan": "scan4h_20261231_1806",
   "bar_close_utc": "2026-12-31 14:00",
   "bar_close_uk": "Thu 31 Dec 14:00",
   "note": null
@@ -63,7 +63,7 @@
    "in_session": true,
    "session_reason": null,
    "scanner_status": "very_close",
-   "chart": "charts/scan4h_20261231_1413__charts__AUDCHF_LONG_4H.png",
+   "chart": "charts/scan4h_20261231_1806__charts__AUDCHF_LONG_4H.png",
    "failed": [
     {
      "category": "weekly_bias",
@@ -112,7 +112,7 @@
    "in_session": true,
    "session_reason": null,
    "scanner_status": "very_close",
-   "chart": "charts/scan4h_20261231_1413__charts__XAUUSD_SHORT_4H.png",
+   "chart": "charts/scan4h_20261231_1806__charts__XAUUSD_SHORT_4H.png",
    "failed": [
     {
      "category": "body_close",
@@ -796,8 +796,18 @@
    }
   }
  ],
- "per_market_scan": "scan4h_20261231_1413",
+ "per_market_scan": "scan4h_20261231_1806",
  "recent_scans": [
+  {
+   "scan": "scan4h_20261231_1806",
+   "bar_close_utc": "2026-12-31 14:00",
+   "bar_close_uk": "Thu 31 Dec 14:00",
+   "in_session": true,
+   "n_valid": 0,
+   "n_near": 2,
+   "run_uk": "Thu 31 Dec 2026 18:06",
+   "markets": 29
+  },
   {
    "scan": "scan4h_20261231_1413",
    "bar_close_utc": "2026-12-31 14:00",
@@ -906,16 +916,6 @@
    "n_valid": 1,
    "n_near": 2,
    "run_uk": "Tue 29 Dec 2026 14:12",
-   "markets": 29
-  },
-  {
-   "scan": "scan4h_20261229_1014",
-   "bar_close_utc": "2026-12-29 10:00",
-   "bar_close_uk": "Tue 29 Dec 10:00",
-   "in_session": true,
-   "n_valid": 0,
-   "n_near": 3,
-   "run_uk": "Tue 29 Dec 2026 10:14",
    "markets": 29
   }
  ]

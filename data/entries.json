@@ -18,10 +18,10 @@
     "hi": 1.44286
    },
    "status": "near-miss (upstream log)",
-   "outcome": "unknown",
+   "outcome": "open",
    "outcome_r": null,
    "exit_utc": null,
-   "outcome_source": null,
+   "outcome_source": "simulated",
    "failed": [
     {
      "category": "body_close",
@@ -56,10 +56,10 @@
     "hi": 0.56426
    },
    "status": "waiting for trigger (near-miss)",
-   "outcome": "unknown",
+   "outcome": "open",
    "outcome_r": null,
    "exit_utc": null,
-   "outcome_source": null,
+   "outcome_source": "simulated",
    "failed": [
     {
      "category": "weekly_bias",
@@ -76,7 +76,7 @@
    ],
    "note": null,
    "reason": "weekly bullish, daily bearish, 4H bullish (2/3 aligned, W+4H only (daily lagging) — Ben 2-of-3); 4H inverse H&S neck retest: LS 0.55858, head 0.55624, RS 0.56103; neck W AOI 0.56113-0.56426 (7 touches) broken Thu 31 Dec 10:00 UK, then retested. Trigger: rejection pin (clean rejection wick into the zone (heads-up until engulfed)).",
-   "chart": "charts/scan4h_20261231_1413__charts__AUDCHF_LONG_4H.png",
+   "chart": "charts/scan4h_20261231_1806__charts__AUDCHF_LONG_4H.png",
    "plan": false,
    "seen_count": 1
   },
