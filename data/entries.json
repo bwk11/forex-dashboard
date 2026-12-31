@@ -115,8 +115,8 @@
    "reason": "weekly bearish, daily bearish, 4H bearish (3/3 aligned, W+D ideal); 4H AOI 3565.70-3590.53 (9 touches) broken by a 4H body close on Tue 29 Dec 18:00 UK, 4 retest wick(s) back to the AOI edge, 1 chop crossings",
    "chart": "charts/scan4h_20261231_1012__charts__XAUUSD_SHORT_4H.png",
    "plan": false,
-   "seen_count": 2,
-   "last_seen_utc": "2026-12-31 14:00"
+   "seen_count": 3,
+   "last_seen_utc": "2026-12-31 22:00"
   },
   {
    "id": "20261231_1000_NZDCAD_SHORT",
@@ -1919,7 +1919,7 @@
     "hi": 1.1024
    },
    "status": "planned",
-   "outcome": "open",
+   "outcome": "expired",
    "outcome_r": null,
    "exit_utc": null,
    "outcome_source": "simulated",
@@ -1948,7 +1948,7 @@
     "hi": 1.0676
    },
    "status": "planned",
-   "outcome": "open",
+   "outcome": "expired",
    "outcome_r": null,
    "exit_utc": null,
    "outcome_source": "simulated",
@@ -2174,7 +2174,7 @@
     "hi": 1.43516
    },
    "status": "waiting for trigger (near-miss)",
-   "outcome": "open",
+   "outcome": "expired",
    "outcome_r": null,
    "exit_utc": null,
    "outcome_source": "simulated",
