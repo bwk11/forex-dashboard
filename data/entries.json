@@ -1,6 +1,98 @@
 {
  "entries": [
   {
+   "id": "20261231_0600_EURCAD_SHORT",
+   "type": "near_miss",
+   "pair": "EURCAD",
+   "dp": 5,
+   "direction": "SHORT",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-12-31 06:00",
+   "date_uk": "Thu 31 Dec 06:00",
+   "entry": 1.52655,
+   "sl": 1.53249,
+   "tp": 1.51429,
+   "rr": 1.94,
+   "aoi": {
+    "lo": 1.52995,
+    "hi": 1.53184
+   },
+   "status": "near-miss (upstream log)",
+   "outcome": "unknown",
+   "outcome_r": null,
+   "exit_utc": null,
+   "outcome_source": null,
+   "failed": [
+    {
+     "category": "rr",
+     "tag": "1:2 RR",
+     "condition": "rr",
+     "value": "1.94 (TP capped by opposing D/W AOI)",
+     "threshold": ">= 2.0 from the trigger close",
+     "detail": null
+    }
+   ],
+   "note": null,
+   "reason": null,
+   "chart": null,
+   "plan": false,
+   "seen_count": 1
+  },
+  {
+   "id": "20261231_0600_CADJPY_LONG",
+   "type": "near_miss",
+   "pair": "CADJPY",
+   "dp": 3,
+   "direction": "LONG",
+   "timeframe": "4H",
+   "bar_close_utc": "2026-12-31 06:00",
+   "date_uk": "Thu 31 Dec 06:00",
+   "entry": 112.668,
+   "sl": 112.185,
+   "tp": 112.679,
+   "rr": -0.03,
+   "aoi": {
+    "lo": 112.241,
+    "hi": 112.429
+   },
+   "status": "near-miss (upstream log)",
+   "outcome": "unknown",
+   "outcome_r": null,
+   "exit_utc": null,
+   "outcome_source": null,
+   "failed": [
+    {
+     "category": "daily_aoi",
+     "tag": "daily AOI",
+     "condition": "aoi",
+     "value": "4H zone, in current leg True, last body reaction 2.2w ago, opposing D/W AOI -0.0R away",
+     "threshold": "inside current W/D leg, reaction <= 26w, not trading into an opposing AOI (< 1R)",
+     "detail": null
+    },
+    {
+     "category": "rr",
+     "tag": "1:2 RR",
+     "condition": "rr",
+     "value": "-0.03 (TP capped by opposing D/W AOI)",
+     "threshold": ">= 2.0 from the trigger close",
+     "detail": null
+    },
+    {
+     "category": "ema",
+     "tag": "EMA",
+     "condition": "EMA (label only)",
+     "value": "against (price on wrong side of 4H EMA50)",
+     "threshold": "price on trade side of 4H EMA50",
+     "detail": null
+    }
+   ],
+   "note": null,
+   "reason": null,
+   "chart": null,
+   "plan": false,
+   "seen_count": 1
+  },
+  {
    "id": "20261230_1800_USDCHF_LONG",
    "type": "near_miss",
    "pair": "USDCHF",
@@ -166,8 +258,8 @@
    "reason": "weekly bullish, daily bullish, 4H bullish (3/3 aligned, W+D ideal); 4H AOI 162.249-162.477 (5 touches) broken by a 4H body close on Mon 28 Dec 10:00 UK, 3 retest wick(s) back to the AOI edge, 1 chop crossings",
    "chart": "charts/scan4h_20261230_1410__charts__USDJPY_LONG_4H.png",
    "plan": false,
-   "seen_count": 3,
-   "last_seen_utc": "2026-12-30 22:00"
+   "seen_count": 4,
+   "last_seen_utc": "2026-12-31 06:00"
   },
   {
    "id": "20261230_1400_AUDNZD_SHORT",
@@ -187,9 +279,9 @@
     "hi": 1.21253
    },
    "status": "near-miss (upstream log)",
-   "outcome": "open",
-   "outcome_r": null,
-   "exit_utc": null,
+   "outcome": "SL",
+   "outcome_r": -1.0,
+   "exit_utc": "2026-12-31 02:00",
    "outcome_source": "simulated",
    "failed": [
     {
@@ -394,9 +486,9 @@
     "hi": 87.684
    },
    "status": "triggered",
-   "outcome": "open",
-   "outcome_r": null,
-   "exit_utc": null,
+   "outcome": "TP",
+   "outcome_r": 1.74,
+   "exit_utc": "2026-12-31 01:00",
    "outcome_source": "simulated",
    "failed": [
     {
@@ -2372,7 +2464,7 @@
     "hi": 0.54001
    },
    "status": "waiting for trigger (near-miss)",
-   "outcome": "open",
+   "outcome": "expired",
    "outcome_r": null,
    "exit_utc": null,
    "outcome_source": "simulated",
@@ -10255,12 +10347,12 @@
  ],
  "summary": {
   "all": {
-   "count": 248,
-   "closed": 190,
-   "wins": 60,
-   "win_rate": 0.316,
+   "count": 250,
+   "closed": 192,
+   "wins": 61,
+   "win_rate": 0.318,
    "avg_r": -0.18,
-   "total_r": -34.5
+   "total_r": -33.76
   },
   "logged_only": {
    "count": 19,
@@ -10280,12 +10372,12 @@
     "total_r": -0.68
    },
    "near_miss": {
-    "count": 183,
-    "closed": 140,
-    "wins": 51,
-    "win_rate": 0.364,
+    "count": 185,
+    "closed": 142,
+    "wins": 52,
+    "win_rate": 0.366,
     "avg_r": -0.11,
-    "total_r": -16.07
+    "total_r": -15.33
    },
    "out_of_session": {
     "count": 46,

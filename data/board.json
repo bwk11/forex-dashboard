@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "generated_utc": "2026-12-30 22:15:57",
+ "generated_utc": "2026-12-31 06:10:29",
  "latest_scan": {
-  "scan": "scan4h_20261230_2215",
-  "close_utc": "2026-12-30 22:00",
-  "close_uk": "Wed 30 Dec 22:00",
-  "run_uk": "Wed 30 Dec 2026 22:15",
-  "in_session": false,
+  "scan": "scan4h_20261231_0609",
+  "close_utc": "2026-12-31 06:00",
+  "close_uk": "Thu 31 Dec 06:00",
+  "run_uk": "Thu 31 Dec 2026 06:09",
+  "in_session": true,
   "n_markets": 29,
   "forced": false
  },
  "next_scan": {
-  "close_uk": "Thu 31 Dec 02:00",
-  "close_utc": "2026-12-31 02:00"
+  "close_uk": "Thu 31 Dec 10:00",
+  "close_utc": "2026-12-31 10:00"
  },
  "reset": {
   "cutoff_uk": "Wed 09 Dec 18:00",
@@ -23,7 +23,45 @@
  "source": "tiered",
  "sections": {
   "ready": [],
-  "near_miss": [],
+  "near_miss": [
+   {
+    "pair": "EURCAD",
+    "dp": 5,
+    "direction": "SHORT",
+    "side": "Sell",
+    "bar_close_utc": "2026-12-31 06:00",
+    "bar_close_uk": "Thu 31 Dec 06:00",
+    "scan": "scan4h_20261231_0609",
+    "in_session": true,
+    "aoi": {
+     "lo": 1.52995,
+     "hi": 1.53184,
+     "tf": "4H",
+     "touches": 3
+    },
+    "entry": 1.52655,
+    "sl": 1.53249,
+    "tp": 1.51429,
+    "rr": 1.94,
+    "trigger": "true engulfing",
+    "reason": "W bear/D bear/4H bear (3/3) · true engulfing",
+    "labels": {
+     "EMA": "with trend",
+     "news": "clear"
+    },
+    "tiered_category": "NEAR_MISS",
+    "n_failed": 1,
+    "failed": [
+     {
+      "tag": "1:2 RR",
+      "condition": "rr",
+      "value": "1.94 (TP capped by opposing D/W AOI)",
+      "threshold": ">= 2.0 from the trigger close"
+     }
+    ],
+    "missing": "1:2 R:R (1.94 (TP capped by opposing D/W AOI))"
+   }
+  ],
   "missed": [
    {
     "pair": "XAUUSD",
@@ -52,7 +90,7 @@
     },
     "tiered_category": "VALID",
     "n_failed": 0,
-    "what_happened": "moved 239 pips in favour (best 354) · valid Wed 30 Dec 10:00 UK",
+    "what_happened": "moved 194 pips against · valid Wed 30 Dec 10:00 UK",
     "result_r": null,
     "chart": "charts/scan4h_20261230_1009__charts__XAUUSD_SHORT_4H.png"
    }
@@ -63,7 +101,6 @@
     "GBPUSD",
     "EURGBP",
     "EURJPY",
-    "EURCAD",
     "GBPCAD",
     "AUDCHF",
     "NZDCHF",
@@ -72,7 +109,7 @@
    ],
    "n_scanned": 29,
    "n_markets": 29,
-   "coverage": "29/29 scanned · 22:00 UK",
+   "coverage": "29/29 scanned · 06:00 UK",
    "rule": "both sides counter-trend or no AOI retested, and not listed above"
   }
  },
@@ -340,9 +377,9 @@
   },
   {
    "category": "4H body close",
-   "resolved": 123,
-   "win_rate": 0.3496,
-   "avg_r": 0.368,
+   "resolved": 125,
+   "win_rate": 0.36,
+   "avg_r": 0.4,
    "promotion_candidate": false
   },
   {
