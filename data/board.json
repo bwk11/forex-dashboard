@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
- "generated_utc": "2027-01-01 10:06:00",
+ "generated_utc": "2027-01-01 18:15:42",
  "latest_scan": {
-  "scan": "scan4h_20270101_1005",
+  "scan": "scan4h_20270101_1815",
   "close_utc": "2026-12-31 22:00",
   "close_uk": "Thu 31 Dec 22:00",
-  "run_uk": "Fri 01 Jan 2027 10:05",
+  "run_uk": "Fri 01 Jan 2027 18:15",
   "in_session": false,
   "n_markets": 29,
   "forced": false

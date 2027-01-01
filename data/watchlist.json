@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
- "generated_utc": "2027-01-01 10:06",
+ "generated_utc": "2027-01-01 18:15",
  "note": "Pile 1 = strict setups (real candidates) · Pile 2 = failed exactly one rule (tracked, not traded)",
  "scan": {
-  "scan": "scan4h_20270101_1005",
-  "close_utc": "2027-01-01 10:00",
-  "close_uk": "Fri 01 Jan 10:00",
+  "scan": "scan4h_20270101_1815",
+  "close_utc": "2027-01-01 18:00",
+  "close_uk": "Fri 01 Jan 18:00",
   "in_session": false
  },
  "rules": {
