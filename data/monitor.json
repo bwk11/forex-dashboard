@@ -1,10 +1,10 @@
 {
  "latest_scan": {
-  "scan": "scan4h_20270101_0611",
+  "scan": "scan4h_20270101_1005",
   "bar_close_utc": "2026-12-31 22:00",
   "bar_close_uk": "Thu 31 Dec 22:00",
   "in_session": false,
-  "run_uk": "Fri 01 Jan 2027 06:11",
+  "run_uk": "Fri 01 Jan 2027 10:05",
   "n_markets": 29,
   "refresh": "ok, no errors",
   "stale_markets": [
@@ -333,7 +333,7 @@
    "in_session": false,
    "session_reason": "22:00 UK close is outside the tradable closes",
    "scanner_status": "very_close",
-   "chart": "charts/scan4h_20270101_0611__charts__XAUUSD_SHORT_4H.png",
+   "chart": "charts/scan4h_20270101_1005__charts__XAUUSD_SHORT_4H.png",
    "failed": [
     {
      "category": "body_close",
@@ -875,8 +875,18 @@
    }
   }
  ],
- "per_market_scan": "scan4h_20270101_0611",
+ "per_market_scan": "scan4h_20270101_1005",
  "recent_scans": [
+  {
+   "scan": "scan4h_20270101_1005",
+   "bar_close_utc": "2026-12-31 22:00",
+   "bar_close_uk": "Thu 31 Dec 22:00",
+   "in_session": false,
+   "n_valid": 0,
+   "n_near": 1,
+   "run_uk": "Fri 01 Jan 2027 10:05",
+   "markets": 29
+  },
   {
    "scan": "scan4h_20270101_0611",
    "bar_close_utc": "2026-12-31 22:00",
@@ -985,16 +995,6 @@
    "n_valid": 0,
    "n_near": 0,
    "run_uk": "Wed 30 Dec 2026 06:14",
-   "markets": 29
-  },
-  {
-   "scan": "scan4h_20261229_2214",
-   "bar_close_utc": "2026-12-29 22:00",
-   "bar_close_uk": "Tue 29 Dec 22:00",
-   "in_session": false,
-   "n_valid": 0,
-   "n_near": 0,
-   "run_uk": "Tue 29 Dec 2026 22:14",
    "markets": 29
   }
  ]
